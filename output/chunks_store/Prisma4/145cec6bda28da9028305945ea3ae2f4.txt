@@ -1,0 +1,23 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 103
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 145cec6bda28da9028305945ea3ae2f4
+
+---
+102 
+ 
+ 
+ 
+DEFINICION DE CONSULTAS DESDE BUSQUEDAS 
+Desde la última versión 7.1 de Prisma, se ha incorporado una nueva funcionalidad, la 
+cual nos permite obtener la/s sentencia/s de programación SQL, resultado de un 
+Búsqueda de Prisma. 
+El primer paso será generar la Búsqueda en Prisma, para lo cual accederemos tal y 
+como venimos haciendo hasta ahora a la ruta: 
+ 
+Una vez generada la búsqueda en Prisma y verificado su correcto funcionamiento, la 
+guardaremos en BDD. Por otro lado accederemos a la ruta:

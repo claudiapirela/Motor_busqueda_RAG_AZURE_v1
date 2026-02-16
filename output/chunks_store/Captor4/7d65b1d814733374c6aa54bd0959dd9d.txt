@@ -1,0 +1,56 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 31
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7d65b1d814733374c6aa54bd0959dd9d
+
+---
+30 
+ 
+Aquí se definirá: 
+- 
+Dispositivo
+Dispositivo
+Dispositivo
+Dispositivo: código del dispositivo (que deberá coincidir con el nombre del 
+equipo) y su denominación. 
+- 
+Descripción dispositiva
+Descripción dispositiva
+Descripción dispositiva
+Descripción dispositiva: si se quiere añadir alguna información adicional acerca 
+del dispositivo. 
+- 
+Grupo de dispositivos
+Grupo de dispositivos
+Grupo de dispositivos
+Grupo de dispositivos: opcionalmente se le puede asignar un grupo de 
+dispositivos al dispositivo 
+- 
+Impresora de etiquetas
+Impresora de etiquetas
+Impresora de etiquetas
+Impresora de etiquetas: se puede indicar el nombre lógico que se le ha dado a la 
+impresora dentro de la red de la planta. 
+- 
+Criterio de ordenación alfabética
+Criterio de ordenación alfabética
+Criterio de ordenación alfabética
+Criterio de ordenación alfabética: Indica cómo se deben ordenar los puestos 
+dentro del selector de puestos del terminal: 
+o Alfabético: valor por defecto. Los puestos que pertenecen a distintos grupos 
+no tienen por qué quedar juntos dentro del selector. 
+o Posición dentro del grupo de puestos: Se ordenan los grupos de puestos en 
+función de su orden de asociación al dispositivo. Dentro de cada grupo de 
+puesto, los puestos se ordenan según su orden en la asociación de puestos a 
+grupos de puestos. Si un puesto pertenece a varios grupos, se tomará para 
+determinar su posición el primero de los grupos a los que pertenezca 
+ 
+En la pestaña Grupos de Puestos, se pueden seleccionar los grupos de puestos que se van 
+a visualizar por el dispositivo en cuestión. 
+ 
+ 
+La pestaña Puestos permite realizar la asociación directa de puestos al dispositivo:

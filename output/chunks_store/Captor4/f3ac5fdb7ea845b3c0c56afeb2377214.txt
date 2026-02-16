@@ -1,0 +1,60 @@
+DOC_ID: c7d5a3ab1370dba87443
+REL_PATH: Captor4/C_Resumen_Características_Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Resumen_Características_Autocontroles.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f3ac5fdb7ea845b3c0c56afeb2377214
+
+---
+2 
+ 
+AUTOCONTROLES 
+MODELIZACIÓN 
+Las características más importantes de este módulo son: 
+- 
+Autocontroles versionables y con diferentes niveles: un mismo autocontrol se 
+puede versionar, manteniendo la misma estructura, y puede contener más de un 
+nivel cada uno con su configuración. Si se desea realizar un cambio en un 
+autocontrol activo habría que copiar la versión con los niveles existentes creando 
+una nueva versión y pudiendo modificar los datos de cada uno de los niveles. De 
+esta manera se puede llevar una trazabilidad de cambios del autocontrol. 
+- 
+Permite el guardado parcial de autocontroles o el cierre de autocontroles sin tener 
+todas las normas rellenadas.(opcional) 
+- 
+Permite realizar bloqueos entre los niveles de un autocontrol/versión para 
+establecer el orden de cumplimentación de los mismos, pudiendo asociar a cada 
+uno unos permisos diferentes. (opcional) 
+- 
+Permite asociar más de una vez la misma plantilla de norma (el sistema le asigna un 
+nombre) y cambiar los valores de la plantilla sin que se modifiquen los de la plantilla, 
+es decir, los valores modificados solo se aplicarán a ese autocontrol-versión-nivel. 
+De esta manera se simplifica el mantenimiento de las normas ya que no hace falta 
+crear una norma para cada medición y una plantilla de norma podemos usarla en 
+múltiples autocontroles. 
+- 
+Se pueden crear normas de automático cumplimentado por parte de Captor en 
+base al resultado de una fórmula definida que tomará los valores rellenados en el 
+resto de las normas. 
+- 
+Las tolerancias de las normas de tipo medición pueden ser valores absolutos o 
+porcentajes respecto a un valor nominal. 
+- 
+Permite crear bandas de lanzamiento realizando un listado de modos de 
+lanzamiento automáticos periódicos (por tiempos o cantidades) que se irán 
+lanzando en orden una vez cada uno de ellos cumpla sus condiciones. Se pueden 
+crear de manera paralela modos de lanzamiento en base a eventos. 
+- 
+Se permite crear autocontroles de lanzamiento manual sin tener que asociar modo 
+de lanzamiento alguno. 
+- 
+Se pueden personalizar los valores nominales de las mediciones y las bandas de 
+lanzamiento para cada referencia o puesto asociado al autocontrol. 
+- 
+Se pueden crear diferentes reglas de generación de avisos (por mensajería interna 
+o a correos electrónicos) en base a una serie de eventos. 
+- 
+Se pueden dar permisos a determinados operarios desde el mismo maestro de 
+autocontroles.

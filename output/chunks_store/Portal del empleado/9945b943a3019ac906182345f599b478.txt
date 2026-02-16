@@ -1,0 +1,19 @@
+DOC_ID: f53364870b0e7fa3e1dd
+REL_PATH: Portal del empleado/2024_07_16 Manual Solicitudes de EPIs_ver2.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_07_16 Manual Solicitudes de EPIs_ver2.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9945b943a3019ac906182345f599b478
+
+---
+9 
+ 
+ 
+ 
+ 
+ 
+ 
+Las solicitudes reenviadas a Carmen, las gestionaría a través del portal del empleado, 
+opción “Validación EPI Responsable”:

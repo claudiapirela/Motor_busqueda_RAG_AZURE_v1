@@ -1,0 +1,33 @@
+DOC_ID: 04f366e3d9a48bfd593c
+REL_PATH: Prisma4/P4_SOFTWARE DEVELOPMENT KIT (SDK).pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SOFTWARE DEVELOPMENT KIT (SDK).pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1dbaaa498414f492cf32aeff523f7ebc
+
+---
+3 
+ 
+En la ruta: C:\Inetpub\wwwroot\Prisma\help\helphtml\ 
+- 
+En la ruta, C:\Inetpub\wwwroot\Prisma\Help\HelpPatterns\. Se encuentra el 
+archivo xml. La carpeta “en” tendrá un archivo Help_en.xml, la carpeta “es” 
+tendrá un archivo Help_es.xml. 
+ 
+- 
+En las propiedades de la carpeta Strings que se encuentra dentro de 
+inetpub\wwwroot\, los atributos de solo lectura deberán ser desactivados ya 
+que al generar la ayuda estos archivos se van a modificar. 
+- 
+Una vez realizado los pasos anteriores, se accede al Help Generator. Ejecutando 
+la siguiente opción, \Tools\Generate help 
+ 
+Mediante este proceso, se generan ficheros de ayuda vacíos en las rutas: 
+C:\Inetpub\wwwroot\ Prisma\help\helphtml\ carpetas“en”, “es”... 
+Una vez realizado este proceso, se debe abrir de nuevo el Help Generator mediante 
+File/Open. Se podría se seleccionar cualquier elemento sobre el árbol de campos 
+situado en la parte superior de la derecha del programa, se visualizarán en la parte 
+inferior derecha aparecerá un nuevo árbol en el cual deberemos ir añadiendo las 
+ayudas deseadas:

@@ -1,0 +1,30 @@
+DOC_ID: a498954bd82345d31064
+REL_PATH: Captor4/C_Extracción de datos Captor para la explotación.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Extracción de datos Captor para la explotación.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ec6d01e574d5393e0101773c4e013c37
+
+---
+6 
+ 
+7- En Captor, asociar a cada informe su plantilla Excel en: 
+ 
+ 
+El nombre de la plantilla de Excel hay que ponerlo con .xlsm 
+Una vez tengamos estos pasos realizados, cada vez que se imprima un informe en Excel 
+Solo Datos, sacará la tabla dinámica. 
+ 
+TRASPASO DE INFORMES/CONSULTAS DE CAPTOR A EXCEL 
+Este punto explica como extraer en Excel información desde informes o consultas 
+realizadas en Captor, a una carpeta del servidor 
+ 
+CREAR PATRÓN DEL EXCEL A EXPORTAR DESDE INFORMES 
+Para un patrón hay que crear un informe parametrizado. Para ello, tenemos el botón 
+Grabar. Los pasos a seguir son: 
+1- Introducir los datos de entrada al informe: Puestos, fechas, etc. 
+2- Elegir el Informe 
+3- Poner título al informe. Siempre existirá uno por defecto 
+4- Pinchar en el botón Grabar

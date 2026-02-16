@@ -1,0 +1,33 @@
+DOC_ID: afea38be0972cc9475a2
+REL_PATH: Captor4/C_TAT Gestión personal y accesos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TAT Gestión personal y accesos.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 854150bcadedc6b3b604d106d8090461
+
+---
+26/02/2019 
+ 
+ 
+ 
+1 
+ 
+CONTENIDO 
+INTRODUCCION ................................................................................................................. 2 
+CONTADORES POR EMPRESA ............................................................................................ 2 
+CONTROL DE ACCESO ....................................................................................................... 2 
+GRUPOS DE PROGRAMAS ............................................................................................. 2 
+PROGRAMAS ................................................................................................................. 3 
+INFORMES ..................................................................................................................... 4 
+ROLES DE USUARIO ....................................................................................................... 4 
+USUARIOS ..................................................................................................................... 5 
+ANEXO: TIPOS DE AUTENTICACION .................................................................................. 6 
+AUTENTICACIÓN NORMAL (CONTRA BASE DE DATOS CAPTOR) ................................... 6 
+AUTENTICACIÓN CONTRA EL SISTEMA OPERATIVO ...................................................... 7 
+NIVEL 1 (INTEGRACIÓN PARCIAL / MANTIENE LA PANTALLA DE LOGIN DE CAPTOR)7 
+NIVEL 2 (INTEGRACIÓN COMPLETA) ......................................................................... 7 
+NIVEL 3 (INTEGRACIÓN COMPLETA+ACTUALIZACIÓN AUTOMÁTICA DESDE ACTIVE 
+DIRECTORY) ............................................................................................................... 9 
+AUTENTICACION CONTRA BASE DE DATOS ................................................................ 12

@@ -1,0 +1,43 @@
+DOC_ID: 0d70bd306a05eafb13af
+REL_PATH: Prisma4/P4_MODELIZACION.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MODELIZACION.pdf
+PAGE: 24
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 375883e5e53fbccdb996c4e94e0b525c
+
+---
+23 
+ 
+Existirán dos informes con diferencias entre ambos: 
+• En el informe con salto de página por nivel los activos sin hijos no aparecerán. 
+• En el informe con salto de página si se ha marcado la opción de ‘Incluir 
+Repuestos’ éstos no aparecerán para el activo de cabecera. 
+La información que aparecerá por activo en los diferentes niveles será lo mismo que en 
+la Búsqueda de Activos. 
+ 
+POLITICAS DE MANTENIMIENTO 
+DEFECTOS 
+Síntoma detectado que provocará paradas de la instalación o anomalías en su 
+funcionamiento. Los Defectos podrán ser genéricos o estar asociados de forma 
+particular a las Clases de Equipo. Si un defecto ya grabado pasase a ser genérico se 
+eliminará el mismo de las clases de equipo a las que estuviera asociado como defecto 
+particular. 
+ 
+ 
+CAUSAS 
+Motivo 
+que 
+provocará 
+la 
+aparición 
+de 
+los 
+síntomas 
+o 
+defectos. 
+Las Causas podrán ser genéricas (para todas las clases de equipo) o estar asociadas de 
+forma particular para ciertas clases de equipo. En el caso de que una causa particular 
+pasase a ser genérica, se eliminará la causa particular de las clases de equipos que 
+previamente tenían esta causa particular asociada en ellos.

@@ -1,0 +1,40 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 25
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0695c74b8aab9af615322e706e5b7f68
+
+---
+08/10/2021 
+ 
+ 
+ 
+24 
+ 
+En el momento en que se cree una primera expresión, se habilitará el área inferior del 
+campo COLOR que aparece en la parte inferior derecha. Al pulsar sobre dicho área, 
+accederemos a una ventana como la siguiente para asociar un color a la expresión 
+introducida y que se mostrará siempre que se de tal condición: 
+ 
+ 
+Es posible seleccionar un color por defecto, crear un color diferente a los 
+predeterminados e incluso aportar mayor o menor transparencia a dicho color. 
+Las expresiones se mostrarán en el grid superior Expression en el orden en que se 
+introduzcan, aunque este orden puede alterarse haciendo uso de los botones Move up y 
+Move down que aparecen a la derecha. Estos botones se encuentran deshabilitados por 
+defecto y se habilitarán en el momento en que introduzcamos más de una expresión. 
+Además, el botón Remove permite eliminar la expresión seleccionada. 
+Las expresiones serán evaluadas en el orden en el que estén tras pulsar el botón Ok y 
+cerrar la configuración del objeto. 
+El grid Variables permite seleccionar una propiedad a visualizar en el combo de la 
+columna Variable type y asociarle un identificativo en la columna contigua Id que se 
+utilizará para introducir las expresiones que se evaluarán en el grid Expression. 
+El grid Variables incorpora a su derecha, además del botón Add, otros dos botones 
+deshabilitados por defecto. El botón Remove se habilitará cuando tengamos, al menos, 
+una variable introducida en este grid y/o cuando tengamos alguna de las variables 
+seleccionadas. El botón Parameters se habilitará cada vez que tengamos seleccionada 
+una variable que admita parámetros, en cuyo caso, tras pulsar dicho botón, aparecerá 
+una ventana idéntica a la del botón Parameters del objeto explicado anteriormente.

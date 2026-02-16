@@ -1,0 +1,23 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 40
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 17ca670ccdfdc139c72f9dfac45ca0bc
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+40 
+ 
+ 
+Una vez el proyecto llegue a la fase 3.5 el jefe de proyecto podrá consolidar las 
+lecciones usando el botón de Consolidar lecciones. En caso de que no las hubiese 
+este botón será sustituido por el botón de No hay lecciones para consolidar. 
+ 
+ 
+ 
+Tras consolidar ya no se podrán añadir más lecciones y al entrar a modificar una 
+lección se accederá a la ficha de la lección aprendida (ver sección 2.11 Lecciones 
+para más información).

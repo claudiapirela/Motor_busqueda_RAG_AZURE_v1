@@ -1,0 +1,39 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 26
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 51ecbc887dbbf1073291a77d6f9b70b8
+
+---
+25 
+ 
+Existe la posibilidad de asociar calendarios a los operarios, en el caso de que se quiera 
+controlar los turnos de trabajo a los cuales están asignados. 
+Asimismo, disponemos de dos check: 
+- 
+Se tiene en cuenta en lógica de operario único
+Se tiene en cuenta en lógica de operario único
+Se tiene en cuenta en lógica de operario único
+Se tiene en cuenta en lógica de operario único: Permite indicar si no pueden 
+trabajar dos operarios en un mismo puesto a la vez. 
+- 
+Se tiene en cuenta en lógica de operario exclusivo
+Se tiene en cuenta en lógica de operario exclusivo
+Se tiene en cuenta en lógica de operario exclusivo
+Se tiene en cuenta en lógica de operario exclusivo: : : : Permite indicar si el operario 
+en cuestión va a trabajar únicamente en un sólo puesto. 
+ 
+En la pestaña Excepciones al Calendario de Operario, se pueden indicar ausencias del 
+operario por los motivos correspondientes, como pueden ser vacaciones o bajas. 
+ 
+ 
+GRUPO DE INCIDENCIAS DE OPERARIO 
+Este maestro permite crear grupos de motivos por los cuales un operario va a estar 
+incapacitado para realizar su trabajo durante un momento determinado, como pueden 
+ser la formación a empleados o distintos tipos de mantenimiento. 
+Los campos para introducir son los mismos que en el maestro de grupos de operarios y, 
+al igual que en ese mismo maestro, en la pestaña Incidencias de operario, se pueden 
+asignar las incidencias introducidas posteriormente a los grupos de incidencias.

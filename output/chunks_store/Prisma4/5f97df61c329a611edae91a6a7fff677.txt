@@ -1,0 +1,21 @@
+DOC_ID: 79eb20fc7ff120a6988b
+REL_PATH: Prisma4/P4_SUPERVISION CORPORATIVA.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SUPERVISION CORPORATIVA.pdf
+PAGE: 39
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5f97df61c329a611edae91a6a7fff677
+
+---
+38 
+ 
+Se deben generar tantos como tarifas para cada periodo (P1…P6). 
+- 
+Indicador Variable P1: Consumo P1 x tarifa KW/H 
+ 
+ 
+ 
+Se deben generar tantos como consumos variables del periodo (P1…P6). 
+- 
+Indicador Consumo P1 = Variable P1 + Fijo P1

@@ -1,0 +1,66 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 22
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b94341d57882e343dccb3e1fd3723498
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+ 
+ 
+ 
+Campo
+Descripción
+Nº orden SPOOL 
+Número para identificar una orden SPOOL en SAP. 
+Si el número de la orden SPOOL a visualizar se conoce, se 
+introduce en este campo y se accede directamente al mismo, si no, 
+el sistema muestra un listado de órdenes según las limitaciones 
+establecidas en esta pantalla. 
+ 
+Orden SPOOL 
+Nombre de tres partes de una orden SPOOL. 
+El nombre es determinado por el usuario que asigne la orden o bien 
+por el programa en que se genere la orden. No existe ninguna 
+convención para nombres obligatoria. 
+ 
+Usuario 
+Nombre de usuario. 
+ 
+De fecha 
+Fecha de creación de una orden spool. 
+ 
+Mandante 
+Mandante para el que se generó el objeto. 
+ 
+Dispositivo salida 
+Nombre de un dispositivo de salida en el Sistema SAP. En la 
+mayoría de los casos un nombre de impresora, pero también puede 
+ser el nombre de un dispositivo para telefax u otro. 
+ 
+Edición 
+Nombre de la forma de edición a utilizar en la salida de una orden 
+SPOOL. Mediante la forma de edición se indica el formato de página 
+y la edición a utilizar para un tipo de dispositivo. 
+ 
+Título 
+Título de la orden SPOOL

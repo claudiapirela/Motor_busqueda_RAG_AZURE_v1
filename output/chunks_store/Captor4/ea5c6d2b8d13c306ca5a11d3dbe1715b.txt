@@ -1,0 +1,64 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 29
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ea5c6d2b8d13c306ca5a11d3dbe1715b
+
+---
+28 
+ 
+Por último, en la pestaña Extensiones de archivo se pueden indicar distintos tipos de 
+archivos que podrán ser visualizados por el grupo de dispositivos que tengamos 
+seleccionado previamente. Para ello, habrá que indicar la extensión del tipo de archivo 
+en cuestión y la ruta o el programa con el que se visualizan ese tipo de documentos. En 
+la siguiente imagen, podemos ver unos ejemplos: 
+ 
+ 
+CONFIGURACIONES DE GRUPOS DE DISPOSITIVOS 
+En este maestro se pueden crear distintas configuraciones que pueden tener los 
+dispositivos de la empresa. 
+ 
+ 
+Obligatoriamente, hay que asignar un código a la Configuración; opcionalmente, 
+podemos introducir una denominación y disponemos de los siguientes campos a 
+cumplimentar: 
+- 
+Tamaño de fuente
+Tamaño de fuente
+Tamaño de fuente
+Tamaño de fuente: : : : Valor que indicará el tamaño con el que se visualizará la fuente 
+en el terminal, teniendo la posibilidad de indicar que este tamaño se ajuste de 
+forma automática mediante el check de la derecha. 
+- 
+Cultura
+Cultura
+Cultura
+Cultura: Idioma a elegir y en el que se visualizará la información de la planta en 
+todos los dispositivos del grupo correspondiente. 
+- 
+Pantalla Comp
+Pantalla Comp
+Pantalla Comp
+Pantalla Completa
+leta
+leta
+leta: : : : Check mediante el que podemos indicar que la aplicación 
+ocupe toda la pantalla de los dispositivos que la utilicen. 
+- 
+Soporta Skins
+Soporta Skins
+Soporta Skins
+Soporta Skins: : : : Check mediante el que podemos indicar que los dispositivos del 
+grupo van a requerir de una mayor potencia gráfica. 
+- 
+Vent
+Vent
+Vent
+Ventana de Tiempo (min)
+ana de Tiempo (min)
+ana de Tiempo (min)
+ana de Tiempo (min): Permite indicar el intervalo de tiempos de marcaje que 
+se va a poder visualizar en los dispositivos del grupo.

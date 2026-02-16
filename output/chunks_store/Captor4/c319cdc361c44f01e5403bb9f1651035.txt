@@ -1,0 +1,56 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 34
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c319cdc361c44f01e5403bb9f1651035
+
+---
+33 
+ 
+ 
+EDICIÓN MANUAL DE GOLPES 
+Se permite contabilizar golpes en puestos manuales, tal y como si se tratara de puestos 
+automáticos. Normalmente en los puestos manuales no se cuentan golpes. El operario es 
+quien lleva la cuenta de las piezas producidas y directamente las introduce en Captor. Sin 
+embargo, hay máquinas que, a pesar de ser manuales, llevan un pequeño contador de 
+lectura manual. Mediante este recurso se permite contabilizar las piezas de forma 
+“semiautomática”. Esto otorga las siguientes ventajas: 
+- 
+Permite llevar una cuenta de golpes, y planificar operaciones de mantenimiento, 
+en función de los golpes realizados y no de las piezas producidas (algunas piezas 
+necesitan varios golpes, provocando mayor desgaste... así que para este tipo de 
+operaciones es interesante llevar la cuenta de golpes). 
+- 
+Permite introducir cantidades de una forma más ágil que realizando una cuenta 
+manual/ mental. 
+Este plugin sólo funciona en puestos manuales. Si se selecciona un puesto automático, la 
+interfaz del plugin aparecerá vacía, con un aviso indicando que se debe seleccionar un 
+puesto manual. 
+Además, si se selecciona un puesto manual en el que no se permiten editar golpes, 
+mostrará también un aviso: 
+Para realizar un reporte de golpes habrá que seguir los siguientes pasos: 
+- 
+Control de puesto. 
+- 
+Edición manual de golpes (será necesario pulsar la flecha hacia la derecha para ver 
+esta opción). 
+- 
+Seleccionar el puesto manual en el que se quiere reportar golpes. 
+- 
+Seleccionar una calidad de las que haya disponibles (estarán disponibles las 
+marcadas como “editables” en el maestro de puestos). 
+- 
+Reportar golpes: Se muestra, por defecto, el valor de “Golpes acumulados” y el 
+operario podrá incrementarlo o decrementarlo. 
+- 
+A) Para que esté disponible, debe seleccionarse un contador y modificar el campo 
+“Valor actual”. Se mandará un mensaje que modifica las cantidades PLC por el valor 
+que indique el campo “Incremento” 
+- 
+B) Manda un mensaje de incremento de cantidades PLC por el valor que indique el 
+campo “Incremento” y pone a 0 el valor que guarda Captor para representar el 
+contador de golpes del puesto. Se debería pulsar cuando vaya a pulsar el “reset” 
+del contador manual del puesto/ máquina.

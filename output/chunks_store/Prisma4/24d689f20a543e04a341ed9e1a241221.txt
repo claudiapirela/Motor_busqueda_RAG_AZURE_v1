@@ -1,0 +1,47 @@
+DOC_ID: abe30f78c48326cec82f
+REL_PATH: Prisma4/P4_EXPLOTACION OT.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 24d689f20a543e04a341ed9e1a241221
+
+---
+11 
+ 
+REPORTE DE TRABAJOS O ACTIVIDADES 
+El reporte de trabajo puede ser realizado a través de varios programas. Todos ellos 
+grabarán la información principal (horas de trabajo, operarios…) en las mismas tablas de 
+órdenes de trabajo, aunque las posibilidades son distintas dependiendo del proceso. A 
+continuación, se detallan las posibilidades. 
+ 
+OT RAPIDA 
+En este programa se permite la creación del trabajo por el propio usuario. 
+ 
+ 
+La información para reportar es la siguiente: 
+Primera pestaña: Cabecera de la Orden:
+Primera pestaña: Cabecera de la Orden:
+Primera pestaña: Cabecera de la Orden:
+Primera pestaña: Cabecera de la Orden: 
+- 
+N.º de OT: puede ser generado con el autonumérico o buscado con la utilidad de 
+búsquedas. 
+- 
+Denominación abreviada de la OT. Resumen clarificador del problema, 
+incidencia o trabajo a realizar. 
+- 
+Solicitante: persona que realizó la petición del trabajo (opcional). 
+- 
+Taller: Taller asignado para la realización de la OT. 
+- 
+Activo: código del activo sobre el que se realiza el trabajo. 
+- 
+Estado de OT: situación en la que se encuentra el trabajo. Deberá ser modificado 
+antes de guardar el trabajo. 
+- 
+Fecha de Edición: se asigna automáticamente con la fecha del servidor. 
+- 
+Prioridad: la asignada al activo. Puede ser alterada. La prioridad máxima en 
+Prisma se corresponde al valor 0.

@@ -1,0 +1,7 @@
+rule_type,pattern,allowed_groups
+area,.Portal del empleado,"G_GENERAL"
+area,Administración CieP3,"G_SST;G_DIRECCION"
+area,Captor4,"G_GENERAL"
+area,OneDrive,"G_GENERAL"
+area,Prisma4,"G_GENERAL"
+area,Sap,"G_GENERAL"

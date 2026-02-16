@@ -1,0 +1,27 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 99
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7ef79ed1909db7dd69bea83dc97ee9c0
+
+---
+98 
+ 
+Además, en este editor se permite añadir grupos de OF/Fases a puestos con cabezales, 
+sin necesidad de añadir las órdenes una a una. 
+ 
+ 
+En la ventana de selección del grupo de OF/Fases que se quiere añadir, solo en el caso de 
+que el puesto tenga definido cabezales, aparecerá un selector para indicar a cuál o cuáles 
+de ellos se asignarán todas las fases de ese grupo. 
+Si el puesto tiene cabezales, hasta que el campo ‘Cabezal’ no esté completo (seleccionar 
+al menos un cabezal de la lista), el botón ‘Aceptar’ estará deshabilitado. 
+ 
+ 
+En la sustitución de una OF/Fase por un Grupo de OF/Fases, si el puesto seleccionado 
+tiene definidos cabezales, en la sustitución se respetará el cabezal al que estaba asignada 
+la OF/Fase sustituida, es decir, todas las nuevas fases asignadas tendrán asignados los 
+cabezales de la OF/Fase original.

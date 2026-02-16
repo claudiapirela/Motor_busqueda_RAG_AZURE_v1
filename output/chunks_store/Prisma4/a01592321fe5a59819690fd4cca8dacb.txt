@@ -1,0 +1,39 @@
+DOC_ID: 782b470b513b2e5b2b9b
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v14.pdf
+PAGE: 48
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a01592321fe5a59819690fd4cca8dacb
+
+---
+48 
+ 
+18 PRISMA MOBILE MAINTENANCE APP 
+18.1 CAMBIOS EN REQUISITOS MÍNIMOS DE DISPOSITIVOS MÓVILES 
+Debido a la nueva implementación de las Notificaciones Push se ha actualizado un 
+componente tecnológico y ahora la versión mínima de iOS pasa de ser la 10 a ser la 11. 
+18.2 MEJORAS RELACIONADAS CON LA PARAMETRIZACIÓN 
+18.2.1 EMAIL PRINCIPAL DE CLIENTE EN ENVÍO DE PDF (PARÁMETRO 600) 
+Hasta ahora si en el parámetro de compañía 600 estaba seleccionada la opción de 
+enviar OT a cliente, se enviaba al email de la delegación principal del cliente a pesar de 
+que el cliente tuviera un email en la cabecera. A partir de ahora si el cliente tiene un 
+email en la cabecera se utilizará ese email, si no se cogerá el de la delegación principal. 
+18.2.2 ANULACIÓN DE LA GRABACIÓN DE LAS COORDENADAS SEGÚN EL PARÁMETRO 
+607 
+Hasta ahora si el parámetro 607 no estaba activo no se guardaba la localización del 
+usuario, pero si la del dispositivo y si estaba activo se guardaban ambas. A partir de 
+ahora el valor del parámetro puede ser 0, 1 o 2. Si el valor es 0 no guarda nada, si es 1 
+solo guarda la localización del dispositivo y si es 2 guarda tanto la localización del 
+usuario como la del dispositivo. 
+18.2.3 CONTROL DEL TAMAÑO MÁXIMO DE LOS ARCHIVOS SEGÚN EL PARÁMETRO 608 
+Hasta ahora (versión 9 y release 13) el tamaño máximo de los documentos era de 16MB 
+y no se podía modificar, a partir de la V10 y la R14 del servidor se puede definir 
+mediante el parámetro 608. 
+18.2.4 VISUALIZACIÓN DE NORMAS DE OTS HIJAS SEGÚN EL PARÁMETRO 609 
+Hasta ahora se mostraban las normas de las OTs hijas si estaba activado el parámetro 605 
+que también se utiliza para indicar si se muestran las OTs padres en las OTs pendientes. 
+A partir de la R14 del servidor se puede definir mediante el parámetro 609 que se 
+visualicen o no las normas de OTs hijas de esa forma diferenciamos ambos 
+comportamientos.

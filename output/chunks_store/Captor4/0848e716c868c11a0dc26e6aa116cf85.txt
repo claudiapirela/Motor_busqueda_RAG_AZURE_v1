@@ -1,0 +1,49 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0848e716c868c11a0dc26e6aa116cf85
+
+---
+12 
+ 
+un 6 y, al pulsar sobre Filtrar..., solamente aparecerán los registros que contengan 
+el número 6. 
+- 
+Campos para visualizar
+Campos para visualizar
+Campos para visualizar
+Campos para visualizar: Permite modificar las columnas a visualizar, tanto añadir 
+nuevas como suprimir las que se muestran por defecto; permite también alterar 
+su orden y la posibilidad de Incluir campos avanzados que, por defecto, no se 
+muestran como opción al usuario. Los campos avanzados que se pueden utilizar 
+son: Fecha creación, Fecha última modificación, Usuario creador. 
+ 
+Usuario última modificación: 
+ 
+ 
+- 
+Opcione
+Opcione
+Opcione
+Opciones avanzadas: 
+s avanzadas: 
+s avanzadas: 
+s avanzadas: A través de estas opciones se permite la selección de 
+registros con condiciones parametrizadas por el usuario. Estas búsquedas pueden 
+guardarse para poder ser utilizadas en cualquier momento. De esta manera, el 
+usuario no tendrá que introducir repetidamente las mismas condiciones. No 
+obstante, es recomendable realizar estas parametrizaciones a través del 
+administrador de la aplicación. 
+ 
+Para crear este tipo de búsquedas, el usuario Clicará en la pestaña de Opciones 
+avanzadas. Estas son las acciones que podremos realizar: 
+ 
+ 
+Incluir condiciones sobre alguno de los campos de las tablas involucradas en la búsqueda. 
+Asociar varias condiciones mediante Y/O. Incluir condiciones parametrizadas (con el 
+símbolo @). Al incluir un valor en la condición con el símbolo @, forzamos a que nos pida 
+en una ventana nueva que introduzcamos este valor.

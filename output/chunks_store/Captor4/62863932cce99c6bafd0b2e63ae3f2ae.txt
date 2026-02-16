@@ -1,0 +1,37 @@
+DOC_ID: b0fa4e96925a98811976
+REL_PATH: Captor4/C_Instalación Pre-requisitos y Terminal CaptoR4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Instalación Pre-requisitos y Terminal CaptoR4.pdf
+PAGE: 22
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 62863932cce99c6bafd0b2e63ae3f2ae
+
+---
+21 
+ 
+<add name="ServiceModelMessageLoggingListener"> 
+<filter type="" /> 
+</add> 
+</listeners> 
+</source> 
+<source name="System.Transactions" switchValue="Warning"> 
+<listeners> 
+<add name="TransactionLog" type="System.Diagnostics.TextWriterTraceListener" 
+initializeData="TransactionLog.xml" /> 
+</listeners> 
+</source> 
+</sources> 
+<sharedListeners> 
+<add initializeData="app_tracelog.svclog" type="System.Diagnostics.XmlWriterTraceListener, System, 
+Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" 
+name="ServiceModelTraceListener" traceOutputOptions="Timestamp"> 
+<filter type="" /> 
+</add> 
+<add initializeData="app_messages.svclog" type="System.Diagnostics.XmlWriterTraceListener, System, 
+Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" 
+name="ServiceModelMessageLoggingListener" traceOutputOptions="Timestamp"> 
+<filter type="" /> 
+</add> 
+</sharedListeners> 
+-->

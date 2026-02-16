@@ -1,0 +1,29 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 20
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 97146d4e91af697a10995c234579d319
+
+---
+19 
+ 
+REPORTE DE LA TRAZABILIDAD EN EL TERMINAL DE PLANTA 
+Desde el terminal se podrán reportar las distintas acciones para poder tener la 
+trazabilidad de las referencias fabricadas. 
+ 
+CONSUMOS DE OF 
+Desde esta opción el operario podrá realizar el consumo de una referencia de forma 
+puntual, esto quiere decir que el inicio y fin de consumo es simultáneo. 
+ 
+ 
+- 
+Se selecciona el botón “Trazabilidad”. 
+- 
+Se clicka en el botón “Consumo de OF”. 
+- 
+Se selecciona la OF/Fase que llevará el consumo asociado. 
+- 
+Clickamos en Nuevo consumos.

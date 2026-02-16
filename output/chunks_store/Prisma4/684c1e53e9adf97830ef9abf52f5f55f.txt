@@ -1,0 +1,30 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 67
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 684c1e53e9adf97830ef9abf52f5f55f
+
+---
+66 
+ 
+- 
+Se genera la búsqueda para ver los resultados deseados. 
+ 
+ 
+- 
+Se arranca la búsqueda con los datos de entrada deseados 
+- 
+Se rellenan los datos 
+ 
+ 
+- 
+Se pueden seleccionar registros específicos en las ventanas de búsqueda. 
+Para ello se tendrá que activar el check de selección individual situado en la 
+parte inferior de búsqueda: 
+Una vez activado este check se mostrará la columna de selección de registros con todos 
+los registros deseleccionados. Tendremos dos opciones, o bien ir seleccionando todos 
+los registros uno a uno o seleccionar todos los registros de una misma columna 
+mediante la activación del check situado en la cabecera de la tabla.

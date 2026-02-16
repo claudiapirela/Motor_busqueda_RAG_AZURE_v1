@@ -1,0 +1,39 @@
+DOC_ID: 91480480b0baffad80ce
+REL_PATH: Prisma4/P4_Manual Prisma Mobile para V14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_Manual Prisma Mobile para V14.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b59b17efbcd44302561a5e92e54f87b9
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+7 
+ 
+ 
+ 
+Personalización de visualización de campos de la Solicitud 
+• Personalización de los campos visibles en listas de órdenes y en el detalle: en este 
+caso se puede particularizar los campos visibles para todas las listas de órdenes, bien 
+sean resultado de órdenes pendientes, históricos, búsquedas o mis OTs, así como en 
+el acceso a las mismas (estén abiertas o cerradas) 
+• Modo de reporte del tiempo empleado: se dan tres posibles opciones: 
+o Reporte en tiempo real, Inicio/Fin (o Play&Stop), con un trabajo en 
+simultáneo. Supone que no se puede editar la fecha/hora inicio y fin de la 
+intervención. Si el tiempo empleado superase el marcado en el parámetro 
+104 de PRISMA, se permitirá editar la fecha y hora fin de la intervención 
+o Reporte en tiempo real, con varios trabajos en simultáneo. Es importante 
+verificar que el parámetro 125 debe estar habilitado (valor 1) para permitir 
+el reporte concurrente en períodos por parte del mismo operario. No 
+obstante PRISMA no verifica que el total de horas computadas en la jornada 
+excedan los permitidos de acuerdo a la ley o los realmente posibles en una 
+jornada laboral. 
+o Reporte en diferido: permite el reporte en cualquier momento (siempre que 
+no se excedan los tiempos de cortesía marcados en PRISMA según los 
+parámetros 2, 3 o 4) especialmente al término de la intervención o de la 
+jornada laboral. 
+• Otras opciones al finalizar o detener una intervención, especialmente informaciones 
+a reportar en tiempo real (solo serán opciones de este modo de reporte) al finalizar

@@ -1,0 +1,17 @@
+DOC_ID: e665271bc7bf487a6385
+REL_PATH: Captor4/C_DMG Gestión Documental.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_DMG Gestión Documental.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 823119944a147331c10325e1d6dadd1c
+
+---
+8 
+ 
+ 
+ 
+Al seleccionar sobre el nombre del documento, se habilitará en la parte derecha de la 
+pantalla un panel con la información adicional que hemos podido añadir y un botón que 
+nos llevará al visor del documento.

@@ -1,0 +1,119 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 39
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5f2cb14f1f23f8d65ffe04ae1aa23a5d
+
+---
+38 
+ 
+- 
+“TMAQ.txt”: 
+Nº
+Nombre
+Descripción
+Formato
+Tipo
+Detalles
+1
+FECHA
+Fecha de imputación
+dd/mm/aaaa 
+hh:mm:ss 
+fecha
+2
+TURNO
+Hora de imputación
+hh:mm:ss
+hora
+3
+REFERENCIA
+Código de referencia
+alfanumérico
+4
+OF
+Código de OF
+alfanumérico
+5
+FASE
+Código de fase
+numérico
+6
+PUESTO
+Código de puesto
+alfanumérico
+7
+EST PUESTO
+Estado del puesto
+alfanumérico
+8
+TIEMPO MAQ
+Tiempo 
+de 
+incidencia 
+en segundos
+numérico
+Max: 
+100 
+días 
+(8.639.999) 
+ 
+Si un puesto trabaja con varias OFs a la vez, el TIEMPO MAQ se tendrá que dividir entre 
+el número de OFs sobre las que trabaje simultáneamente. 
+- 
+“THOM.txt”: 
+Nº
+Nombre
+Descripción
+Formato
+Tipo
+Detalles
+1
+FECHA
+Fecha de imputación
+dd/mm/aaaa 
+hh:mm:ss 
+fecha
+2
+TURNO
+Hora de imputación
+hh:mm:ss
+hora
+3
+REFERENCIA
+Código de referencia
+alfanumérico
+4
+OF
+Código de OF
+alfanumérico
+5
+FASE
+Código de fase
+numérico
+6
+PUESTO
+Código de puesto
+alfanumérico
+7
+OPERARIO
+Código de operario
+alfanumérico
+8
+EST OPERARIO
+Estado de operario
+alfanumérico
+9
+TIEMPO OPE
+Tiempo 
+de 
+incidencia 
+en segundos
+numérico
+Max: 
+100 
+días 
+(8.639.999)

@@ -1,0 +1,37 @@
+DOC_ID: b16ec447302f53381b42
+REL_PATH: Prisma4/P4_MTTO PREVENTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MTTO PREVENTIVO.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9958d509fb583f9f84820a16aaf5dee6
+
+---
+12 
+ 
+“Preventivo por Equipo” indica si el que manda en el activo gama es o no el equipo. Las 
+gamas con esta marca generarán/modificarán el activo/gama cuando el equipo se 
+asocie a un activo. La marca no se puede poner si el equipo está ya asociado a un activo 
+y existe la relación activa/gama perteneciente a un plan de preventivo. La marca no se 
+puede quitar si existen activos/gama en los que manda el equipo: es necesario eliminar 
+el activo/gama o desasociar el equipo del activo previamente. 
+ 
+ 
+La fecha de inicio es editable siempre. Se pueden indicar ambos valores, aunque no se 
+marque el preventivo por equipo, pero si existe la marca serán obligatorios. La fecha de 
+inicio no puede ser anterior a la fecha actual. 
+ 
+ 
+Al borrar una línea de la asociación clase de equipo/gama habrá que comprobar si algún 
+equipo tiene activos/gamas asociados de esa gama, en cuyo caso no se debería de 
+dejar. 
+Al asociar un equipo a un activo, si el equipo tiene la marca, se asocia el preventivo del 
+equipo al activo. Para ello, si el activo gama existe se actualizan los datos. Si no, se crea 
+uno nuevo. Previamente habrá que comprobar que ninguno de los activos/gamas a 
+actualizar esté incluido en un plan de preventivo. Se recalculan las fechas/mediciones 
+de partida/última/próxima intervención a partir de los datos del equipo y sus OTs. Se 
+copia el equipo en la ficha del activo/gama. 
+Al desasociar un equipo que tenga la marca, todos los activos/gamas que provengan del 
+equipo pasan a estado no operativo. Habrá que comprobar que ninguna de los 
+activos/gamas tengan OTs abiertas.

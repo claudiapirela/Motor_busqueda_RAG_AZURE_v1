@@ -1,0 +1,30 @@
+DOC_ID: 4be98899f2987716245c
+REL_PATH: Prisma4/P4_EXPLOTACION OT & PRISMET.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT & PRISMET.pdf
+PAGE: 18
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8e42330261a02c5c9038e5b1402bef57
+
+---
+17 
+ 
+ 
+ 
+ASOCIAR DOCUMENTOS A NUEVA SOLICITUD 
+A partir de la versión de 8.0 de Prisma, en el módulo de Prism@net tenemos la 
+posibilidad de que usuarios de la aplicación puedan generar nuevas solicitudes desde 
+una aplicación guiada. 
+En estas nuevas solicitudes generadas puede ser interesante que el solicitante tenga 
+capacidad de incluir documentación que ayude a clarificar el problema que está 
+reportando (fotos, documentación…) 
+ 
+Se ha añadido la posibilidad de añadir documentos y vincularlos a la nueva solicitud. 
+Para ello previamente es necesario activar un parámetro. 
+ 
+ 
+Una vez activado el parámetro, en el proceso de Nueva Petición aparece una nueva 
+pestaña. 
+Al acceder a ella aparece un grid donde podremos añadir documentos a la solicitud 
+generada

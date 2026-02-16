@@ -1,0 +1,35 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 23
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 99028c7c7516f211752319af8bf47ce9
+
+---
+22 
+ 
+Esta es la pantalla desde la que se generarán los lotes de fabricación. En este caso el 
+campo Cod. Lote aparece deshabilitado y con un valor fijo. Esto es así por la 
+parametrización realizada a la referencia 429858, que está cargada en el puesto B-3. 
+ 
+INICIO CONSUMO EN PUESTO 
+Desde esta opción el operario podrá realizar los consumos de las referencias, 
+lotes, 
+necesarios para realizar la fabricación de una OF/Fase. 
+ 
+ 
+- 
+Se selecciona el botón “Trazabilidad”. 
+- 
+Se Clicka en el botón “Inicio Consumo en puesto”. 
+- 
+Se selecciona la referencia o el lote a consumir. Si la referencia a consumir está 
+ubicada en algún almacén/ ubicación, estos campos aparecerían habilitados, en 
+caso contrario, aparecerían deshabilitados. 
+- 
+Clickamos en “Inicio consumos en puestos”. 
+ 
+El botón “Buscar Coincidencias” permite que el sistema nos muestre, por ejemplo, varios 
+lotes para una misma referencia.

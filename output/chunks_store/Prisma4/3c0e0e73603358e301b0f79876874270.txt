@@ -1,0 +1,91 @@
+DOC_ID: c56d63db2f7b4320447d
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v15.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v15.pdf
+PAGE: 55
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3c0e0e73603358e301b0f79876874270
+
+---
+Boletín de nuevas funcionalidades de release 15 de Prisma 
+ 
+ 
+55 
+ 
+ 
+ 
+ 
+Id
+Versión Mobile
+Mejora
+Release 8.2.1
+Release 9
+Release 10
+Release 11
+Release 12
+Release 13
+Release 14
+Release 15
+15.1.1
+11 Aviso previo a caducidad de contraseñas
+15.1.2
+11 Cambio de Contraseña
+15.1.3
+11 Autenticación por cabeceras
+15.2.1
+11 Lista de documentos: omisión de carpetas
+15.2.2
+11 Navegación con deslizamiento lateral en la OT
+15.2.3
+11 Actualización automática de maestros
+15.2.4
+11 Transición AUTOMÁTICA de OffLine a OnLine
+15.2.5
+11 Descargar OT cuando son favoritas y/o sea una orden pendiente
+15.2.6
+11 Parametrización de límite de OTs a descargar
+15.2.7
+11 Nuevo proceso para borrar datos descargados
+15.3.1
+11 Visualización del equipo en árbol de activos
+15.3.2
+11 Creación de nuevos activos
+15.3.3
+11 Búsquedas por equipo en árbol de activos
+15.3.4
+11 Edición documentos e imágenes vinculados a activos
+15.3.5
+11 Edición del activo
+15.3.6
+11 Visualización de repuestos de un activo
+15.3.7
+11 Edición de características de un equipo vinculado a un activo
+15.4.1
+11 Visualización en detalle y listas de las solicittudes
+15.4.2
+11 Implamentación campos en Creación Solicitud
+15.4.3
+11 Consulta mejorada de Solicitudes de Trabajo pendientes
+15.4.4
+11 Modificar detalle de Solicitud
+15.4.5
+11 Georreferenciación de Solicitudes
+15.5.1
+11 Mejora de la consulta de órdenes pendientes e histórico de órdenes
+15.5.1
+11 Mejoras de filtrado de órdenes pendientes en Prisma Mobile
+15.5.2
+11 Navegación por deslizamiento lateral en la OT
+15.5.3
+11 Visualización de la gama y edición del Proyecto en la OT
+15.5.4
+11 Restructuración de la vista de normas en órdenes padres
+15.5.4
+11 Acceder a OT desde normas
+15.5.5
+11 Botón play/stop en las listas de órdenes
+15.5.6
+11 Artículos previstos en mobile
+15.5.7
+11 Aviso de competencias de los Operarios

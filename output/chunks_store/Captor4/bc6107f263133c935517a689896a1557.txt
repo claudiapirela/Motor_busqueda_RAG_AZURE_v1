@@ -1,0 +1,36 @@
+DOC_ID: e30a6902c010efcd4f16
+REL_PATH: Captor4/C_RDR Lector de dispositivos remotos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_RDR Lector de dispositivos remotos.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: bc6107f263133c935517a689896a1557
+
+---
+5 
+ 
+Este autocontrol contiene 3 normas: 
+PRUEBAESPESORMAX, PRUEBAESPESORMIN y PRUEBAESPMEDIO. 
+Cada una de estas normas es de tipo “Medición” y tiene asignado un instrumento de 
+medida. Las dos primeras son mediciones físicas que vienen de un instrumento y la última 
+es una norma calculada a partir de las dos primeras. A pesar de ello, esta última norma 
+también lleva asignado un instrumento de medición y unas tolerancias. 
+Norma Espesor Borde Máximo: 
+ 
+ 
+ 
+La norma calculada realiza simplemente la media de la otras dos: 
+2
+SORMIN
+PRUEBAESPE
+ 
+ 
+SORMAX
+PRUEBAESPE
+ 
+ 
+EDIO
+PRUEBAESPM
++
+=

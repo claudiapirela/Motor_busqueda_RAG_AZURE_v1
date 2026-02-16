@@ -1,0 +1,33 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 53
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9d1d7cdb3aeb05762e5c09151bd9d06c
+
+---
+08/10/2021 
+ 
+ 
+ 
+52 
+ 
+Como se puede ver, en esta ventana aún es posible anular la descarga mediante el botón 
+Cancel. 
+Tras finalizar la descarga, aparecerá la ventana del visor sobre la que podremos comenzar 
+a visualizar láminas. 
+ 
+INTERACCION CON EL VISOR 
+Tras lanzar el visor, se nos mostrará una ventana como la siguiente: 
+ 
+La cabecera de la ventana mostrará en todo momento el nombre de la aplicación, el 
+instante de la monitorización y el nombre de la lámina actual abierta, en caso de estar 
+monitorizando alguna. 
+El menú Lámina incorpora los siguientes submenús y funciones: 
+- 
+Configurar página…: Opción habilitada únicamente cuando se tenga una lámina 
+abierta. Permite establecer la configuración de página de impresión. Al pulsar 
+sobre esta opción, aparecerá una ventana como la siguiente para realizar la 
+configuración:

@@ -1,0 +1,36 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 32
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: c629908062cad22092fd5ac09275a201
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+32 
+ 
+ 
+Una vez se haya creado la homologación deberemos seleccionar el nivel y hacer 
+click en el botón de aplicar para agregar los resultados. 
+ 
+ 
+ 
+Al lado de cada resultado se mostrará en función del nivel seleccionado, si éste hay 
+que guardarlo en planta (G), entregarlo al cliente (E), guardar bajo petición (B). El 
+nivel se podrá cambiar mientras la homologación no esté enviada a cliente. 
+ 
+La pantalla visualizará el listado de resultados que se han definido que entregan con 
+la homologación PPAP, con su actividad asociada y su estado: entregado sí o no, 
+verificado sí o no. 
+ 
+ 
+Para añadir un resultado se deberá seleccionar un resultado de un listado de 
+resultados y una actividad asociada a ese resultado. 
+ 
+ 
+ 
+Para borrar en cambio se usará el botón de eliminar y tras una confirmación por 
+parte del usuario el resultado se borrará de la homologación PPAP (no así de la 
+actividad).

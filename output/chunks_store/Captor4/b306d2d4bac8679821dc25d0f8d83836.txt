@@ -1,0 +1,19 @@
+DOC_ID: b21ea704d0d2b0b79b3a
+REL_PATH: Captor4/C_GDP Gestión de precedencias.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_GDP Gestión de precedencias.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b306d2d4bac8679821dc25d0f8d83836
+
+---
+1 
+ 
+ 
+CONTENIDO 
+INTRODUCCION ................................................................................................................. 2 
+MODELIZACION ................................................................................................................. 2 
+CAMBIOS EN EL MAESTRO DE ORDENES ...................................................................... 2 
+REGLAS POR REFERENCIA FASE ..................................................................................... 3 
+REGLAS POR ORDEN/FASE ............................................................................................ 4

@@ -1,0 +1,46 @@
+DOC_ID: 2155d20c8e4479ae553d
+REL_PATH: Captor4/C_Colas de Trabajo.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Colas de Trabajo.pdf
+PAGE: 16
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 50c22451003ff6dec7b238bf37773ca9
+
+---
+15 
+ 
+Los campos cola de trabajo, nombre de la cola, nivel de saturación y nombre de nivel de 
+saturación de la cola aparecerán del color definido para ese nivel de saturación. También 
+está disponible un campo para ordenación “workQueueOrder” que establecerá una 
+prioridad dentro de la cola en base a los siguientes criterios: 
+- 
+Prioritarias por fase precedente: aparecerán en primer lugar aquellas fases que 
+sean prioritarias por compartir la misma cola en su fase precedente. 
+- 
+Expiradas: después aparecerán las fases expiradas. Se consideran expiradas 
+aquellas órdenes y todas sus fases cuya fecha requerida sea una fecha pasada. 
+- 
+Ratio crítico: a continuación, aparecerán ordenadas por ratio crítico en orden 
+ascendente hasta el valor indicado en el parámetro de compañía 107. 
+- 
+Afinidad productiva: después se ven las fases con la misma afinidad productiva. 
+- 
+Fecha fin siguiente fase: por último, aparecerán aquellas fases cuyo ratio crítico sea 
+superior al valor indicado en el parámetro 107 ordenadas por fecha fin siguiente 
+fase en orden ascendente. Es decir, cuando ya no son críticas se ordenan en base a 
+la fecha en la que acabará la fase posterior. 
+ 
+QUITAR OF/FASE 
+En caso de que se haya seleccionado un estado de cierre de la fase, se hayan modelizado 
+colas de trabajo y el modo de trabajo indique que tiene habilitado en enrutamiento 
+automático al cierre de una fase, se mostrara el botón “Quitar de puesto y poner en 
+CERRADA”. 
+ 
+Al pulsarlo se desencadenará la asignación de las fases inmediatamente posteriores a la 
+cola de trabajo en la que esté presente el mismo puesto en el que se está cerrando la 
+fase y en caso de que no haya ninguna cola disponible para las fases posteriores con ese 
+puesto, se asignará a la cola menos saturada. Dependiente de la simultaneidad de las 
+siguientes fases (inmediatamente posteriores a la que se cierra) puede que se asigne una 
+única fase o varias fases. En cualquier caso, se mostrará un mensaje informativo 
+indicando la asignación de rutas de cola automática que se va a desencadenar.

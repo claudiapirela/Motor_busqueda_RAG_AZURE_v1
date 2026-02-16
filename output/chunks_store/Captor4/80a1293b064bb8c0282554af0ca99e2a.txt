@@ -1,0 +1,55 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 18
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 80a1293b064bb8c0282554af0ca99e2a
+
+---
+17 
+ 
+o Una etiqueta por unidad: se activará en el caso de imprimir una etiqueta 
+por unidad. Si en el campo de, cantidad, en el maestro de entrada de 
+materiales aparece 3, el sistema sacara 3 etiquetas. 
+- 
+Imprimir al crear lote:
+Imprimir al crear lote:
+Imprimir al crear lote:
+Imprimir al crear lote: se parametrizará en el caso de generar lotes de fabricación 
+en el Terminal 
+o No imprimir etiqueta: por defecto viene activada. Caso en el que no se 
+trabaja con etiquetas 
+o Una etiqueta por lote: se activará en el caso de imprimir una etiqueta por 
+lote. 
+o Una etiqueta por unidad: se activará en el caso de imprimir una etiqueta 
+por unidad. 
+- 
+Etiqueta (nombre):
+Etiqueta (nombre):
+Etiqueta (nombre):
+Etiqueta (nombre): se selecciona el nombre de la etiqueta diseñada para la 
+referencia asociada. 
+- 
+Opciones de impresión de etiquetas por fase:
+Opciones de impresión de etiquetas por fase:
+Opciones de impresión de etiquetas por fase:
+Opciones de impresión de etiquetas por fase: Se asociarán las fases en las cuales 
+se imprimirán las etiquetas. 
+Si no se asocia a ninguna fase, es sistema imprimirá etiquetas para todas las fases. 
+ 
+ASOCIACION DISPOSITIVOS/ IMPRESORAS 
+Desde esta pantalla se asociará la Impresora que imprimirá las etiquetas a cada 
+dispositivo (PC). 
+ 
+ 
+- 
+Impresión de 
+Impresión de 
+Impresión de 
+Impresión de Etiquetas:
+Etiquetas:
+Etiquetas:
+Etiquetas: Ruta de la impresora que imprimirá las etiquetas. Si el 
+campo está vacío, el sistema tomará la impresora predeterminada.

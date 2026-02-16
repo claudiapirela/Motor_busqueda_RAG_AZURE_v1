@@ -1,0 +1,29 @@
+DOC_ID: afea38be0972cc9475a2
+REL_PATH: Captor4/C_TAT Gestión personal y accesos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TAT Gestión personal y accesos.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5f70fbfe9dde2a9ba967c67e02702d00
+
+---
+26/02/2019 
+ 
+ 
+ 
+8 
+ 
+ 
+ 
+En el caso de que queramos que el acceso a Captor se realice directamente (sin preguntar 
+a que BDD ha de conectar) además en el apartado APPLICATION SETTINGS
+APPLICATION SETTINGS
+APPLICATION SETTINGS
+APPLICATION SETTINGS será necesario 
+que demos el nombre de la BDD a la que queremos conectar de modo que pueda realizar 
+la conexión directamente tal y como se muestra en la captura adjunta: 
+ 
+ 
+Necesitaremos añadir la línea al completo <add key="defaultCompany" value="XXXXXXX" 
+/>

@@ -1,0 +1,18 @@
+DOC_ID: 73483810f4b531d335f6
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Comercial.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Comercial.pdf
+PAGE: 20
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 4fd3d6a8abb580e8ea889fabe7cddb15
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+20 
+ 
+ 
+ 
+ 
+Desde aquí se podrá acceder a la ficha de la lección aprendia, pudiendo navegar por 
+las versiones anteriores mediante los botones inferiores (si existen).

@@ -1,0 +1,50 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 39
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9f90329bf6aba9de308e55e272b3406f
+
+---
+Gestión individual de operarios
+Gestión individual de operarios
+Gestión individual de operarios: : : : Check que se utiliza para habilitar los check 
+Permitir una única OF/Fase por operario en cada puesto y No permitir compartir 
+una misma OF/Fase entre varios operarios de un mismo puesto. Además de lo 
+anterior, si se activa este check, se deshabilitan los de Forzar una única OF/Fase 
+en el puesto, Forzar un único operario en el puesto y Gestionar número de 
+cavidades. Esto quiere decir que esta regla no se puede utilizar juntamente con la 
+lógica de operario único ni de orden única. 
+- 
+Permitir una única 
+Permitir una única 
+Permitir una única 
+Permitir una única OF
+OF
+OF
+OF/Fase por operario en cada puesto
+/Fase por operario en cada puesto
+/Fase por operario en cada puesto
+/Fase por operario en cada puesto: : : : Al activar este check, se 
+impide que un operario pueda asignarse más de una orden en cada puesto. De 
+esta forma, cuando un operario se asigne una orden, se le desasignarán las 
+ordenes que tuviese anteriormente asignadas en ese mismo puesto. 
+- 
+No permitir compartir una misma 
+No permitir compartir una misma 
+No permitir compartir una misma 
+No permitir compartir una misma OF
+OF
+OF
+OF/Fase entre varios operarios de un mismo 
+/Fase entre varios operarios de un mismo 
+/Fase entre varios operarios de un mismo 
+/Fase entre varios operarios de un mismo 
+puesto
+puesto
+puesto
+puesto: : : : Permite establecer que cada operario tenga asignada una orden de forma 
+exclusiva y no pueda compartirla con otro operario que esté trabajando en el 
+mismo puesto.

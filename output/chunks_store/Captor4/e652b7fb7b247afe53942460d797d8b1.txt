@@ -1,0 +1,38 @@
+DOC_ID: 9c4cf28154f99304519c
+REL_PATH: Captor4/C_SDK SDK Sisteplant development kit.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SDK SDK Sisteplant development kit.pdf
+PAGE: 17
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e652b7fb7b247afe53942460d797d8b1
+
+---
+16 
+ 
+Vamos a realizar dos ejemplos de modificación de impresos. 
+En primer lugar, vamos a cambiar el logotipo de Captor por el logotipo de nuestra 
+empresa, para lo cual simplemente debemos tener un archivo con nuestra imagen, 
+preferiblemente en .gif. 
+Para todos los informes que utilizan la cabecera estándar, simplemente tenemos que 
+reemplazar el archivo Captorlogo.gif por nuestro logotipo debidamente renombrado a 
+Captorlogo.gif. 
+Para los informes que no utilizan la cabecera estándar (Impreso de ordenes de trabajo, 
+por ejemplo) deberemos hacerlo desde el propio Report Design
+Report Design
+Report Design
+Report Designer
+er
+er
+er. Primero copiamos la 
+imagen en el directorio donde tenemos nuestro informe a modificar, una vez realizado, 
+seleccionamos la imagen dentro del report designer y en la barra de propiedades, 
+simplemente le indicamos la ruta donde se encuentra nuestra nueva imagen. Una vez 
+realizado esto, simplemente deberemos jugar con las propiedades de la imagen hasta 
+dejarla tal y como nosotros deseemos. 
+Siguiendo con el ejemplo de este manual, Vamos a introducir el campo teléfono del 
+proveedor en el informe de carga de trabajo por activo, cuyo nombre es 
+AssetWorkLoad_Break.rpx. 
+Cargamos el informe que lo tenemos dentro de la carpeta \Reports\WorkOrder y dentro 
+de los parámetros del informe, en report fields, simplemente tendremos que agregar un 
+campo relacionado con el activo (relatedFieldBand) que es precisamente CustomPhone.

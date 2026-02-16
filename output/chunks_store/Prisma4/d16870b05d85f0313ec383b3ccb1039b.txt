@@ -1,0 +1,30 @@
+DOC_ID: b16ec447302f53381b42
+REL_PATH: Prisma4/P4_MTTO PREVENTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MTTO PREVENTIVO.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d16870b05d85f0313ec383b3ccb1039b
+
+---
+8 
+ 
+Pestaña Otros Datos: Proveedor, Plan Seguridad, Almacén, Contrato Servicios… 
+En los procesos de Activos/Gamas y Preventivos se cargará el taller por defecto del 
+Activo/Gama en los procesos de Orden de Trabajo o del activo en las tareas 
+planificadas. Éstos son modificables. En las pantallas restantes se pueden incluir otro 
+tipo de datos: Proveedor ejecutor (caso de que estos trabajos se subcontraten), 
+Permisos de seguridad, Documentación anexa… 
+ 
+MEDIDORES 
+Se entiende por Medidor toda variable que refleja, bien el grado de utilización o 
+producción de los Activos, como otras variables o parámetros que reflejan las 
+condiciones ambientales, productivas… (temperaturas, presiones, ajustes…). Su 
+utilización viene unida a los siguientes propósitos: 
+• Planificación de trabajos según utilización de la Instalación 
+• Detección de condiciones anómalas de trabajo 
+• Registro para estadística de consumos 
+ 
+Ej. Medidores: Contadores de horas, Energías (KWh), Contadores de piezas, 
+Termómetros…

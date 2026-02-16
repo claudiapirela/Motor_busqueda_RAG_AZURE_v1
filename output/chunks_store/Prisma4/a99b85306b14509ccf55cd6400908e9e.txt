@@ -1,0 +1,56 @@
+DOC_ID: 8d7ba0537913c8f604c2
+REL_PATH: Prisma4/P4_GESTION DE COMPRAS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE COMPRAS.pdf
+PAGE: 39
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a99b85306b14509ccf55cd6400908e9e
+
+---
+38 
+ 
+Pestaña de Otros Datos: Observaciones y Origen de la Factura 
+Líneas de la Factura: 
+Presenta las siguientes particularidades o informaciones que pueden ser modificadas: 
+- 
+Importe unitario en Divisa del Proveedor (actualiza el precio de última compra 
+del Artículo) 
+- 
+Descuento 
+- 
+Tipo de IVA aplicable 
+- 
+Otros gastos (en su Divisa) 
+- 
+Cuenta Contable 
+- 
+Referencias (1 y 2) y Observaciones 
+ 
+Costes asociados a la Factura: 
+Esta es una de las principales diferencias entre los documentos anteriores y la Factura. 
+En esta tabla se permite el registro de otros costes no contemplados en la pestaña de 
+Líneas de Factura tales como Impuestos, Tasas, Portes, Dietas, Desplazamientos… La 
+información para registrar es la siguiente: 
+- 
+Tipo de Coste (a definir en el apartado de Modelización) 
+- 
+Proveedor 
+- 
+Divisa 
+- 
+Cambio de la Divisa respecto al Euro 
+- 
+Importe bruto (en la Divisa) 
+- 
+% de Descuento 
+- 
+Tipo de IVA 
+- 
+Cuenta Contable 
+- 
+Referencia 
+- 
+Observaciones 
+ 
+Estos costes son procesados para sumarlos al montante total de los Artículos.

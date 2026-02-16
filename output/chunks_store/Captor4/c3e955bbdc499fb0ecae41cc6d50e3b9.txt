@@ -1,0 +1,57 @@
+DOC_ID: 8530c5020b9dbaed5f40
+REL_PATH: Captor4/C_AQL Calidad. Muestreo por atributos AQL.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AQL Calidad. Muestreo por atributos AQL.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c3e955bbdc499fb0ecae41cc6d50e3b9
+
+---
+7 
+ 
+EDICION DE REPORTES DE MUESTREO 
+Este menú permite la edición de reportes de lotes de muestreo creados desde el 
+terminal. Mostrará información no editable del procedimiento de control seleccionado 
+(Fechas, tamaño y lotes de producción) e información que se podrá editar: 
+- 
+La nota asociada al procedimiento de control
+La nota asociada al procedimiento de control
+La nota asociada al procedimiento de control
+La nota asociada al procedimiento de control. 
+- 
+La cantidad de los defectos asociados al muestreo.
+La cantidad de los defectos asociados al muestreo.
+La cantidad de los defectos asociados al muestreo.
+La cantidad de los defectos asociados al muestreo. 
+ 
+ 
+- 
+Id. Proc. De Control por 
+Id. Proc. De Control por 
+Id. Proc. De Control por 
+Id. Proc. De Control por Muestreo:
+Muestreo:
+Muestreo:
+Muestreo: Identificador de procedimiento de control por 
+muestreo. Es un código auto numérico interno de Captor que se genera 
+automáticamente con la generación de cada muestreo desde el terminal. La 
+búsqueda permitirá hacer una selección más precisa de cualquier identificador de 
+procedimientos del histórico de muestreos, ya que muestra su relación con OF/Fase, 
+puesto y procedimiento de control al que pertenece. Esta búsqueda está ordenada 
+por fecha de creación de muestreo descendente. 
+ 
+Una vez seleccionado el registro que se quiere editar, se autocompletarán todos los datos 
+(ninguno es editable) de las 3 pestañas: 
+- 
+En la primera pestaña “Reportes de muestreo”, se muestran las fechas en las que se 
+realizó, así como el tamaño de lote, y en la tabla información sobre los resultados de 
+dicho procedimiento. En la parte inferior se permite lanzar / imprimir un informe con 
+los lotes rechazados y con los lotes pendientes de inspección. 
+- 
+En “Defectos en muestreo” se muestra una tabla con las cantidades de defectos 
+declaradas en los muestreos. El botón “Validar” permite confirmar que no se ha 
+superado el número de defectos permitidos para el lote de muestreo, y que el 
+número de defectos reportado no sea superior al número de elementos a muestrear. 
+Indica mediante un mensaje si los datos del muestreo son erróneos o si por el 
+contrario la validación es correcta (no se han superado los defectos permitidos).

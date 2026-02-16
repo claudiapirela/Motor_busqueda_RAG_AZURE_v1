@@ -1,0 +1,31 @@
+DOC_ID: d6f4a28eaf2681bc130a
+REL_PATH: Prisma4/P4_PRISMA MOBILE.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_PRISMA MOBILE.pdf
+PAGE: 77
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: fa016c1a9cabf2caadf896375f622cc7
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+77 
+ 
+ 
+ 
+ 
+ 
+Secuencia de registro de cargos 
+ 
+ 
+Opción de borrado de cargos 
+5.2.4.12 Textos 
+Esta opción de la OT, disponible en modos online y offline, permite enriquecer la 
+información cualitativa de una OT, bien sea aportada por los comentarios de un operario o 
+técnico, o de varios. 
+La visualización y edición de los textos estará alineada con la configuración definida para el 
+rol de usuario (modo de unibloque o modo chat) y podrá ser complementada en el capítulo 
+de Observaciones en modo reporte en tiempo real según lo expresado en el punto Reporte 
+en tiempo real.

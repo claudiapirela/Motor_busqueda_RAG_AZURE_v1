@@ -1,0 +1,16 @@
+DOC_ID: 8ce81c0cea14da2c3864
+REL_PATH: Portal del empleado/2024_03_18 Manual Vacaciones_ver1.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_03_18 Manual Vacaciones_ver1.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 559a531e7f2493d9636068eef9d492cf
+
+---
+5 
+ 
+ 
+También se pueden anular un día de vacaciones ya autorizado, quedando este en color morado. 
+Pinchando en el botón de Enviar, se lo mandaríamos al supervisor para que apruebe esta 
+anulación.

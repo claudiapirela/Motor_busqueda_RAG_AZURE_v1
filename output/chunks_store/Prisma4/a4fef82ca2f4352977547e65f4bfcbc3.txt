@@ -1,0 +1,41 @@
+DOC_ID: bbb723881d42c9cad827
+REL_PATH: Prisma4/P4_GESTION DE STOCKS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE STOCKS.pdf
+PAGE: 23
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a4fef82ca2f4352977547e65f4bfcbc3
+
+---
+22 
+ 
+Una variante de esta transferencia es la ‘Transferencia entre Empresas’, siempre y 
+cuando la estructura de la base de datos haya sido modelizada teniendo en cuenta la 
+existencia de Empresas. 
+ 
+TRANSFERENCIAS ENTRE EMPRESAS 
+En este maestro se realizan transferencias de artículos entre almacenes de diferentes 
+empresas. 
+ 
+ 
+- 
+Número Transferencia: Número de la transferencia que se realiza a una fecha 
+dada. 
+- 
+Fecha Transferencia: Fecha en la que se va a realizar la transferencia. No es 
+modificable para transferencias ya grabadas y hay que indicarla antes de 
+introducir las líneas de movimiento. 
+- 
+Empresa a la que se transfiere: Empresa a la cual se va a realizar la transferencia. 
+- 
+Indicar Números de Serie: Check opcional. Si se habilita aparece una columna 
+para introducir el número de serie, en la tabla de abajo. 
+Artículos por Transferencia entre Empresas 
+Artículo: Debe ser stockable y los códigos de los artículos deben de coincidir en ambas 
+empresas. Si es serializable debe serlo en ambas. La búsqueda por defecto visualiza los 
+stockables de la empresa actual. Si el artículo tiene una única ubicación en la empresa 
+origen será el almacén/estante origen y no serán modificables. Si la ubicación es única 
+en destino se sugiere como valor por defecto, pero, en este caso, si serán datos 
+editables. Si se indica un artículo serializable y no está visible la columna de número de 
+serie se dan dos casos:

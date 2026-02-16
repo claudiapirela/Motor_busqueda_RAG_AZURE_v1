@@ -1,0 +1,28 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 43
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 464987202477e32dd0e3cca6bdea103b
+
+---
+42 
+ 
+En la parte inferior derecha se ubican los botones que permiten realizar la operación de 
+guardado deseada o de cerrar. Tendrá los siguientes botones: 
+- 
+Guardar Autocontrol Parcialmente
+Guardar Autocontrol Parcialmente
+Guardar Autocontrol Parcialmente
+Guardar Autocontrol Parcialmente: este botón sólo será visible si en el nivel del 
+autocontrol está activado el check de “Permitir reportar en varios reportes”. 
+Permite guardar el autocontrol en el estado en el que esté para terminar de 
+completarlo más adelante. Este botón sólo estará habilitado si el autocontrol está 
+sin terminar de completar. Al pulsar sobre él se validará que todas las mediciones 
+introducidas tengan la precisión correcta. 
+ 
+ 
+Además, se mostrará un diálogo de confirmación antes de proceder con el guardado 
+parcial.

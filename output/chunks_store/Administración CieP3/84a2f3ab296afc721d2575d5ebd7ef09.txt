@@ -1,0 +1,39 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 84a2f3ab296afc721d2575d5ebd7ef09
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+8 
+ 
+ 
+2.3 
+Home / Mis Actividades 
+ 
+Una vez dentro de la herramienta la primera pantalla que se muestra es la de Mis 
+actividades. 
+ 
+ 
+ 
+El objetivo de esta pantalla es mostrar un panel donde cada usuario visualiza las 
+actividades que tiene asignadas y pendientes, junto con sus fechas de compromiso, 
+además de identificar las actividades retrasadas o que está a punto de cumplirse su 
+fecha. 
+ 
+Como Jefe de Proyecto se tiene acceso completo a todas las actividades, tanto las 
+tuyas propias como a todas las actividades de todos los proyectos donde se sea jefe 
+de proyecto, pudiendo actualizar el avance y entregar resultados, así como modificar 
+los datos de lanzamiento y anular el lanzamiento de las actividades y la posibilidad 
+de verificar y reabrir actividades completadas. 
+ 
+La pantalla permite filtrar por el propietario (Mis actividades o Todas), por estado 
+(programadas, en curso, completadas, verificadas o todas), por tipo (nueva, 
+candidata a retraso, retrasada o todas), por planta, por cliente, por fase del proyecto 
+y por origen de la actividad (plan de proyecto, plan de debes, estudio de 
+factibilidad…). También se podrá filtrar por Persona responsable y por la función 
+(Proyect Leader, Comercial…).

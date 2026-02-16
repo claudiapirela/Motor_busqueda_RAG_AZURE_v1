@@ -1,0 +1,80 @@
+DOC_ID: 6e9413329bb8a6340659
+REL_PATH: Captor4/C_TMG Gestión de útiles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TMG Gestión de útiles.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5ae3e05756b7fafb14b6b554be527bb4
+
+---
+4 
+ 
+REVISIONES DE UTILES 
+Este maestro permite gestionar la trazabilidad de los útiles. Los útiles sufren desgastes y 
+se sustituyen habitualmente, por ese motivo se realizan las revisiones. Se pueden definir 
+periodos para revisiones de útiles. 
+ 
+ 
+ 
+Será desde el maestro de útiles de puesto, no desde el de revisiones, donde se pueden 
+establecer periodos de revisiones previstas. Para ello en la segunda pestaña ‘Revisiones 
+previstas del útil’ serían necesarios los siguientes campos: 
+- 
+Desde:
+Desde:
+Desde:
+Desde: Fecha con el comienzo del intervalo de revisión. 
+- 
+Hasta:
+Hasta:
+Hasta:
+Hasta: Fecha de fin del intervalo. 
+- 
+Intervalo de golpes:
+Intervalo de golpes:
+Intervalo de golpes:
+Intervalo de golpes: Dentro del intervalo definido, indica cada cuántos golpes del 
+útil debe lanzarse una revisión. 
+- 
+Uso antes de aviso (%):
+Uso antes de aviso (%):
+Uso antes de aviso (%):
+Uso antes de aviso (%): Indica el porcentaje de uso de un útil antes de lanzar un 
+aviso para cambiarlo. 
+ 
+Las revisiones se consultarán en el maestro de “Revisiones de útiles”. 
+ 
+ 
+- 
+Revisión de útil:
+Revisión de útil:
+Revisión de útil:
+Revisión de útil: Es el identificador de la revisión de un útil. 
+- 
+Fecha de revisión:
+Fecha de revisión:
+Fecha de revisión:
+Fecha de revisión: Indica cuando se ha realizado la revisión del útil. 
+- 
+Útil:
+Útil:
+Útil:
+Útil: Código y denominación del útil que se está revisando. 
+- 
+N.º Golpes:
+N.º Golpes:
+N.º Golpes:
+N.º Golpes: Los golpes que lleva el útil en el momento de la revisión. Se cargará 
+automáticamente el número de golpes que lleve el útil actualmente, aunque se 
+podrá modificar su valor. 
+- 
+Operario:
+Operario:
+Operario:
+Operario: Código y denominación del operario que ha realizado la revisión. 
+- 
+Observaciones:
+Observaciones:
+Observaciones:
+Observaciones: Campo para introducir las observaciones de la revisión.

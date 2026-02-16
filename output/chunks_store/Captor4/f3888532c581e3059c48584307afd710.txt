@@ -1,0 +1,23 @@
+DOC_ID: fdd7708d991b8e5c2e46
+REL_PATH: Captor4/C_Análisis de ratios.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Análisis de ratios.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f3888532c581e3059c48584307afd710
+
+---
+pciones de agrupación
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación: Periodo mensual, semanal, diario y por turno; Agrupar 
+marcajes consecutivos. 
+ 
+INFORMES DE INCIDENCIAS POR PUESTO 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Puestos; Turnos; Fecha desde; Fecha Hasta; Estados de puesto; 
+Incluir tiempos productivos en el Pareto.

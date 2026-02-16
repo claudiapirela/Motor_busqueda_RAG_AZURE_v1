@@ -1,0 +1,98 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0f665fdfa26354fb3e94c389b3c31a7e
+
+---
+3 
+ 
+AJUSTES DE ALMACEN 
+En este maestro el usuario podrá realizar ajustes en un almacén. 
+ 
+ 
+- 
+Fecha Movimiento
+Fecha Movimiento
+Fecha Movimiento
+Fecha Movimiento: fecha que se realiza el ajuste. 
+- 
+Referencia
+Referencia
+Referencia
+Referencia: código referencia sobre la cual se hace el ajuste. 
+- 
+Identificador Lote
+Identificador Lote
+Identificador Lote
+Identificador Lote: código lote sobre el cual se hará el ajuste. 
+- 
+Almacén
+Almacén
+Almacén
+Almacén: almacén de ubicación de la referencia a ajustar. 
+- 
+Denominación Ubicación
+Denominación Ubicación
+Denominación Ubicación
+Denominación Ubicación: descripción de la ubicación 
+- 
+Cantidad existente a fecha
+Cantidad existente a fecha
+Cantidad existente a fecha
+Cantidad existente a fecha: cantidad de la referencia a ajustar en el momento de 
+hacer el ajuste. 
+- 
+Cantidad a Actualizar
+Cantidad a Actualizar
+Cantidad a Actualizar
+Cantidad a Actualizar: cantidad para la cual se hace el ajuste. 
+ 
+CONSUMOS PLANIFICADOS POR OF/FASE 
+Desde esta pantalla el usuario podrá planificar el consumo de una referencia para la 
+fabricación de una OF/Fase. 
+ 
+ 
+- 
+Código
+Código
+Código
+Código: código de la planificación 
+- 
+OF a Fabricar
+OF a Fabricar
+OF a Fabricar
+OF a Fabricar: código de la OF a fabricar 
+- 
+Fase a Fabricar
+Fase a Fabricar
+Fase a Fabricar
+Fase a Fabricar: código de la Fase a fabricar 
+- 
+Referencia a consumir
+Referencia a consumir
+Referencia a consumir
+Referencia a consumir: código de la referencia a consumir 
+- 
+Identificador Lote
+Identificador Lote
+Identificador Lote
+Identificador Lote: código del lote de la referencia a consumir 
+- 
+Cantidad
+Cantidad
+Cantidad
+Cantidad: cantidad que se va a consumir 
+- 
+Almacén
+Almacén
+Almacén
+Almacén: Almacén donde está ubicada la referencia que se va a consumir 
+- 
+Denominación Ubicación
+Denominación Ubicación
+Denominación Ubicación
+Denominación Ubicación

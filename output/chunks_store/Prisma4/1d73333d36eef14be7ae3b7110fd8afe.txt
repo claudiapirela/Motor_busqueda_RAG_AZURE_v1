@@ -1,0 +1,46 @@
+DOC_ID: cac37102d75d4daee42d
+REL_PATH: Prisma4/P4_VENTAS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_VENTAS.pdf
+PAGE: 19
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1d73333d36eef14be7ae3b7110fd8afe
+
+---
+18 
+ 
+En el maestro de tipo de IVA se ha incluido un check mediante el cual se marcará un 
+registro como tipo de IVA por defecto para los procesos de ventas. Éste puede ser el 
+mismo que el de tipo por defecto para el resto de los procesos. 
+ 
+ 
+Si un tipo de IVA está marcado como por defecto para ventas no podrá eliminarse ni 
+pasarse a un estado no operativo. 
+Este IVA se cargará en los procesos de factura de venta manual y en generación de 
+facturas automáticas. 
+- 
+Importe IVA
+Importe IVA
+Importe IVA
+Importe IVA: En divisa y en moneda base. No son editables. Se calcula en base al 
+%IVA del tipo especificado. Si no se indica tipo será 0. 
+- 
+Orden de trabaj
+Orden de trabaj
+Orden de trabaj
+Orden de trabajo: No es modificable en las líneas de factura generadas 
+automáticamente desde contratos/OTs. La OT debe ser del cliente de la factura. La 
+búsqueda por defecto ya tiene en cuenta esta condición. No se realiza ningún otro 
+control sobre la OT indicada: puede estar cerrada, facturada… 
+ 
+CONTROL DE MODIFICACIONES/ANULACIONES 
+No es posible grabar una factura sin especificar líneas. Contrato y OT no son modificables 
+en facturas generadas automáticamente, pero es posible modificar el resto de los datos, 
+insertar nuevas líneas… 
+También será posible eliminar las líneas de factura y/o la factura completa. Si el estado 
+de la factura no lo permite (o los permisos del usuario sobre ese estado) no se pueden 
+realizar modificaciones: ni en los datos de cabecera ni en las líneas de facturas (ni insertar, 
+ni borrar ni modificar). 
+No se permite borrar la factura (ni líneas de factura/gastos) si su estado no lo permite o 
+si el usuario no tiene permisos de modificación sobre el estado de esta.

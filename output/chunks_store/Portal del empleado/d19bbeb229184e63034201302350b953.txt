@@ -1,0 +1,24 @@
+DOC_ID: 8ce81c0cea14da2c3864
+REL_PATH: Portal del empleado/2024_03_18 Manual Vacaciones_ver1.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_03_18 Manual Vacaciones_ver1.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d19bbeb229184e63034201302350b953
+
+---
+6 
+ 
+ 
+ 
+Validación de vacaciones por parte del supervisor 
+ 
+Cada vez que un empleado que dependa de nosotros, solicite vacaciones, nos llegara un correo 
+informándonos de que tenemos solicitudes de vacaciones que tenemos que gestionar. 
+Para gestionar las solicitudes hay que entrar en el portal del empleado y pinchar en el icono que 
+sale a la izquierda de nuestro nombre. 
+ 
+ 
+ 
+Se abre un despegable, con la opción de ir al Modo Supervisor:

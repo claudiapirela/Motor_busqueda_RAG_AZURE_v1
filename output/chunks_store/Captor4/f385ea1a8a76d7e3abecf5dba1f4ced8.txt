@@ -1,0 +1,55 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f385ea1a8a76d7e3abecf5dba1f4ced8
+
+---
+12 
+ 
+AÑADIR OF/FASE (CON CABEZALES) 
+ 
+ 
+- 
+Seleccionamos el botón de órdenes.
+órdenes.
+órdenes.
+órdenes. 
+- 
+Seleccionamos el botón Añadir OF/Fase.
+Añadir OF/Fase.
+Añadir OF/Fase.
+Añadir OF/Fase. 
+- 
+Seleccionamos el puesto
+puesto
+puesto
+puesto en el que queremos cargar la orden. 
+- 
+Seleccionamos el cabezal
+cabezal
+cabezal
+cabezal en el que queremos cargar la orden. 
+- 
+Seleccionamos la orden que queremos cargar. 
+- 
+Seleccionamos el botón de añadir a puesto.
+añadir a puesto.
+añadir a puesto.
+añadir a puesto. 
+ 
+*Si se quiere añadir a un puesto una OF/Fase que normalmente no se fabrica en ese 
+puesto, y por tanto no se mostrará a priori en el listado, se puede añadir mediante el 
+botón “Fuera de ruta” (7). Ahí se podrá seleccionar cualquier OF/Fase que esté en 
+producción y posteriormente añadirla al puesto en cuestión. 
+ 
+ 
+- 
+Parte superior izquierda: Código del cabezal. 
+- 
+Parte intermedia izquierda: Denominación del cabezal. 
+- 
+Parte inferior izquierda: Numero de ordenes de fabricación cargadas en el cabezal.

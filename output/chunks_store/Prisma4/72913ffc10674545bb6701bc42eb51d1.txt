@@ -1,0 +1,27 @@
+DOC_ID: b16ec447302f53381b42
+REL_PATH: Prisma4/P4_MTTO PREVENTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MTTO PREVENTIVO.pdf
+PAGE: 24
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 72913ffc10674545bb6701bc42eb51d1
+
+---
+23 
+ 
+Por el contrario, si seleccionas una serie de gamas, en la selección de Planes de 
+Preventivo puedes marcar todos los Planes de Preventivo, puesto que sólo se van a 
+ejecutar dichos Planes de Preventivo en el caso de que en la selección de las gamas 
+introduzcas todas las gamas incluidas en dicho Plan de Preventivo. 
+ 
+ 
+ 
+ 
+En esta pantalla se puede ver las 3 primeras tareas para el activo padre CLM003, y las 
+siguientes tareas para los activos hijos. Las únicas tareas para excluir (si no se quieren 
+tener en cuenta para generar OT) o Aceptar (si se quieren generar OT), se podrán hacer 
+en las del activo padre en las de los activos hijos no es posible ya que dependes de las 
+tareas del activo padre. Si se intentara Excluir o Aceptar una tarea de los activos hijos 
+aparecería un aviso. Una vez aceptadas las tareas del activo padre, se irá al maestro de 
+Lanzamiento de la Planificación.

@@ -1,0 +1,75 @@
+DOC_ID: fdd7708d991b8e5c2e46
+REL_PATH: Captor4/C_Análisis de ratios.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Análisis de ratios.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f572f2dccad4d2ff6a45c4c2f9ab0d16
+
+---
+8 
+ 
+MICROPARADAS 
+La información relativa a las microparadas se puede obtener de los mismos informes en 
+los que se puede obtener el OEE. Estos son: Informe de OEE de grupos de puestos, 
+Informe de OEE de puestos, Informe de OEE por referencia. Además, existe otra opción 
+para analizar esta ratio, expuesto a continuación. 
+ 
+POR PUESTO 
+INFORME DE MICROPARADAS 
+- 
+Filtros de 
+Filtros de 
+Filtros de 
+Filtros de entrada
+entrada
+entrada
+entrada: : : : Puestos; Fecha desde; Fecha Hasta; Referencias. 
+- 
+Opciones de Informes de salida
+Opciones de Informes de salida
+Opciones de Informes de salida
+Opciones de Informes de salida: Informe de Microparos por Puesto; Informe de 
+Microparos por Fase. 
+ 
+PERDIDAS DE VELOCIDAD POR BAJO RENDIMIENTO 
+La información relativa a las pérdidas de velocidad por bajo rendimiento se puede 
+obtener de los mismos informes en los que se puede obtener el OEE. Estos son: Informe 
+de OEE de grupos de puestos, Informe de OEE de puestos, Informe de OEE por referencia. 
+ 
+ANALISIS DE LAS INCIDENCIAS DE UNA MÁQUINA 
+POR GRUPOS DE PUESTO 
+INFORME DE MARCAJES DE GRUPOS DE PUESTOS 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Grupos de puestos; Turnos; Fecha desde; Fecha Hasta; Estados 
+de puesto. 
+- 
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación: Ordenar puestos dentro del grupo; Agrupar marcajes 
+consecutivos; Mostrar sólo los marcajes que tengan notas. 
+- 
+Opciones de Informes de salida
+Opciones de Informes de salida
+Opciones de Informes de salida
+Opciones de Informes de salida: Marcajes de grupos de puestos; Detalle de 
+Marcajes de grupos de puestos; Detalle de Marcajes de Grupos de Puestos de 
+Estados. 
+ 
+INFORME DE GRUPOS DE MARCAJES DE GRUPOS DE PUESTOS 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Grupos de puestos; Turnos; Fecha desde; Fecha Hasta; Grupos 
+de Estados de puesto. 
+- 
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación: Ordenar puestos dentro del grupo.

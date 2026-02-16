@@ -1,0 +1,30 @@
+DOC_ID: b29988e08c3e5bb47a70
+REL_PATH: Captor4/C_Manual Webservices.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Manual Webservices.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1cc6e8eb79eeb68ab69040e534217f1b
+
+---
+7 
+ 
+La recomendación en estos casos es dejar única y exclusivamente los campos a modificar, 
+eliminando por completo las columnas a dejar intactas. 
+Por ejemplo, para cambiar la Denominación del Puesto la hoja debería quedar así: 
+ 
+ 
+De esta manera, solo se modificarán las columnas de la hoja Excel 
+ 
+BORRADO DE REGISTROS 
+Para realizar el borrado de algún dato, simplemente es necesario el campo clave del 
+registro, no hacen falta el resto de los campos y escribir una letra “D” en la columna A. 
+ 
+ 
+ 
+Tlf. 946 021 200
+Internacional: +34 946 021 200 
+info@sisteplant.com 
+www.sisteplant.com 
+©SISTEPLANT 2019 Prisma, Captor, Promind e Itracker son marcas registradas de Sisteplant en España y otros países

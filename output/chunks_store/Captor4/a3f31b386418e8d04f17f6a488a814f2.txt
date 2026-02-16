@@ -1,0 +1,21 @@
+DOC_ID: a498954bd82345d31064
+REL_PATH: Captor4/C_Extracción de datos Captor para la explotación.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Extracción de datos Captor para la explotación.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a3f31b386418e8d04f17f6a488a814f2
+
+---
+2 
+ 
+2- Introducir los parámetros de entrada del informe y elegir en Destino Informe 
+Exportar a Excel (sólo datos). 
+ 
+ 
+3- Una vez exportado, con esa Excel, realizar la plantilla con la tabla dinámica. 
+ 
+Para crear la tabla dinámica en Excel: Insertar (1)  Tabla dinámica. Acto seguido, sale 
+una ventana tipo pop-up donde pedirá un rango (4), para ello seleccionar (2) las columnas 
+apropiadas y (3) el máximo de filas.

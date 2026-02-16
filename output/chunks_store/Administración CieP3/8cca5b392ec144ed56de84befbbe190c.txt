@@ -1,0 +1,38 @@
+DOC_ID: 73483810f4b531d335f6
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Comercial.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Comercial.pdf
+PAGE: 15
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 8cca5b392ec144ed56de84befbbe190c
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+15 
+ 
+ 
+Al guardar la información, la herramienta pedirá que se indique si el proyecto va a 
+ser completo (con todas las opciones) o únicamente se quieren reportar objetivos y 
+lecciones aprendidas. 
+ 
+ 
+ 
+Precaución: Esta selección no se puede alterar más adelante, por lo que hay que 
+estar seguro antes de continuar. 
+ 
+Si el proyecto es únicamente para reporte, al continuar la herramienta asignará 
+automáticamente jefe de proyecto y el comercial no tendrá que realizar ninguna 
+tarea adicional, aunque podrá rellenar el Equipo del cliente y registrar lecciones 
+aprendidas (cuando el proyecto avance de fase). 
+ 
+Si el proyecto es completo, al continuar la herramienta creará una actividad “Input 
+data” que el comercial deberá completar, entregando sus resultados. 
+ 
+Una vez completada, la herramienta asignará Jefe de Proyecto, el cual procederá a 
+revisar la información introducida en tanto se convoque la reunión de transferencia. 
+ 
+2.5.1 Integración con Docuware 
+ 
+La herramienta almacenará la documentación en Docuware uilizando los siguientes 
+datos como entradas de índice:

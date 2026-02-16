@@ -1,0 +1,31 @@
+DOC_ID: 999fa228c0590e97fa8f
+REL_PATH: Captor4/C_Ratios_Indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Ratios_Indicadores.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1b34a85c3a444c59893697ccd290c41d
+
+---
+3 
+ 
+OPCIÓN 2 (CALENDARIO) 
+Tiempo Normal Disponible = Tiempo Normal del calendario 
+ 
+TIEMPO EXTRA-CALENDARIO 
+Solo tendrá un valor distinto de cero cuando se utilice la opción del calendario. 
+Tiempo Extra-Calendario = Horas Extra del calendario 
+ 
+TIEMPO TOTAL DISPONIBLE 
+Tiempo Total Disponible = Tiempo Normal Disponible + Tiempo Extra-Calendario 
+ 
+TIEMPO ÚTIL DE TRABAJO 
+ 
+Tiempo Útil Trabajo = Tiempo Total Disponible – Pue Tiempo Paros Planificados 
+ 
+TIEMPO PERDIDO POR PAROS 
+Tiempo Perdido por Paros = Pue Tiempo Paros No Planificados 
+ 
+TIEMPO OPERACIÓN 
+Tiempo Operación = Tiempo Útil Trabajo – Pue Tiempo Paros No Planificadas

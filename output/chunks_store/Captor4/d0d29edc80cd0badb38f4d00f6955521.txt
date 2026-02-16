@@ -1,0 +1,33 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 16
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d0d29edc80cd0badb38f4d00f6955521
+
+---
+08/10/2021 
+ 
+ 
+ 
+15 
+ 
+WORKPLACE AREA 
+Este objeto permite disponer de un área que se corresponde con un puesto de trabajo 
+modelizado previamente; sobre dicha área, se pueden incorporar más objetos que se 
+explican más adelante y que permitirán aportar información de mayor nivel de detalle 
+sobre el puesto seleccionado al hacer uso de este objeto. 
+Tras arrastrar el objeto hacia la lámina, aparecerá la siguiente ventana: 
+ 
+ 
+El campo Workplace incorpora un combo de selección para poder elegir el puesto con el 
+que se quiere trabajar en el diseño. En este combo se muestran las denominaciones de 
+los puestos almacenadas en base de datos, no los códigos de puesto. 
+Adicionalmente, el campo Label permite modificar el nombre que se mostrará 
+representando al puesto elegido. Por defecto, al seleccionar un puesto, este campo coge 
+la denominación del mismo, con lo que coincide con lo que se visualiza en el combo 
+superior, pero es totalmente editable. 
+Cuando todo esté correcto, pulsamos sobre el botón Ok y veremos el objeto incorporado 
+en la lámina.

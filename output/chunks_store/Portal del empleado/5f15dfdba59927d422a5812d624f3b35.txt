@@ -1,0 +1,31 @@
+DOC_ID: 50de0bf0df69f4365787
+REL_PATH: Portal del empleado/2024_03_18 Manual Sugerencias_ver1.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_03_18 Manual Sugerencias_ver1.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5f15dfdba59927d422a5812d624f3b35
+
+---
+4 
+ 
+ 
+ 
+En este punto, el responsable puede cerrar la sugerencia de mejora. Para ello, deberá cambiar 
+el estado a “Abandona” o “Ejecutada” y pulsar el botón de cerrar, pudiendo añadir más 
+información en el campo “Resolución”. 
+ 
+ 
+ 
+En caso de necesitar redirigir la sugerencia a otro responsable, se haría modificando el 
+área y pulsando el botón de guardar. Al modificar el área, estamos cambiando el responsable de 
+la sugerencia. 
+Además, contamos con el botón para mostrar la imagen adjuntada por el empleado y el 
+botón para adjuntar una nueva imagen que sustituiría a la anterior. 
+ 
+ 
+ 
+Una vez resuelta la sugerencia por parte del responsable, está se envía al empleado 
+para que conozca el resultado. Por último, el empleado cerrará la sugerencia dando por 
+terminado el proceso.

@@ -1,0 +1,76 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 83
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7652026374b764a484ceb41818ca7c33
+
+---
+82 
+ 
+Disponemos de los siguientes campos para introducir información: 
+- 
+Evento
+Evento
+Evento
+Evento: Campo obligatorio en el que se debe introducir un código único que 
+identifique a cada evento. 
+- 
+Denominación
+Denominación
+Denominación
+Denominación: Nombre asociado al código especificado en el campo anterior. 
+- 
+KPI
+KPI
+KPI
+KPI: : : : Campo incorporado en el grid KPIs que permite seleccionar el indicador que 
+se va a asociar al evento. 
+- 
+Alias
+Alias
+Alias
+Alias: Nombre del indicador que se utilizará en el campo Condición. 
+- 
+Desde/Hasta
+Desde/Hasta
+Desde/Hasta
+Desde/Hasta: : : : Campos que se utilizan para establecer el intervalo de tiempo 
+asociado al indicador del evento. Para una mayor comprensión, disponemos de 
+una ayuda en la parte inferior de este maestro. 
+- 
+Condición
+Condición
+Condición
+Condición: : : : Campo obligatorio que se utiliza para indicar la fórmula que debe 
+cumplirse para que el evento se lance. 
+- 
+Período de comprobación (min)
+Período de comprobación (min)
+Período de comprobación (min)
+Período de comprobación (min): : : : Campo obligatorio que se emplea para indicar el 
+intervalo de tiempo que se va a utilizar para evaluar la fórmula de la Condición. 
+- 
+Modo de lanzamiento
+Modo de lanzamiento
+Modo de lanzamiento
+Modo de lanzamiento: : : : Campo que permite establecer el modo en el que se va a 
+lanzar el evento. Puede tomar dos valores: 
+o Periódicamente durante el cumplimiento: El evento se lanzará 
+periódicamente mientras la condición se siga cumpliendo. 
+o Sólo una vez por cumplimiento: El evento se lanzará una única vez por 
+cumplimiento de la condición. Si ésta deja de darse y luego vuelve a 
+cumplirse, volverá a lanzarse. 
+Ej.
+Ej.
+Ej.
+Ej. Mediante una condición que diga si el OEE < 80%, que se lance un evento que sea 
+enviar un correo electrónico avisando de que ha bajado la eficiencia de la productividad. 
+ 
+UNIDADES DE MEDIDA 
+Este maestro permite introducir unidades de medición que posteriormente se van a 
+asignar a las variables analógicas que se creen. 
+Para ello, habrá que introducir, obligatoriamente, un código y una denominación para 
+cada unidad que vayamos modelizar.

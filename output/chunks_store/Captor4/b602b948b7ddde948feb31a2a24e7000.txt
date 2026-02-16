@@ -1,0 +1,39 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b602b948b7ddde948feb31a2a24e7000
+
+---
+Fórmula código lote:
+Fórmula código lote: fórmula para que se vaya generando el lote de forma 
+automática. Desde esta pantalla se asociará el/los puestos de la referencia que se 
+comporten de forma distinta a lo parametrizado en la pestaña de “Opciones de 
+Trazabilidad”. 
+- 
+Puestos: 
+Puestos: 
+Puestos: 
+Puestos: Código del puesto asociado. 
+- 
+Denominación Puestos
+Denominación Puestos
+Denominación Puestos
+Denominación Puestos 
+- 
+Finalizar 
+Finalizar 
+Finalizar 
+Finalizar consumos automáticamente
+consumos automáticamente
+consumos automáticamente
+consumos automáticamente 
+o Defecto: lo parametrizado en la pestaña de “Opciones de Trazabilidad” 
+o Finalizar consumos de la misma familia (la explicación dada en la pestaña 
+de “Opciones de Trazabilidad”, pero para el puesto asociado) 
+o Finalizar consumos de la misma referencia (la explicación dada en la 
+pestaña de “Opciones de Trazabilidad”, pero para el puesto asociado) 
+o Nunca

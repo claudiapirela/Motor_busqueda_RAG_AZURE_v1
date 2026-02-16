@@ -1,0 +1,30 @@
+DOC_ID: afea38be0972cc9475a2
+REL_PATH: Captor4/C_TAT Gestión personal y accesos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TAT Gestión personal y accesos.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6788a423a494d3bb9e4ae46862877c5a
+
+---
+ensión del dominio.
+Organizativa y DC: Nombre NetBios de Dominio seguida de la extensión del dominio. 
+Dim objComputer 
+Set objComputer = GetObject("LDAP://OU=NOMBREDOMINIO
+NOMBREDOMINIO
+NOMBREDOMINIO
+NOMBREDOMINIO Mail and Users
+Mail and Users
+Mail and Users
+Mail and Users, 
+OU=NOMBREDOMINIO
+NOMBREDOMINIO
+NOMBREDOMINIO
+NOMBREDOMINIO Users
+Users
+Users
+Users, DC=NOMBREDOMINIO
+NOMBREDOMINIO
+NOMBREDOMINIO
+NOMBREDOMINIO,DC=com")

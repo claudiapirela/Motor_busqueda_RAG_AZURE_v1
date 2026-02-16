@@ -1,0 +1,39 @@
+DOC_ID: b16ec447302f53381b42
+REL_PATH: Prisma4/P4_MTTO PREVENTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MTTO PREVENTIVO.pdf
+PAGE: 23
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8bac12e143fc65733177d10ea5bc4eb0
+
+---
+22 
+ 
+En esta pantalla podemos visualizar las tareas previstas a realizar según el plan creado 
+para cada activo-gama. Hay fechas en las que aparecen 4 tareas y otras en las que 
+aparecen 3 tareas. Esto se debe a que en el activo 30EMEBT03, su factor multiplicador 
+es 2, por lo que el sistema lanzará sus tareas cada 30 días. 
+ 
+Una vez creado el plan lanzaremos la planificación para ese plan, en Explotación / 
+Preventivo y Predictivo/ Planificación / Generación de Tareas. 
+ 
+ 
+Desde esta pantalla elegiremos el intervalo de fechas para el cual queremos lanzar la 
+planificación. 
+En la siguiente pantalla se mostrará las tareas que nos propone el sistema para el 
+intervalo de fecha seleccionado. 
+ 
+En la pestaña de Preventivo: 
+- 
+Permite introducir condiciones sobre gamas y planes de preventivo, permitiendo 
+incluir o no los activos/gamas de contrata. 
+- 
+Los planes de preventivo se planifican ‘completos’, es decir, si se incluye algún 
+activo/gama perteneciente a un plan deben incluirse todos. 
+Para seleccionar los activos/gamas de 1-N planes de preventivo hay que marcar ‘Todos 
+los Activos’ e introducir la selección de planes en la solapa correspondiente. 
+Ejemplo: 
+Si se seleccionan 3 Planes de Preventivo, en la selección de gamas se podrán indicar 
+todas ya que sólo se ejecutarán las que pertenezcan a los Planes de Preventivo 
+seleccionados.

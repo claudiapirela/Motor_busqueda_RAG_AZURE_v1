@@ -1,0 +1,105 @@
+DOC_ID: 79eb20fc7ff120a6988b
+REL_PATH: Prisma4/P4_SUPERVISION CORPORATIVA.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SUPERVISION CORPORATIVA.pdf
+PAGE: 46
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c6df07012efd8e67cfbf6825d8824a29
+
+---
+45 
+ 
+Resultados Prisma del Indicador de ratio I_M3MOV para el mismo periodo: 
+ 
+ 
+ 
+ 
+GESTION PARADAS POR TIPO PARADA Y ACTIVOS 
+En empresas que quieran gestionar el tiempo de Parada por tipos e imputación 
+podemos analizar en Prisma en base a ‘Tipo de Parada’ y ‘Tiempo parada de Activos’ 
+En la actualidad tenemos un control mediante hojas Excel de las Paradas agrupadas en 
+Tipos e imputadas a los Activos 
+1
+05/04/2010
+GP 03
+PROBLEMA CON EL COR
+PE
+10:00
+10:55
+0:55
+2
+07/04/2010
+GP 05
+SUPPLY FAN INVERTER TR
+PG
+9:24
+9:34
+0:10
+3
+09/04/2010
+RTG 03
+FALLO APERTURA TWINLO
+RM
+14:57
+15:03
+4
+09/04/2010
+GP 04
+carga exentrica
+PM
+17:10
+17:26
+0:16
+5
+09/04/2011
+0
+BOOMHOIST GEARBOX PR
+0
+17:11
+0:00
+6
+09/04/2010
+RTG 06
+SPREADER BLOQUEADO
+RG
+17:34
+17:50
+7
+09/04/2010
+RTG 08
+FALLO PESTILLO DERECH
+RG
+18:54
+19:10
+8
+09/04/2010
+RTG 03
+FALLO APERTURA TWINLO
+RM
+18:57
+19:03
+AVERIA 
+CABEZA 
+TRACTORA
+AVERIA 
+REACHSTACKER
+INCIDENCIA
+MAQUINA
+AVERIA 
+PORTAINER 
+(GRUA)
+HORA 
+FINALIZACION
+Nº HOJA
+AVERIA 
+PORTAINER 
+(EXTERNA)
+AVERIA 
+PORTAINER 
+(MANIPULADOR)
+HORA 
+INICIO
+CODIGO 
+AVERIA
+FECHA

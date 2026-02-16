@@ -1,0 +1,31 @@
+DOC_ID: 3663c9dc7f5d0372b174
+REL_PATH: Prisma4/P4_BI OPERACIONAL.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_BI OPERACIONAL.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 15b6b7831b1b45a1dc825fccd59abd6e
+
+---
+13/02/2020 
+ 
+Consejos Prácticos para el uso del servicio de BI Operacional de Prisma 
+ 
+9 
+ 
+Autofiltro 
+También podemos aplicar filtros directamente sobre el contenido realizando un 
+autofiltro, es decir, aplicar un filtro directamente sobre los visualizadores (gráficos) del 
+panel seleccionando una categoría o periodo visualizado en un objeto. 
+ 
+Desfiltrar 
+Para desfiltrar un autofiltro simplemente hay que clickar en el mismo autofiltro aplicado 
+y el contenido revierte a todos los valores. 
+Los filtros, en cambio, requieren que deseleccionemos las categorías aplicadas o 
+seleccionemos todos los valores para mostrar todo el contenido donde hayamos aplicado 
+el filtro, bien sea en el menú de filtros replegable de la derecha o en selectores de filtro 
+visualizados en la parte de arriba de la página. 
+Autofiltros en cadena 
+Podemos filtrar una categoría dentro de otra aplicando autofiltros en cadena 
+manteniendo pulsada las teclas Control+click. Para desfiltrar, pulsar el primer autofiltro.

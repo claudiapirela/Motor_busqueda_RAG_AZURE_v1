@@ -1,0 +1,28 @@
+DOC_ID: 8496124a6bf371fbcbc9
+REL_PATH: Prisma4/P4_INTEGRACION PRISMA-CAPTOR.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_INTEGRACION PRISMA-CAPTOR.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 887815daf2719f797875dc52921c6482
+
+---
+12 
+ 
+MODELIZACION PRISMA 
+Desde la aplicación Prisma deberemos realizar una serie de modificaciones en la 
+modelización para poder asociar los KPI´s registrados en Captor, a un medidor asociado 
+a un activo, creado en Prisma. 
+Crearemos un medidor en Prisma, donde iremos registrando el valor procedente del KPI 
+de Captor. Dicha medición podrá hacerse de forma relativa, absoluta o variable; esto es, 
+podremos ir registrando el acumulado de tiempo en una misma variable, o podremos 
+indicarle si queremos que cada vez que lea registre un valor absoluto, o si la variable de 
+lectura va a ser una variable analógica directamente. 
+ 
+ 
+Una vez definido el medidor, lo asociaremos al activo correspondiente de Prisma, al cual 
+queramos asociar el KPI (Indicador de Rendimiento Captor). 
+ 
+A los finales de turnos de Captor, éste enviará el acumulado de los los últimos X días 
+que le marquemos en la modelización.

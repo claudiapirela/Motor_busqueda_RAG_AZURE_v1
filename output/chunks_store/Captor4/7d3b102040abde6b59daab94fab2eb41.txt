@@ -1,0 +1,55 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 43
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7d3b102040abde6b59daab94fab2eb41
+
+---
+42 
+ 
+- 
+Parámetro del evento
+Parámetro del evento
+Parámetro del evento
+Parámetro del evento: : : : Campo que se habilita en función del Evento que se elige 
+con anterioridad, es decir, no toda regla personalizada puede requerir de un 
+parámetro de evento. Así, nos encontramos con las siguientes posibles 
+situaciones: 
+o Siempre que se elija Arranque puesto como Evento, el combo de selección 
+únicamente mostrará estados productivos de los que se deberá indicar uno. 
+o Cada vez que elijamos Paro puesto como Evento, el combo de selección sólo 
+mostrará estados no productivos para la indicación de uno de ellos. 
+o Al elegir Cambio de estado de puesto como Evento, podremos elegir 
+cualquier estado modelizado en el combo de selección. 
+o Cuando se elija Número de golpes en estado actual, deberemos introducir 
+un número entero que indique cada cuántos golpes se lanzará el Evento 
+especificado. Cada vez que se produzca un cambio de estado en un puesto 
+que trabaje en algún modo asociado a este tipo de reglas, la cuenta de 
+golpes volverá a 0. 
+o Siempre que elijamos Tiempo de estado actual como Evento, deberemos 
+introducir los minutos que el puesto asociado al modo de trabajo tiene que 
+permanecer en el estado actual para que se lance el evento. Una vez 
+lanzado el evento, no se vuelve a dar hasta que el puesto cambie de estado. 
+o Al elegir Evento de indicadores de rendimiento, deberemos elegir uno de 
+los eventos modelizados, el cual será utilizado para determinar si se lanza o 
+no el evento para el modo de trabajo asociado. 
+- 
+Turno
+Turno
+Turno
+Turno: : : : permite acotar la aplicación de la regla a aquellos puestos en los que 
+además de darse las condiciones del evento, su turno actual coincida con el 
+especificado en este campo. No se podrá indicar ningún valor en este campo 
+cuando el evento seleccionado sea “Cambio de turno y siguiente festivo” o 
+“Cambio de turno y siguiente laborable”. Cuando se seleccione el evento “Cambio 
+de turno” y se indique un turno en este campo, la regla se disparará cuando el 
+nuevo turno del puesto al que se aplique coincida con este valor. 
+- 
+Acción
+Acción
+Acción
+Acción: : : : Permite indicar el siguiente paso que ha de darse en caso de lanzarse el 
+evento seleccionado. Puede ser uno de los siguientes valores:

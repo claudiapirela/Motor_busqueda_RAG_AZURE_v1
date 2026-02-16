@@ -1,0 +1,103 @@
+DOC_ID: 648e47883afd52b11154
+REL_PATH: Captor4/C_TKG Tracking de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TKG Tracking de planta.pdf
+PAGE: 22
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 65d8276a9bae3342fb4796730786fc97
+
+---
+21 
+ 
+- 
+Almacén devuelto
+Almacén devuelto
+Almacén devuelto
+Almacén devuelto: Código y denominación del almacén del que se obtuvo la 
+materia prima no consumida. 
+- 
+Almacén destino devuelto
+Almacén destino devuelto
+Almacén destino devuelto
+Almacén destino devuelto: Código y denominación del almacén al que se 
+devolverá la materia prima no consumida. 
+- 
+Ubicación devuelta
+Ubicación devuelta
+Ubicación devuelta
+Ubicación devuelta: Localización del almacén al que se devolverá la materia prima 
+no consumida. 
+ 
+Al hacer clic sobre alguno de los elementos de consumo de fase, se mostrará otro 
+“bocadillo” que incluirá la siguiente información: 
+- 
+Puesto
+Puesto
+Puesto
+Puesto: Código y denominación del puesto asociado a la fase. 
+- 
+Orden
+Orden
+Orden
+Orden: Código de la orden de trabajo asociada a la fase. 
+- 
+Fase
+Fase
+Fase
+Fase: Código de la fase de la orden asociada al puesto. 
+- 
+Fecha
+Fecha
+Fecha
+Fecha: Fecha y hora en las que se ha comenzado el consumo asociado a la fase 
+asociada. 
+- 
+Referencia
+Referencia
+Referencia
+Referencia: Código y denominación de la referencia tratada en el puesto. 
+- 
+Lote
+Lote
+Lote
+Lote: Código del lote generado. 
+- 
+Consumo
+Consumo
+Consumo
+Consumo: Cantidad de materia prima consumida. 
+- 
+Almacén
+Almacén
+Almacén
+Almacén: Código y denominación del almacén al que se ha designado el lote 
+generado. 
+- 
+Ubicación
+Ubicación
+Ubicación
+Ubicación: Localización del almacén asociado al lote generado. 
+ 
+AUTOCONTROLES 
+Al desplegar la pestaña correspondiente a Autocontroles, se mostrará una línea por cada 
+modelo de autocontrol con su código y denominación. A su derecha, se visualizará una 
+línea por cada autocontrol que contendrá tantos rombos como instantes de tiempo en 
+los que se lanzaron reportes de ese modelo de autocontrol en el puesto asociado. 
+Los reportes de autocontrol mostrarán un color diferente dependiendo el estado en el 
+que se encuentren: 
+- 
+Amarillo
+Amarillo
+Amarillo
+Amarillo: reportes sin completar. 
+- 
+Rojo
+Rojo
+Rojo
+Rojo: reportes completados con alguna medida fuera de las tolerancias de cliente. 
+- 
+Naranja
+Naranja
+Naranja
+Naranja: reportes complet

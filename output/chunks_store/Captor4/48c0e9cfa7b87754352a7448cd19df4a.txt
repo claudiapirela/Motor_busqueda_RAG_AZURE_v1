@@ -1,0 +1,64 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 38
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 48c0e9cfa7b87754352a7448cd19df4a
+
+---
+37 
+ 
+FORMATO DE LOS FICHEROS EXPORTADOS 
+A continuación, se muestra el formato de cada uno de los ficheros: 
+- 
+“CANT.txt”: 
+Nº
+Nombre
+Descripción
+Formato
+Tipo
+Detalles
+1
+FECHA
+Fecha de imputación
+dd/mm/aaaa 
+hh:mm:ss 
+fecha
+2
+TURNO
+Hora de imputación
+hh:mm:ss
+hora
+3
+REFERENCIA
+Código de referencia
+alfanumérico
+4
+OF
+Código de OF
+alfanumérico
+5
+FASE
+Código de fase
+numérico
+6
+PUESTO
+Código de puesto
+alfanumérico
+7
+TIPO CANTIDAD
+numérico
+8
+CANTIDAD
+Cantidad fabricada
+numérico
+Admite 
+decimales 
+9
+ESTADO
+Estado de la fase
+numérico
+Admite 
+decimales

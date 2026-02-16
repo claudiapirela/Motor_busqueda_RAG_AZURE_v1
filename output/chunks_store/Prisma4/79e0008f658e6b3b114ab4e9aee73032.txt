@@ -1,0 +1,23 @@
+DOC_ID: 4be98899f2987716245c
+REL_PATH: Prisma4/P4_EXPLOTACION OT & PRISMET.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT & PRISMET.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 79e0008f658e6b3b114ab4e9aee73032
+
+---
+5 
+ 
+CONSULTA DE SOLICITUDES/PETICIONES 
+A través de este proceso será posible por una parte conocer la situación de las 
+solicitudes realizadas, así como proceder (si se dispone de permisos para ello) a su 
+aprobación por parte del responsable del área del solicitante. 
+La consulta precisa la introducción de fechas y posibilita la consulta de las solicitudes de 
+un activo. Para realizar la aprobación de una de ellas los pasos a seguir son: 
+• Doble clic en el código de la solicitud 
+• Cambiar el estado de la solicitud. Utilizar la lupa para la selección del estado 
+correspondiente (aprobada/rechazada) 
+• Guardar 
+• Cerrar o volver atrás

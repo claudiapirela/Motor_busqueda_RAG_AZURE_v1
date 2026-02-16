@@ -1,0 +1,60 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5615e33b21159076e4b2011f9f34d0be
+
+---
+6 
+ 
+- 
+Tolerancia mínima / máxima
+Tolerancia mínima / máxima
+Tolerancia mínima / máxima
+Tolerancia mínima / máxima: es la tolerancia interna de la empresa. Es menor que 
+la tolerancia impuesta por el cliente, para tener un margen de seguridad. 
+- 
+Tolerancia mínima / máxima cliente
+Tolerancia mínima / máxima cliente
+Tolerancia mínima / máxima cliente
+Tolerancia mínima / máxima cliente: es la tolerancia mínima y máxima impuesta 
+por el cliente. 
+ 
+ 
+Cuando en la primera pestaña se ha indicado el tipo de norma “Atributo”, esta segunda 
+pestaña tendrá ese mismo nombre y los siguientes campos: 
+- 
+Instrumento de medida
+Instrumento de medida
+Instrumento de medida
+Instrumento de medida: código y nombre del instrumento que se debe utilizar 
+para la medición. 
+- 
+Unidad de medida
+Unidad de medida
+Unidad de medida
+Unidad de medida: código y nombre de la unidad de medida de la medición. 
+ 
+ 
+Esta pestaña contendrá los datos que afectan a la visualización de los gráficos: 
+- 
+Número de reportes a agrupar en gráficos
+Número de reportes a agrupar en gráficos
+Número de reportes a agrupar en gráficos
+Número de reportes a agrupar en gráficos: indica el número de reportes cuyas 
+muestras se agruparán en el informe “carta de control” y en el gráfico “XR de 
+autocontroles” cuando se indique la agrupación “según norma”. 
+- 
+Recorrido
+Recorrido
+Recorrido
+Recorrido: valor de recorrido habitual. 
+- 
+Valor Máx. Gráfico de Recorrido
+Valor Máx. Gráfico de Recorrido
+Valor Máx. Gráfico de Recorrido
+Valor Máx. Gráfico de Recorrido: es el límite máximo de recorrido en los gráficos 
+XR. Es solamente informativo.

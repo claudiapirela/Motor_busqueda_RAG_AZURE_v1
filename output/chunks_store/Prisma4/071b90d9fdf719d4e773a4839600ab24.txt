@@ -1,0 +1,39 @@
+DOC_ID: ea21fcc7c242fc866e7c
+REL_PATH: Prisma4/P4_INTEGRACION DIRECTORIO ACTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_INTEGRACION DIRECTORIO ACTIVO.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 071b90d9fdf719d4e773a4839600ab24
+
+---
+2 
+ 
+INTRODUCCION 
+La aplicación Sisteplant.Utils.ADUserIntegration consiste en un ejecutable que permite 
+la sincronización de los usuarios de la aplicación Prisma a partir de datos obtenidos 
+mediante consultas al directorio activo. 
+Además de crear el usuario en la aplicación el sistema asigna los roles al usuario de la 
+aplicación. Para ello se definirán el mapeo de los grupos del directorio activo con roles 
+de la aplicación de cada compañía. 
+Cada vez que se ejecute esta aplicación se verificaran los usuarios / roles de la 
+aplicación y los usuarios / grupos del directorio activo en base a dichas relaciones de 
+mapeo. Se determinarán las diferencias y se sincronizarán los datos de la aplicación a 
+partir de los del directorio activo. 
+ 
+ARQUITECTURA DE LA APLICACION 
+Se definirán los grupos de directorio activo y su correspondencia con la compañía / role 
+en Prisma. La aplicación consiste en un ejecutable que: 
+• Realiza consultas al directorio activo para obtener los grupos de directorio activo 
+a integrar mediante una consulta LDAP parametrizable para cada directorio. 
+• Extrae los grupos a integrar y los usuarios que los componen. 
+• Accede a la aplicación Prisma a través de los servicios web para la consulta / 
+actualización de los usuarios y sus roles correspondientes. 
+ 
+Por lo tanto, no tiene por qué estar ubicado en el mismo equipo que Prisma. Eso sí, el 
+usuario con el que se ejecute la aplicación debe tener acceso a consultar el directorio 
+activo y debe ser capaz de leer / escribir en los “Web Services“de la aplicación. En el 
+caso de que se utilice login integrado en Windows (WindowsIntegratedLogin = True del 
+fichero web.config) es necesario que este usuario esté previamente dado de alta en 
+todas las compañías que se desee integrar.

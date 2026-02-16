@@ -1,0 +1,25 @@
+DOC_ID: 73483810f4b531d335f6
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Comercial.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Comercial.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 2f5e06a40f7b8d70bd003ce6c8eb03b4
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+6 
+ 
+ 
+ 
+ 
+Menú de proyecto 
+Al acceder a la herramienta, mientras no accedamos a ningún proyecto, el menú 
+lateral permanece oculto. Al acceder a un proyecto se mostrará el menú, para poder 
+acceder a las distintas opciones del proyecto. 
+ 
+2.1.3 Contenido 
+ 
+En este área se muestra el contenido de cada herramienta seleciconada por el 
+usuario, bien mediante el menú lateral, bien mediante los botones de la cabecera.

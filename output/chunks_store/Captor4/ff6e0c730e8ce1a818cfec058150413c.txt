@@ -1,0 +1,20 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 55
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ff6e0c730e8ce1a818cfec058150413c
+
+---
+54 
+ 
+EDICION OFFLINE DE AUTOCONTROLES 
+Ahora la edición de reportes de autocontrol se realiza mediante el tracking y no desde la 
+web como hasta ahora. La edición se realizará por turno de puesto. 
+ 
+ 
+Para acceder a esta acción habrá que seleccionar alguna fila de estado puesto y acceder 
+a través del menú de la parte superior de acciones o a través del menú contextual de 
+acciones que se despliega al hacer clic con el botón derecho sobre una fila de puesto.

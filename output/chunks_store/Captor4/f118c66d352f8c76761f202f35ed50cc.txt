@@ -1,0 +1,31 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 102
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f118c66d352f8c76761f202f35ed50cc
+
+---
+101 
+ 
+En cualquiera del tracking, al posicionarnos sobre la sección de operarios aparece una 
+nueva opción de menú que permite seleccionar y añadir un operario que no aparezca 
+previamente asociado a ese puesto. 
+ 
+ 
+En esta nueva opción, se podrá incluir un nuevo operario o seleccionarlo de la lista 
+ 
+ 
+Al seleccionar el operario, aparecerá en la lista de operarios del puesto con lo que ya será 
+posible reportar su actividad. 
+Cuando estemos editando las presencias de operario para un puesto con gestión 
+individual se realizarán una serie de validaciones adicionales y se deshabilita la posibilidad 
+de editar ciertos campos y eliminar ciertos registros teniendo en cuenta si la presencia a 
+editar tiene asociación de fases, para ello se contará con una columna extra que mostrará 
+cuales tienen asociación de fases. Aquellas presencias que tengan fases asociadas no 
+podrán ser eliminadas. 
+El campo operario no podrá ser modificado y aparecerá deshabilitado. 
+Cuando se modifique un rango de una presencia con fases asociadas se comprobará que 
+este rango contenga a las fases asociadas al mismo.

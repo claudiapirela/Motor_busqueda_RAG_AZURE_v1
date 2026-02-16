@@ -1,0 +1,34 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 98cdbd76957bd9f17388863162eb3b97
+
+---
+08/10/2021 
+ 
+ 
+ 
+9 
+ 
+El botón Edit Selection Fill Style permite editar los estilos de relleno de las figuras. 
+ 
+ 
+Lo que no es posible es rellenar figuras con imágenes debido a problemas con la 
+serialización de estas propiedades. Por tanto, al desactivar el check Use automatic y elegir 
+la opción Image en el campo Fill Style: tras seleccionar una imagen y pulsar el botón Ok, 
+aparecerá el siguiente mensaje: 
+ 
+ 
+- 
+El botón Edit Selection Stroke Style permite modificar el estilo de borde de las 
+figuras. 
+- 
+El botón Edit Selection Shadow Style permite editar el de sombra que tendrán las 
+figuras. 
+- 
+El botón Edit Selection Text Style permite modificar el estilo de texto que tendrán 
+las figuras que se incorporen posteriormente.

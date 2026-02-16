@@ -1,0 +1,29 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 18
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 64f079183d9f5c96df4f0ad071a3b878
+
+---
+17 
+ 
+CAMBIO DE LOGOTIPO 
+Los logotipos se pueden modificar en los siguientes procesos: 
+- 
+En pantalla (cabecera de la pantalla web de Prisma): 
+Copiar una imagen en formato .GIF como nombre "CustomLogo.gif" en la ruta del 
+servidor PRISMA "…\Prisma\Images". Se recomienda guardar el original como ‘old’ o 
+dejando la imagen en la carpeta \Prisma\Images\Logos y seleccionándolo desde la 
+Unidad de negocio en el campo Logotipo. 
+ 
+ 
+- 
+En Informes (excepto impresos de OT, Pedidos, Ofertas de Pedido y Factura de 
+Ventas, que deben ser editados con el Report Designer –utilidad SDK o de 
+personalización avanzada requerida). 
+Para ello hay que dejar el logo del CLIENTE en la ruta "Prisma/Reports" del servidor web 
+de PRISMA, con el mismo nombre que contiene el logo estándar de Prisma 
+("prismaLogo.gif"). Se recomienda guardar como ‘old’ el original de Prisma.

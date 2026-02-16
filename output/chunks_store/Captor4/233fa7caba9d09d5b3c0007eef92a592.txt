@@ -1,0 +1,23 @@
+DOC_ID: d6de8915cc6e6a3f4d20
+REL_PATH: Captor4/C_ICP Integracion_C4 P4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_ICP Integracion_C4 P4.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 233fa7caba9d09d5b3c0007eef92a592
+
+---
+3 
+ 
+EjEjEjEj. Sin Identificar al Operario como Solicitante: 
+ 
+ 
+Importante
+mportante
+mportante
+mportante: Para que la comunicación funcione correctamente, deberemos dar de alta 
+en el maestro de solicitantes de Prisma, tanto los equipos terminales de Captor que 
+puedan generar solicitudes en Prisma (Nombre del PC registrado en Windows) mediante 
+la justificación de estados; como los operarios que se quieran identificar como 
+solicitantes de la petición de trabajo.

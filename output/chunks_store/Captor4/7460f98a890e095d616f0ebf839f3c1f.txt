@@ -1,0 +1,32 @@
+DOC_ID: 2155d20c8e4479ae553d
+REL_PATH: Captor4/C_Colas de Trabajo.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Colas de Trabajo.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7460f98a890e095d616f0ebf839f3c1f
+
+---
+6 
+ 
+Ttfq + Trq 
+Si tuviera más de un elemento de ruta asignado tomará el más restrictivo siguiendo la 
+siguiente preferencia: primero puesto, luego cola y por último grupo de puestos. 
+ 
+MODELIZACIÓN 
+PARAMETRIZACIÓN 
+En la pestaña Parametrización existen dos parámetros relacionados con las colas de 
+trabajo: 
+- 
+106 – Método de cálculo para ratio crítico de fase: permite definir qué tipo de 
+cálculo se va a usar para calcular el CR. Con el valor 0 el CR no se calculará; con el 
+valor 1 se calculará el tiempo teórico de fase (sólo se tendrán en cuenta los tiempos 
+teóricos de las fases); y con el valor 2 se calculará el tiempo teórico de fase y carga 
+real de cola de trabajo (además de los tiempos teóricos de las fases se tendrá en 
+cuenta la carga real que tenga cada cola de trabajo). 
+- 
+107 – Valor de ratio crítico para ordenar por fecha fin siguiente fase: indica el valor 
+a partir del cual el ratio crítico ya no es tan crítico y por tanto las fases pasarán a 
+ordenarse por la fecha fin de la siguiente fase (operación cliente) en el plugin de 
+Añadir OF/Fase. Admite valores de tipo decimal, por ejemplo 1.2.

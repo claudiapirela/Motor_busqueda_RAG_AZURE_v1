@@ -1,0 +1,76 @@
+DOC_ID: fdd7708d991b8e5c2e46
+REL_PATH: Captor4/C_Análisis de ratios.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Análisis de ratios.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5890bf2958ff7c55b81d22c54837d06b
+
+---
+7 
+ 
+POR PUESTO 
+INFORME DE SEGUIMIENTO DE PUESTOS 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Puestos; Turnos; Fecha desde; Fecha Hasta; Referencias; 
+Órdenes. 
+- 
+Opciones de Informes de salida
+Opciones de Informes de salida
+Opciones de Informes de salida
+Opciones de Informes de salida: Seguimiento de puestos; Seguimiento de puestos 
+por turno; Detalle de puestos por turno; Detalle de Puestos por turno con detalle 
+de Modos Especiales. 
+ 
+INFORME DE TIPOS DE CALIDADES DE PUESTOS 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Puestos; Fecha desde; Fecha Hasta; Tipos de calidades; 
+Referencias. 
+- 
+Opciones de Informes de salida
+Opciones de Informes de salida
+Opciones de Informes de salida
+Opciones de Informes de salida: Informe Acumulados de Tipos de Calidades; 
+Informe Detalles de Tipos de Calidades. 
+ 
+INFORME DE PIEZAS PRODUCIDAS POR PUESTO 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Puestos; Turnos; Fecha desde; Fecha Hasta; Referencias; 
+Órdenes; Tipos de calidades buena o mala (con posibilidad de incluir el porcentaje). 
+- 
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación: Periodo mensual, semanal, diario o por turno. 
+ 
+INFORME DE CANTIDADES POR PUESTO 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Puestos; Turnos; Fecha desde; Fecha Hasta; Tipos de calidades; 
+Referencias; Fases. 
+- 
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación: Comparar la producción de grupo de puestos respecto al 
+total (en porcentaje). 
+ 
+GRAFICOS 
+GRÁFICO PRODUCCIÓN POR PUESTO 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Fecha inicio; Fecha fin; Puestos; Tipos de calidades; Referencias.

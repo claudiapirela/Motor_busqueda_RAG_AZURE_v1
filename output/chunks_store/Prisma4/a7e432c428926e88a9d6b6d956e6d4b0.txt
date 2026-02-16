@@ -1,0 +1,51 @@
+DOC_ID: 1ceee9cddff218d0fa84
+REL_PATH: Prisma4/P4_RCM.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_RCM.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a7e432c428926e88a9d6b6d956e6d4b0
+
+---
+5 
+ 
+Debe hacerse una relación de los efectos que el fallo puede ocasionar sobre la 
+seguridad de los trabajadores, el medio ambiente y el entorno, así como en la actividad 
+propia de la empresa, considerando: 
+- 
+¿Afecta al riesgo de incendio, explosión fugas de fluidos tóxicos, nocivos, 
+productos a altas temperaturas…? 
+- 
+¿Puede provocar caída de objetos, generar elementos cortantes, provocar 
+exposición a maquinaria o partes móviles...? 
+- 
+¿Puede producir entrada de suciedad en procesos alimentarios o farmacéuticos? 
+- 
+Tiempo estimado de parada hasta el restablecimiento total de la función. Puede 
+estar afectado por la política de repuestos, capacidad de diagnóstico, 
+conocimientos y medios de reparación... 
+- 
+Cómo afecta a la calidad del producto, recuperables, reproceso necesario, 
+chatarras... 
+- 
+Cómo afecta al servicio al cliente, penalizaciones, stocks de seguridad... 
+- 
+Cómo afecta a los costes de operación, consumos de aceite, energía, materia 
+prima, materiales auxiliares, costes de operación por cambios en el proceso, el 
+número de operarios... 
+- 
+Cómo afecta al funcionamiento de otros equipos (por ejemplo, si la parada 
+producida en otro equipo es superior a ..,) o hace necesario el funcionamiento 
+de otros equipos a un nivel de actividad menor. 
+- 
+Cómo afecta a otros componentes del equipo, por ejemplo, el fallo de 
+rodamientos en un motor eléctrico o una bomba puede causar daños en el eje, 
+el rotor, el estator, el cierre mecánico, etc. 
+ 
+El peso para cada análisis en cada caso se calculará como multiplicación del peso de la 
+consecuencia principal por el peso de la sub-consecuencia elegida. 
+ 
+Tipo de Acción RCM 
+Definición de cada uno de los diferentes tipos acciones RCM (generar orden correctivo, 
+modificar preventivo…).

@@ -1,0 +1,26 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 17
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3b3272e8764d33b97488d878a1a81015
+
+---
+16 
+ 
+REPORTE CANTIDADES 
+- 
+Seleccionar el puesto que contenga la OF/Fase que se quiere reportar. 
+- 
+Reporte cantidades OF/Fase. 
+- 
+Seleccionar la orden a la que se quieren imputar las cantidades. 
+- 
+Reportar cantidad (Aparece una ventana emergente). 
+o De las calidades disponibles, seleccionar el tipo que se quiere reportar. 
+o Reportar la cantidad usando el teclado. Se debe marcar el total, es decir, si 
+anteriormente se han reportado 10 y ahora se quieren reportar 15 más, en 
+el campo se deben de introducir 25, no 15. 
+o Aceptar.

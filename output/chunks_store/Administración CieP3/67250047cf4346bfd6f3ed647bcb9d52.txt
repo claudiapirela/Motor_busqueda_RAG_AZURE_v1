@@ -1,0 +1,19 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 34
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 67250047cf4346bfd6f3ed647bcb9d52
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+34 
+ 
+ 
+Una vez que el cliente nos entregue la firma del PSW, el jefe de proyecto deberá 
+acceder a la pantalla a cambiar de forma manual el estado a Firmado. Para ello 
+seleccionará la decisión del cliente (correcta, condicional o rechazada). En estos dos 
+últimos casos habrá que rellenar el campo Observaciones. Por último se hará click 
+sobre PSW Recibido.

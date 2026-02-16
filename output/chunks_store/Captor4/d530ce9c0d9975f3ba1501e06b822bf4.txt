@@ -1,0 +1,60 @@
+DOC_ID: e30a6902c010efcd4f16
+REL_PATH: Captor4/C_RDR Lector de dispositivos remotos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_RDR Lector de dispositivos remotos.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d530ce9c0d9975f3ba1501e06b822bf4
+
+---
+12 
+ 
+USO DE LA APLICACION 
+En la parte superior de la ventana nos encontramos 3 botones: 
+ 
+ 
+- 
+Iniciar lectura
+Iniciar lectura
+Iniciar lectura
+Iniciar lectura: inicia la lectura de datos y posiciona el cursor en el primer cuadro 
+de la tabla a la espera del primer valor. 
+- 
+Detener lectura
+Detener lectura
+Detener lectura
+Detener lectura: detiene la lectura 
+- 
+Exportar al terminal
+Exportar al terminal
+Exportar al terminal
+Exportar al terminal: exporta los valores leídos al terminal CAPTOR. Si la tabla no 
+está completa saldrá un mensaje de error, como se ilustra en la siguiente figura. 
+ 
+ 
+La aplicación tiene dos pestañas, Autocontrol e Interfaces. 
+ 
+PESTAÑA AUTOCONTROL 
+En esta primera pestaña se irá rellenando el autocontrol. Podemos seleccionar el flujo de 
+la aplicación: 
+- 
+Por muestra
+Por muestra
+Por muestra
+Por muestra: el cursor se irá moviendo automáticamente por la tabla en dirección 
+horizontal, conforme se vayan capturando valores. Este será el modo por defecto. 
+Interesa cuando midamos todas las normas de una muestra antes de pasar a la 
+siguiente muestra. 
+- 
+Por norma
+Por norma
+Por norma
+Por norma: el cursor se irá moviendo en la tabla verticalmente. Este modo 
+interesará cuando se mida la misma norma para todas las muestras, para luego 
+pasar a medir la siguiente norma. 
+ 
+En la tabla figuran tantas columnas como normas tiene el autocontrol y tantas filas como 
+muestras tenga. 
+Una vez pulsado el botón Iniciar Lectura el cursor se posiciona en la primera celda a la 
+espera del primer valor.

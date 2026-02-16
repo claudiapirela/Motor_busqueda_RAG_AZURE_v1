@@ -1,0 +1,30 @@
+DOC_ID: 782b470b513b2e5b2b9b
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v14.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a4254e34168fe83fedb4face34f75b2b
+
+---
+13 
+ 
+Se ha añadido la posibilidad de incluir el proveedor en las listas de campos para mostrar 
+en las listas y en el detalle de la OT en mobile. 
+ 
+Se ha incluido la posibilidad de seleccionar como criterio de ordenación el campo initDate 
+(fecha de inicio prevista) de la mano de obra planificada de la OT. En caso de que una OT 
+tenga varios trabajos planificados para el mismo operario se tendrá en cuenta la primera 
+fecha. 
+4.4 ROLES DE USUARIO 
+Se añade un nuevo campo en la pestaña de Filtros y Tipos de Datos: Documento a 
+generar. 
+Las opciones son Solicitudes/Orden de Trabajo y la opción por defecto es Orden de 
+Trabajo. 
+Aplica a: desde la OT Completa, Intermedia y desde los procesos de Reporte de Normas 
+y Feedback OTs padre/hijas aparecerá la opción en cada línea de Generar OT/Generar 
+Solicitud en función de lo definido en este campo en el rol principal del usuario. 
+4.5 LOGGING (TRACEO) 
+Se ha añadido la pestaña “Log” en el maestro de Empresas para configurar las trazas de 
+auditoría. Se puede establecer si se quieren generar trazas de Log In (correcto e

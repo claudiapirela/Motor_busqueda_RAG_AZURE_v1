@@ -1,0 +1,70 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 512244f34ce118eca77c9afa2253261a
+
+---
+3 
+ 
+IMPORTACION MEDIANTE FICHEROS 
+Captor contiene un servicio Windows denominado Sisteplant Importer que permite 
+importar diferentes ficheros de texto a Captor. 
+Por cada fichero a importar, se define el directorio y el patrón (por ejemplo: Capt*.txt) 
+del fichero. El servicio monitorizará el directorio en cuestión, de modo que, cuando se 
+cree un fichero cuyo nombre se acople al patrón, se lanzará al proceso de importación. 
+Una vez importado, se copiarán los errores al directorio de errores y el fichero original a 
+un directorio de copias. 
+Es posible parametrizar el envío de correos electrónicos cada vez que se importe un 
+fichero, únicamente cuando haya errores o nunca. 
+Por cada fichero a importar, se define también el modo en que Captor interpreta la 
+información. Para ello, se utilizan dos ficheros: 
+- 
+ExtractDefinition
+ExtractDefinition
+ExtractDefinition
+ExtractDefinition: Contiene la estructura del fichero a importar junto con cada 
+uno de los campos: modo de separación de campos, formato de fechas, separador 
+de decimales... 
+- 
+MappingDefinition
+MappingDefinition
+MappingDefinition
+MappingDefinition: Contiene el mapeo de los datos extraídos mediante la 
+definición anterior a tablas o campos de Captor. De este modo, desde un único 
+fichero de importación, se pueden dar de alta y/o modificar diferentes tablas de 
+Captor. 
+ 
+IMPORTACION MEDIANTE UN FICHERO 
+El servicio Sisteplant Importer monitorizará un directorio definido en el servidor de 
+Captor, de modo que, cuando se cree un fichero cuyo nombre se acople al patrón, se 
+lanzará al proceso de importación. Como se ha comentado, una vez importado, se 
+copiarán los errores al directorio de errores y el fichero original a un directorio de copias. 
+El servicio introducirá la información obtenida del ERP en las siguientes tablas de Captor: 
+- 
+ManufacturingFamily (Familia)
+ManufacturingFamily (Familia)
+ManufacturingFamily (Familia)
+ManufacturingFamily (Familia) 
+- 
+ManufacturingReference (Referencia)
+ManufacturingReference (Referencia)
+ManufacturingReference (Referencia)
+ManufacturingReference (Referencia) 
+- 
+ManufacturingOrder (OF)
+ManufacturingOrder (OF)
+ManufacturingOrder (OF)
+ManufacturingOrder (OF) 
+- 
+ManufacturingPhase (Fases)
+ManufacturingPhase (Fases)
+ManufacturingPhase (Fases)
+ManufacturingPhase (Fases) 
+Si un determinado dato que se obtiene en la importación existe ya en cualquiera de las 
+cuatro entidades anteriores, el sistema lo actualizará, salvo alguna excepción que se 
+comenta a continuación. 
+En cuanto a

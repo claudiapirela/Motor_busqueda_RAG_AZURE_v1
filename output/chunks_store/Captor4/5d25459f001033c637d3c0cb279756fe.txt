@@ -1,0 +1,54 @@
+DOC_ID: 9496aa2aa01d961835f7
+REL_PATH: Captor4/C_MLG Mensajería.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MLG Mensajería.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5d25459f001033c637d3c0cb279756fe
+
+---
+11 
+ 
+- 
+Cuando el emisor es el terminal (no autenticado):
+Cuando el emisor es el terminal (no autenticado):
+Cuando el emisor es el terminal (no autenticado):
+Cuando el emisor es el terminal (no autenticado): Saca el diálogo de 
+autentificación para indicar el firmante. Si se pulsa cancelar en la autentificación 
+cuando el mensaje debe ser firmado, se mostrará el mensaje de aviso de que el 
+mensaje debe ser firmado. 
+ 
+ 
+- 
+Cancelar:
+Cancelar:
+Cancelar:
+Cancelar: Cancela el envío del mensaje. 
+- 
+Cerr
+Cerr
+Cerr
+Cerrar:
+ar:
+ar:
+ar: Cierra el plugin. 
+ 
+El plugin irá contando los mensajes pendientes por buzón e irá mostrando un aviso por 
+buzón con mensajes pendientes indicando el número de mensajes pendientes. 
+El plugin actualizará los avisos con la llegada de nuevos mensajes y con la entrada y salida 
+de operarios de puestos. 
+Dependiendo del tipo de destinatario mostrará diferentes iconos: 
+- 
+Icono para mensajes de usuario Web. 
+- 
+Icono para mensajes del terminal o de Puestos. 
+ 
+Cuando se pulsa sobre cualquiera de los avisos, se abre el plugin, y se establecen los filtros 
+del grid para que sólo muestre los mensajes relacionados con el buzón (destinatario) 
+afectado. 
+Tlf. 946 021 200
+Internacional: +34 946 021 200 
+info@sisteplant.com 
+www.sisteplant.com 
+©SISTEPLANT 2019 Prisma, Captor, Promind e Itracker son marcas registradas de Sisteplant en España y otros países

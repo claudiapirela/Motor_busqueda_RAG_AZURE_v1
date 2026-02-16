@@ -1,0 +1,54 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 80
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a1064ddd3a0b48d91ca02f4bac304281
+
+---
+79 
+ 
+Se debe especificar la siguiente información: 
+- 
+Código de lanzamiento
+Código de lanzamiento
+Código de lanzamiento
+Código de lanzamiento: Este campo debe tomar un valor único y puede 
+introducirse manualmente, aunque disponemos del botón, el cual nos da la 
+opción de obtener un código aleatorio y secuencial. 
+- 
+Código de programa
+Código de programa
+Código de programa
+Código de programa: Permite especificar el programa al cual asociaremos el 
+lanzamiento. 
+- 
+Fecha inicio
+Fecha inicio
+Fecha inicio
+Fecha inicio: Permite establecer una fecha de lanzamiento. 
+- 
+Estado inicial
+Estado inicial
+Estado inicial
+Estado inicial: Permite asignar un estado inicial a las OF/Fases que se generen 
+posteriormente. 
+El botón Generación OFs se utiliza para generar las órdenes y las fases del programa de 
+fabricación. El botón Consultar OFs generadas aparece deshabilitado por defecto y se 
+utiliza para editar OF/Fases en lista filtrando las fases generadas en el lanzamiento. Este 
+segundo botón se habilitará una vez que se generen OFs. 
+ 
+GRUPOS DE OF/FASES 
+Existen procesos productivos donde la entrada de OF/Fases en el puesto no se realiza una 
+a una, sino que entran simultáneamente varias OF/Fases en uno o varios puestos. 
+Un grupo de OF/Fases es una lista de OF/Fases, cada una de las cuales puede tener 
+asociado un puesto; de no tenerlo asociado, se considerará que el puesto será aquel en 
+el que se va a insertar el grupo de OF/Fases. 
+ 
+ 
+Aunque esta información se suele dar de da alta por integración, es posible modelizarla. 
+Para ello, introduciremos un código y una denominación de grupo obligatoriamente y, en 
+el grid, añadiremos una línea por cada OF/Fase que queramos insertar en el grupo, 
+indicando los códigos de orden, fase y puesto en el que se dará esa OF/Fase.

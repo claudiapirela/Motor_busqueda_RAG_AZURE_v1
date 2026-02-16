@@ -1,0 +1,35 @@
+DOC_ID: e30a6902c010efcd4f16
+REL_PATH: Captor4/C_RDR Lector de dispositivos remotos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_RDR Lector de dispositivos remotos.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 97ee3e9cac9443d25ac9c17f4da4f10e
+
+---
+6 
+ 
+Una vez creado el autocontrol pasaremos a configurar la aplicación Control Procedure 
+Reader. El fichero Datainterfaces.xml configura los interfaces de la aplicación. Hay 4 tipos 
+de interfaces. En todos los casos el nombre del interfaz (InterfazId) debe coincidir con el 
+nombre del instrumento de medición introducido en CAPTOR: 
+- 
+SingleValueDataInterface:
+SingleValueDataInterface:
+SingleValueDataInterface:
+SingleValueDataInterface: Este primer tipo se refiere a un interfaz que realiza una 
+medición física de un único valor. Al tratarse de una medición física se puede 
+introducir un factor correctivo y la expresión con la que se aplica el mismo. 
+ 
+ 
+- 
+MultipleValueDataInterface
+MultipleValueDataInterface
+MultipleValueDataInterface
+MultipleValueDataInterface: Este interfaz realiza una medición física de más de 
+un valor. Se introduce el número de valores que lee el interfaz (NumberOfValues), 
+así como los factores correctivos de cada uno de ellos si así se desea. Los factores 
+correctivos se aplicarán de forma consecutiva. En el ejemplo de la figura 9 por 
+ejemplo se le aplican “Offset1” y “Offset2” al primer valor que se lea y “Offset” al 
+segundo valor, siguiendo en ambos casos la fórmula correspondiente.

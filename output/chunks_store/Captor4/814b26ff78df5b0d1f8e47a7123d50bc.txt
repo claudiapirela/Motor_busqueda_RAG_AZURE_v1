@@ -1,0 +1,37 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 814b26ff78df5b0d1f8e47a7123d50bc
+
+---
+3 
+ 
+Una vez en esta ventana se hará una búsqueda desde la pestaña “Opciones avanzadas” y 
+se filtrará según el criterio deseado. 
+Dentro de este módulo se pueden realizar búsquedas avanzadas. A diferencia de los 
+filtros avanzados incluidos en los maestros, que sólo permiten acceder a los datos 
+correspondientes con dicho maestro, estas búsquedas permiten acceder a cualquier 
+tabla de un maestro, así como a todas las tablas relacionadas con la entidad maestra 
+elegida. 
+Una vez se muestre en pantalla los registros que se quiere, pulsar “Selección Registros”. 
+ 
+TIPOS DE INFORMES
+TIPOS DE INFORMES
+TIPOS DE INFORMES
+TIPOS DE INFORMES 
+INFORMES DETALLE PUESTO 
+Se consideran informes de detalle aquellos en los que se tiene hora inicio y fin de cada 
+una de las producciones e incidencias que ocurren durante un turno. 
+ 
+INFORME DETALLE DE PUESTOS POR TURNO 
+En este informe se mostrará el detalle de cada referencia, marcaje del puesto, operarios 
+que han intervenido por día/turno. 
+ 
+ 
+INFORMES ACUMULADOS 
+Son informes en los cuales la información está totalizada. La información se analizará de 
+menos a más detalle.

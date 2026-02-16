@@ -1,0 +1,46 @@
+DOC_ID: e665271bc7bf487a6385
+REL_PATH: Captor4/C_DMG Gestión Documental.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_DMG Gestión Documental.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 63b01226a0e813d085731abafa390e7d
+
+---
+3 
+ 
+ 
+Para todos los niveles, los campos a rellenar son iguales. Son los siguientes: 
+- 
+Camino de navegación
+Camino de navegación
+Camino de navegación
+Camino de navegación: Texto libre que se utiliza para indicar el nombre de la 
+carpeta que va a contener el documento y que se va a visualizar en el terminal. Se 
+pueden crear tantas carpetas y subcarpetas como sea necesario, para tener los 
+documentos organizados, únicamente separándolas con el símbolo “\”. Si este 
+campo se deja vacío, el sistema tomará la “raíz del árbol” como referencia. 
+- 
+Nombre
+Nombre
+Nombre
+Nombre: Nombre del fichero a visualizar. No tiene por qué coincidir con el 
+nombre del fichero real, puede ser diferente. 
+- 
+Descripción
+Descripción
+Descripción
+Descripción: Tenemos la posibilidad de añadir información adicional al fichero que 
+se visualizará en la pantalla del terminal. 
+- 
+Documento
+Documento
+Documento
+Documento: Ruta física completa del documento que queremos asociar. Captor 
+permite tener ficheros en carpetas locales, pero es importante que se tengan 
+permisos de lectura sobre ellas. Por ello, se recomienda disponer de la 
+información en una carpeta en red, y que se tenga permisos de lectura sobre ella 
+también. 
+Es posible añadir documentación a través de otra ventana pulsando el botón señalado en 
+la siguiente imagen:

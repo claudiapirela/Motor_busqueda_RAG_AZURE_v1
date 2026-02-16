@@ -1,0 +1,65 @@
+DOC_ID: 4b4d6733bc8e4fce799c
+REL_PATH: Captor4/C_SAA Certificados y autorizaciones.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SAA Certificados y autorizaciones.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 03f044ec56228b9cf4dd7268372d7a5a
+
+---
+2 
+ 
+CERTIFICACIONES 
+FUNCIONALIDAD 
+Los operarios, para realizar ciertas acciones en ciertos puestos requerirán de una 
+certificación. Al entrar en ciertos puestos o al trabajar con determinadas referencias, el 
+sistema verificará que el operario tenga la certificación correspondiente y si no lo tiene, 
+negará la operación. 
+ 
+MODELIZACION 
+ 
+ 
+En el maestro de Certificaciones se darán de alta las distintas certificaciones necesarias 
+para poder realizar acciones en puestos y con referencias/fase. 
+- 
+Pestaña de 
+Pestaña de 
+Pestaña de 
+Pestaña de certificaciones
+certificaciones
+certificaciones
+certificaciones: Indicaremos el código y descripción de la certificación. 
+- 
+Certificación
+Certificación
+Certificación
+Certificación: Identificador de certificador y denominación. 
+- 
+Descripción
+Descripción
+Descripción
+Descripción: Descripción de la certificación. 
+- 
+Puestos requieren certificación
+Puestos requieren certificación
+Puestos requieren certificación
+Puestos requieren certificación: Indicaremos en un grid el identificador de los 
+puestos que requieren la certificación para trabajar en ellos. 
+ 
+ 
+- 
+Referencia/Fases requieren certificación
+Referencia/Fases requieren certificación
+Referencia/Fases requieren certificación
+Referencia/Fases requieren certificación: Indicaremos el identificador de la 
+referencia/fase que requieren la certificación para trabajar con ellas. 
+ 
+ 
+- 
+Operarios con certificación
+Operarios con certificación
+Operarios con certificación
+Operarios con certificación: Daremos de alta en el grid los operarios que tengan 
+la certificación necesaria para trabajar en los puestos o referencias/fases que la 
+requieran con su correspondiente periodo de validez.

@@ -1,0 +1,81 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 42
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5a08da70bece6152d1d4b5a34a0a9ad3
+
+---
+41 
+ 
+Si un puesto trabaja con varias OFs a la vez, el TIEMPO MAQ se tendrá que dividir entre 
+el número de OFs sobre las que trabaje simultáneamente. 
+- 
+“CustomWorkerTimes”: 
+Nº
+Nombre
+Descripción
+Formato
+Tipo
+Detalles
+1
+FECHA
+Fecha de imputación
+dd/mm/aaaa 
+hh:mm:ss 
+fecha
+2
+TURNO
+Hora de imputación
+hh:mm:ss
+hora
+3
+REFERENCIA
+Código de referencia
+alfanumérico
+4
+OF
+Código de OF
+alfanumérico
+5
+FASE
+Código de fase
+numérico
+6
+PUESTO
+Código de puesto
+alfanumérico
+7
+OPERARIO
+Código de operario
+alfanumérico
+8
+EST OPERARIO
+Estado de operario
+alfanumérico
+9
+TIEMPO OPE
+Tiempo 
+de 
+incidencia 
+en segundos
+numérico
+Max: 
+100 
+días 
+(8.639.999) 
+ 
+Al igual que en la exportación mediante ficheros, se enviará el tiempo de operario 
+repartido entre las distintas referencias y puestos en los que trabaje haciendo cortes 
+temporales, y en cada segmento de tiempo, se dividirá el tiempo del operario entre las 
+referencias y puestos a los que atienda. Por cada operario, referencia y puesto, se enviará 
+un registro diferente. 
+Si se trabaja con incidencias de operario, el campo EST OPERARIO será el campo que se 
+corresponde con la incidencia de operario; en caso contrario, se enviará la incidencia del 
+puesto. 
+Si el primer marcaje del operario es posterior al fin del turno menos el tiempo de cortesía, 
+no se incluirán esos tiempos de operario en el fichero de tiempos de operario. En cambio, 
+si el primer marcaje del operario comienza antes del inicio del turno, se realizará el ajuste 
+para que comience con la hora de inicio del turno del puesto en el que se encuentra.

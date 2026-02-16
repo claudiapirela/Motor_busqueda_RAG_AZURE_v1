@@ -1,0 +1,49 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 29
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 71009b49dc7755c4f7bbff94b92a48c3
+
+---
+28 
+ 
+- 
+Datos que muestra el informe:
+Datos que muestra el informe:
+Datos que muestra el informe:
+Datos que muestra el informe: Fecha inicio- Fecha fin del Estado, Turno, Puesto, 
+Denominación del Estado, Duración del estado, Notas asociadas al estado. 
+ 
+ 
+- 
+Datos que muestra el informe
+Datos que muestra el informe
+Datos que muestra el informe
+Datos que muestra el informe: Código del puesto, Denominación del Puesto, 
+Estado, Denominación del Estado, Fecha Inicio, Fecha Fin, Duración del estado, 
+Duración total del estado dentro por rango de fechas/puesto/referencia, 
+Porcentaje: (Duración/Duración Total) * 100, Referencia cargada en el puesto, 
+Nota. 
+ 
+ 
+- 
+Datos que muestra el infor
+Datos que muestra el infor
+Datos que muestra el infor
+Datos que muestra el informe
+me
+me
+me: Denominación del Estado, Descripción del Estado, 
+Modo especial, Duración del Estado, Número de veces que se ha dado ese Estado. 
+ 
+ 
+- 
+Datos que muestra el informe:
+Datos que muestra el informe:
+Datos que muestra el informe:
+Datos que muestra el informe: Fecha inicio- Fecha fin del Estado, Turno, Código 
+del Estado, Denominación del Estado, Duración del estado, Notas asociadas al 
+estado.

@@ -1,0 +1,63 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 37
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7644c08af2730e787529b0651d56c55f
+
+---
+36 
+ 
+Para importar de nuevo algún dato, puede resultar interesante revisar el campo data de 
+las tablas; si su valor es superior a la última fecha importada, se aconseja importar de 
+nuevo los registros. 
+El campo data se rellenará cada vez que se realice una importación. Cuando exista este 
+campo, lo insertará el ERP y lo actualizará Captor. 
+Si los valores de los campos descriptivos superan el tamaño permitido, habrá que 
+reducirlos e indicar, mediante un mensaje, que se ha acortado su tamaño. 
+ 
+EXPORTACION DE CAPTOR A ERP 
+Mediante este apartado, se intentará trasladar al usuario el modo de funcionamiento de 
+la exportación de datos desde Captor a un sistema ERP. 
+Como se ha comentado en los primeros apartados de este documento, la información 
+que se exporta desde Captor a un sistema ERP tiene relación con los resultados obtenidos 
+de la producción en planta; así, los datos que el ERP obtendrá de Captor corresponderán 
+a cantidades de piezas producidas y tiempos de producción tanto de máquina como de 
+operario. 
+ 
+EXPORTACION MEDIANTE FICHEROS 
+En todo momento, existe en Captor un proceso que se lanza junto con una tarea 
+programa apuntando a un archivo .bat. Este proceso se debe lanzar cada fin de turno o 
+cada día, es decir, cada tres turnos, aunque también es posible parametrizar una fecha 
+para que el proceso se lance de acuerdo con la misma. Asimismo, es posible exportar la 
+información concerniente a un puesto determinado en una fecha concreta. 
+En la exportación, se definirá el carácter separador de los ficheros a exportar y la 
+extensión de estos. 
+En la generación de ficheros, se incluirá un correlativo cuyo valor sea la fecha/hora de 
+generación del fichero. 
+Como se ha comentado, se generarán 3 ficheros planos desde Captor, cada uno 
+correspondiente a los diferentes tipos de información que se exportarán al ERP; los 
+nombres que se proponen para los ficheros son los siguientes: 
+- 
+Cantidades: “CANT.txt”
+Cantidades: “CANT.txt”
+Cantidades: “CANT.txt”
+Cantidades: “CANT.txt” 
+- 
+Tiempos 
+Tiempos 
+Tiempos 
+Tiempos – máquina: “TMAQ.txt”
+máquina: “TMAQ.txt”
+máquina: “TMAQ.txt”
+máquina: “TMAQ.txt” 
+- 
+Tiempos 
+Tiempos 
+Tiempos 
+Tiempos – hombre: “THOM.txt”
+hombre: “THOM.txt”
+hombre: “THOM.txt”
+hombre: “THOM.txt”

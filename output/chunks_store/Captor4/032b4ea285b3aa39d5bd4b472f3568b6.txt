@@ -1,0 +1,34 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 032b4ea285b3aa39d5bd4b472f3568b6
+
+---
+08/10/2021 
+ 
+ 
+ 
+5 
+ 
+ 
+ 
+Esta segunda ventana sí que requiere de la interacción del usuario. Además de mostrar 
+el componente del que se va a hacer uso y el servidor del que se va a descargar dicho 
+componente, se muestran habilitados los botones Run y Don’t Run. 
+ 
+Si el usuario desea continuar con la descarga y hacer uso del diseñador, deberá pulsar el 
+primer botón. En caso contrario, si se accedió a la descarga por equivocación o no se va 
+a hacer uso realmente del diseñador, habrá que pulsar el segundo botón para cancelar la 
+descarga. 
+Tras pulsar sobre el primer botón, aparecerá una ventana que muestra la evolución de la 
+descarga del diseñador como la siguiente: 
+ 
+ 
+ 
+Como se puede ver, en esta ventana aún es posible anular la descarga mediante el botón 
+Cancel. Tras finalizar la descarga, aparecerá la ventana del diseñador sobre la que 
+podremos comenzar a crear láminas.

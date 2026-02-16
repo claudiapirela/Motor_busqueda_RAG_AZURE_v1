@@ -1,0 +1,31 @@
+DOC_ID: 8d7ba0537913c8f604c2
+REL_PATH: Prisma4/P4_GESTION DE COMPRAS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE COMPRAS.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ddec250d1235c4965255d9a102351662
+
+---
+7 
+ 
+DIVISAS 
+Las Divisas representan las unidades monetarias en las que los Proveedores realizan sus 
+transacciones económicas con los Clientes. Se encuentran en el menú de Maestros 
+Generales de la aplicación y disponen de una tabla de cambio de la Divisa que permite 
+establecer para cada fecha en que se haga una transacción el valor al cambio en 
+relación con el Euro. 
+ 
+ 
+Al dar de alta una Divisa podremos indicar la precisión a nivel de Divisa que se usará 
+para realizar los redondeos de los diversos movimientos de compras y de las facturas de 
+venta. 
+La Divisa va asociada a los Proveedores, aunque también puede ser especificada en los 
+distintos documentos de Compras (Pedidos, Albaranes y Facturas). 
+ 
+ESTADOS DE SOLICITUDES DE PEDIDO 
+Los estados de solicitudes de pedido son una característica de las solicitudes de pedido 
+que permite controlar su situación. 
+Existe la opción de parametrizar los estados en convertibles a pedido ó en convertibles 
+a solicitud oferta.

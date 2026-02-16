@@ -1,0 +1,44 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 15
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e5945a35b70e120be28fd8ad08a3beee
+
+---
+08/10/2021 
+ 
+ 
+ 
+14 
+ 
+En 
+el 
+campo 
+Programa 
+Captor, 
+debemos 
+seleccionar 
+el 
+programa 
+MonitorizationDesigner, tras lo cual se cargarán todos los valores de los parámetros 
+asociados a dicho programa. Tras esto, sólo queda añadir al final del valor del campo 
+Manejador Programa una cadena de caracteres que especifique la lámina deseada para 
+su apertura por defecto. 
+ 
+LIBRERIA CAPTOR SHAPES 
+Esta librería está compuesta de un conjunto de objetos que permiten hacer referencia 
+directa a la información de planta almacenada en Captor y que tiene que ver con puestos 
+de trabajo, es decir, información como estados de puesto, operarios, tiempos, etc. 
+A la hora de asociar un puesto a un objeto, en caso de no disponer aún de ningún puesto 
+modelizado, nos encontraremos el combo de selección vacío, tal y como muestra la 
+siguiente imagen referente al objeto WorkplaceArea: 
+ 
+ 
+En caso contrario, podremos elegir el puesto deseado, tras lo cual se habilitará el botón 
+Ok que aparece deshabilitado hasta que se seleccione un puesto, y podremos proseguir 
+con el diseño. 
+En los siguientes apartados, se explican cada uno de los objetos que forman parte de esta 
+librería.

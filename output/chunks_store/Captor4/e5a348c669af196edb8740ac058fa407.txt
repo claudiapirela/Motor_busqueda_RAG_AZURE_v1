@@ -1,0 +1,25 @@
+DOC_ID: b5c8b4f0fe00e5bfc7de
+REL_PATH: Captor4/AN_Manual de Usuario.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\AN_Manual de Usuario.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e5a348c669af196edb8740ac058fa407
+
+---
+4 
+ 
+En la pestaña de datos del nivel de Activo se encuentra toda la información necesaria para que 
+Sisteplant se pueda poner en contacto con la persona indicada. 
+ 
+ 
+SOL. ASISTENCIA Y FORMACION 
+En esta sección el cliente puede dar de alta una solicitud para comunicar cualquier necesidad al 
+equipo de CLM. Las solicitudes incluyen desde suscripciones a cursos de formación hasta 
+incidencias con el producto. También se podrán realizar consultar como, por ejemplo, las 
+solicitudes generadas. 
+ 
+NUEVA PETICION 
+Desde esta pantalla el cliente podrá contactar con el departamento de CLM con el fin de 
+inscribirse en formaciones de producto, generar consultas, comunicar incidencias...

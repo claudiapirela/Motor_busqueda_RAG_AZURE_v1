@@ -1,0 +1,37 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 58
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 07582deccf39f5aa497a997ce6aa20f1
+
+---
+57 
+ 
+El check No lanzar en turnos festivos estará habilitado únicamente para la asociación a 
+nivel de puestos y permitirá especificar que las tareas de autojustificación no se generen 
+en turnos festivos. 
+ 
+PERÍODOS EXCLUIDOS PARA PLANIFICACIÓN DE FASES 
+Este maestro permite crear períodos a excluidos por puesto. Estos períodos no se tendrán 
+en cuenta a la hora de planificar las fases. 
+ 
+ 
+Obligatoriamente, habrá que seleccionar un Puesto e introducir y un rango de fechas; de 
+esta forma, obtendremos todos los periodos excluidos en la planificación de fases para el 
+puesto en cuestión en el grid inferior, el cual aparece deshabilitado por defecto. En este 
+grid, podremos modificar y eliminar los periodos existentes o añadir nuevos para el 
+puesto y el rango de tiempo seleccionado. 
+ 
+MODOS ESPECIALES DE PRODUCCION 
+Un modo especial de producción es una forma de agrupar o caracterizar un conjunto de 
+estados consecutivos de puesto. De esta forma tendremos la línea de tiempo de la 
+actividad de puesto (arranques, paros) y podremos, o no, indicar periodos de tiempo en 
+los que el puesto ha estado produciendo de forma especial (preparando máquina, 
+realizando prototipos...). 
+Adicionalmente, durante dichos periodos especiales, los estados por defecto del puesto 
+pueden ser cambiados respecto a los de su modo de producción. También se permite la 
+parametrización que permite la salida automática de las órdenes del puesto tanto al inicio 
+del modo especial como a su fin.

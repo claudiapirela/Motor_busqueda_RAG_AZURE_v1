@@ -1,0 +1,20 @@
+DOC_ID: 1a1a0fd954f4f227cce3
+REL_PATH: OneDrive/Manual_Configurar_y_usar_OneDrive.pdf
+AREA: OneDrive
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\OneDrive\Manual_Configurar_y_usar_OneDrive.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: cbdfba2abfb0e996e2c7304847316f05
+
+---
+3.2. Comparr archivos y carpetas. 
+ 
+Para abrir el asistente de comparr, botón derecho sobre la carpeta o ﬁchero deseado. 
+ 
+ 
+En el asistente podemos elegir qué po de permiso queremos asignar a la persona que va a 
+recibir el enlace compardo. 
+ 
+ 
+Una vez elegidos los permisos indicaremos los desnatarios y podemos darle a enviar.

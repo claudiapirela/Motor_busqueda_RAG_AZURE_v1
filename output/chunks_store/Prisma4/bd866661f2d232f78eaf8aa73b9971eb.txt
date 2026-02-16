@@ -1,0 +1,33 @@
+DOC_ID: 79eb20fc7ff120a6988b
+REL_PATH: Prisma4/P4_SUPERVISION CORPORATIVA.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SUPERVISION CORPORATIVA.pdf
+PAGE: 53
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: bd866661f2d232f78eaf8aa73b9971eb
+
+---
+52 
+ 
+Decisión sobre cómo gestionaremos los Indicadores: 
+Listado de Horas de intervención por Cuenta. 
+- 
+GP0801: OTs asignadas al Activo ‘V003’ (Empresas Externas) 
+- 
+G20700: OTs asignadas al Activo ‘010100’ (Instalaciones y Maquinas Auxiliares) 
+- 
+G20800: OTs asignadas al Activo ‘MQ920’ (Reefer) 
+- 
+G20910: OTs asignadas al Activo ‘V002’ (Apoyo a Operaciones) 
+- 
+G20100: OTs asignadas a Activos cuya UN = G20100 
+- 
+G20200: OTs asignadas a Activos cuya UN = G20200 
+- 
+… 
+ 
+Previamente a la explotación de Indicadores debemos verificar la modelización de 
+Prisma que corresponda a la información explotada en la actualidad con Excel: 
+ 
+Unidad de Negocio

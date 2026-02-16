@@ -1,0 +1,39 @@
+DOC_ID: bbb723881d42c9cad827
+REL_PATH: Prisma4/P4_GESTION DE STOCKS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE STOCKS.pdf
+PAGE: 25
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7c727d30e2b4b4e730ce093b6e85b586
+
+---
+24 
+ 
+Precio Destino: Prisma permite realizar transferencias de artículos entre compañías. Se 
+permite establecer un cambio de divisa si la empresa a la que se hace la transferencia 
+destino tiene una divisa por defecto diferente a la de la empresa actual (si la divisa es la 
+misma el cambio es siempre 1). Este campo mostrará el precio en la divisa de la 
+Empresa Destino. 
+Almacén Origen: 
+: 
+: 
+: Su estado debe permitir reportar movimientos. La búsqueda por 
+defecto visualiza los almacenes del artículo en la empresa actual que se encuentren en 
+un estado correcto. Se comprueba que exista stock suficiente en almacén/estante a 
+fecha del movimiento y se controla la disponibilidad tras el movimiento. Para 
+transferencias con número de serie no es modificable. 
+Estante Origen: : : : La búsqueda por defecto visualiza los estantes del artículo/almacén en 
+la empresa actual. Se comprueba que exista stock suficiente en almacén/estante a 
+fecha del movimiento. Para transferencias con número de serie no es modificable. 
+Almacén Destino: : : : Su estado debe permitir reportar movimientos. La búsqueda por 
+defecto visualiza los almacenes del artículo en la otra empresa que se encuentren en un 
+estado correcto. 
+Estante Destino: : : : La búsqueda por defecto visualiza los estantes del artículo/almacén 
+indicados (en la otra empresa). Puede no existir en la empresa destino. Se pide 
+confirmación al usuario para crearlo. 
+ 
+RECUENTOS DE ALMACEN 
+El recuento corresponde a un proceso de Prisma que pretende reflejar el inventario 
+detallado en referencias y cantidades en la base de datos, cuando no se cuenta con 
+lector de código de barras programable. Este proceso consta de dos pasos:

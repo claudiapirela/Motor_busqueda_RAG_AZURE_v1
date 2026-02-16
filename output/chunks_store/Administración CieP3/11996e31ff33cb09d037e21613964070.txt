@@ -1,0 +1,22 @@
+DOC_ID: 5c06b9b3ffab26223ef6
+REL_PATH: Administración CieP3/Actualización ETPs de proyectos con hoja de carga LoadP3.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\Actualización ETPs de proyectos con hoja de carga LoadP3.pdf
+PAGE: 1
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 11996e31ff33cb09d037e21613964070
+
+---
+Actualización ETPs de proyectos en industrialización para carga de datos con nuevo formato 
+con Excel con hoja de carga LoadP3. 
+Abrir ETP anƟguo sin hoja LoadP3. 
+Con botón derecho en parte inferior de cualquier hoja seleccionar insertar. Insertar nueva hoja 
+de cálculo. Aparecerá una nueva hoja en blanco con nombre genérico de “Hoja 1”. 
+Pulsando con botón derecho sobre el nombre seleccionar del desplegable la opción de 
+“cambiar nombre”. 
+Darle el nombre de “LoadP3”. 
+Abrir un Excel con el nuevo formato donde ya incluye la hoja LoadP3. 
+ 
+Clicar recuadro arriba a la izquierda y seleccionar toda la hoja. Con botón derecho seleccionar 
+copiar.

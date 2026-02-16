@@ -1,0 +1,89 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 60
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1ac5e1e880a9c3f84129b058ed6fdd5e
+
+---
+59 
+ 
+Donde http:// svrtestprisma /Prisma es la ubicación del sitio web de Prisma 
+Una vez configurado el fichero al ejecutar el comando TaskLauncher.exe /h deberá 
+aparecer una leyenda con la ayuda del comando. 
+ 
+Grabació
+Grabació
+Grabació
+Grabación de los parámetr
+n de los parámetr
+n de los parámetr
+n de los parámetros del informe
+os del informe
+os del informe
+os del informe: : : : Se debe acceder al informe cuyo lanzamiento 
+se desea automatizar, introducir los datos de entrada con los que se desea que se 
+ejecute el informe y pulsar la opción de “Grabar”. Prisma devolverá un mensaje 
+indicando el número de patrón de informes grabado. Este número es el que servirá de 
+referencia para el lanzamiento posterior. 
+Eje
+Eje
+Eje
+Ejecución de l
+cución de l
+cución de l
+cución de la ta
+a ta
+a ta
+a tarea
+rea
+rea
+rea: : : : Para ejecutar la tarea en el equipo cliente hay que ubicarse en el 
+directorio donde se encuentre el proceso TaskLauncher.exe. Este proceso espera 
+ciertos parámetros: 
+TASKLAUNCHER.EXE /TSK:<tipo tarea> [/CMP:<compañía>] [/USR:<usuario>] [Otros 
+parámetros] 
+TSK
+TSK
+TSK
+TSK:<tipo tarea>: debe ser Report 
+CMP
+CMP
+CMP
+CMP:<compañía>: Compañía donde se va a ejecutar la tarea. Puede fijarse por fichero 
+de configuración. 
+USR
+USR
+USR
+USR:<usuario>: Usuario de la aplicación va a ejecutar la tarea. Puede fijarse por fichero 
+de configuración 
+COD
+COD
+COD
+COD:<código del informe >: Código del informe parametrizado a lanzar. Número 
+generado al pulsar la opción de Grabar 
+FROMDATE
+FROMDATE
+FROMDATE
+FROMDATE:<Fecha Desde>: Fecha Desde Cálculo Indicador (formato @Now-XX) 
+TODATE
+TODATE
+TODATE
+TODATE:<Fecha Hasta>: Fecha Hasta Cálculo Indicador (formato @Now-XX) 
+FORMAT
+FORMAT
+FORMAT
+FORMAT:<Formato de salida >: XLS - Excel solo datos // PDF - PDF 
+EMAIL
+EMAIL
+EMAIL
+EMAIL:<Email Destino>: Email destino del informe (opcional) 
+OUTDIR
+OUTDIR
+OUTDIR
+OUTDIR:<Directorio Destino>: Directorio del servidor donde ubicar el archivo resultado 
+del informe (opcional). 
+EjEjEjEj: 
+TaskLauncher.exe /TSK:Report /CMP:REAL /USR:PRISMA /COD:12 /

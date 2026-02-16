@@ -1,0 +1,71 @@
+DOC_ID: 4b4d6733bc8e4fce799c
+REL_PATH: Captor4/C_SAA Certificados y autorizaciones.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SAA Certificados y autorizaciones.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 03112ce9309283317a9a0c035b5d228b
+
+---
+6 
+ 
+AUTORIZACIONES 
+ 
+FUNCIONALIDAD 
+Los operarios de planta, para realizar ciertas acciones en ciertos puestos requerirán de 
+una autorización determinada. Al estar en ciertos puestos y realizar ciertas operaciones, 
+que requieran autorización, el sistema pedirá la autorización requerida pudiendo permitir 
+o denegar la operación. 
+A un operario solo se le permitirá realizar la operación si está en la lista de operarios 
+autorizados con un intervalo de vigencia activo, y si además posee las certificaciones 
+requeridas en el momento de realizar la operación 
+ 
+MODELIZACIÓN 
+ 
+- 
+Reglas de autorizaciones
+Reglas de autorizaciones
+Reglas de autorizaciones
+Reglas de autorizaciones: Aquí daremos de alta (modificar y borrar) las distintas 
+reglas deseadas para el sistema de autorizaciones. 
+- 
+Regla de autorización
+Regla de autorización
+Regla de autorización
+Regla de autorización: Código y nombre de la regla de autorización. 
+- 
+Descripción
+Descripción
+Descripción
+Descripción: Descripción de la regla de autorización. 
+- 
+Requiere password
+Requiere password
+Requiere password
+Requiere password: Indica si se pedirá password para permitir la autorización. 
+- 
+Requiere presencia en puesto
+Requiere presencia en puesto
+Requiere presencia en puesto
+Requiere presencia en puesto: Indica si el operario que solicita la autorización 
+debe estar obligatoriamente metido en el puesto. 
+- 
+Acción
+Acción
+Acción
+Acción: Acción que se desea proteger en el terminal de planta para que la realicen 
+determinados operarios en puestos concretos. (Detalladas más adelante). 
+- 
+Parámetro de la acción
+Parámetro de la acción
+Parámetro de la acción
+Parámetro de la acción: Según la acción seleccionada, este parámetro tendrá un 
+sentido o no y un significado u otro. (Detallados más adelante). 
+- 
+Fase autorizada
+Fase autorizada
+Fase autorizada
+Fase autorizada: Según la acción que se quiera autorizar, es posible definir las 
+fases de fabricación que se verán afectadas, pudiéndose dejar sin definir y hacer 
+que afecte a todas.

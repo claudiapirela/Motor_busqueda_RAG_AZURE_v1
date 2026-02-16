@@ -1,0 +1,42 @@
+DOC_ID: e30a6902c010efcd4f16
+REL_PATH: Captor4/C_RDR Lector de dispositivos remotos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_RDR Lector de dispositivos remotos.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9ded52aa2e44592a5d999e07eff8841e
+
+---
+2 
+ 
+INTRODUCCIÓN 
+Este manual explica todo lo relativo al módulo “C_RDR Lector de dispositivos remotos”. 
+Esta aplicación se encarga de realizar la lectura de dispositivos externos (básculas, 
+calibres…) devolviéndole los valores leídos a CAPTOR. CAPTOR es el encargado de lanzar 
+la aplicación a través del botón “Leer desde dispositivo” que está presente en el área de 
+autocontroles del terminal. 
+ 
+ 
+Este documento explica cómo se integra esta aplicación en Captor y cómo se configuran 
+los diferentes ficheros de configuración, así como la utilización de la aplicación una vez 
+configurada. 
+ 
+INTEGRACION EN CAPTOR
+CAPTOR
+CAPTOR
+CAPTOR 
+La aplicación toma varios ficheros de configuración. Algunos de ellos son comunes para 
+todos los terminales (UIConfiguration.custom.config, App.config y DataInterfaces.xml) y 
+otros en cambio, específicos de cada terminal (“NombrePC”.xml), ya que dependen del 
+hardware del propio PC. Éste último lleva por nombre, el nombre del PC en el que corre 
+la aplicación. 
+El fichero UIConfiguration.custom.config se modifica en Captor, habilitando así la 
+aparición del botón que nos permite leer valores desde dispositivos. 
+El fichero app.config junto con la propia aplicación se incluyen en la publicación de 
+Captor. De esta manera al descargar por primera vez el terminal en un equipo, la 
+aplicación de lectura de datos externa se descargará junto con CAPTOR. 
+Los ficheros DataInterfaces.xml y “NombrePC”.xml se encuentran en red en una carpeta 
+pública para así facilitar el proceso de edición de estos y evitar tener duplicados. Todos 
+los terminales acceden al mismo archivo de configuración DataInterfaces.xml y cada uno 
+se encarga de acceder a su fichero de configuración específico “NombrePC”.xml.

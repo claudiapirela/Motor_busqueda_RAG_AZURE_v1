@@ -1,0 +1,46 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 65
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2fa899cd6c5162b8ca96add1feec013e
+
+---
+64 
+ 
+Mediante la pestaña Tipos de Calidades, se establecen los elementos de la fórmula junto 
+con su elemento multiplicador, que puede ser positivo y negativo. Los campos 
+obligatorios aquí son Calidad, mediante el que se selecciona un tipo de calidad, y Factor 
+multiplicador, para poder realizar el cálculo de la fórmula. 
+ 
+ 
+Ej.
+Ej.
+Ej.
+Ej. Si se quiere que la fórmula sea “=0.3A–5B+7C “, se deben introducir 3 registros: 
+- 
+Calidad: A; Factor multiplicador: 0.3 
+- 
+Calidad: B; Factor multiplicador: -5 
+- 
+Calidad: C; Factor multiplicador: 7 
+ 
+ORDENES 
+Mediante este grupo de maestros, podemos gestionar toda la información relativa a las 
+órdenes de fabricación, desde las referencias que se fabrican y los estados en los que 
+puede estar una orden en un momento dado hasta las fases en las que se descompone 
+una orden. 
+ 
+FAMILIA PRODUCTIVA 
+La familia productiva es una agrupación que ofrece Captor para agrupar los artículos de 
+iguales características. Esta agrupación nos servirá a la hora de realizar búsquedas de 
+artículos por familia, informes... 
+En este maestro se muestran los datos de familia, que se importan de los ERP, aunque 
+también se pueden dar de alta los datos a mano, mediante el código y la denominación. 
+ 
+ 
+ESTADOS DE ORDENES 
+Este maestro permite modelizar los estados en los que una orden de fabricación puede 
+encontrarse en un momento determinado.

@@ -1,0 +1,33 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6dc015dff2015e988ddbf75f04d329fd
+
+---
+08/10/2021 
+ 
+ 
+ 
+11 
+ 
+Es posible configurar el diseñador en modo visor mediante la barra de herramientas, al 
+igual que con la opción Mode del menú Sheet, de forma que únicamente visualicemos el 
+comportamiento de la lámina y cómo va quedando la misma; esto se consigue 
+cambiando, en la zona superior izquierda, la opción Designer que aparece por defecto 
+por Viewer, tal y como muestra la siguiente imagen: 
+ 
+ 
+Al pasar al modo visor, se ocultarán todas las opciones de ayuda al diseño y se 
+imposibilitará toda opción de selección y edición. 
+Haciendo clic derecho en cualquier punto de la lámina, podemos acceder a una serie de 
+opciones que permiten modificar los estilos y propiedades de la lámina, al igual que con 
+la opción Edit sheet properties… del menú Sheet. Esto también lo podemos conseguir 
+mediante el botón de la barra de herramientas que se resalta en la siguiente imagen: 
+ 
+ 
+Este botón permanecerá deshabilitado hasta disponer de una lámina en la zona de 
+diseño.

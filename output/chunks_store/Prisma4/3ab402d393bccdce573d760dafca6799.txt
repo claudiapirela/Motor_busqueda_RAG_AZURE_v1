@@ -1,0 +1,47 @@
+DOC_ID: bbb723881d42c9cad827
+REL_PATH: Prisma4/P4_GESTION DE STOCKS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE STOCKS.pdf
+PAGE: 24
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3ab402d393bccdce573d760dafca6799
+
+---
+23 
+ 
+- 
+Si el artículo es serializable en almacén no es posible indicarlo (definido en la 
+ficha del material). 
+- 
+Si es serializable solo en estructura se da un aviso, pero se acepta como válido 
+(definido en la ficha del material). 
+ 
+Número de Serie: Solo está visible si se ha activado el check box correspondiente. Solo 
+es editable si el artículo indicado es serializable. Si el artículo es serializable en almacén 
+es un dato obligatorio. Si es serializable solo en estructura se puede indicar o no. Si se 
+modifica el artículo y se indica uno no serializable, se limpia el posible número de serie 
+introducido previamente. 
+No es posible indicar el mismo número de serie en dos líneas diferentes. El número de 
+serie debe estar ubicado en almacén (no puede estar sin ubicar, ni en estructura, ni 
+asociado a otro Número de Serie padre ni transferido a otra empresa). La cantidad será 
+siempre 1 y se indican el almacén/estante, no siendo modificable ninguno de esos 
+datos. 
+La búsqueda por defecto visualiza los números de serie del material patrón que se 
+encuentran en almacén. 
+Los movimientos de números de serie deben indicarse obligatoriamente en orden 
+cronológico. 
+El número de serie puede no existir en la empresa destino. En ese caso se pide 
+confirmación al usuario para crearlo. 
+Cantidad: No se pueden indicar cantidades negativas. Si hay número de serie sólo 
+puede ser: 
+Se comprueba que en la fecha indicada haya stock suficiente en el almacén/estante 
+origen. Además, hay que comprobar que no quede stock negativo en los posibles 
+movimientos posteriores. 
+Si está activo el parámetro 308, para artículos no serializables, se controla la 
+disponibilidad del material (en la empresa origen) tras el movimiento a fecha actual, 
+según lo definido en el parámetro 302, dando aviso si procede. 
+Precio: Solo está visible si así se indica en el parámetro 306. Se toma por defecto (es un 
+dato modificable) el coste estándar/UPC/PMP del artículo en función de lo definido en 
+el parámetro 301, calculándolo a fecha de movimiento. Si existe número de serie es el 
+coste de este.

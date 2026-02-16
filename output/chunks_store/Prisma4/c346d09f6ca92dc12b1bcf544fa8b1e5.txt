@@ -1,0 +1,22 @@
+DOC_ID: 79eb20fc7ff120a6988b
+REL_PATH: Prisma4/P4_SUPERVISION CORPORATIVA.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SUPERVISION CORPORATIVA.pdf
+PAGE: 28
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c346d09f6ca92dc12b1bcf544fa8b1e5
+
+---
+27 
+ 
+ 
+ 
+Además, existen datos que intervienen en el cálculo del Importe del periodo bruto: 
+- 
+IMPUESTO SOBRE ELECTRICIDAD 
+- 
+PORCENTAJE IMPUESTO ELECTRICIDAD 
+ 
+Registro de datos y su evolución 
+Registro de Consumos Mensuales:

@@ -1,0 +1,31 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 47
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 12f08fd2655be39827b57c911e97972c
+
+---
+08/10/2021 
+ 
+ 
+ 
+46 
+ 
+ 
+El formulario de configuración tiene 3 zonas de configuración: 
+- 
+Selección de la propiedad: donde se selecciona el tipo de entidad, la entidad, la 
+categoría y finalmente la propiedad. 
+- 
+Los parámetros de la propiedad: que están explicadas en el plan de pruebas de la 
+figura que representa la propiedad. (WorkerList, PhaseKPI…) 
+- 
+Las configuraciones del formato del grid: donde se establecen que campos se 
+mostrarán, y las propiedades de las filas. 
+Una vez seleccionado el tipo de entidad se cargará el selector de la entidad, las categorías 
+y propiedades adecuadas al tipo de entidad siempre que tengan propiedades de tipo lista. 
+ 
+La configuración de los campos a visualizar se realiza en la sección Grid Configuration:

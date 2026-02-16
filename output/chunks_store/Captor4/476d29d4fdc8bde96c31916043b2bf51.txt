@@ -1,0 +1,56 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 476d29d4fdc8bde96c31916043b2bf51
+
+---
+13 
+ 
+NIVELES DE AUTOCONTROL 
+Este maestro se encarga de mostrar y editar los datos de los niveles de autocontrol. Se 
+accederá en dos modos: creación de nuevo nivel y edición de nivel. De los botones 
+superiores (toolbox) sólo estará habilitado el botón de Guardado. 
+Los campos de autocontrol y versión vendrán deshabilitados y pre rellenados con los 
+códigos correspondientes al autocontrol y la versión del nivel. 
+En modo creación, el título indicará que se trata de una creación de un nuevo nivel. El 
+campo de código de nivel y denominación vendrá sin cargar y ambos serán obligatorios. 
+Se comprobará al guardar que el código de nivel no exista ya para la versión. 
+En modo edición, el título indicará que se trata de una edición de un nivel. Cuando se esté 
+editando un nivel de autocontrol de una versión cuya fecha de activación sea previa a la 
+actual, sólo se permitirá la edición de la denominación, la descripción, los documentos 
+asociados al nivel y a las normas, y los avisos. 
+ 
+ 
+Esta pestaña contiene los datos generales de autocontrol: 
+- 
+Autocontr
+Autocontr
+Autocontr
+Autocontrolololol: identificador del código de autocontrol y denominación (siempre 
+deshabilitados). 
+- 
+Versión
+Versión
+Versión
+Versión: identificador del código de versión de autocontrol (siempre 
+deshabilitado) al que pertenecerá el nivel. 
+- 
+Versión activa
+Versión activa
+Versión activa
+Versión activa: check que indica si la versión se encuentra activa actualmente. 
+- 
+Versión con uso
+Versión con uso
+Versión con uso
+Versión con uso: check que indica si la versión ha estado activa en algún momento 
+de la historia. 
+- 
+Nivel
+Nivel
+Nivel
+Nivel: el código del nivel y la denominación de este.

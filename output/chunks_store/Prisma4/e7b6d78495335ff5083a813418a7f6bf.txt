@@ -1,0 +1,25 @@
+DOC_ID: abe30f78c48326cec82f
+REL_PATH: Prisma4/P4_EXPLOTACION OT.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT.pdf
+PAGE: 33
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e7b6d78495335ff5083a813418a7f6bf
+
+---
+32 
+ 
+MEDICIONES 
+MEDICIONES 
+Sirve para introducir de manera directa, las mediciones de actividad o variables. 
+Las mediciones generadas desde otros procesos podrán accederse para introducir 
+observaciones, pero no será posible modificar el resto de los datos. Se pueden reportar 
+mediciones en los siguientes procesos: Informe de Mediciones, Ordenes de Trabajo, 
+Cargos, Materiales Externos, Feedback de Normas, Salidas. 
+ 
+ 
+INFORME DE MEDICIONES 
+Proceso que permite introducir mediciones directas a una lista de medidores definida 
+en un tipo de informe de medidas. Los controles y grabaciones son similares al proceso 
+de mediciones anterior para cada uno de los medidores de la lista.

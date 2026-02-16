@@ -1,0 +1,69 @@
+DOC_ID: 3663c9dc7f5d0372b174
+REL_PATH: Prisma4/P4_BI OPERACIONAL.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_BI OPERACIONAL.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: bc85ea034050c2d6bbba007eb6d33357
+
+---
+13/02/2020 
+ 
+Consejos Prácticos para el uso del servicio de BI Operacional de Prisma 
+ 
+7 
+ 
+ 
+Pulsando la tecla escape, volvemos a la vista embebida en Prisma. 
+Páginas más habituales del panel 
+Estas son algunas de las páginas de consulta más frecuentes del panel y los principales 
+propósitos a los que sirven. El servicio de BI Operacional se actualiza con nuevas páginas 
+en los paneles existentes, y nuevas visualizaciones en páginas, por lo que la lista actual 
+puede ser mayor que la relacionada aquí. 
+ 
+Pestañas dentro de un panel 
+Cada panel puede tener una o múltiples pestañas. Para navegar entre pestañas podemos 
+pulsar en cada de ellas en la parte inferior del panel. Algunos paneles pueden tener más 
+pestañas de las que se visualizan en pantalla y es necesario desplazarse por ellas de 
+izquierda a derecha con el selector de la izquierda. 
+ 
+También podemos navegar entre páginas a través de la fecha en la parte superior 
+izquierda, que redirige a la página del panel visitada antes. 
+Perspectiva global 
+del 
+mantenimiento
+Lo más relevante
+de un vistazo
+Summary
+Análisis por area 
+de activos
+Hechos relevantes
+y detalle por 
+agrupaciones de 
+activos
+Area
+Lo más relevante
+desde esta
+perspectiva de 
+clases de equipo
+EquipmentType
+Buceando en la 
+analítica de costes
+Los costes
+contextualizados y 
+desagradados
+dinámicamente
+Costs
+Analisis de 
+Ordenes de 
+Trabajo
+Bajando al terreno
+de lo concreto
+pero sin perder la 
+perspectiva
+WOs
+Análisis de Paros
+Dónde, cuándo, 
+cuánto…
+Downtime

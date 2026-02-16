@@ -1,0 +1,32 @@
+DOC_ID: 784015bb87ae161c22f3
+REL_PATH: Prisma4/P4_SISTEPLANT IMPORT.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SISTEPLANT IMPORT.pdf
+PAGE: 21
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b36fbb83ec63ab3a1afb436caaf8f4d3
+
+---
+20 
+ 
+Antes de asociar cualquier Característica Técnica a una Clase de Equipo o a un Activo se 
+deben definir en Prisma y asociarles Unidades de Medida (En caso de que empleen. 
+Véase en el ejemplo que la columna no está coloreada, por lo que no es un dato 
+obligatorio). 
+ 
+ 
+CLASES DE EQUIPOS 
+Como se puede observar, para crear una Clase de Equipo en la hoja Excel, sólo es 
+necesario indicar el código, la denominación y el estado de registro (Si se deja en blanco 
+coge por defecto el valor OP - Operativo). 
+ 
+ 
+ 
+Sin embargo, en el maestro de Prisma, se pueden observar todas las pestañas que 
+permiten introducir datos referidos a las Clases de Equipo. 
+En el ejemplo de las Características Técnicas por Clase de Equipo, podemos indicarlo 
+directamente en Prisma o asociarlas desde la hoja Excel. 
+En el caso de que se requiera rellenar el resto de las pestañas existentes en el maestro 
+de Prisma de Clases de Equipos, se deberán crear los datos necesarios antes de 
+asociarlos.

@@ -1,0 +1,53 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 46
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 50784b6a5d17aa24d449e2c021615230
+
+---
+45 
+ 
+- 
+Entrada de órdenes automatizada
+Entrada de órdenes automatizada
+Entrada de órdenes automatizada
+Entrada de órdenes automatizada: Mediante el check inferior y obtener una 
+pantalla jerarquizada de la asociación de puestos y grupos de puestos mediante 
+el botón que se indica en la imagen anterior. Esto último, como se ha comentado, 
+es opcional para la asignación, si se desea, de un grupo padre al grupo de puestos 
+en cuestión. 
+- 
+Salida de órdenes automatizada
+Salida de órdenes automatizada
+Salida de órdenes automatizada
+Salida de órdenes automatizada: : : : Al seleccionar el check, cualquier fin de trabajo 
+de una orden/fase en un puesto de ese grupo provocará la búsqueda de otras 
+fases de dicha orden que su ruta pase por puestos del mismo grupo y estén activas 
+en planta, si se encuentra alguna se finaliza su trabajo de forma automática 
+(previo aviso y confirmación desde el terminal). 
+ 
+Esta lógica solo se activa en la salida de fases de caída, es decir, se permite la salida 
+individual de las fases excepto para las marcadas como “de caída”, que implicará la salida 
+del resto. 
+Esta lógica nunca actúa sobre puestos que tengan activo el modo de trabajo individual de 
+operarios con órdenes. 
+Desde esta misma pantalla de grupos de puestos, podemos acceder a los puestos 
+mediante la pestaña de Puestos para realizar la asociación de puestos al grupo. 
+ 
+ 
+PUESTOS 
+Mediante este maestro, se crearán los puestos de los que se hace uso en maestros 
+posteriores y anteriormente comentados, y se asociarán los datos modelizados en las 
+distintas pestañas que muestra. 
+ 
+Obligatoriamente, habrá que introducir, por cada Puesto, un código y una denominación, 
+y habrá que seleccionar un Modo de trabajo y un Calendario (por defecto se mostrará el 
+calendario de empresa, si este estuviera definido). El calendario elegido será el que se 
+utilice para calcular los cambios de turno del puesto en cuestión. Este campo se utiliza en 
+combinación con la pestaña Excepciones al Calendario de Puesto, que permite especificar 
+una lista de días en los que no se utilizará el horario definido por el calendario principal 
+para ese día, sino otro esquema de turnos. Aunque en base de datos este campo permite 
+valores nulos, en el maestro se ha hecho obligatorio para evitar errores.

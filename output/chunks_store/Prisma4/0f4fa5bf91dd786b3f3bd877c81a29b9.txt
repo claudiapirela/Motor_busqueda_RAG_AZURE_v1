@@ -1,0 +1,77 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 23
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0f4fa5bf91dd786b3f3bd877c81a29b9
+
+---
+22 
+ 
+EVENTOS 
+FUNCIONES DE LOS EVENTOS 
+Los eventos consisten en una serie de mecanismos que se disparan de modo 
+automático (sin ser necesaria la intervención del usuario) bajo unas condiciones 
+establecidas previamente por el usuario. 
+Estos mecanismos son empleados fundamentalmente como alarmas o medios de 
+comunicación ante determinadas situaciones: 
+- Superació
+Superació
+Superació
+Superación de límites establecidos como alarmas 
+n de límites establecidos como alarmas 
+n de límites establecidos como alarmas 
+n de límites establecidos como alarmas (medidores, número de órdenes 
+de trabajo correctivas y de alta prioridad, duración de órdenes de determinada 
+prioridad sin producirse cambios…). 
+- Creación de registros qu
+Creación de registros qu
+Creación de registros qu
+Creación de registros que afectan a terceros
+e afectan a terceros
+e afectan a terceros
+e afectan a terceros (caso de la emisión de documentos 
+como pedidos u órdenes de trabajo para subcontratas). 
+- Automatización de
+utomatización de
+utomatización de
+utomatización de procesos ante determinadas circunstancias 
+procesos ante determinadas circunstancias 
+procesos ante determinadas circunstancias 
+procesos ante determinadas circunstancias (Ej. cambio de 
+estado de órdenes de trabajo en función de su origen o procedencia). 
+ 
+Las acciones en las que se pueden manifestar los eventos son diversas y pueden variar 
+en función de las entidades sobre las cuales se defina el evento: 
+- Envío de cor
+Envío de cor
+Envío de cor
+Envío de correos electrónicos
+reos electrónicos
+reos electrónicos
+reos electrónicos (con documentación adjunta en pdf, caso de las 
+órdenes de trabajo y de pedidos) 
+- Envío de mensajes de telefonía
+Envío de mensajes de telefonía
+Envío de mensajes de telefonía
+Envío de mensajes de telefonía móvil 
+móvil 
+móvil 
+móvil (sms’s) 
+- Conversión de ciertos procesos 
+Conversión de ciertos procesos 
+Conversión de ciertos procesos 
+Conversión de ciertos procesos (solicitudes en órdenes de trabajo, y creación de 
+órdenes de trabajo) 
+- Modificación
+Modificación
+Modificación
+Modificación de campos de la tabla principal de la entidad del evento 
+de campos de la tabla principal de la entidad del evento 
+de campos de la tabla principal de la entidad del evento 
+de campos de la tabla principal de la entidad del evento (por 
+ejemplo, el estado de órdenes de trabajo en función de su origen) 
+- Obtención de 
+Obtención

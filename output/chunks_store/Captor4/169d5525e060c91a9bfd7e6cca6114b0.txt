@@ -1,0 +1,23 @@
+DOC_ID: a498954bd82345d31064
+REL_PATH: Captor4/C_Extracción de datos Captor para la explotación.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Extracción de datos Captor para la explotación.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 169d5525e060c91a9bfd7e6cca6114b0
+
+---
+4 
+ 
+ 
+5- Una vez creada la tabla hay que parametrizar que se actualice automáticamente: 
+Botón derecho encima de la tabla  Opciones de tabla dinámica  Datos  
+Clickar el check de actualizar al abrir el archivo Aceptar. 
+ 
+ 
+Otra opción para automatizar podría ser hacer una macro con un botón que actualice la 
+tabla automáticamente. Para grabar una macro: Programador Grabar macro 
+ 
+ 
+Sale una ventana pop-up para dar un nombre a la macro

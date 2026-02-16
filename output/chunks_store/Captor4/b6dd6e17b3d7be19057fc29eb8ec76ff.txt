@@ -1,0 +1,26 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 37
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b6dd6e17b3d7be19057fc29eb8ec76ff
+
+---
+36 
+ 
+En la esquina superior derecha mostrará un mensaje de aviso del PLC que está caído: 
+ 
+ 
+MONITORIZACIÓN 
+En esta pestaña podremos acceder a las láminas de monitorización que se hayan asociado 
+al terminal. Para asociarlas habrá que hacerlo desde el maestro de “Grupos de 
+dispositivos”, en la pestaña de “Láminas”. 
+ 
+ 
+ANÁLISIS GRÁFICO DE TURNO 
+INCIDENCIAS 
+El informe de incidencias de turno proporciona información sobre los marcajes no 
+productivos que se realizan en cada puesto asociado al terminal. Se consideran 
+incidencias todos los marcajes sin el check de Marcaje productivo para ratios marcado.

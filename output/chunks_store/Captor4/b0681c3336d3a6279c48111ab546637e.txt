@@ -1,0 +1,49 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 52
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b0681c3336d3a6279c48111ab546637e
+
+---
+51 
+ 
+Todos los gráficos mostrarán los últimos 10 autocontroles agrupados según lo indicado 
+en cada definición de norma. Las especificaciones de los nuevos gráficos son las 
+siguientes: 
+- 
+Gráfico XR
+Gráfico XR
+Gráfico XR
+Gráfico XR: este gráfico funciona igual que hasta ahora, adaptándose a la nueva 
+definición de autocontroles. 
+- 
+Gráfico XS
+Gráfico XS
+Gráfico XS
+Gráfico XS: si se modifica entre versiones la configuración de agrupación, límites 
+o número de muestras, se separará en otra agrupación generando un nuevo 
+punto. 
+ 
+ 
+- 
+Gráfico de medias de las muestras
+Gráfico de medias de las muestras
+Gráfico de medias de las muestras
+Gráfico de medias de las muestras: muestra las medias de las mediciones de los 
+últimos reportes de autocontrol junto con los valores de los límites máximos y 
+mínimos de tolerancias internas y de cliente (si están definidos). En el eje X se 
+identificarán cada uno de los reportes por su fecha de ejecución. 
+- 
+Gráfico
+Gráfico
+Gráfico
+Gráfico de la variabilidad de las muestras (desviación típica)
+de la variabilidad de las muestras (desviación típica)
+de la variabilidad de las muestras (desviación típica)
+de la variabilidad de las muestras (desviación típica): Muestra la 
+desviación típica de las mediciones de los últimos reportes de autocontrol (o 
+grupo de reportes). En el eje X se identificarán cada uno de los reportes por su 
+fecha de ejecución.

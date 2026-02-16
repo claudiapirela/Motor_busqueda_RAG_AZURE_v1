@@ -1,0 +1,61 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 40
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 99d387929c127425cffb6472ed11bf94
+
+---
+39 
+ 
+Se enviará el tiempo de operario repartido entre las distintas referencias y puestos en los 
+que trabaje haciendo cortes temporales, y en cada segmento de tiempo, se dividirá el 
+tiempo del operario entre las referencias y puestos a los que atienda. Por cada operario, 
+referencia y puesto, se enviará un registro diferente. 
+Si se trabaja con incidencias de operario, el campo EST OPERARIO será el campo que se 
+corresponde con la incidencia de operario; en caso contrario, se enviará la incidencia del 
+puesto. 
+Si el primer marcaje del operario es posterior al fin del turno menos el tiempo de cortesía, 
+no se incluirán esos tiempos de operario en el fichero de tiempos de operario. En cambio, 
+si el primer marcaje del operario comienza antes del inicio del turno, se realizará el ajuste 
+para que comience con la hora de inicio del turno del puesto en el que se encuentra. 
+ 
+EXPORTACION MEDIANTE TABLAS 
+Las tablas de exportación permanecerán en todo momento en el servidor actual de 
+Captor. 
+Si se quiere realizar modificaciones sobre información ya exportada, habrá que realizar 
+dichas modificaciones tanto en el ERP como en Captor. 
+Por ejemplo, si se producen en un turno 4.000 piezas consideradas como buenas para 
+CaptoR, llega la hora del lanzamiento de la exportación y, pasada esa hora, se decide que 
+100 piezas de esas 4.000 son malas, habrá que reportar esas 100 piezas malas, tanto en 
+Captor como en el ERP, en el turno anterior a esa exportación, considerando siempre los 
+turnos desde los puntos de vista de ambos sistemas. 
+Asimismo, una vez hecha una exportación, no es posible recalcular información incluida 
+en dicha exportación. 
+En la generación de ficheros, se incluirá un correlativo de cuyo valor sea la fecha/hora de 
+generación del fichero. 
+Como se ha comentado, se generarán 3 tablas desde Captor, cada una correspondiente 
+a los diferentes tipos de información que se exportarán al ERP; los nombres que se 
+proponen para las tablas son los siguientes: 
+- 
+Cantidades: “CustomQuantity”
+Cantidades: “CustomQuantity”
+Cantidades: “CustomQuantity”
+Cantidades: “CustomQuantity” 
+- 
+Tiempos 
+Tiempos 
+Tiempos 
+Tiempos – máquina: “CustomWorkplaceTimes”
+máquina: “CustomWorkplaceTimes”
+máquina: “CustomWorkplaceTimes”
+máquina: “CustomWorkplaceTimes” 
+- 
+Tiempos 
+Tiempos 
+Tiempos 
+Tiempos – hombre: “CustomWorkerTimes”
+hombre: “CustomWorkerTimes”
+hombre: “CustomWorkerTimes

@@ -1,0 +1,36 @@
+DOC_ID: 1b8b6b149819633aad8f
+REL_PATH: Prisma4/P4_ANALISIS DE RESULTADOS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ANALISIS DE RESULTADOS.pdf
+PAGE: 36
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 966a96dcabac9ebe9e92715eb2bf4c39
+
+---
+35 
+ 
+ANALISIS TECNICOS 
+Desde esta opción podemos analizar conceptos referidos a activos y a su 
+mantenimiento. 
+ 
+CONSULTA DE DEFECTOS EN ACTIVOS 
+ANÁLISIS DE DEFECTOS 
+Obtiene una lista de defectos (y su número de apariciones) que han ocurrido en los 
+activos seleccionados y las OTs del filtro (si existe) entre las fechas dadas. Además, se 
+tiene la posibilidad de que en la búsqueda se incluyen los activos hijos de los activos 
+seleccionados, marcando el check “Incluir Activos hijos”. El orden que se muestra es por 
+número de apariciones descendente. 
+Al pulsar en uno de los defectos, se obtienen las causas asociadas a ese defecto en los 
+activos seleccionados, entre esas fechas con ese filtro. Al pulsar en una de las causas se 
+obtiene las acciones asociadas a ese defecto/causa en esos activos seleccionados entre 
+esas fechas con ese filtro. 
+ 
+ 
+ANALISIS DE CAUSAS 
+Obtiene una lista de causas (y su número de apariciones) que han ocurrido en los 
+activos seleccionados y las OTs del filtro (si existe) entre las fechas dadas. El orden que 
+se muestra es por número de apariciones descendente. Al pulsar en una de las causas, 
+se obtienen los defectos asociadas a esa causa en los activos seleccionados, entre esas 
+fechas con ese filtro. Al pulsar en uno de los defectos se obtiene las acciones asociadas 
+a ese defecto/causa en esos activos seleccionados entre esas fechas con ese filtro.

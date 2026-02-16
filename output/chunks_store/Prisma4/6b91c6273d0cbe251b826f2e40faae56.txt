@@ -1,0 +1,33 @@
+DOC_ID: 782b470b513b2e5b2b9b
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v14.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6b91c6273d0cbe251b826f2e40faae56
+
+---
+11 
+ 
+ 
+El usuario ligero es un usuario concebido para los siguientes escenarios: 
+• Las funciones a desarrollar por estos usuarios se limitan a la comunicación y 
+seguimiento de incidencias de Mantenimiento. 
+• No se corresponde, por tanto, con técnicos de Mantenimiento, bien se trate de la 
+propia empresa propietaria de la licencia, como de empresas proveedoras de 
+dichos servicios. Quedan excluidos igualmente los usuarios de Administración, 
+Sistemas, …etc. salvo para las funciones indicadas en el punto anterior. 
+• Se corresponde con el perfil de un usuario cliente o solicitante de actividades de 
+Mantenimiento: 
+1. En el caso de empresas industriales o de servicios, con interacciones del 
+personal propio con sus equipos de Mantenimiento, usuarios de áreas de 
+Producción o Servicios Generales. 
+2. En el caso de empresas prestadoras de servicios de Mantenimiento, usuarios 
+de clientes de la misma. 
+3. En el caso de empresas entidades públicas, la ciudadanía. 
+Los usuarios ligeros solo pueden acceder a los procesos relacionados con solicitudes (los 
+de menú de órdenes de trabajo y los del área de peticionarios de Prismanet). A su vez, 
+será posible restringir el uso de alguno de estos procesos mediante el mecanismo de 
+roles/grupos de programas. 
+Se restringe el acceso al resto de procesos de varias maneras:

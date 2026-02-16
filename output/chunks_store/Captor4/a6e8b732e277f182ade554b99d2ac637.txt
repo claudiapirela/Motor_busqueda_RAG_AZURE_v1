@@ -1,0 +1,87 @@
+DOC_ID: 9496aa2aa01d961835f7
+REL_PATH: Captor4/C_MLG Mensajería.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MLG Mensajería.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a6e8b732e277f182ade554b99d2ac637
+
+---
+6 
+ 
+ 
+- 
+Emisor
+Emisor
+Emisor
+Emisor: Se rellena automáticamente al abrir el diálogo con el formulario de nuevo 
+mensaje. Será el usuario actual de captor web. 
+- 
+Tipo de mensaje
+Tipo de mensaje
+Tipo de mensaje
+Tipo de mensaje: Lanza una búsqueda con los tipos de mensajes que puede enviar 
+el agente emisor. Si el tipo de mensaje tiene una lista cerrada de destinatarios 
+estos se rellenan automáticamente y se habilita el botón de enviar. Los botones 
+de añadir destinatarios permanecen deshabilitados porque la lista de 
+destinatarios está cerrada y no se permite su edición. 
+- 
+Destinatarios
+Destinatarios
+Destinatarios
+Destinatarios: Según el tipo de mensaje seleccionado tendremos unos posibles 
+destinatarios. Para poder seleccionar los destinatarios, previamente habrá que 
+haber seleccionado el tipo de mensaje a enviar. Si no se ha seleccionado un tipo 
+de mensaje los botones de añadir destinatarios permanecen deshabilitados. 
+- 
+Destinatarios
+Destinatarios
+Destinatarios
+Destinatarios: Hay dos formas distintas de añadir destinatarios. 
+- 
+Añadir todos
+Añadir todos
+Añadir todos
+Añadir todos: Añade directamente todos los posibles destinatarios. 
+- 
+Añadir destinatario
+Añadir destinatario
+Añadir destinatario
+Añadir destinatario: Lanza un selector de destinatarios similar al de puestos. 
+Donde podemos seleccionar uno o varios destinatarios de los posibles. 
+- 
+Asunto
+Asunto
+Asunto
+Asunto: Indica el asunto del mensaje. Puede ir vacío. 
+- 
+Texto
+Texto
+Texto
+Texto: Es el cuerpo del nuevo mensaje. Puede ir vacío. 
+- 
+Enviar
+Enviar
+Enviar
+Enviar: Envía un nuevo mensaje a los agentes/destinatarios que hemos 
+seleccionado previamente. Una vez que el nuevo mensaje se ha enviado cierra la 
+ventana de nuevo mensaje y regresa al maestro de bandeja de entrada. 
+- 
+Cancelar
+Cancelar
+Cancelar
+Cancelar: Cierra la ventana de nuevo mensaje sin hacer nada y vuelve a la bandeja 
+de entrada. 
+- 
+Borrar mensaje:
+Borrar mensaje:
+Borrar mensaje:
+Borrar mensaje: Con un mensaje seleccionado realiza el borrado lógico (El 
+mensaje no será borrado, pero dejará de ser mostrado para el destinatario.) y 
+recarga la bandeja de entrada. 
+- 
+Marcar como leído / no leído:
+arcar como leído / no leído:
+arcar como leído / no leído:
+arcar como leído / no leído: Mar

@@ -1,0 +1,46 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 79
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0891019debafc12e538fb6ec90f62d31
+
+---
+78 
+ 
+PROGRAMAS DE FABRICACION 
+Este maestro permite elaborar programas de fabricación. En cada programa de 
+fabricación se definen una serie de referencias para su fabricación, teniendo en cuenta 
+su versión de ruta, fecha de inicio y desplazamiento. Estos programas serán lanzados 
+desde el maestro de Lanzamiento de Programas de Fabricación y, a partir de éstos, se 
+generarán las OF/Fases correspondientes con los datos previamente definidos en los 
+maestros de Referencia y Referencias Fase. 
+Para modelizar un programa de fabricación, deberemos introducir, obligatoriamente, un 
+código único que identifique al programa y, opcionalmente, una denominación y una 
+descripción. 
+ 
+Mediante el grid inferior, podemos especificar las referencias a fabricar para las cuales 
+generaremos una serie de OF/Fases que dependerán de la versión de ruta. Cada fila 
+generará una orden de fabricación que, a su vez, tendrá una serie de OF/Fases. 
+Además de indicar la referencia y la versión, deberemos especificar la siguiente 
+información: 
+- 
+Desplazamiento (Días)
+Desplazamiento (Días)
+Desplazamiento (Días)
+Desplazamiento (Días): Campo correspondiente al desplazamiento respecto a la 
+fecha de lanzamiento de la orden. 
+- 
+Hora Inicio
+Hora Inicio
+Hora Inicio
+Hora Inicio: Permite indicar la hora a la que se lanzará la orden. Por defecto, toma 
+el valor de la fase principal. 
+ 
+LANZAMIENTO DE PROGRAMAS DE FABRICACION 
+Este maestro permite crear lanzamientos para los programas de fabricación. Aquí es 
+donde realmente generaremos las OF/Fases de los programas de fabricación. Además, 
+también podremos consultar las OF/Fases generadas por un determinado código de 
+lanzamiento. Todos los campos de este maestro son obligatorios.

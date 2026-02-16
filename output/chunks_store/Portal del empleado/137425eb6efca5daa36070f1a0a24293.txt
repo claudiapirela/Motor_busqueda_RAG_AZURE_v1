@@ -1,0 +1,17 @@
+DOC_ID: 6172fbec3d88797941b9
+REL_PATH: Portal del empleado/2024_07_11 Manual de Solicitud de Ausencias por Días_ver1.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_07_11 Manual de Solicitud de Ausencias por Días_ver1.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 137425eb6efca5daa36070f1a0a24293
+
+---
+Si pinchamos en el botón de enviar, la solicitud se manda al supervisor: 
+ 
+ 
+ 
+También existe la posibilidad de adjuntar un justificante. Para ello se marca la fecha desde y la 
+fecha hasta la cual hace referencia el justificante. Se elige el justificante y se pincha en el botón 
+de Enviar justificante

@@ -1,0 +1,27 @@
+DOC_ID: 4a3076eec47e1a910936
+REL_PATH: Prisma4/P4_CONTRATOS DE SERVICIOS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_CONTRATOS DE SERVICIOS.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2071acd34fe74b490b5778f50ccef5d5
+
+---
+8 
+ 
+Contrato de Servicio: 
+ 
+ 
+Dónde en la pestaña ‘Activos’ vamos insertando los Activos a qué aplica el contrato. 
+ 
+MANTENIMIENTO EXTERNO PUNTUAL (EXTERNO) 
+Se tratan de los mantenimientos que NO realiza el MANTENEDOR definido para el 
+MTTO integral, ni es un mantenimiento específico (puntos 1 y 2). En estos casos el 
+Cliente P4 genera unas OTs externas contra un proveedor después de haber solicitado 
+un presupuesto. 
+En este caso no definiremos un Contrato de Servicio si no que el gasto se considerará 
+como ‘cargo’ en la Orden de Trabajo. Los Cargos por OT que en ‘Creación de OT’ serían 
+previstos (equivale al presupuesto) y en ‘OT completa’ el cargo sería el coste final. 
+De esta manera la OT quedará valorada según los costes asociados en la OT. Para crear 
+los Cargos en la OT, previamente debemos modelizar el Tipo de Cargo.

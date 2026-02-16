@@ -1,0 +1,36 @@
+DOC_ID: 9c4cf28154f99304519c
+REL_PATH: Captor4/C_SDK SDK Sisteplant development kit.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SDK SDK Sisteplant development kit.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ef388f3ac2df74efa0a575f3e99777bc
+
+---
+4 
+ 
+METADATA EDITOR 
+Es la herramienta que nos permite modificar y consultar la estructura de la base de datos 
+y la forma en que las distintas tablas se relacionan. Los cambios en este programa son 
+bastante críticos, por lo que recomendamos encarecidamente realizar un Back Up tanto 
+del sitio Web como de la base de datos. Con la nueva versión, ya no es necesario utilizar 
+la herramienta Metadata Update, aplicación que veremos posteriormente y que es la que 
+aplica los cambios realizados en la base de datos. 
+En primer lugar, se selecciona la carpeta en la que está instalada la aplicación que se 
+guarda la estructura de tablas. El directorio por defecto es C:\Inetpub
+Inetpub
+Inetpub
+Inetpub\wwwroot
+wwwroot
+wwwroot
+wwwroot\Captor
+Captor
+Captor
+Captor\, , , , 
+aunque este directorio puede cambiar. La forma más rápida de buscar el directorio de la 
+aplicación es mediante el administrador de Internet Information Service
+Internet Information Service
+Internet Information Service
+Internet Information Services. Una vez la 
+estructura esté seleccionada, veremos una pantalla similar a esta:

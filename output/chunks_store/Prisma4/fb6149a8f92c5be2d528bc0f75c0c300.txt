@@ -1,0 +1,25 @@
+DOC_ID: abe30f78c48326cec82f
+REL_PATH: Prisma4/P4_EXPLOTACION OT.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: fb6149a8f92c5be2d528bc0f75c0c300
+
+---
+4 
+ 
+CONVERSION DE SOLICITUD A OT 
+La Orden de Trabajo supone la aprobación de la Solicitud por parte del responsable del 
+área solicitante, así como que Mantenimiento asume dicho trabajo pudiendo u no 
+asignarlo a un Técnico/Operario u Proveedor de servicios. La secuencia para seguir es la 
+siguiente: 
+ 
+ 
+• Se selecciona las solicitudes que vayan a convertirse a OT. Existe la opción de 
+seleccionar una Solicitud; Varias solicitudes que cumplan ciertas condiciones 
+mediante el botón “Selección registros”; Todas las solicitudes. 
+• Clicando en el botón “Cargar”, cargaría todas las solicitudes que se quieren 
+convertir a OT. 
+• El sistema nos muestra las solicitudes que se podrán convertir a OT.

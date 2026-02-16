@@ -1,0 +1,21 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 15
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 96c5fa33d361c4ce9b9c85c48fbf0c03
+
+---
+14 
+ 
+SACAR TODAS LAS OFS DEL PUESTO DE MANERA SIMULTÁNEA 
+Captor permite mediante un botón sacar todas las OFs presentes en el puesto de manera 
+simultánea. ñ 
+ 
+ 
+ 
+El botón “Quitar todas de puesto” solo se habilita cuando no hay ninguna fase 
+seleccionada y tampoco hay ningún cabezal seleccionado (si es que el puesto tiene 
+cabezales). Pulsando sobre él, se procederá a sacar todas las fases visualizadas en el grid.

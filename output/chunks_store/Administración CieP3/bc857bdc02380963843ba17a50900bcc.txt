@@ -1,0 +1,42 @@
+DOC_ID: 73483810f4b531d335f6
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Comercial.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Comercial.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: bc857bdc02380963843ba17a50900bcc
+
+---
+Índice 
+Página 
+1. 
+INTRODUCCIÓN Y CONTEXTO ................................................... 4 
+2. 
+MANUAL DE USUARIO .............................................................. 5 
+2.1 
+Descripción básica de la interfaz ....................................... 5 
+2.1.1 Cabecera .............................................................. 5 
+2.1.2 Menú lateral ......................................................... 5 
+2.1.3 Contenido ............................................................. 6 
+2.2 
+Login ............................................................................. 7 
+2.3 
+Home / Mis Actividades .................................................... 7 
+2.3.1 Panel de ejecución de la actividad ........................... 9 
+2.4 
+Mis Proyectos ................................................................ 12 
+2.5 
+Transferir proyecto / Información ..................................... 13 
+2.5.1 Integración con Docuware ..................................... 15 
+2.6 
+Proyecto > Equipo .......................................................... 16 
+2.7 
+Proyecto > Plan de proyecto ............................................ 17 
+2.8 
+Proyecto > Actividades ................................................... 18 
+2.9 
+Proyecto > Lecciones ...................................................... 18 
+2.10 Lecciones ...................................................................... 19 
+3. 
+ANEXOS ................................................................................ 21

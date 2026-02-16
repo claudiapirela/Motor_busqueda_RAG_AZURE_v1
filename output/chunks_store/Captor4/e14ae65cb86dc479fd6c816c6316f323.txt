@@ -1,0 +1,54 @@
+DOC_ID: afea38be0972cc9475a2
+REL_PATH: Captor4/C_TAT Gestión personal y accesos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TAT Gestión personal y accesos.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e14ae65cb86dc479fd6c816c6316f323
+
+---
+26/02/2019 
+ 
+ 
+ 
+12 
+ 
+AUTENTICACION CONTRA BASE DE DATOS 
+Esta solución consiste básicamente en lo siguiente: 
+- 
+No se permiten accesos anónimos a los sitios web de Captor sobre los IIS, 
+existiendo al menos un IIS por dominio. Cada usuario que acceda a Captor deberá 
+tener permisos en el IIS a nivel de directorio activo. De esta manera obligamos a 
+que el usuario Windows que ha iniciado la sesión tenga que estar dado de alta en 
+el directorio activo con permisos sobre el sitio Web de Captor. 
+- 
+Cada usuario de Captor deberá de ser usuario del Gestor de Base de Datos. 
+Cuando accede a Captor, se requerirá la pantalla de login. En la misma el usuario 
+será el validado en la sesión Windows y no podrá ser cambiado. El usuario deberá 
+introducir el password y seleccionar la compañía. El password se validará contra 
+el password del Gestor de Base de Datos. Una vez validado el usuario la conexión 
+a la base de datos de la sesión tomará las credenciales de base de datos del 
+usuario. La conexión trabajará contra un esquema dado diferente a la del usuario 
+conectado. 
+ 
+Por lo tanto, los pasos a seguir serían los siguientes: 
+- 
+Crear Rol en el Gestor de Base de Datos para los Usuarios Captor, para ello es 
+necesario conectarse al Gestor con usuario que disponga de los privilegios 
+suficientes (SQLServer: sa o similar) 
+- 
+Proporcionar permisos sobre tablas Captor al rol creado para Usuarios Captor. 
+- 
+Crear Usuarios en el Gestor de Base de Datos que coincidan con el Usuario de 
+Windows y asociar el Usuario al rol creado para Usuarios Captor. 
+- 
+Conectarse a Captor y modificar los modos de autenticación a “Contra Base de 
+Datos”. 
+ 
+ 
+- 
+Modificar Web.Config de Captor: Apartado <appSettings>: 
+<appSettings> 
+<! -- Mostrará el usuario de Windows y no lo deja modificar --> 
+<add key="windowsIntegratedLogin" value="true"/>

@@ -1,0 +1,31 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 104
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b837c29bc026fad427719bfaf81f1ca9
+
+---
+103 
+ 
+Desde el maetro de consultas de Prisma, definiremos un código y una denominación 
+para la nueva consulta. A la derecha del cuadro de sentencias, existen 2 botones de 
+info: 
+El de la izquierda, nos muestra un listado de tablas y campos existentes en Prisma, ya 
+que en caso de querer programar una consulta, será necesario definir qué campos y 
+tablas atacaremos desde la consulta. 
+ 
+ 
+En el botón de información de la derecha, nos permitirá obtener la/s sentencia/s SQL a 
+partir de una búsqueda de Prisma, por lo que podremos obtener la consulta 
+correspondiente a una búsqueda definida en Prisma. 
+ 
+ 
+Al pulsar este botón nos aparecerá una ventana donde nos pedirá que seleccionemos la 
+entidad requerida para elegir una búsqueda referenciada. 
+Al pulsar el botón buscar, nos abrirá el combo de búsquedas existentes en Prisma para 
+la entidad seleccionada. 
+Seleccionaremos del combo de búsquedas, la búsqueda elegida a convertir, y 
+pulsaremos el botón “Obtener SQL”.

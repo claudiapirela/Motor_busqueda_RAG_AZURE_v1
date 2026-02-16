@@ -1,0 +1,28 @@
+DOC_ID: 4b4d6733bc8e4fce799c
+REL_PATH: Captor4/C_SAA Certificados y autorizaciones.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SAA Certificados y autorizaciones.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2694b1fa41ead00eb65f97346f336fb8
+
+---
+12 
+ 
+Autorización denegada por no vigencia aún de autorización. 
+ 
+ 
+En caso de denegarnos la autorización el plugin se recargará. 
+ 
+ 
+Antes de realizar la grabación, el sistema comprobará si existe alguna regla de 
+autorización definida sobre la acción en el puesto. Si existe alguna, analizará si en esta 
+regla requerirá Password y presencia para sacar el diálogo de autorización 
+correspondiente (mismo funcionamiento que Añadir Of/Fase explicada anteriormente). 
+ 
+ 
+Antes de realizar la grabación, el sistema comprobará si existe alguna regla de 
+autorización definida sobre la acción en el puesto. Si existe alguna, analizará si en esta 
+regla requerirá password y presencia para sacar el diálogo de autorización 
+correspondiente (mismo funcionamiento que Añadir Of/Fase explicada anteriormente).

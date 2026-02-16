@@ -1,0 +1,60 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 41
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: deb2b9b455016d159c37118fa5687f67
+
+---
+40 
+ 
+En la pestaña “Reporte parcial de cantidades”, se permite parametrizar la manera en que 
+se realizan los cortes en la línea de tiempo de presencia de la OF/Fase en el puesto. 
+Mediante esta funcionalidad se permitirá realizar un reporte de cantidades a cada uno 
+de estos tramos de presencia de la OF/Fase. 
+ 
+ 
+Para activar el registro parcial de cantidades debemos seleccionar dentro del “Modo de 
+registro de cantidades” el “Registro parcial”. Una vez hecho esto se nos habilitará una 
+uneva pestaña de “Registro parcial de cantidades”. 
+ 
+Las opciones que se tienen en cuenta para realizar los cortes en la presencia de la OF/Fase 
+según determinados cambios de estado de puesto son los siguientes: 
+- 
+Al cambiar de un estado productivo a uno no productivo
+Al cambiar de un estado productivo a uno no productivo
+Al cambiar de un estado productivo a uno no productivo
+Al cambiar de un estado productivo a uno no productivo: Cuando un puesto 
+cambia de estado cambiando de tipo productivo, el marcaje de OF/Fase se dividirá 
+en dos, permitiendo así el reporte de cantidades por tramo productivo. 
+- 
+Al cambiar de un estado productivo a otro productivo
+Al cambiar de un estado productivo a otro productivo
+Al cambiar de un estado productivo a otro productivo
+Al cambiar de un estado productivo a otro productivo: : : : Cuando un puesto cambia 
+de estado cambiando entre dos productivos, el marcaje de OF/Fase se dividirá en 
+dos, permitiendo así el reporte de cantidades por estado productivo. 
+- 
+Al cambiar de un estado no productivo a otro no productivo
+Al cambiar de un estado no productivo a otro no productivo
+Al cambiar de un estado no productivo a otro no productivo
+Al cambiar de un estado no productivo a otro no productivo: : : : Cuando un puesto 
+cambia de estado cambiando entre dos no productivos, el marcaje de OF/Fase se 
+dividirá en dos, permitiendo así el reporte de cantidades por estado no 
+productivo. 
+- 
+Al iniciar o finalizar un modo especial de producción
+Al iniciar o finalizar un modo especial de producción
+Al iniciar o finalizar un modo especial de producción
+Al iniciar o finalizar un modo especial de producción: : : : Cuando se inicie o finalice 
+un modo especial en un puesto, cortará la presencia de las demás OF/Fases del 
+puesto, permitiendo así el reporte de cantidades independiente dentro y fuera 
+del modo especial. 
+- 
+Al cambiar el número de operarios en el puesto
+Al cambiar el número de operarios en el puesto
+Al cambiar el número de operarios en el puesto
+Al cambiar el número de operarios en el puesto: : : : Cuando varía el número de 
+operarios presentes en un puesto (

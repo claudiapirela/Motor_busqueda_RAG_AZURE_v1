@@ -1,0 +1,78 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 86
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: bc43bf50bf73a0b63ddaa7e1b7e6cb56
+
+---
+85 
+ 
+Si la empresa trabaja a jornada partida, por ejemplo, de 09:00h a 14:00h y de 16:00h a 
+19:00h, parametrizaremos de la siguiente forma: 
+Hora Inicio 
+Hora Fin 
+Día de imputación
+Turno 
+Denominación de turno 
+9:00 
+14:00 
+Actual 
+TM 
+Turno Mañana 
+16:00 
+19:00 
+Actual 
+TT 
+Turno Tarde 
+14:00 
+16:00 
+Actual 
+S0 
+Sin Turno 
+19:00 
+0:00 
+Actual 
+S0 
+Sin Turno 
+0:00 
+9:00 
+Actual 
+S0 
+Sin Turno 
+ 
+En caso de que se trabaje con un único turno, la hora de inicio será las 00:00 y la de fin 
+las 23:59. 
+Los horarios que se modelicen son los que posteriormente se van a utilizar para crear y 
+parametrizar el calendario, ya que hay que ir seleccionando día a día en cada mes en qué 
+horario se va a trabajar. 
+Además, estos horarios podrán ser utilizados en las pestañas Excepciones al Calendario 
+de Operario en el maestro de Operarios y Excepciones al Calendario de Puesto en el 
+maestro de Puestos. 
+Al generar un horario, se pueden dar de alta los turnos en el orden deseado, lo cual puede 
+dar lugar equívocos, ya que Captor re-ordena los turnos creados por la hora de inicio para 
+la generación del horario y aplica la propiedad del día de imputación a esta ordenación. 
+Por tanto, los dos siguientes horarios son equivalentes, aunque en el segundo aparezca 
+un nuevo turno llamado C00: 
+Hora Inicio 
+Hora Fin 
+Día de imputación
+Turno 
+Denominación de turno 
+5:00 
+5:00 
+Actual 
+A01 
+A01 
+5:00 
+17:00 
+Actual 
+B01 
+B01 
+17:00 
+0:00 
+Anterior 
+B01 
+B01

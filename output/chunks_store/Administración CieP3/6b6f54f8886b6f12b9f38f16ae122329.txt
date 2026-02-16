@@ -1,0 +1,30 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 25
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 6b6f54f8886b6f12b9f38f16ae122329
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+25 
+ 
+ 
+2.8 
+Proyecto > Plan de proyecto 
+ 
+ 
+Desde esta pantalla los miembros del equipo pueden visualizar el plan de trabajo del 
+proyecto. El sistema ofrece una visualización tipo Gantt. Se mostrarán los orígenes, 
+fases y sus actividades. Se podrá visualizar extendido o contraído por fases y en 
+visualización de día, semana, mes o trimestre. 
+ 
+Se podrá filtrar para que aparezcan únicamente las actividades que no estén 
+marcadas como Internas o Anuladas (Plan resumido), para que aparezcan también 
+las internas (Plan detallado) y para que aparezcan todas, incluyendo las anuladas 
+(Plan completo). 
+ 
+Los jefes de proyecto además usarán esta pantalla para añadir y gestionar 
+actividades.

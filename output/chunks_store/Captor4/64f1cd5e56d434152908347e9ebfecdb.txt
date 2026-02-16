@@ -1,0 +1,21 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 61
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 64f1cd5e56d434152908347e9ebfecdb
+
+---
+60 
+ 
+ 
+ 
+ 
+En la pestaña “Grupos de puestos”, se permite asociar los modos especiales definidos a 
+los distintos grupos de puestos en los que se vayan a usar: 
+ 
+ 
+En la pestaña “Puestos”, se permite asociar los modos especiales definidos a los distintos 
+puestos en los que se vayan a usar:

@@ -1,0 +1,54 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 40
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5f2dd0962603beec8a3ce4fad6d30b9c
+
+---
+39 
+ 
+En la pestaña “Otras características” se pueden activar las siguientes opciones: 
+ 
+ 
+- 
+Gestionar número
+Gestionar número
+Gestionar número
+Gestionar número de cavidades
+de cavidades
+de cavidades
+de cavidades: Permite dar la opción de que se pueda cambiar 
+el número de cavidades productivas del útil que fábrica una orden determinada 
+durante la producción de esta. Dicho número de cavidades es un número 
+constante que se corresponde con el valor del campo PLCFactor de la fase. Esta 
+regla no es compatible con la de Gestión individual de operarios, por lo que, en 
+caso de activar la primera, se desactivaría la regla correspondiente al segundo 
+check. 
+- 
+Gestionar útiles de puesto
+Gestionar útiles de puesto
+Gestionar útiles de puesto
+Gestionar útiles de puesto: Permite indicar que, durante la producción, existe la 
+posibilidad de que se modifiquen las herramientas de las que se compone el 
+puesto que trabaje en este modo. 
+- 
+Autenticar las entradas y salidas de operario
+Autenticar las entradas y salidas de operario
+Autenticar las entradas y salidas de operario
+Autenticar las entradas y salidas de operario: si se activa, en el terminal de planta 
+se pedirá el password a cada operario que intente darse de alta o salir de un 
+puesto que tenga este modo de trabajo. En caso de que se decida trabajar con 
+esta autenticación, habrá que crear un usuario por cada operario al que se le 
+requiera la autenticación, y asignarle un password. 
+- 
+Permitir sustituir en el terminal intervalos sin fase
+Permitir sustituir en el terminal intervalos sin fase
+Permitir sustituir en el terminal intervalos sin fase
+Permitir sustituir en el terminal intervalos sin fase: se indica si se desea permitir 
+la modificación de huecos (intervalos sin OF/fase declarada en el puesto) en el 
+plugin del terminal de planta de sustitución de OF/fases. 
+En la pestaña “Modos de Trabajo - Reglas personalizadas” se podrán asociar al modo de 
+trabajo las reglas personalizadas definidas en el maestro de “Reglas de personalizadas”.

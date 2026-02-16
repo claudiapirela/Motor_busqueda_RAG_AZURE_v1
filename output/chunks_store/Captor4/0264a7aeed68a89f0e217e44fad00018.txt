@@ -1,0 +1,32 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 44
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0264a7aeed68a89f0e217e44fad00018
+
+---
+08/10/2021 
+ 
+ 
+ 
+43 
+ 
+WORKPLACE ANALOG CHART 
+Este objeto permite la inserción de un gráfico de señales analógicas embebido en la 
+lámina. En modo diseño solo se verá un dibujo genérico; los datos reales se pueden ver 
+en modo visualización. 
+Al arrastrar la figura a la lámina se mostrará el formulario de configuración, donde se 
+especificará el puesto, la variable analógica, el rango de fechas e intervalo de refresco (el 
+valor 0 para no refrescar). 
+ 
+Los parámetros que disponemos: 
+- 
+From date/To date: Permiten establecer un rango de fechas del que se mostrará 
+el ratio indicado en el campo Property (ver Anexo: Fechas). 
+ 
+El gráfico es interactivo, y se puede hacer zoom en un área o rango especifico, imprimir, 
+guardar el gráfico como imagen… 
+Se mostrará de color azul la variable analógica como se indica en la leyenda

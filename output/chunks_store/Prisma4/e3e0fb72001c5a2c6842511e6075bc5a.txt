@@ -1,0 +1,41 @@
+DOC_ID: d6f4a28eaf2681bc130a
+REL_PATH: Prisma4/P4_PRISMA MOBILE.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_PRISMA MOBILE.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e3e0fb72001c5a2c6842511e6075bc5a
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+8 
+ 
+ 
+o detener una intervención: posibilidades de editar tipo de hora, estado de la OT, 
+observaciones de la intervención (feedback de mano de obra). 
+ Opciones de edición de la OT o de cierre de la OT. 
+ Filtros posibles de la OT (tanto en órdenes abiertas/pendientes como 
+cerradas/históricos): este campo permitirá determinar que filtros (hasta tres como 
+máximo) se permiten en los procesos de selección de órdenes abiertas (pendientes, 
+carga de trabajo) como cerradas (históricos). Existen estos posibles campos de la OT 
+para poder aplicar estos filtros: 
+ 
+ Edición de la gama en orden de trabajo: permitirá o bloqueará la edición de la gama 
+en la edición de la OT. 
+ Actualización automática de maestros: habilitará la actualización automática de 
+maestros al iniciar la sesión en la aplicación móvil. 
+ Usar búsqueda de equipos en el árbol de activos: se posibilitará la búsqueda del 
+equipo en el árbol de activos de forma complementaria a la de activos. 
+ Fecha utilizada para filtros de OTs: se determina con esta opción si se utiliza la fecha 
+de edición o la fecha prevista en las consultas de órdenes de trabajo. 
+3.2 PROCESOS VISIBLES EN LA APLICACIÓN PRISMA MOBILE 
+En la pestaña General se permite definir qué procesos van a ser visibles tanto en la pantalla 
+inicio como en el menú lateral izquierdo. 
+Dependiendo del rol al que vaya destinada la configuración (Solicitante, Coordinador, 
+Técnico de Mantenimiento, Gestor de Almacén) se definirán la combinación de procesos a 
+los que se quiere dar acceso a los usuarios destinados a dicha configuración. Cualquier 
+modificación posterior de una configuración creada previamente requerirá un reinicio del 
+usuario destinatario en la app.

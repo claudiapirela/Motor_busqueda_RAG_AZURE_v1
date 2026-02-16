@@ -1,0 +1,80 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d1e3360900a7c52688e197ce4a61263b
+
+---
+5 
+ 
+- 
+Buzón de copia del fichero importado parametrizable en el fichero de 
+configuración: 
+C:\Archivos 
+de 
+programa\Sisteplant\Sisteplant 
+Importer 
+Service\OUT. 
+- 
+Buzón de copia del fichero de errores importado parametrizable en el fichero de 
+configuración: 
+C:\Archivos 
+de 
+programa\Sisteplant\Sisteplant 
+Importer 
+Service\Log. Esta ruta contendrá el log de la importación. 
+ 
+FORMATO DEL FICHERO IMPORTADO 
+El fichero que el servicio de importación obtendrá del ERP consiste en una tabla 
+compuesta por las siguientes columnas: 
+- 
+Campo
+Campo
+Campo
+Campo: nombre del campo en el modelo de datos 
+- 
+TD
+TD
+TD
+TD: tipo de dato en el modelo de datos. 
+- 
+Length
+Length
+Length
+Length: longitud máxima del campo. 
+- 
+Precision
+Precision
+Precision
+Precision: número de decimales que se mostrarán, en caso de que el campo 
+contenga un valor decimal. 
+- 
+R:
+R:R:
+R: indica si el dato es obligatorio o no. 
+- 
+PK
+PK
+PK
+PK: indica si el campo es la clave de la tabla o no. 
+- 
+FK
+FK
+FK
+FK: indica si el campo es la clave en otra tabla o no. 
+- 
+Tabla destino
+Tabla destino
+Tabla destino
+Tabla destino: tabla de Captor en la que se incluirá el campo. 
+- 
+Forma de carga
+Forma de carga
+Forma de carga
+Forma de carga: detalles acerca del modo en que se actualizará el campo en la 
+tabla de Captor. 
+En las siguientes páginas, se muestra el formato del fichero de referencias, OFs y fases 
+que se obtendrá del ERP.

@@ -1,0 +1,28 @@
+DOC_ID: abe30f78c48326cec82f
+REL_PATH: Prisma4/P4_EXPLOTACION OT.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT.pdf
+PAGE: 21
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c29dd87f496640a19a68c67be2a438d7
+
+---
+20 
+ 
+Nota: Para que funcione el mecanismo es necesario que se acceda con usuarios 
+diferentes. 
+- 
+Al guardar el registro. Si el registro ha sido modificado por otro usuario mientras 
+se editaba el registro, se solicitará confirmación para guardar ya que podría 
+sobreescribir los cambios que pudieran haberse realizado mientras se editaba el 
+registro. 
+- 
+Ambos. En la carga del registro comprueba que no esté siendo modificado por 
+otro usuario, y al guardar comprueba que no haya sido modificado mientras 
+estaba siendo editado. 
+ 
+OT COMPLETA 
+La Orden de Trabajo Completa podría incluirse dentro de los programas de reporte de 
+actividad (punto 3.4). No obstante, dada su complejidad y variedad es tratado en un 
+apartado por separado.

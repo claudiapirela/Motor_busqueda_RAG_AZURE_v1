@@ -1,0 +1,30 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6d68a9b96ed912ce5c6f5efa9e16b1c8
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+ 
+ 
+La marcamos haciendo un click sobre la transacción y accedemos al menú Favoritos  Añadir

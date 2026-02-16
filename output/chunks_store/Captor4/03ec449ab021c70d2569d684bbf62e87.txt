@@ -1,0 +1,65 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 15
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 03ec449ab021c70d2569d684bbf62e87
+
+---
+14 
+ 
+- 
+Clase de autocontrol
+Clase de autocontrol
+Clase de autocontrol
+Clase de autocontrol: este campo indicará con qué entidades será relacionado el 
+autocontrol. Dependiendo del tipo de entidad después habrá diferentes formas 
+de definir los programas de lanzamiento. Existen tres clases de autocontrol: 
+o Autocontrol por puesto: indica que los autocontroles estarán relacionados 
+directamente con un puesto (son los más indicados para la gestión de 
+automantenimientos). Al establecer esta clase de autocontrol la pestaña 
+de entidades relacionadas pasará a ser la de “Puestos” donde se podrá 
+especificar con qué puestos está relacionado. Además, las excepciones de 
+los programas de lanzamiento sólo podrán ser especificadas por puesto. 
+o Autocontrol por Referencia/Fase en Puesto: indica que los autocontroles 
+estarán relacionados con OF’s/Fases producidas en puesto (se definen por 
+referencia/fase). Al establecer esta clase de autocontrol la pestaña de 
+entidades relacionadas pasará a ser la de “Referencias” donde se podrá 
+especificar con qué referencias/fases (opcionalmente puesto) está 
+relacionado. Además, las excepciones de los programas de lanzamiento 
+sólo podrán ser especificadas por referencia fase (opcionalmente puesto). 
+o Autocontrol por lote: indica que los autocontroles estarán relacionados 
+con los lotes producidos de OF’s/Fases de un puesto. Al establecer esta 
+clase de autocontrol la pestaña de entidades relacionadas pasará a ser la 
+de “Referencias” donde se podrá especificar con qué referencias fases 
+(opcionalmente puesto) está relacionado. Además, las excepciones de los 
+programas de lanzamiento sólo podrán ser especificadas por referencia 
+fase (opcionalmente puesto). 
+- 
+Tipo de autocontrol
+Tipo de autocontrol
+Tipo de autocontrol
+Tipo de autocontrol: indica el tipo de autocontrol que sirve para poder clasificar 
+los mismos y determinar el icono que mostrarán en el terminal. Al establecer un 
+código válido se cargará su denominación. Se validará que el código exista. El 
+campo será obligatorio cuando la opción ‘Mostrar en terminal’ esté marcada. 
+- 
+Descripción
+Descripción
+Descripción
+Descripción: este campo es un campo de texto grande indicado para introducir 
+las pautas de control. 
+- 
+Fecha creación
+Fecha creación
+Fecha creación
+Fecha creación: campo informativo de solo lectura en el que se indicará la fecha 
+en la que se creó el nivel del autocontrol. 
+- 
+Fecha última modificación
+Fecha última modificación
+Fecha última modificación
+Fecha última modificación: campo informativo de solo lectura en el que se 
+mostrará la fecha en la que se realizó la

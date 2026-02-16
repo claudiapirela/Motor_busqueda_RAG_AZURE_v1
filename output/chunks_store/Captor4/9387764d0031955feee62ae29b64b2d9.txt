@@ -1,0 +1,78 @@
+DOC_ID: 862a268df869dd90babb
+REL_PATH: Captor4/C_KPI Editor KPIs.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_KPI Editor KPIs.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9387764d0031955feee62ae29b64b2d9
+
+---
+8 
+ 
+- 
+SPCLPRODMODENUMBER
+SPCLPRODMODENUMBER
+SPCLPRODMODENUMBER
+SPCLPRODMODENUMBER Obtiene el número de inicios de un modo especial de 
+producción. Un modo especial que abarque varios turnos contará como un único 
+inicio. Como parámetros, admite el Modo especial de producción. 
+Si 
+creamos 
+un 
+Indicador 
+con 
+esta 
+formula 
+[SPCLPRODMODENUMBER(SPMODE001)] obtenemos el numero de veces que se 
+ha producido el Modo Especial SPMODE001 
+- 
+SPCLPRODM
+SPCLPRODM
+SPCLPRODM
+SPCLPRODMODETIME
+ODETIME
+ODETIME
+ODETIME: Obtiene el tiempo que un puesto ha estado en ciertos 
+marcajes durante un modo especial de producción. Si no se especifican marcajes 
+obtendremos el tiempo del modo especial. 
+Como parámetros admite el Modo especial de producción y los Tipos de 
+marcaje1;Tipo de marcaje2... Tipo de marcajeN separados por punto y coma. 
+Si 
+creamos 
+un 
+Indicador 
+con 
+esta 
+formula 
+[SPCLPRODMODETIME(SPMODE001;PRODUCTION;UNKNOWN)] obtenermos el 
+tiempo que un puesto ha estado con los marcajes PRODUCTION;UNKNOWN en el 
+modo Especial SPMODE001. 
+- 
+OEEGROUPNOSPM
+OEEGROUPNOSPM
+OEEGROUPNOSPM
+OEEGROUPNOSPM: Obtiene el tiempo de un tipo de Grupo de OEE sin modo 
+especial de producción. Como parámetros admite el Grupo de OEE. 
+Si creamos un Indicador con esta formula [OEEGROUPNOSPM(PROD)] obtenemos 
+el tiempo del grupo de oee PROD para un puesto SIN Modos Especiales. 
+- 
+MICROSNOSPM
+MICROSNOSPM
+MICROSNOSPM
+MICROSNOSPM: : : : Obtiene el tiempo de Microparos en segundos sin modo especial 
+de producción (Mientras el puesto estaba en un estado productivo para el OEE). 
+Este KPI no se permiten parámetros. 
+- 
+MICROSNUMBERNOSPM
+MICROSNUMBERNOSPM
+MICROSNUMBERNOSPM
+MICROSNUMBERNOSPM: Obtiene el número de Microparos sin modo especial de 
+producción (Mientras el puesto estaba en un estado productivo para el OEE).No 
+se permiten parámetros. 
+- 
+KNOCKSBYSTATE (Estado_1, Estado_2):
+KNOCKSBYSTATE (Estado_1, Estado_2):
+KNOCKSBYSTATE (Estado_1, Estado_2):
+KNOCKSBYSTATE (Estado_1, Estado_2): permite conocer el número de golpes 
+registrados en determinados

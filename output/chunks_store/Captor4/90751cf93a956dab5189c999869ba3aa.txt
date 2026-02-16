@@ -1,0 +1,42 @@
+DOC_ID: e30a6902c010efcd4f16
+REL_PATH: Captor4/C_RDR Lector de dispositivos remotos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_RDR Lector de dispositivos remotos.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 90751cf93a956dab5189c999869ba3aa
+
+---
+10 
+ 
+Si se observa el fichero Datainterfaces.xml de la ¡Error! 
+¡Error! 
+¡Error! 
+¡Error! No se encuentra el origen de la 
+No se encuentra el origen de la 
+No se encuentra el origen de la 
+No se encuentra el origen de la 
+referencia.
+referencia.
+referencia.
+referencia. hay un campo de los interfaces físicos (SingleValueDataInterface y 
+MultipleValueDataInterface) que no habíamos nombrado hasta ahora, el DeviceReader. 
+El nombre que introduzcamos en ese campo debe coincidir con uno de los “DeviceIds” 
+que hemos configurado en el fichero” NombrePC”.xml. Por ejemplo, el interfaz 
+“EspesorB” se mide mediante el Device “InstrumentoEspesorBajoBorde”. Los interfaces 
+calculados por el contrario no tienen ese campo, ya que no precisan de una comunicación 
+física. 
+Los tipos de devices que hay por el momento son Boitier401114, BalanzaSartorius y 
+Mimux8DeviceReader. El device BalanzaSartorius tendrá los mismos campos que el 
+Boitier 401114. El Mimux8DeviceReader en cambio, tendrá un campo más, la vía 
+(Channel). Esto es porque el Mimux es un multiplexor con 8 canales. 
+ 
+ANALISIS 
+Tras la configuración, la aplicación está lista para ser ejecutada desde el terminal. 
+ 
+LANZAMIENTO DE LA APLICACION 
+En el terminal de Captor seleccionamos un autocontrol. Los instrumentos de medida 
+definidos en Captor deberán ser coherentes con el fichero de interfaces 
+DataInterfaces.xml y éste con el fichero de dispositivos “NombrePC”.xml. En este caso el 
+autocontrol es “PRUEBA ESPESOR BORDE”.

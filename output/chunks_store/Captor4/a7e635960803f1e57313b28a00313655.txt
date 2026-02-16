@@ -1,0 +1,42 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 90
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a7e635960803f1e57313b28a00313655
+
+---
+89 
+ 
+Para ello, deberemos indicar, obligatoriamente, un Puesto y un intervalo de fechas 
+mediante los campos Desde fecha y Hasta fecha. A continuación, pulsaremos el botón 
+Cargar y nos aparecerán tantas líneas como resultados acordes a los parámetros de 
+búsqueda existan en base de datos, además de deshabilitarse los campos anteriores. 
+La columna Asoc. Fases indica si existen asociaciones de fases durante la presencia del 
+operario indicado. 
+Los datos mostrados corresponderán a las entradas y salidas de los operarios en el puesto 
+en el que haya estado presente el operario entre el rango de fechas. No se mostrarán 
+estos registros partidos por los turnos, sino que permanecerán completos. 
+Es posible modificar todos los campos que nos aparecen en el Grid de resultados, a 
+excepción de las denominaciones de operario y puesto, que van asociadas a los mismos. 
+Además de editar las filas que aparecen en el grid de resultados, se podrán eliminar y 
+añadir nuevas con la información correspondiente. 
+ 
+HISTORICO DE ORDENES DE FABRICACION 
+Mediante este submenú, podemos realizar modificaciones sobre las órdenes tratadas en 
+un determinado puesto de la planta. 
+ 
+Debemos indicar, obligatoriamente, un Puesto y una Fecha para, a continuación, pulsar 
+en el botón Cargar, el cual habilitará el grid inferior en donde aparecerán las OF/Fases 
+que se hayan tratado en esa fecha; es decir, la fecha indicada deberá estar en el intervalo 
+que conforman las fechas indicadas en las columnas Fecha inicio y Fecha fin del grid. 
+Además, si en el puesto indicado se trabaja con un modo de trabajo en el que se haga 
+uso de cavidades, nos aparecerá una columna adicional indicando el número de 
+Cavidades asociado a ese puesto y OF/Fase. 
+Igualmente, si un puesto tiene definidos cabezales, se mostrará la columna donde se 
+indicarán los códigos de los cabezales separados por “;”. La grabación validará que dichos 
+cabezales existan y estén asociados al puesto. 
+Si alguno de los resultados tiene reportes manuales de cantidades asociados, se avisará 
+de tal característica con el signo, advirtiendo además de que los reportes manuales

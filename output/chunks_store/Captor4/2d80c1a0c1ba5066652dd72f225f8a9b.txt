@@ -1,0 +1,99 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 25
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2d80c1a0c1ba5066652dd72f225f8a9b
+
+---
+24 
+ 
+Tabla ImportManufacturingOrder
+ImportManufacturingOrder
+ImportManufacturingOrder
+ImportManufacturingOrder: 
+launchingDate 
+plannedQuantity 
+standardProdDuratio
+n 
+manufacturingOrder
+Description 
+manufacturingOrder
+Name 
+manufacturingOrder 
+Campo 
+Fecha 
+de 
+lanzamiento 
+Cantidad 
+planificada 
+Duración 
+estándar 
+(hh:mm) 
+Descripción 
+de order 
+Denominaci
+ón de orden 
+Orden 
+FieldName 
+DateTime 
+Decimal 
+int 
+String 
+String 
+String 
+TD 
+ 
+13 
+10 
+2000 
+40 
+30 
+Length 
+ 
+3 
+ 
+ 
+ 
+ 
+Precision 
+ 
+ 
+1 
+ 
+1 
+1 
+Required 
+ 
+ 
+ 
+ 
+ 
+1 
+PK 
+ManufacturingOrder 
+ManufacturingOrder 
+ManufacturingOrder 
+ManufacturingOrder 
+ManufacturingOrder 
+ManufacturingOrder 
+Tabla destino 
+Puede venir vacío 
+Puede venir vacío 
+Puede venir vacío; si viene 
+vacío, 
+rellenar 
+con 
+3600 
+segundos 
+Puede venir vacío 
+Lo rellena CaptoR con el 
+campo Referencia que baja en 
+el interface; si no baja nada, lo 
+rellena con el campo Orden 
+Lo rellena Captor con el 
+campo Referencia que baja en 
+el interface 
+Forma de carga

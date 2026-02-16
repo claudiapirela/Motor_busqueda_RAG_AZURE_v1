@@ -1,0 +1,21 @@
+DOC_ID: d9ddddc448517910b43f
+REL_PATH: Prisma4/P4_ISO 14000.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ISO 14000.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 10a1df15a25b4e27e813ae7887777219
+
+---
+3 
+ 
+• Se pueden añadir datos adicionales a través de campos como proveedores que 
+suministran este artículo, artículos alternativos que cumplen las mismas 
+características, permisos, riesgos, acciones preventivas a la hora de manejar 
+estas sustancias, etc. El stock de estas también se puede controlar a través de 
+esta pantalla. 
+ 
+ 
+• Documentación asociada al material, como por ejemplo la ficha de datos de 
+seguridad, se puede anexar al artículo en la pestaña “Documentos”.

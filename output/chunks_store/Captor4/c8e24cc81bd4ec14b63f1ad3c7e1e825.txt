@@ -1,0 +1,26 @@
+DOC_ID: 765083da9bdf89c6a2f1
+REL_PATH: Captor4/C_QAS Calidad. Pautas de control.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_QAS Calidad. Pautas de control.pdf
+PAGE: 20
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c8e24cc81bd4ec14b63f1ad3c7e1e825
+
+---
+19 
+ 
+ 
+ 
+REPORTE DE UN AUTOCONTROL DESDE UN TERMINAL 
+A continuación, se muestra cómo haría un operario un autocontrol desde un terminal de 
+planta. Con la adquisición del módulo de “Aseguramiento de calidad” se activará en el 
+terminal, en la barra superior, la pestaña de “Calidad”. 
+ 
+ 
+- 
+En la barra inferior se mostrarán todos los autocontroles que están pendientes de 
+realizar y el puesto en el que hay que completarlos. 
+- 
+El operario deberá seleccionar el autocontrol que quiere completar e introducir 
+su código de operario para poder acceder a él.

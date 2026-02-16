@@ -1,0 +1,29 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 05bc6d6f9bb1905dae86951380854b6c
+
+---
+1 
+ 
+ 
+CONTENIDO 
+INTRODUCCION ................................................................................................................. 2 
+IMPORTACION DE ERP A CAPTOR ..................................................................................... 2 
+IMPORTACION MEDIANTE FICHEROS ........................................................................... 3 
+IMPORTACIÓN MEDIANTE UN FICHERO ................................................................... 3 
+IMPORTACION MEDIANTE DOS FICHEROS .............................................................. 10 
+IMPORTACIÓN MEDIANTE TRES FICHEROS ............................................................. 16 
+IMPORTACION MEDIANTE TABLAS INTERMEDIAS ...................................................... 23 
+IMPORTACION MEDIANTE DOS TABLAS ................................................................. 23 
+IMPORTACION MEDIANTE TRES TABLAS ................................................................ 28 
+VALIDACIONES AL IMPORTAR TABLAS .................................................................... 35 
+EXPORTACION DE CAPTOR A ERP ................................................................................... 36 
+EXPORTACION MEDIANTE FICHEROS .......................................................................... 36 
+FORMATO DE LOS FICHEROS EXPORTADOS ............................................................ 37 
+EXPORTACION MEDIANTE TABLAS .............................................................................. 39 
+FORMATO DE LAS TABLAS EXPORTADAS ................................................................ 40

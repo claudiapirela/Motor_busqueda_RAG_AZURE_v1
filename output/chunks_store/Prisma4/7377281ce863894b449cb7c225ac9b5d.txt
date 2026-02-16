@@ -1,0 +1,20 @@
+DOC_ID: 1b8b6b149819633aad8f
+REL_PATH: Prisma4/P4_ANALISIS DE RESULTADOS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ANALISIS DE RESULTADOS.pdf
+PAGE: 35
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7377281ce863894b449cb7c225ac9b5d
+
+---
+34 
+ 
+MANO DE OBRA POR PROVEEDOR RESUMEN 
+Los datos para mostrar son el Proveedor, Oficio, Categoría, Tipo Hora, Tiempo Total, 
+Importe Total, Subtotal por proveedor. 
+ 
+ 
+MANO DE OBRA RESUMEN RUPTURA POR PROVEEDOR 
+Los datos para mostrar son, por Proveedor: Oficio, Categoría, Tipo hora, Tiempo total, 
+Importe total, Subtotal por proveedor.

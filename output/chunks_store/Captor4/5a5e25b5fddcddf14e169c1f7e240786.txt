@@ -1,0 +1,34 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 31
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5a5e25b5fddcddf14e169c1f7e240786
+
+---
+30 
+ 
+INFORME DE SEGUIMIENTO DE PUESTOS 
+En esta pantalla introduciremos los parámetros de entrada para poder visualizar el 
+informe de seguimiento de puestos. 
+ 
+ 
+Este informe nos mostrará la fabricación de cada puesto referencia, como el tiempo de 
+producción y el tiempo no productivo. 
+ 
+ 
+- 
+Datos que muestra el informe:
+Datos que muestra el informe:
+Datos que muestra el informe:
+Datos que muestra el informe: Referencias. Referencias fabricadas en el puesto. 
+Orden. Fase. Previstas: cantidades previstas (se calcula teniendo en cuenta el 
+tiempo de estado productivos, con el tiempo estándar de fabricación de la 
+OF/fase de la referencia.). Buenas: piezas buenas fabricadas. Malas: Piezas malas 
+fabricadas. %Cantidad: Piezas Totales Reales/ Piezas Totales previstas. T. Previsto: 
+tiempo previsto (se calcula teniendo en cuenta las piezas totales fabricadas y el 
+tiempo estándar de fabricación de la OF/Fase de la referencia). T. Prod: Tiempo 
+productivo (sumatorio de todos los estados productivos). T. No Prod: tiempo no 
+productivo (sumatorio de todos los estados no productivos).

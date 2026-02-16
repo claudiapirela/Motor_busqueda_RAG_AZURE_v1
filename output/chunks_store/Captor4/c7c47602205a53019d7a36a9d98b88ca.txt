@@ -1,0 +1,38 @@
+DOC_ID: 765083da9bdf89c6a2f1
+REL_PATH: Captor4/C_QAS Calidad. Pautas de control.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_QAS Calidad. Pautas de control.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c7c47602205a53019d7a36a9d98b88ca
+
+---
+10 
+ 
+DATOS EXTRA DE NORMAS 
+Son líneas adicionales que vamos a poder añadir a nuestras normas, para que el operario 
+que vaya a realizar la pauta de control tenga más información. Es un dato informativo 
+que después podremos añadir a la norma. 
+ 
+ 
+- 
+Texto Libre
+Texto Libre
+Texto Libre
+Texto Libre: Podremos escribir o no, un texto en el campo “Texto predefinido”. 
+- 
+Texto Predefinido
+Texto Predefinido
+Texto Predefinido
+Texto Predefinido: : : : El campo “Texto predefinido” pasará a ser un campo 
+obligatorio en el cual tendremos que escribir un texto. 
+ 
+Posteriormente podremos asociar este dato extra en las normas del autocontrol desde la 
+pantalla de “Plantilla de Normas” en la pestaña de “Dato Extra”. 
+ 
+ 
+CLASE DE NORMAS 
+Daremos de alta las diferentes clases de normas con las que vayamos a trabajar. Este 
+dato nos servirá para categorizar las diferentes normas que tengamos creadas en el 
+sistema.

@@ -1,0 +1,36 @@
+DOC_ID: 660e900baa4e976e6953
+REL_PATH: Prisma4/P4_CREACION TILES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_CREACION TILES.pdf
+PAGE: 17
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ac9e9742329c5f9444c0efea6ba81409
+
+---
+16 
+ 
+Ilustración 17: Personalización del Tile de Lista de Evaluación de Indicador 
+10. EVOLUCIÓN DE MEDIDOR 
+Descripción:
+Descripción:
+Descripción:
+Descripción: Gráfico de evolución de un medidor. Hace una representación gráfica de 
+los valores de un medidor dentro de un periodo dado. 
+Campos:
+Campos:
+Campos:
+Campos: 
+- 
+Medidor: Selección del medidor del gráfico. 
+- 
+Nombre de elemento: Texto que se indica junto al eje Y que sirve para indicar 
+que unidades muestra el gráfico. 
+- 
+Desde fecha: Fecha inicial del gráfico. Con sintaxis @Now. 
+- 
+Hasta fecha: Fecha final del gráfico. Con sintaxis @Now. 
+- 
+Tiempo Refresco (seg): Tiempo con el que se actualizarán lo datos que muestra 
+la Tile. 
+Ilustración 18: Personalización del Tile de Evolución de Medidor

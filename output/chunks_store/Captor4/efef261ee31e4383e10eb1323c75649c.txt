@@ -1,0 +1,58 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: efef261ee31e4383e10eb1323c75649c
+
+---
+08/10/2021 
+ 
+ 
+ 
+7 
+ 
+Los menús de los que disponemos son: 
+- 
+Sheet: Agrupa opciones relacionadas con las láminas. 
+- 
+Edit: Aporta opciones de edición, como cortar o pegar. 
+- 
+View: Proporciona opciones de visión en el modo diseñador. 
+- 
+Format: Aporta opciones de edición de estilos, independientemente que haya 
+algo seleccionado o no. 
+- 
+Action: Agrupa varios conjuntos de acciones a realizar sobre objetos 
+seleccionados. 
+- 
+Layout: Agrupa varios conjuntos de acciones gráficas de disposición automática a 
+realizar sobre varios objetos seleccionados. 
+- 
+Tool: Proporciona un conjunto de herramientas de cursor distinguibles en 
+autoformas y conectores. 
+ 
+A continuación, se detallan las opciones del menú Sheet que se han incorporado a Captor: 
+- 
+Mode: Permite cambiar entre los modos diseñador y visor. 
+- 
+Edit sheet properties…: Permite editar las propiedades de la lámina. 
+- 
+Change monitorization instant…: Permite modificar el instante de la 
+monitorización. 
+- 
+New sheet…: Permite crear una nueva lámina. 
+- 
+Open sheet…: Permite acceder a una lámina ya creada y guardada. 
+- 
+Save sheet: Permite guardar la lámina actual. 
+- 
+Save sheet as…: Permite guardar la lámina actual con distinto nombre. 
+- 
+Delete sheet: Permite eliminar láminas a través de un diálogo. 
+ 
+Lo primero que hay que hacer en el diseñador es crearse una nueva lámina, para lo cual 
+debemos ir al menú Sheet que aparece en la parte superior izquierda y pulsar sobre la 
+opción New Sheet…

@@ -1,0 +1,44 @@
+DOC_ID: 0d70bd306a05eafb13af
+REL_PATH: Prisma4/P4_MODELIZACION.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MODELIZACION.pdf
+PAGE: 26
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 62995d2793d2eee5aaa0d32b56a6b4fe
+
+---
+25 
+ 
+Añadir Nodo: 
+Insertará un nodo hijo en el nodo seleccionado. 
+Como título de la solapa aparecerá la denominación del nivel del nodo definida en el 
+patrón del árbol. Se solicitará un texto libre o un registro en función de la definición del 
+nivel en el patrón. Si el nodo representa una entidad se controlará que el registro 
+especificado exista, esté operativo (salvo que se haya definido en los metadatos de la 
+tabla de nodos que se permiten registros no operativos) y sea accesible por el usuario, 
+si procediese. Como búsqueda por defecto se utilizará lo definido para el nivel en el 
+patrón, pero dicha búsqueda NO se aplicará como filtro restrictivo. 
+No será posible añadir nodos si el nodo seleccionado perteneciese al último nivel 
+definido en el patrón de árboles por el que se rija el árbol. 
+ 
+Editar Nodo 
+Se accederá a una dialogbox para editar el contenido del nodo seleccionado. Se utilizará 
+la misma ventana que la opción anterior. 
+ 
+Eliminar Nodo 
+Borrará el nodo seleccionado y todos sus hijos. El nodo raíz no se podrá eliminar. 
+ 
+Cambiar Posición de los Nodos 
+Dos botones permitirán desplazar arriba / abajo el nodo seleccionado dentro de su 
+nivel. Los botones no tendrán efecto si se intentase desplazar hacia arriba el primer 
+nodo o hacia abajo el último. Además, se podrá realizar un doble clic sobre el nodo. Se 
+utilizará para acceder al maestro en los nodos que representen entidades. Al volver del 
+proceso se recargará la denominación del registro por si se hubiese modificado. En el 
+nodo raíz no tendrá efecto. Si el nodo fuese un texto libre dará un aviso y no hará 
+acción alguna. Este árbol se podrá asociar al activo o a la clase de equipos. En la ficha 
+del activo y clase de equipos se incluirá un campo para asociar el árbol de DCAs. Si un 
+activo tuviese asociado un árbol de DCAs, se utilizará el mismo en sus solicitudes /ots. Si 
+no lo tuviera, se utilizará el asociado a su clase de equipos. Una vez definido el árbol de 
+DCAs, este será accesible desde los diferentes procesos donde se seleccionen defectos, 
+causas y acciones. Aparecerá una nueva opción que permitirá lanzar el árbol.

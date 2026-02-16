@@ -1,0 +1,72 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 69
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 54d296c831df91c04bde878c05431549
+
+---
+68 
+ 
+La pestaña Impresión de etiquetas incluye los siguientes campos: 
+ 
+- 
+Etiqueta (informe)
+Etiqueta (informe)
+Etiqueta (informe)
+Etiqueta (informe): : : : Permite identificar el informe que contiene la etiqueta a 
+imprimir en los casos seleccionados. Si no se ha seleccionado ninguna de las 
+opciones de impresión de etiquetas, este campo puede permanecer vacío, pero 
+si se activa alguna de las opciones, tendrá que contener el nombre de un informe 
+dado de alta en el maestro de informes. 
+- 
+Permitir impresión sin lote desde el Terminal
+Permitir impresión sin lote desde el Terminal
+Permitir impresión sin lote desde el Terminal
+Permitir impresión sin lote desde el Terminal: : : : Si se activa, se activará la opción de 
+impresión de etiquetas en el plugin de reporte de cantidades del terminal cuando 
+se seleccione una OF/Fase perteneciente a esta referencia. 
+- 
+Imprimir en entrada
+Imprimir en entrada
+Imprimir en entrada
+Imprimir en entrada: : : : Indica el número de etiquetas que se imprimirán cuando se 
+produzca una entrada de la referencia en el almacén. Pueda tomar uno de los 
+siguientes valores: 
+- 
+No imprimir etiqueta
+No imprimir etiqueta
+No imprimir etiqueta
+No imprimir etiqueta 
+- 
+Una etiqueta por bulto
+Una etiqueta por bulto
+Una etiqueta por bulto
+Una etiqueta por bulto: : : : Una entrada de una referencia puede llegar en “n” 
+contenedores o bultos que, a su vez, pueden contener lotes de varias unidades. 
+Si se selecciona esta opción, se imprime una única etiqueta por cada bulto que se 
+haya recibido al producirse la entrada de la referencia en el almacén. 
+- 
+Una etiqueta por entrada
+Una etiqueta por entrada
+Una etiqueta por entrada
+Una etiqueta por entrada: Indica que se imprimirá una única etiqueta cada vez 
+que se realice una entrada en almacén. 
+- 
+Una etiqueta por unidad
+Una etiqueta por unidad
+Una etiqueta por unidad
+Una etiqueta por unidad: Se utiliza para indicar que se imprimirá una etiqueta 
+para cada unidad de la referencia recibida. 
+- 
+Imprimir al crear lote
+Imprimir al crear lote
+Imprimir al crear lote
+Imprimir al crear lote: : : : Se utiliza para indicar el número de etiquetas que se 
+imprimirán cuando se cree un lote de la referencia. Las opciones disponibles son: 
+o No imprimir etiqueta (valor por defecto) 
+o Una etiqueta por lote: Indica que se imprimirá una etiqueta por cada lote 
+creado. 
+o Una etiqueta por unidad: Se utiliza para indic

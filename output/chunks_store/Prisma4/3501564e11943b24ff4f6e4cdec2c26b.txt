@@ -1,0 +1,36 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 61
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3501564e11943b24ff4f6e4cdec2c26b
+
+---
+60 
+ 
+ 
+Además del parámetro general, se puede personalizar por proceso cómo se muestra la 
+ventana de textos. Para ello accedemos al programa de Programas y seleccionamos el 
+modo como aparece la ventana de textos (existe una opción por defecto) 
+ 
+ 
+CADUCIDAD DE SESIONES 
+En Prisma es posible que en todas las acciones que se realizan quede reflejado el 
+usuario que se ha validado en la aplicación (por ejemplo, activando las tablas de 
+auditoría). No obstante, podría ser que un usuario se valide en la aplicación, deje un 
+terminal abierto y alguien manipule datos en su nombre. 
+Con el fin de evitar esto se ha dado la posibilidad de configurar el tiempo máximo en 
+que un usuario puede estar en una sesión. Se considera una sesión el acceso a cada uno 
+de los programas de la aplicación (por ejemplo, una opción de menú). 
+Para configurar ese tiempo, hay que incluir dos parámetros en la sección <appSettings> 
+del web.config 
+ 
+ 
+La opción traceSession debe estar a true para que se tracen las sesiones. En la opción 
+sessionExpirationTime se indica el tiempo en minutos, que sura la sesión. Pasado este 
+tiempo se considerará la sesión expirada. 
+Al expirar la sesión aparece un mensaje y obliga al usuario a volver a validarse, 
+perdiendo el trabajo en curso. Esta expiración de sesión ocurre independientemente 
+que el usuario haya realizado alguna acción o no.

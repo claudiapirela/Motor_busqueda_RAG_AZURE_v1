@@ -1,0 +1,22 @@
+DOC_ID: 50de0bf0df69f4365787
+REL_PATH: Portal del empleado/2024_03_18 Manual Sugerencias_ver1.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_03_18 Manual Sugerencias_ver1.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 55ce6bf161db3ae1fae0eec8773fa63e
+
+---
+2 
+ 
+ 
+Al pulsar el botón de guardar, se visualizará un mensaje anunciando que se ha guardar 
+la sugerencia y que puede utilizar los botones para subir imágenes que complemente la 
+descripción de la situación actual y de la propuesta de mejora. 
+ 
+ 
+ 
+Por último, pulsaríamos el botón de enviar para hacérsela llegar al responsable del área 
+seleccionada. Las sugerencias enviadas podrán verse seleccionándolas en el combo de 
+sugerencias:

@@ -1,0 +1,73 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 22
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e4910553c00b7ce36fc9b4c1521a18a2
+
+---
+21 
+ 
+PARAMETRIZACION 
+En esta pestaña se incluye un grid con las opciones de parametrización a nivel de 
+compañía. El grid tendrá una fila por cada parámetro de compañía con las siguientes 
+columnas: 
+- 
+Parámetro
+Parámetro
+Parámetro
+Parámetro: Código identificador del parámetro 
+- 
+Denominación parámetro
+Denominación parámetro
+Denominación parámetro
+Denominación parámetro: Nombre del parámetro. 
+- 
+Valor parámetro
+Valor parámetro
+Valor parámetro
+Valor parámetro: Valor actual (o a establecer del parámetro) 
+ 
+En la parte inferior del grid se mostrará un campo explicativo de cada parámetro, que se 
+irá actualizando según se vaya seleccionando cada uno de ellos. Estos parámetros serán 
+validados tanto en cliente como en servidor. Parámetros existentes: 
+- 
+Control de acceso de usuarios
+Control de acceso de usuarios
+Control de acceso de usuarios
+Control de acceso de usuarios: : : : Con este parámetro se habilita el uso de permisos 
+para restringir el acceso a los diferentes procesos de Captor. Se valida que su valor 
+sea 1 o 0. 
+- 
+Días de tolerancia +
+Días de tolerancia +
+Días de tolerancia +
+Días de tolerancia +: : : : Se indica el número de días para el control de tolerancias de 
+fechas. En función de los valores introducidos será posible el registro y/o 
+modificación de los datos con fechas que no sobrepasen superiormente la fecha 
+del sistema sumada a la de la tolerancia aquí indicada. Se valida que el dato sea 
+numérico entero. 
+- 
+Días de tolerancia 
+Días de tolerancia 
+Días de tolerancia 
+Días de tolerancia -: : : : Se indica el número de días para el control de tolerancias de 
+las fechas. En función de los valores introducidos será posible el registro y/o 
+modificación de los datos con fechas que no sean inferiores a la fecha del sistema 
+menos los días de tolerancia aquí indicados. Se valida que el dato sea numérico 
+entero. 
+- 
+Fecha para control de cierres
+Fecha para control de cierres
+Fecha para control de cierres
+Fecha para control de cierres: : : : No se podrá introducir información con fecha 
+anterior a la aquí indicada en los diferentes procesos de Captor cuando se habilita 
+en la tabla de metadatos “HasClosingDate”. Se valida que el valor sea una fecha. 
+- 
+Crear búsquedas globales
+Crear búsquedas globales
+Crear búsquedas globales
+Crear búsquedas globales: : : : Activando este parámetro todas las búsquedas creadas 
+por

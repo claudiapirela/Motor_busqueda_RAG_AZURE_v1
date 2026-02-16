@@ -1,0 +1,61 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 27
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2578771c9c858b864d52101c8489c9fd
+
+---
+26 
+ 
+- Entidad
+ntidad
+ntidad
+ntidad: La entidad determina el tipo de acción a realizar: hay acciones que se 
+ejecutan para todas las entidades y otras que son específicas de una entidad 
+concreta (p.e para solicitudes existe una acción para convertirla a OT). 
+Solo es obligatoria en las acciones de ‘modificar campo entidad’ y ‘obtener valor 
+entidad’. En resto de acciones no se controla que no se indique, pero no se usa 
+para nada. 
+La columna no es editable y se selecciona siempre de la lista de entidades. 
+- 
+Acción
+Acción
+Acción
+Acción: La columna no es editable y se selecciona siempre de la lista de acciones 
+posibles que, como se ha indicado en el punto anterior, depende de la entidad 
+indicada. En este caso existen estas posibilidades, de las cuales se ha elegido la 
+Conversión de Solicitud en OT. 
+Para cada acción se especifican sus parámetros en una dialog box independiente. 
+Selección de datos necesarios para el evento (definidos en la tercera pestaña o de 
+acciones previas a la que se esté definiendo). 
+- 
+Parámetros
+Parámetros
+Parámetros
+Parámetros de las Acciones
+de las Acciones
+de las Acciones
+de las Acciones: Se especifican en una dialog box que se visualiza 
+automáticamente al seleccionar una acción de la lista de posibles (siempre que la 
+acción tenga parámetros). También es accesible desde una columna botón. 
+ 
+El valor del parámetro se selecciona de un combo y puede ser: 
+Uno de los datos que se graban en el evento (los definidos en EventMasterSaveData). 
+Alguna de las acciones anteriores a la actual. Las acciones se ejecutan en orden por lo 
+que se puede usar el resultado de una acción (p.e. las que obtiene un valor) anterior en 
+las siguientes. 
+Una expresión. A la hora de definir las expresiones se usa la misma nomenclatura que 
+en las Column Expression de los datatables (p.e. distinto es <>). 
+Si se usa una variable definida como dato a grabar en una expresión debe ir con [] si se 
+quiere sustituir por su valor. 
+Ej.
+Ej.
+Ej.
+Ej. Si se usa en una expresión que comprueba una condición (IsNull(DATO,'')='' / 
+DATO=’M’ / DATO <> 2…) debe indicarse SIN corchetes. Si se usa [DATO] saltaría error 
+de sintaxis porque, por ejemplo, intentaría evaluar IsNull(,'')=''. 
+Los datos CON corchetes se usan cuando se quiere el valor, por ejemplo, al mandar un 
+email con texto "eliminada [DATO]”, si se quiere modificar un campo de base de datos

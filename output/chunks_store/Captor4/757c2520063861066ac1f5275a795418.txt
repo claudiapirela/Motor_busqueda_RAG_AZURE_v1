@@ -1,0 +1,52 @@
+DOC_ID: 9c4cf28154f99304519c
+REL_PATH: Captor4/C_SDK SDK Sisteplant development kit.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SDK SDK Sisteplant development kit.pdf
+PAGE: 15
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 757c2520063861066ac1f5275a795418
+
+---
+14 
+ 
+La barra de Herramientas Estándar: 
+- 
+Load Layout
+Load Layout
+Load Layout
+Load Layout: para cargar el informe deseado. 
+- 
+Save Layout
+Save Layout
+Save Layout
+Save Layout: para Guardar el informe. 
+- 
+Save Layout As…
+Save Layout As…
+Save Layout As…
+Save Layout As…: guardar como. 
+- 
+Configuration
+Configuration
+Configuration
+Configuration: Aquí parametrizamos la conexión con el sitio web y la base de 
+datos. 
+- 
+Page Setup
+Page Setup
+Page Setup
+Page Setup: Configuramos algunos aspectos del informe. 
+- 
+Print Preview
+Print Preview
+Print Preview
+Print Preview: Nos genera una vista preliminar del informe. 
+ 
+ 
+- 
+Barra de herramientas de active Reports
+Barra de herramientas de active Reports
+Barra de herramientas de active Reports
+Barra de herramientas de active Reports: En esta barra disponemos de los 
+elementos que podemos insertar en el informe.

@@ -1,0 +1,27 @@
+DOC_ID: c56d63db2f7b4320447d
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v15.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v15.pdf
+PAGE: 24
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8b420e946f22d7e16bf4c950d524d97f
+
+---
+Boletín de nuevas funcionalidades de release 15 de Prisma 
+ 
+ 
+24 
+ 
+Las opciones seleccionadas en este programa será el día seleccionado, y la selección de 
+OTs y operarios seleccionada en el programa de asignación. Las condiciones de selección 
+no estarán habilitadas, salvo el intervalo del calendario. 
+ 
+Además, se ha cambiado el literal de las opciones de menú al pichar en una OT. Se ha 
+cambiado de “Información de la OT” a “Edición de detalles”. 
+ 
+ 
+7.12 MEDICIONES 
+Se han añadido 2 campos en la tabla de mediciones, en el que se visualizan tanto la fecha 
+como el valor de la medición previa del medidor a la fecha de la medición. Ambos campos 
+son calculados, no se guardan y no son editables.

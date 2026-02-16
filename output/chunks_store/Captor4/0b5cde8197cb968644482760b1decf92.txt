@@ -1,0 +1,34 @@
+DOC_ID: e665271bc7bf487a6385
+REL_PATH: Captor4/C_DMG Gestión Documental.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_DMG Gestión Documental.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0b5cde8197cb968644482760b1decf92
+
+---
+10 
+ 
+Para todos los casos, los archivos que se visualicen a través de este módulo son a modo 
+de lectura; en ningún caso tendrán permisos de escritura para ser modificados por los 
+operarios. 
+ 
+VISORES 
+Un documento puede consistir en una descripción textual, un archivo adjunto o de 
+ambos. 
+Si el documento tiene adjuntos, al pulsar sobre el botón Abrir, se mostrará el documento 
+haciendo uso del visor integrado por defecto (PDFImageViewer), o bien por medio del 
+visor integrado o la aplicación indicada en el maestro de grupos de dispositivos de 
+CaptorWeb. 
+Los visores de documentos utilizables son “plugueables” en los terminales, es decir, en la 
+app.config del terminal, se establecen los plugins visores que estarán disponibles además 
+del nombre con el que se identificarán desde la configuración de CaptorWeb. Esta 
+configuración se realiza en la sección fileViewers de la app.config. El visor que se utilizará 
+por defecto deberá estar identificado como default. 
+El visor PDFImageViewer es capaz de visualizar documentos PDF e imágenes. 
+En cuanto a los archivos de imagen, los formatos soportados por el visor son los 
+siguientes: TIFF, GIF, JPEG, PNG, WMF, BMP, WBMP, ICO, JBG, PDF, PCX, PNM, JPEG-2000 
+File, JPEG-2000 codestream, HDR, Photoshop (PSD), TARGA, JNG, EXR, DDS, PPM, SGI, 
+PBM, PGM, PFM, XBM, XPM, KOALA, IFF, Dr. Halo files, RAW Fax G3, JBIG, Kodak PhotoCD, 
+Sun RAS y RAW.

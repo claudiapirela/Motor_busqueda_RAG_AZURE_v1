@@ -1,0 +1,35 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 51
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8fd50988c39e2f6244accb79d8c78a6a
+
+---
+50 
+ 
+La pestaña Almacenes de destino tiene la misma funcionalidad que la pestaña anterior. 
+La pestaña “Puestos – Reglas personalizadas” permite definir reglas de usuario a nivel de 
+puesto. Los puestos tendrán las reglas asociadas a compañía, a su modo de trabajo, más 
+las definidas a nivel de puesto. 
+ 
+ 
+Este grid permite asociar a nivel de puesto las reglas personalizadas que se hayan definido 
+en el maestro de “Reglas personalizadas”. 
+ 
+ 
+Se puede cambiar el orden de las reglas (arrastrando las lineas al orden correcto), ya que 
+el orden en el que estén en el grid será el orden de ejecución. Estás reglas tienen menos 
+prioridad que las definidas a nivel de compañía y modo de trabajo, por tanto, se ejecutan 
+después de las anteriores. 
+La pestaña Integración Mantenimiento permite definir los datos necesarios para la 
+integración con un sistema de mantenimiento, es decir, el activo de mantenimiento 
+ligado a este puesto y si en el terminal de planta se asigna el trabajo a ese activo o se 
+muestran también sus hijos para poder seleccionar uno de ellos. 
+Además, se podrán integrar los medidores definidos en Prisma, y asociarlos a un indicador 
+de rendimiento, de manera que puedan ser mostrados en las láminas de monitorización. 
+ 
+ 
+La pestaña Documentos incluye un grid para poder realizar la gestión documental.

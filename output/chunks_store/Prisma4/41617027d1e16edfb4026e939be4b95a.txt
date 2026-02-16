@@ -1,0 +1,46 @@
+DOC_ID: 8d7ba0537913c8f604c2
+REL_PATH: Prisma4/P4_GESTION DE COMPRAS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE COMPRAS.pdf
+PAGE: 27
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 41617027d1e16edfb4026e939be4b95a
+
+---
+26 
+ 
+Cabecera del Pedido: la información a cumplimentar es la siguiente: 
+- 
+Número del pedido: identificador numérico del pedido asignado por la empresa 
+compradora. Este campo va acompañado de su generador de número. El 
+identificador no tiene por qué ser un número correlativo sin saltos. 
+- 
+Fecha del pedido: fecha en que se realiza la compra. Por defecto Prisma 
+selecciona la fecha del día en que se registra el pedido. 
+- 
+Documento/Referencia del pedido: identificación secundaria del pedido. Por 
+ejemplo, puede representar el número de pedido asignado al mismo por el 
+proveedor. En este caso el identificador si permite escritura alfanumérica, 
+aunque no controla la repetición de este campo en cualquier otro pedido. 
+- 
+Proveedor/Delegación: empresa a la que se realiza la compra. En el caso de 
+empresas con múltiples delegaciones se permite como opción la selección de la 
+Delegación a la que se dirigirá el pedido. En caso de compra de artículos 
+considerados como peligrosos (por ejemplo, la compra de un servicio de 
+recogida de residuos peligrosos) el proveedor debe estar catalogado como 
+gestor homologado (pestaña de Proveedores del Artículo, con la marca de 
+homologado). 
+- 
+Forma de Pago: Por defecto se asigna la forma de pago que se tenga establecida 
+en las relaciones entre la empresa compradora y la proveedora. Este dato se 
+encuentra en la ficha del Proveedor. No obstante, el proceso de Pedido permite 
+una reasignación de una forma de pago distinta a la primera. 
+- 
+Tipo de Pedido: permite catalogar el pedido de acuerdo, por ejemplo, a alguno 
+de los criteirose mencionados en el apartado anterior. 
+ 
+Líneas del Pedido: En el caso de las líneas de pedido se puede realizar en modo tabla 
+(tal y como se presenta en las siguientes ilustraciones) o en un cuadro por línea (con el 
+botón que se encuentra junto al identificador de línea). La información para 
+cumplimentar es la siguiente:

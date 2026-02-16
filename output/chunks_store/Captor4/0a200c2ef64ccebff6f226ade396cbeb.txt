@@ -1,0 +1,29 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 36
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0a200c2ef64ccebff6f226ade396cbeb
+
+---
+35 
+ 
+ 
+ 
+MOSTRAR CAÍDAS DEL PLC DE FORMA VISIBLE 
+Se ha añadido una nueva funcionalidad que nos muestra en el terminal los puestos cuyo 
+PLC esté caído. Así mismo nos mostrará un mensaje informativo diciéndonos que PLC 
+está caído. Para activar esta funcionalidad hay que modificar el fichero Devices.config que 
+se encuentra en el PC/Servidor donde esté instalado el servicio CommPLC. El apartado en 
+concreto que hay que modificar es el siguiente: 
+ 
+ 
+En el caso que este apartado este comentado, habrá que descomentarlo ya que de lo 
+contrario aparecerá en el terminal que el PLC está caído. El campo “workplace” tiene que 
+quedar vacío y el “accessibilityTag” tiene que tener cualquier tag que exista en el Kepware 
+asociado a este PLC. 
+Si no se cambia esto, en el terminal aparecerá siempre que el PLC está caído. 
+En el terminal, los puestos que estén asociados al PLC caído mostrarán un símbolo y una 
+X tapando el recuadro del color de estado:

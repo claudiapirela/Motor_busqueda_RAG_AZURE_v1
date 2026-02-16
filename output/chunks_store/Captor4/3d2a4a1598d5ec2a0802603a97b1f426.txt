@@ -1,0 +1,87 @@
+DOC_ID: 648e47883afd52b11154
+REL_PATH: Captor4/C_TKG Tracking de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TKG Tracking de planta.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3d2a4a1598d5ec2a0802603a97b1f426
+
+---
+9 
+ 
+- 
+Maximizar/Minimizar
+Maximizar/Minimizar
+Maximizar/Minimizar
+Maximizar/Minimizar: Permite realizar ambas acciones sobre la pantalla que se 
+está visualizando. 
+- 
+Salir
+Salir
+Salir
+Salir: Cierra el tracking. 
+ 
+El área de visualización mostrará una línea despegable, únicamente cuando haya estado 
+en algún puesto, por cada OF/Fase que haya estado presente en algún puesto o haya 
+estado planificada entre el rango de fechas. Si se tiene una estimación para alguna de las 
+OF/s que se muestran, la línea correspondiente a esa OF mostrará esa estimación. 
+En la parte izquierda se visualizan dos columnas: la primera incorporará, cuando 
+corresponda, un combo desplegable (símbolo +) con información relativa a la orden, 
+además del código de orden que se podrá visualizar en primera instancia; y la segunda 
+únicamente proporcionará el código de la fase. 
+Al desplegar cualquier orden, se mostrarán tantos códigos de puesto que incorporarán 
+combos desplegables (símbolo +) como puestos por los que haya pasado esa orden y, en 
+la columna de la derecha, la descripción asociada a ese código de puesto. 
+A su vez, al desplegar uno de los combos de alguno de los puestos, se mostrará 
+información sobre Subconjuntos, Operarios, Consumos, Lotes Creados y Autocontroles 
+que tengan que ver con la OF/Fase asociada. Está información se mostrará en la columna 
+de la derecha. 
+Al hacer clic sobre cualquier línea correspondiente a una estimación o a resultados ya 
+obtenidos sobre una OF/Fase, se mostrará un “bocadillo” que incluirá la siguiente 
+información: 
+- 
+Puesto
+Puesto
+Puesto
+Puesto: Código y descripción del puesto asociado. 
+- 
+Orden
+Orden
+Orden
+Orden: Código de la orden. 
+- 
+Fase
+Fase
+Fase
+Fase: Código de la fase. 
+- 
+Inicio Plan.:
+Inicio Plan.:
+Inicio Plan.:
+Inicio Plan.: Fecha planificada de comienzo de la OF. 
+- 
+Fin Plan.:
+Fin Plan.:
+Fin Plan.:
+Fin Plan.: Fecha planificada de fin de la OF. 
+- 
+Referencia
+Referencia
+Referencia
+Referencia: Código y denominación de la referencia asociada. 
+- 
+Desc. Ref.:
+Desc. Ref.:
+Desc. Ref.:
+Desc. Ref.: Descripción de la referencia asociada. 
+- 
+Familia
+Familia
+Familia
+Familia: Código y denominación de la familia productiva correspondiente a la 
+referencia asociada. 
+- 
+Versión
+Versión
+Versión

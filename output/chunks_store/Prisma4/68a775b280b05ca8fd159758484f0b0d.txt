@@ -1,0 +1,85 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 28
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 68a775b280b05ca8fd159758484f0b0d
+
+---
+27 
+ 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (108
+108
+108
+108): Se indica la acción a llevar a cabo al cerrar una OT con gama si no se 
+ha realizado el feedback de sus normas. 
+Existen tres opciones: 
+- 
+No se genera feedback de normas de la gama. 
+- 
+Se genera automáticamente el feedback de las normas marcándolas todas 
+como 'realizadas'. 
+- 
+Se genera automáticamente el feedback de las normas marcándolas todas como 
+'no realizadas'. 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (10
+10
+10
+109): Se definen los movimientos a generar desde la opción de 'Feedback 
+Automático' del cierre de OTs. Para cada tipo de movimiento se indica, mediante 1/0 si 
+los datos previstos pasan a reales o no. 
+Cada posición identifica un tipo de movimiento: 
+- 
+1º Mano de Obra. 
+- 
+2º Parada. 
+- 
+3º Cargos. 
+- 
+4º Materiales Externos. 
+- 
+5º Feedback de Herramientas. 
+- 
+6º Salida de Artículos. 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (110
+110
+110
+110): Se indica cómo se van a cerrar las OTs con medidor. Existen varios 
+modos de trabajo: 
+- 
+El usuario introduce la medición en la OT. Si no se ha indicado se cierra sin 
+medición. 
+- 
+El usuario introduce la medición en la OT. Si no se ha indicado no se permite 
+cerrar la orden. 
+- 
+Se toma la última medición del medidor. Si no existe se cierra sin medición. 
+- 
+Se toma la última medición del medidor. Si no existe no se permite cerrar la 
+orden. 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (111
+111
+111
+111): Se indica si el medidor debe estar asociado al activo para introducir 
+mediciones. Afecta a los siguientes procesos: 
+- 
+Mediciones directas a OTs y Feedback de normas. 
+- 
+Procesos en los que se puede introducir medición contra OT o directamente 
+contra activo: Cargos, Materiales Externos y Salidas de artículos. 
+- 
+Definición de Activos/Gamas.

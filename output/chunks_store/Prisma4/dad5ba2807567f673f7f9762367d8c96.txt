@@ -1,0 +1,44 @@
+DOC_ID: 91480480b0baffad80ce
+REL_PATH: Prisma4/P4_Manual Prisma Mobile para V14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_Manual Prisma Mobile para V14.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: dad5ba2807567f673f7f9762367d8c96
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+6 
+ 
+ 
+o OTs asignadas al usuario (al operario vinculado al mismo) 
+o OTs asignadas al usuario (al operario vinculado al mismo) y no asignadas a 
+ningún usuario 
+o OTs de la(s) unidad(es) de negocio vinculadas al usuario 
+• Filtros a aplicar en selecciones de órdenes: existen opciones de particularizar los 
+filtros para las órdenes abiertas (carga de trabajo u órdenes pendientes) y para las 
+cerradas (históricos) 
+• Intervalo de fechas por defecto: al igual que en el caso anterior, se presentan 
+opciones por defecto de los intervalos de fechas que se cargarán en estas selecciones 
+para las órdenes abiertas y cerradas. 
+Para órdenes pendientes las posibilidades son: 
+o A partir de hoy (Día actual incluido) 
+o Hasta hoy (Día actual incluido) 
+o Hoy 
+o Mes actual 
+o Próximos 30 días 
+o Próximos 7 días 
+o Semana actual 
+o Todas → Desde / Hasta 
+Y para órdenes históricas (cerradas): 
+o Mes actual 
+o Hasta hoy (Día actual incluido) 
+o Año actual 
+o Semana actual 
+• Criterios de ordenación de los resultados: posibilidad de personalizar para órdenes 
+abiertas (carga y pendientes) y cerradas (históricos) 
+• Personalización de los campos visibles en listas de solicitudes de trabajo y en el 
+detalle (acceso a la ST)

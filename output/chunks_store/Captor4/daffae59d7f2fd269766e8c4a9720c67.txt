@@ -1,0 +1,59 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: daffae59d7f2fd269766e8c4a9720c67
+
+---
+5 
+ 
+LOTES 
+Este maestro sólo permite modificaciones de los lotes ya generados en captor, tanto por 
+la generación interna como la entrada desde proveedores. La creación de nuevos lotes, 
+así como el borrado de los existentes, esta desactivada. 
+ 
+ 
+- 
+Lote
+Lote
+Lote
+Lote: código autonumérico interno que identifica unívocamente a un lote. Este 
+campo es editable ya que es el que nos permite acceder a los datos. 
+- 
+Referencia
+Referencia
+Referencia
+Referencia: referencia de fabricación asociada al lote. Dato no editable. 
+- 
+Origen de lote
+Origen de lote
+Origen de lote
+Origen de lote: existen 2 opciones: 
+o Interno: Lote generado por Captor para la Referencias seleccionada 
+o Proveedor: Lote del proveedor para la Referencia seleccionada 
+- 
+Identificador del lote
+Identificador del lote
+Identificador del lote
+Identificador del lote: Identificador externo del lote, es un texto libre que 
+identifica el lote en planta (reconocible por el usuario). 
+- 
+Cantidad Inicial
+Cantidad Inicial
+Cantidad Inicial
+Cantidad Inicial: cantidad de piezas con la que se generó el lote. Es la inicial, es 
+decir, no se actualiza según se va consumiendo posteriormente el lote. Dato no 
+editable. 
+- 
+Estado del lote
+Estado del lote
+Estado del lote
+Estado del lote: estado actual del lote. 
+- 
+Número de impresiones
+Número de impresiones
+Número de impresiones
+Número de impresiones: indica el número de veces que ha sido impreso el lote.

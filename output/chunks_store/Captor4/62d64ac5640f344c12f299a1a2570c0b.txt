@@ -1,0 +1,16 @@
+DOC_ID: a498954bd82345d31064
+REL_PATH: Captor4/C_Extracción de datos Captor para la explotación.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Extracción de datos Captor para la explotación.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 62d64ac5640f344c12f299a1a2570c0b
+
+---
+3 
+ 
+ 
+Una vez seleccionado el rango  Aceptar (5) y se generará una nueva pestaña. 
+4- En otra pestaña, se crea la tabla dinámica automáticamente. En esta pestaña 
+creada configuraremos la tabla de datos y gráficos acorde a nuestras necesidades:

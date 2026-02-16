@@ -1,0 +1,31 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 74af080f27d8ea025cce5ea9c7fd6891
+
+---
+9 
+ 
+LIMPIAR 
+Este botón permite realizar las siguientes acciones: 
+Abandonar las modificaciones realizadas sobre un registro existente (Cancelar la creación 
+de un nuevo registro, Salir de la consulta de un registro existente). 
+Si un registro existente en base de datos es modificado en alguno de sus campos, en caso 
+de pulsar este botón, aparecerá la siguiente ventana: 
+ 
+ 
+Ante este mensaje, el usuario deberá confirmar la operación pulsando el botón Sí o 
+cancelar la misma mediante el botón No. 
+ 
+ELIMINAR 
+Mediante este botón, el usuario solicita que el registro actual sea eliminado de la base de 
+datos. Previamente, deberemos haber accedido a un registro de la tabla y tener sus datos 
+visualizados en la ventana. Tras pulsar este botón, el sistema solicitará la confirmación de 
+la operación mediante la ventana siguiente: 
+ 
+ 
+Al igual que con el botón Limpiar, el usuario deberá confirmar o cancelar la operación.

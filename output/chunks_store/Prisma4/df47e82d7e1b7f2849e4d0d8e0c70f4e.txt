@@ -1,0 +1,35 @@
+DOC_ID: 1ceee9cddff218d0fa84
+REL_PATH: Prisma4/P4_RCM.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_RCM.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: df47e82d7e1b7f2849e4d0d8e0c70f4e
+
+---
+4 
+ 
+Detectabilidades RCM 
+Definición de diferentes valores para el criterio de detectabilidad RCM (evidente, se 
+puede detectar…). A cada valor le daremos un peso, que se utilizará para el cálculo del 
+factor de riesgo de cada fallo funcional. 
+ 
+ 
+ 
+Evidencia de los fallos: Se trata de describir los efectos de los fallos para establecer si la 
+aparición del fallo es evidente al personal de operación, mantenimiento, calidad, 
+usuario de un edificio… 
+- 
+¿Hay alarmas que avisen de la ocurrencia del fallo? 
+- 
+¿Se detecta inmediatamente por sí mismo o porque afecte a alguna otra 
+función? 
+- 
+¿Sus consecuencias son inmediatas? 
+- 
+¿Avisa de alguna forma? Ruidos, olores, vibraciones, calentamiento… 
+ 
+Consecuencias RCM 
+Definición de cada una de las consecuencias de un fallo funcional. A cada consecuencia 
+se le dará un peso que se utilizará para el análisis de riesgo del fallo.

@@ -1,0 +1,70 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 72
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 06979c764ec33f02c940c724989dca8c
+
+---
+71 
+ 
+La pestaña “lotes de muestreo” está relacionada con los procedimientos de control de 
+muestreo; funcionalmente, es similar a la pestaña de igual nombre que encontramos en 
+el maestro anterior: 
+ 
+ 
+La pestaña “documentos” es análoga a la que podemos encontrar en el maestro anterior. 
+ 
+ 
+FASES 
+Este maestro permite gestionar toda la información referente a las fases que 
+compondrán las órdenes de fabricación. Pueden tratarse de fases de producto acabado 
+o fases de materias primas para formar un producto mediante su unión. 
+Normalmente, la información a modelizar aquí se exporta de los ERP. Aún así, en caso de 
+que creemos nosotros mismos las órdenes y las fases, disponemos de la siguiente 
+información a introducir de manera obligatoria: 
+- 
+Orden
+Orden
+Orden
+Orden: : : : Debemos seleccionar una de las órdenes ya modelizadas en la que vamos 
+a introducir la fase. 
+- 
+Fase
+Fase
+Fase
+Fase: : : : Campo utilizado para introducir un código de fase y su correspondiente 
+denominación. El código ha de ser único. 
+- 
+Duración estándar (hh:mm)
+Duración estándar (hh:mm)
+Duración estándar (hh:mm)
+Duración estándar (hh:mm): Permite indicar el tiempo de ciclo de dicha fase y/o 
+el tiempo que se tarda en fabricar la producción estándar. Se emplea para calcular 
+la cadencia de la fase (piezas/hora). 
+- 
+Prod. estándar media
+Prod. estándar media
+Prod. estándar media
+Prod. estándar media: : : : Permite indicar el número de piezas o cantidad fabricada 
+en la duración estándar. Se utiliza para calcular la cadencia de la fase 
+(piezas/hora). 
+- 
+Cantidad total
+Cantidad total
+Cantidad total
+Cantidad total: : : : Indica la cantidad de piezas totales producidas para la fase, es 
+decir, el sumatorio de piezas buenas y malas. Es un campo no editable que no 
+podrá ser editado directamente. Únicamente se actualiza a través de piezas o 
+reportes de calidad enviados al Captor Server o mediante la edición de históricos 
+de calidades. Por defecto, su valor es 0. 
+- 
+Estado de Orden
+Estado de Orden
+Estado de Orden
+Estado de Orden: : : : Permite seleccionar un estado de orden que se le asignará a la 
+OF/Fase. Estos estados se clasificarán, principalmente, en estados abiertos y 
+cerrados, lo que afectará a la visibilidad de las fases en el terminal. Se validará que 
+se seleccione un estado existente

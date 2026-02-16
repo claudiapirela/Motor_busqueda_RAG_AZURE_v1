@@ -1,0 +1,33 @@
+DOC_ID: afea38be0972cc9475a2
+REL_PATH: Captor4/C_TAT Gestión personal y accesos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TAT Gestión personal y accesos.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ee473e39ac5f976cc049941dd162c093
+
+---
+26/02/2019 
+ 
+ 
+ 
+13 
+ 
+Una vez finalizado este proceso, cuando nos volvamos a conectar a Captor aparecerá el 
+login cuyo Usuario será el Usuario de Windows a la espera de la contraseña del Gestor de 
+Base de Datos. 
+ 
+ 
+A partir de esta validación, la conexión a la Base de Datos se hará con las credenciales del 
+Usuario conectado. 
+ 
+ 
+ 
+ 
+ 
+Tlf. 946 021 200
+Internacional: +34 946 021 200 
+info@sisteplant.com 
+www.sisteplant.com 
+©SISTEPLANT 2019 Prisma, Captor, Promind e Itracker son marcas registradas de Sisteplant en España y otros países

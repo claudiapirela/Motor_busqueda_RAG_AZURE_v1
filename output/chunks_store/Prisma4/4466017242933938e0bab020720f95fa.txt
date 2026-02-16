@@ -1,0 +1,82 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 45
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 4466017242933938e0bab020720f95fa
+
+---
+44 
+ 
+Si la clave de entidad es un código entre corchetes se sustituye por el parámetro del 
+mismo código que se pasa en la URL. 
+- Precisión
+Precisión
+Precisión
+Precisión: Número de decimales con los que se mostrarán los valores del 
+indicador en las etiquetas o tooltips. 
+- Fecha Desde Periodo a Mostrar
+Fecha Desde Periodo a Mostrar
+Fecha Desde Periodo a Mostrar
+Fecha Desde Periodo a Mostrar: Sólo tiene sentido si el indicador asociado no es 
+inmediato. Fecha Desde (en formato @Now - …) sobre el que se calcula el 
+indicador. 
+- Fech
+Fech
+Fech
+Fecha Hasta Periodo Mostrar
+a Hasta Periodo Mostrar
+a Hasta Periodo Mostrar
+a Hasta Periodo Mostrar: Sólo tiene sentido si el indicador asociado no es 
+inmediato. Fecha Hasta (en formato @Now - …) sobre el que se calcula el 
+indicador. 
+- Posición X
+Posición X
+Posición X
+Posición X: Posición X en la que se muestra el icono / etiqueta. 
+- Pos
+Pos
+Pos
+Posición Y
+ición Y
+ición Y
+ición Y: Posición Y en la que se muestra el icono / etiqueta 
+- Icono por Defecto
+Icono por Defecto
+Icono por Defecto
+Icono por Defecto. Iconos que se mostrará en el punto si no se cumple ninguna 
+condición sobre indicadores. 
+- Etiqueta por Defect
+Etiqueta por Defect
+Etiqueta por Defect
+Etiqueta por Defecto: Etiqueta que se mostrará en el punto si no se cumple 
+ninguna condición sobre indicadores. 
+- Estilo
+Estilo
+Estilo
+Estilo de la Etiqueta
+de la Etiqueta
+de la Etiqueta
+de la Etiqueta: Estilo con el que se muestra la etiqueta (tamaño, color…). 
+Este estilo lo coge de las hojas de estilo SisteplantSheetStyle.css y de 
+SisteplantSheetStyle.custom.css (si existiese) 
+- Tooltip por Defecto
+Tooltip por Defecto
+Tooltip por Defecto
+Tooltip por Defecto: Tooltip que se mostrará en el punto si no se cumple ninguna 
+condición sobre indicadores. (Para la visualización del Tooltip una vez se lance la 
+lámina, se deberá colocar el cursor sobre el icono correspondiente). 
+ 
+Segunda Pe
+Segunda Pe
+Segunda Pe
+Segunda Pestaña: 
+staña: 
+staña: 
+staña: Condiciones de Iconos de Láminas
+Condiciones de Iconos de Láminas
+Condiciones de Iconos de Láminas
+Condiciones de Iconos de Láminas 
+Se definen las condiciones sobre el valor del indic

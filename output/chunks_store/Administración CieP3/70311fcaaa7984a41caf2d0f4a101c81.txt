@@ -1,0 +1,20 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 70311fcaaa7984a41caf2d0f4a101c81
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+7 
+ 
+ 
+2.2 
+Login 
+ 
+A la herramienta se accede mediante el enlace https://awww02des.cie.lan/P3 
+(TODO: Actualizar dirección de producción) utilizando el mismo usuario y contraseña 
+que utilizamos para autenticarnos en el equipo.

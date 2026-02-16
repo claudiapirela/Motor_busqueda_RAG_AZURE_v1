@@ -1,0 +1,47 @@
+DOC_ID: d6de8915cc6e6a3f4d20
+REL_PATH: Captor4/C_ICP Integracion_C4 P4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_ICP Integracion_C4 P4.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7c8570f9d9e7db441d50875230402da2
+
+---
+5 
+ 
+PARAMETRIZACION DE CAPTOR 
+PUESTOS 
+Desde esta pestaña de “Integración Mantenimiento” de la pantalla de 
+puestos 
+se 
+asociarán los puestos Captor con los activos de Prisma. 
+- 
+Puesto en 
+Puesto en 
+Puesto en 
+Puesto en Captor
+aptor
+aptor
+aptor asociado a activo P
+asociado a activo P
+asociado a activo P
+asociado a activo Prisma
+risma
+risma
+risma. 
+ 
+ 
+- 
+Activo mantenimiento
+Activo mantenimiento
+Activo mantenimiento
+Activo mantenimiento: Código del activo de prisma que corresponde con el 
+código de puestos Captor. 
+Si se activa “Mostrar hijos del Activo
+Mostrar hijos del Activo
+Mostrar hijos del Activo
+Mostrar hijos del Activo”, el sistema muestra el código del activo padre y los 
+códigos de los activos hijos en el programa “Terminal” de Captor, al generar la solicitud. 
+De esta manera el operario podrá elegir el activo de Prisma, sobre el cual se va a generar 
+una “Solicitud de Trabajo”.

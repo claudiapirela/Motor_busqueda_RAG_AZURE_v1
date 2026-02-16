@@ -1,0 +1,70 @@
+DOC_ID: cbbc7f439bced006b6a1
+REL_PATH: Captor4/C_SFP Programación de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SFP Programación de planta.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f2b615223d38b9911b7b5230b9e2b72d
+
+---
+26/02/2019 
+ 
+ 
+ 
+7 
+ 
+- 
+Recalcular estimación
+Recalcular estimación
+Recalcular estimación
+Recalcular estimación: Permite actualizar las fechas planificadas de las fases en 
+base al plan que está siendo visualizado en el momento actual. En caso de pulsar 
+este botón, mientras se realice el recálculo, se mostrará un diálogo como el 
+siguiente informando del progreso y de los errores del servidor: 
+ 
+ 
+- 
+Deshacer
+Deshacer
+Deshacer
+Deshacer: Actualiza el tracking con la información que había antes de la última 
+modificación, independientemente de que esa modificación haya supuesto un 
+cambio sobre el Gantt o un recálculo de la estimación. 
+- 
+Rehacer
+Rehacer
+Rehacer
+Rehacer: Actualiza el tracking con los cambios realizados tras haber pulsado el 
+botón anterior. 
+- 
+Guardar
+Guardar
+Guardar
+Guardar: Permite almacenar las fechas planificadas de las fases, así como la ruta 
+final de las mismas, es decir, el puesto. Una vez guardadas, se borra el historial de 
+modificaciones. 
+- 
+Imprimir
+Imprimir
+Imprimir
+Imprimir: Permite imprimir la sección de tiempo que se está visualizando en el 
+momento actual. 
+- 
+Maximizar/Minimizar
+Maximizar/Minimizar
+Maximizar/Minimizar
+Maximizar/Minimizar: Permite realizar ambas acciones sobre la pantalla que se 
+está visualizando. 
+- 
+Salir
+Salir
+Salir
+Salir: Cierra el tracking. 
+El área de visualización mostrará una línea despegable por cada puesto indicado en los 
+parámetros de entrada; de cada una de estas líneas o nodos colgará otra dedicada a 
+mostrar las estimaciones de la planificación y las exclusiones. 
+En la parte izquierda se visualizan dos columnas: la primera incorporará, cuando 
+corresponda, un combo desplegable (símbolo +) con información relativa al puesto, 
+además del código de puesto que se podrá visualizar en primera instancia; y la segunda 
+únicamente proporcionará la denominación del puesto.

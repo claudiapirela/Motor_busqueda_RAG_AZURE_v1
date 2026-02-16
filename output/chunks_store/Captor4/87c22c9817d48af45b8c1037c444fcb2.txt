@@ -1,0 +1,44 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 18
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 87c22c9817d48af45b8c1037c444fcb2
+
+---
+08/10/2021 
+ 
+ 
+ 
+17 
+ 
+WORKPLACE TEXT PROPERTY 
+Este objeto da la opción de elegir un ratio que queramos visualizar sobre el puesto 
+asociado. Tras arrastrar el objeto hacia la lámina y soltarlo sobre cualquier zona del objeto 
+WorkplaceArea, aparecerá la siguiente ventana: 
+ 
+Como se ha comentado anteriormente, el campo Workplace seleccionará por defecto el 
+puesto asociado al objeto WorkplaceArea. El campo Category incorpora un combo de 
+selección que, por defecto, sólo dispone de la opción General Properties. En caso de tener 
+modelizados indicadores de rendimiento y/o variables analógicas, este combo 
+incorporará también la opción KPIs y/o Analog Variables para su posible selección; en 
+caso contrario, este campo únicamente podrá tomar el valor por defecto. 
+El campo Property es el que se utiliza para indicar el ratio que se desea visualizar 
+mediante este objeto. Además, es el encargado de habilitar el botón Ok, de forma que, 
+hasta que no se elija una propiedad en este campo, no podremos hacer uso de él. 
+Incorpora otro combo de selección, cuyos valores varían en función del tipo de propiedad 
+general seleccionada en el campo anterior. Así, si elegimos General Properties en el 
+campo Category, las opciones que se habilitarán en el combo serán las siguientes: 
+- 
+Actual cicle time: Ratio que indica el tiempo de ciclo del puesto asociado. Si la 
+máquina está parada o es manual, su valor será 0, al igual que si no hay ciclos 
+productivos o únicamente hay uno durante la producción. Este valor se calcula en 
+base a sus últimos 5 ciclos productivos (o menos, en caso de haberlos) dentro de 
+la producción del momento. A dicho cálculo, se le aplica una corrección para la 
+posible bajada de velocidad en el ciclo productivo del momento. Este valor se 
+actualiza periódicamente. 
+- 
+Company: Identificador que muestra el código de la compañía almacenado en 
+Captor.

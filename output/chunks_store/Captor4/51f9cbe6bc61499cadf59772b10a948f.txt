@@ -1,0 +1,17 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 69
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 51f9cbe6bc61499cadf59772b10a948f
+
+---
+utiliza para indicar el número de etiquetas que se 
+imprimirán cuando se cree un lote de la referencia. Las opciones disponibles son: 
+o No imprimir etiqueta (valor por defecto) 
+o Una etiqueta por lote: Indica que se imprimirá una etiqueta por cada lote 
+creado. 
+o Una etiqueta por unidad: Se utiliza para indicar que se imprimirá una etiqueta 
+para cada unidad de la referencia recibida.

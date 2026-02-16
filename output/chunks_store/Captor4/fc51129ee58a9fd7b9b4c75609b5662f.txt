@@ -1,0 +1,22 @@
+DOC_ID: cbbc7f439bced006b6a1
+REL_PATH: Captor4/C_SFP Programación de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SFP Programación de planta.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: fc51129ee58a9fd7b9b4c75609b5662f
+
+---
+26/02/2019 
+ 
+ 
+ 
+1 
+ 
+CONTENIDO 
+INTRODUCCIÓN ................................................................................................................. 2 
+USO DEL TRACKING DESDE CAPTORWEB Y POR PRIMERA VEZ ......................................... 2 
+TRACKING DE PLANIFICACION .......................................................................................... 3 
+FUNCIONAMIENTO ....................................................................................................... 6 
+MODIFICACION DE NODOS DE PLANIFICACIÓN .......................................................... 10

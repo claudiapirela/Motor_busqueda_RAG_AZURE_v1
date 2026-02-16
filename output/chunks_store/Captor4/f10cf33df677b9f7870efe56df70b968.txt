@@ -1,0 +1,62 @@
+DOC_ID: 9c4cf28154f99304519c
+REL_PATH: Captor4/C_SDK SDK Sisteplant development kit.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SDK SDK Sisteplant development kit.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f10cf33df677b9f7870efe56df70b968
+
+---
+8 
+ 
+(Es muy importante marcar las opciones IsUserC
+IsUserC
+IsUserC
+IsUserCreated
+reated
+reated
+reated e IsUserModified
+IsUserModified
+IsUserModified
+IsUserModified siempre que 
+hagamos alguna modificación) 
+ 
+ 
+Pongamos por ejemplo que hemos añadido un campo/columna en la tabla de Activos 
+(hemos definido el campo/columna CustomPhone
+CustomPhone
+CustomPhone
+CustomPhone) en el cual hemos dejado macadas las 
+dos opciones referentes a usercreated
+sercreated
+sercreated
+sercreated y usermodified
+usermodified
+usermodified
+usermodified. Mediante esta nueva entrada 
+podremos añadir un número de teléfono del taller encargado del activo. 
+ 
+ 
+Una vez insertados los campos deseados, hacemos click en Actions 
+Actions 
+Actions 
+Actions  Save & Sincronyze 
+Save & Sincronyze 
+Save & Sincronyze 
+Save & Sincronyze 
+Database
+Database
+Database
+Database, proceso mediante el que guardaremos los campos creados y crearemos las 
+modificaciones necesarias en nuestra base de datos 
+ 
+Nota
+Nota
+Nota
+Nota: Si se crean “entidades” nuevas, para que se puedan realizar búsquedas referentes 
+esa entidad, hay que actualizar la aplicación. 
+Una vez actualizada la aplicación las listas sencillas y complejas aparecen 
+automáticamente. 
+Si no se actualiza la aplicación se podrán utilizar los nuevos maestros creados, pero no se 
+visualizarán las búsquedas.

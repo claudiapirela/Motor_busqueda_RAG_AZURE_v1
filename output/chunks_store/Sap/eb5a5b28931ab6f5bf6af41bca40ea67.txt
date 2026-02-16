@@ -1,0 +1,63 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 23
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: eb5a5b28931ab6f5bf6af41bca40ea67
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+Campo
+Descripción
+Destinatario 
+Este campo contiene el nombre del destinatario de la orden SPOOL. 
+Este nombre se emite al imprimir sobre la portada. El valor estándar 
+para el nombre del destinatario es el nombre de usuario actual. 
+ 
+Departamento 
+Este campo contiene el nombre del departamento para la orden 
+SPOOL. Este nombre se emite al imprimir sobre la portada. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Este listado permite seleccionar una o varias órdenes de impresión para: 
+ 
+ Visualizar sus atributos: Título, nombre, usuario, fecha de creación, longitud, dispositivo de 
+salida, prioridad, portada, etc. pulsando 
+. 
+ Visualizar el documento a imprimir: 
+ 
+ Imprimirla: 
+ 
+ Borrarla(s): 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+5.3 
+Grabar un documento con formato texto o como hoja de cálculo

@@ -1,0 +1,58 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 38
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 73b6773ef0d4a2d255b4bdd8bb8a21bb
+
+---
+37 
+ 
+ 
+Siguiendo el mismo patrón que el resto de los gráficos de análisis, este informe consta de 
+los siguientes tres gráficos: 
+- 
+El gráfico superior indicará el tiempo/número de incidencias para cada puesto. 
+- 
+El gráfico inferior izquierda consiste en un desglose de tiempo/número de 
+incidencias clasificado por los diferentes tipos de marcajes no productivos para uno 
+o varios puestos. 
+- 
+El gráfico inferior derecha será el desglose de tiempo/número de incidencias 
+clasificados por referencia para uno o varios puestos. 
+ 
+Los tres gráficos por defecto mostrarán información como un gráfico ABC clasificados de 
+mayor a menor cantidad hasta un número determinado de elementos, con una última 
+columna representando el agregado de todos los elementos restantes no mostrados 
+individualmente. Se podrá configurar cada de uno de estos gráficos para determinar 
+cuántos elementos individuales se mostrarán y si se deberá ver o no la última columna 
+con la información agregada de elementos restantes. (Explicado en el punto 20) 
+Para la elaboración del informe se mostrarán los datos del turno actual a no ser que haya 
+habido un cambio de turno durante la ventana de tiempo formada entre la fecha de 
+generación del informe y los minutos hacia atrás indicados. (Explicado en el punto 20) En 
+caso de que en ese tiempo sí haya habido uno o varios cambios de turno, se considerará 
+el último turno cerrado. 
+En el caso de que entre los puestos asociados al terminal haya diferentes rangos horarios 
+a considerar derivados de estar trabajando en turnos diferentes, los puestos se agruparán 
+en los que tengan rangos horarios coincidentes, puesto que solo es significativa la 
+comparación entre los puestos de cada uno de estos grupos. 
+El gráfico de incidencias cuenta con ciertas particularidades respecto a otros gráficos. 
+- 
+Color
+Color
+Color
+Color: En el campo color se puede seleccionar el color de fondo con el que se 
+representará el grupo de OEE en el gráfico de incidencias para el análisis de turno 
+(gráfico de 5 minutos) 
+- 
+Prioridad de ordenación
+Prioridad de ordenación
+Prioridad de ordenación
+Prioridad de ordenación: En este campo debemos establecer la prioridad, de 1 a 
+10, para la ordenación del grupo de OEE cuando este se muestra apilado en las 
+barras del gráfico de incidencias. Los grupos aparecerán apilados de mayor a menor 
+prioridad (de arriba a abajo). Si coinciden en prioridad el siguiente criterio de 
+ordenación será el código del grupo. Por defecto todos los grupos tienen prioridad 
+1.

@@ -1,0 +1,32 @@
+DOC_ID: 91480480b0baffad80ce
+REL_PATH: Prisma4/P4_Manual Prisma Mobile para V14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_Manual Prisma Mobile para V14.pdf
+PAGE: 63
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 020e281f9aa8842c15af6f532dc79e51
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+63 
+ 
+ 
+ 
+ 
+ 
+Secuencia de registro de materiales externos 
+5.2.3.9 Reservas 
+El proceso de reservas (disponible exclusivamente en modo online) permite consultar y 
+reservar artículos stockables asociados a una OT para una fecha determinada. 
+La sistemática de asociación de una reserva es la misma que en otros registros, requiriendo 
+la selección del artículo stockable, en base a una ubicación (almacén) o comenzando por la 
+selección del artículo y elección del almacén en segundo término. 
+La reserva es consultable en el apartado de reservas y podrá ser gestionada por un gestor 
+de almacén para asegurar la disponibilidad del artículo en la fecha indicada. 
+ 
+ 
+ 
+Secuencia de pasos en el registro de una nueva reserva

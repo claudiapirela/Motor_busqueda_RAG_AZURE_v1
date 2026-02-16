@@ -1,0 +1,89 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 39
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 99c931eed15050b389ce7ac40d0c5b8e
+
+---
+38 
+ 
+- 
+Datos que muestra el informe de Detalles:
+Datos que muestra el informe de Detalles:
+Datos que muestra el informe de Detalles:
+Datos que muestra el informe de Detalles: Referencia, Denominación de la 
+Referencia, Puesto, Denominación Puesto, Orden, Fase, Duración, Número de 
+Microparadas. 
+ 
+INFORME DE PIEZAS PRODUCIDAS POR PUESTO 
+ 
+ 
+ 
+ 
+ 
+ 
+- 
+Puestos
+Puestos
+Puestos
+Puestos: Puestos a mostrar, se pueden introducir los que se quiera, separados 
+por; 
+- 
+Turnos
+Turnos
+Turnos
+Turnos: Turnos a mostrar, se pueden introducir los que se quiera, separados por; 
+si no se introduce ninguno, se toman todos los turnos. 
+- 
+Desde / Hasta
+Desde / Hasta
+Desde / Hasta
+Desde / Hasta: Periodo de tiempo a mostrar. 
+- 
+Referencias
+Referencias
+Referencias
+Referencias: Filtro de referencias a mostrar, se puede seleccionar una, varias o 
+todas. 
+- 
+Check 
+Check 
+Check 
+Check “Buena
+Buena
+Buena
+Buena” / Check 
+/ Check 
+/ Check 
+/ Check “Mala
+Mala
+Mala
+Mala”: Tipo de calidad a mostrar en el gráfico, hay que 
+seleccionar mínimo una, aunque se permite seleccionar las dos. 
+- 
+Check 
+Check 
+Check 
+Check “Mostrar porcentaje 
+Mostrar porcentaje 
+Mostrar porcentaje 
+Mostrar porcentaje de piezas malas
+de piezas malas
+de piezas malas
+de piezas malas”: Si se selecciona el check en el gráfico 
+aparecerá el porcentaje de piezas malas. 
+- 
+Periodo de agrupación
+Periodo de agrupación
+Periodo de agrupación
+Periodo de agrupación: Combo que permite seleccionar como agrupar el grafico, 
+por: Día / Mes / Semana / Turno. 
+- 
+Ordenes:
+Ordenes:
+Ordenes:
+Ordenes: En la segunda pestaña está el filtro de órdenes a mostrar, se puede 
+seleccionar una, varias o todas.

@@ -1,0 +1,36 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 45
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8d537d10ba5918811c566b4351b18add
+
+---
+44 
+ 
+El botón “Documentos” permitirá listar y visualizar los documentos asociados al 
+autocontrol y norma seleccionada. 
+El botón “Gráficos” permitirá cuando este seleccionada una norma, mostrar los gráficos 
+de esta sobre las muestras de los últimos 10 reportes cerrados con la norma completa 
+(no se incluye el reporte actual). 
+Plugin de avisos de autocontroles individuales. 
+Nuevo plugin que permite mostrar los avisos de autocontroles pendientes de forma 
+individual. Además, permite que se muestren antes de su lanzamiento, mediante el valor 
+que se haya configurado en la web para el preaviso por grado de avance. 
+Sisteplant.Captor.Terminal
+Sisteplant.Captor.Terminal
+Sisteplant.Captor.Terminal
+Sisteplant.Captor.Terminal.exe.config
+.exe.config
+.exe.config
+.exe.config 
+En este fichero, concretamente dentro de la sección <terminalStates>, en la primera 
+entrada correspondiente a <state name=” Initialization”… se debe comentar la entrada 
+del plugin: 
+controllerClass="WorkplaceControlProcedureWarningController" 
+Descomentando la siguiente línea correspondiente al otro plugin: 
+controllerClass="ControlProcedureWarningController" 
+Para que el cambio tenga efecto se debe actualizar la publicación del terminal y 
+reiniciarlos.

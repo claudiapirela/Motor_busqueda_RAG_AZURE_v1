@@ -1,0 +1,35 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 25
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1820cfb42252fa8db871602340d64fa1
+
+---
+24 
+ 
+OPERARIOS 
+Este maestro permite realizar la gestión de toda la información que concierne 
+directamente a los operarios, entre la que se incluyen Categorías y Grupos de operarios, 
+Incidencias de operario y grupos de incidencias. 
+ 
+CATEGORÍAS 
+Permite definir las categorías que posteriormente se van a asignar a los operarios. 
+Únicamente hay que indicar, obligatoriamente, un código y una breve denominación, 
+teniendo la posibilidad adicional de aportar una descripción detallada. 
+ 
+Esta agrupación es aplicable para la explotación de información. 
+ 
+GRUPOS DE OPERARIOS 
+En este maestro se pueden crear distintos grupos a los que pertenecerán los operarios. 
+Los campos disponibles son los mismos que los de las categorías. En la pestaña Operarios, 
+tenemos la opción de ir asociando operarios a los distintos grupos de operarios que 
+creemos. 
+ 
+ 
+OPERARIOS 
+En este maestro se dan de alta los operarios que van a reportar el parte de trabajo desde 
+el terminal y que se pueden asociar posteriormente en el maestro anterior. Para ello, hay 
+que introducir un código de Operario, una denominación y hay que asignar una Categoría.

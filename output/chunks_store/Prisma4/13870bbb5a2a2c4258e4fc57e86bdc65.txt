@@ -1,0 +1,25 @@
+DOC_ID: 782b470b513b2e5b2b9b
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v14.pdf
+PAGE: 19
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 13870bbb5a2a2c4258e4fc57e86bdc65
+
+---
+19 
+ 
+ 
+ 
+5.5 CONTADOR DE CARACTERES 
+5.5.1 EN LOS DIÁLOGOS ASOCIADOS A CAMPOS MULTILINEA 
+En los diálogos auxiliares que permiten rellenar un campo de tipo texto multilínea ahora 
+aparece un contador de caracteres (indicando la cantidad de caracteres que se han 
+escrito y la capacidad que permite ese campo en concreto). 
+ 
+5.5.2 CONTADOR DE CARACTERES EN EL WIDGET DE TEXTO 
+En el widget de textos se muestra un contador de los caracteres que ya se han escrito, se 
+actualiza según se escribe. En la zona de chat se muestra también un contador (cuyo 
+máximo de caracteres se actualizará de acuerdo con el número de caracteres que pueden 
+añadirse al texto.

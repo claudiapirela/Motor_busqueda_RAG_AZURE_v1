@@ -1,0 +1,44 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 66
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0696e149a04caea2d7a175c7c847ff02
+
+---
+está actualmente en un estado que
+que
+que
+que si limita transiciones
+si limita transiciones
+si limita transiciones
+si limita transiciones, 
+se lanzará la búsqueda de estados limitados para él, es decir, en los definidos en 
+la solapa de estados limitados del maestro de estados de orden/fase. 
+- 
+Mostrar 
+Mostrar 
+Mostrar 
+Mostrar OF
+OF
+OF
+OF/fase para este estado en el terminal
+/fase para este estado en el terminal
+/fase para este estado en el terminal
+/fase para este estado en el terminal: Se emplea para mostrar u 
+ocultar las OF/Fases en el terminal a la hora de registrarlas en un puesto. Es 
+aplicable tanto por operario como para las que estén fuera de ruta. 
+ 
+REFERENCIAS 
+Este maestro permite la generación de nuevas referencias y la edición y el borrado de las 
+existentes. En Captor, una referencia suele corresponderse generalmente con un artículo 
+y suele tener “Órdenes de fabricación” que se lanzan a la planta para fabricar un 
+determinado número de unidades de la referencia. 
+Además de para poder lanzar posteriores órdenes de fabricación, la referencia es un 
+concepto vital y central para poder llevar la trazabilidad. Cuando se registran consumos, 
+esos consumos registrados corresponden a una determinada referencia. Cuando se 
+fabrica, se fabrica una determinada referencia. La trazabilidad de Captor lleva la relación 
+entre las referencias que se han utilizado para fabricar otras referencias que, a su vez, 
+pueden ser utilizadas para construir referencias más complejas.

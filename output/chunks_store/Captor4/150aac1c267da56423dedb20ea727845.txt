@@ -1,0 +1,49 @@
+DOC_ID: fdd7708d991b8e5c2e46
+REL_PATH: Captor4/C_Análisis de ratios.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Análisis de ratios.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 150aac1c267da56423dedb20ea727845
+
+---
+5 
+ 
+POR PUESTO 
+Para sacar esta información, se puede hacer utilizando el Informe de OEE de puestos, 
+indicando en él los posibles informes de salida que están indicados “por referencia”. Otra 
+opción, es usando el Informe de OEE por referencia, explicado a continuación. 
+ 
+INFORME DE OEE POR REFERENCIA 
+- 
+Filtros
+Filtros
+Filtros
+Filtros de entrada
+de entrada
+de entrada
+de entrada: : : : Puestos; Turnos; Fecha desde; Fecha Hasta; Referencias. 
+- 
+Opciones de Informes de salida
+Opciones de Informes de salida
+Opciones de Informes de salida
+Opciones de Informes de salida: OEE por referencia y día; OEE por referencia y 
+semana; OEE por referencia y mes. 
+ 
+OEE POR OF/FASE 
+Para sacar esta información, se puede hacer utilizando el Informe de OEE de grupos de 
+puestos, o el Informe de OEE de puestos indicando en él los posibles informes de salida 
+que están indicados “por OF/Fase”. 
+ 
+DISPONIBILIDAD 
+La información relativa a la disponibilidad se puede obtener de los mismos informes en 
+los que se puede obtener el OEE. Estos son: Informe de OEE de grupos de puestos, 
+Informe de OEE de puestos, Informe de OEE por referencia, Gráfico evolución del OEE 
+por puesto, Gráfico comparativo del OEE por puesto. 
+ 
+RENDIMIENTO 
+La información relativa al rendimiento se puede obtener de los mismos informes en los 
+que se puede obtener el OEE. Estos son: Informe de OEE de grupos de puestos, Informe 
+de OEE de puestos, Informe de OEE por referencia, Gráfico evolución del OEE por puesto, 
+Gráfico comparativo del OEE por puesto.

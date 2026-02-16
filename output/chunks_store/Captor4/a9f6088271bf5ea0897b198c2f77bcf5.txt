@@ -1,0 +1,75 @@
+DOC_ID: 9c4cf28154f99304519c
+REL_PATH: Captor4/C_SDK SDK Sisteplant development kit.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SDK SDK Sisteplant development kit.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a9f6088271bf5ea0897b198c2f77bcf5
+
+---
+6 
+ 
+- 
+CompanyShared:
+CompanyShared:
+CompanyShared:
+CompanyShared: En caso de activar el check, toda la información referente a esta 
+entidad dada de alta/modificada en la Empresa Maestra, será automáticamente 
+realizada en las distintas empresas creadas 
+ 
+En segundo nivel, nos encontramos con Table ID, hace referencia a las distintas pantallas 
+que nos podemos encontrar en la Entidad (Orden de Trabajo, Orden de Trabajo Rápida, 
+Textos por OT……) 
+ 
+ 
+Este nivel también dispone de varias columnas: 
+- 
+TableID
+TableID
+TableID
+TableID: 
+- 
+TableType
+TableType
+TableType
+TableType: 
+- 
+CounterID
+CounterID
+CounterID
+CounterID: 
+- 
+HasAudit
+HasAudit
+HasAudit
+HasAudit: 
+- 
+HasClosingDateControl
+HasClosingDateControl
+HasClosingDateControl
+HasClosingDateControl: 
+- 
+HasStateChangesAudit
+HasStateChangesAudit
+HasStateChangesAudit
+HasStateChangesAudit: 
+- 
+StateControlField
+StateControlField
+StateControlField
+StateControlField: 
+- 
+IsUserCreated
+IsUserCreated
+IsUserCreated
+IsUserCreated: Campo a nivel indicativo de que se ha creado la tabla por el usuario 
+- 
+IsUserModified
+IsUserModified
+IsUserModified
+IsUserModified: Campo a nivel indicativo de que se ha modificado la tabla por el 
+usuario. 
+ 
+Finalmente, en el último nivel nos encontramos con los campos que contiene cada tabla 
+(número de OT, activo…)

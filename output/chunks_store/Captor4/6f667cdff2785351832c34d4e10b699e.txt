@@ -1,0 +1,28 @@
+DOC_ID: d6de8915cc6e6a3f4d20
+REL_PATH: Captor4/C_ICP Integracion_C4 P4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_ICP Integracion_C4 P4.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6f667cdff2785351832c34d4e10b699e
+
+---
+4 
+ 
+TIPOS DE PARADAS 
+En el caso de desear que se transmita el tiempo da parada de Prisma a Captor, se requiere 
+la creación de un catálogo de tipos de paradas que pueden o no ser operacionales 
+(supone la afección al OEE), por ejemplo, paradas por avería, cambio de formato o 
+útil/molde… 
+ 
+ 
+Este registro será una propiedad del tipo de solicitud. 
+ 
+TIPOS DE SOLICITUDES 
+El tipo de Solicitud tiene una relación directa con el estado de puesto comunicado desde 
+Captor. En este tipo de solicitud (propiedad de la Solicitud de Trabajo) se indica la 
+prioridad, clase de trabajo, taller asignado por defecto en la Solicitud asociada al mismo. 
+Si se desea la comunicación del paro, se requiere marcar la propiedad ‘Requiere Fin’, en 
+cuyo caso se activará el tipo de parada con el cual se quieren catalogar los paros 
+comunicados a Prisma desde Captor.

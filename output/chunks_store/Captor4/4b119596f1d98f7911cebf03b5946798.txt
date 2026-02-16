@@ -1,0 +1,46 @@
+DOC_ID: cb544706b05869c4dd71
+REL_PATH: Captor4/C_DAS Señales digitales y analógicas.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_DAS Señales digitales y analógicas.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 4b119596f1d98f7911cebf03b5946798
+
+---
+26/02/2019 
+ 
+ 
+ 
+2 
+ 
+INTRODUCCION 
+Este manual explica todo lo referente al módulo de señales digitales y analógicas. 
+Captor se alimenta mayoritariamente de señales, tanto digitales como analógicas, para 
+informar a los usuarios del estado de las máquinas, de los tiempos de producción/paro, 
+del estado de ciertas variables... Gracias a ellas se pueden obtener ratios que 
+posteriormente pueden ser analizados. 
+Las señales digitales son tan solo unos y ceros, que indican si la señal está activa o no. 
+Estas señales son usadas sobre todo para indicar la marcha o paro de los puestos y 
+contadores de piezas, pero también se pueden usar para justificar motivos de paro de un 
+puesto de manera automática. En el manual manager, , , , en el maestro de “Puestos” se 
+explica cómo modelizar los puestos automáticos. Posteriormente será el equipo de 
+implantación el encargado de configurar en planta lo relativo a la comunicación entre el 
+PLC y Captor. 
+Las señales analógicas son las recogidas desde dispositivos externos, termómetros, 
+rugosímetros, caudalímetros… y que posteriormente se transfieren a Captor para ser 
+monitorizadas y usadas para calcular ratios o realizar autocontroles. 
+ 
+SEÑALES ANALOGICAS 
+El CommPLC lee la variable analógica según el ciclo base de lectura indicado. Va 
+agrupando hasta que se alcance el número de segundos de agrupación que se define en 
+la configuración del CommPLC. En ese momento, el CommPLC manda una lista de 
+lecturas al Captor Server. El número de segundos de lecturas que agrupa el CommPLC se 
+define en el fichero de configuración del CommPLC y sólo se lee durante el arranque. 
+El ciclo base de lectura tiene un valor por defecto (un valor por cada variable/puesto) en 
+la configuración del CommPLC. Durante el arranque, el CommPLC intenta configurar el 
+valor de ciclo base leyéndolo del Captor Server: si no lo consigue, toma el valor por 
+defecto y sigue intentando leerlo del Captor Server hasta que lo consiga. Una vez 
+obtenido el valor del Captor Server, no se sobrescribe el valor por defecto indicado en la 
+configuración. El Captor Server decide si debe guardar cada una de las medidas en 
+función de si están dentro del rango, y del tiempo transcurrido entre medidas.

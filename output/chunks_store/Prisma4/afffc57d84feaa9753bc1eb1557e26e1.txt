@@ -1,0 +1,30 @@
+DOC_ID: b16ec447302f53381b42
+REL_PATH: Prisma4/P4_MTTO PREVENTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MTTO PREVENTIVO.pdf
+PAGE: 22
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: afffc57d84feaa9753bc1eb1557e26e1
+
+---
+21 
+ 
+Ej. Crearemos un Plan, que contendrá un activo padre y 3 activos hijos con una gama de 
+15 días. 
+El factor multiplicar será para todos los activos será 1, a excepción del último activo hijo 
+que será 2. 
+Una vez que tengamos creado el plan haremos el circuito de preventivo. 
+Nos crearemos el Plan4 en “Planes de Preventivo por fechas”. Intervalo cada 15 días, 
+días excluidos sábados y Domingos. Activos-gamas asociados. 
+CLM003 (activo nivel 4, es activo padre, factor multiplicador=1), gama asociada G15 
+30EMEBT01 (activo nivel5, hijo del activo CLM003, factor multiplicador=1, Peso de reaparto= 
+25%) 
+30EMEBT02 activo nivel5, hijo del activo CLM003, factor multiplicador=1, Peso de reaparto= 
+25%) 
+30EMEBT03 activo nivel5, hijo del activo CLM003, factor multiplicador=2 Peso de 
+reaparto= 25%) 
+ 
+ 
+Una vez creado el plan, si pinchamos en Tareas previstas, el sistema nos mostrará la 
+siguiente pantalla:

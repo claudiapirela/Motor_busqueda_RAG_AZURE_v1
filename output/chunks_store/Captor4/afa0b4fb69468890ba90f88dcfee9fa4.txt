@@ -1,0 +1,28 @@
+DOC_ID: e30a6902c010efcd4f16
+REL_PATH: Captor4/C_RDR Lector de dispositivos remotos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_RDR Lector de dispositivos remotos.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: afa0b4fb69468890ba90f88dcfee9fa4
+
+---
+3 
+ 
+La aplicación accede a la base de datos durante la fase de inicialización para obtener 
+información sobre el autocontrol que se desea rellenar, ya que Captor en la llamada a la 
+aplicación sólo proporciona el nombre del autocontrol. Este acceso se realiza a través de 
+un servicio web que nos proporciona toda la información asociada al autocontrol: sus 
+normas, el número de muestras, sus tolerancias… 
+ 
+CONFIGURACION DE LA APLICACION 
+A continuación, se explica el proceso de configuración de cada fichero junto con algunos 
+ejemplos. Cabe destacar que para los dos últimos ficheros de configuración 
+(DataInterfaces.xml y “NombrePC”.xml) debe existir una concordancia con algunos 
+nombres de normas e instrumentos de CAPTOR 
+ 
+UICONFIGURATION.CUSTOM.CONFIG 
+Este fichero configura en CAPTOR el lanzamiento de la aplicación de lectura de 
+dispositivos. Es el encargado de que aparezca el botón “Leer desde dispositivo” en 
+Captor.

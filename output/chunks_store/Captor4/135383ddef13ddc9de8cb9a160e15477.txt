@@ -1,0 +1,37 @@
+DOC_ID: eebce8f96fd76b1a3c12
+REL_PATH: Captor4/C_WFE Work Flow editor.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_WFE Work Flow editor.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 135383ddef13ddc9de8cb9a160e15477
+
+---
+12 
+ 
+ 
+POLICYACTIVITY 
+Permite ejecutar condiciones del tipo “IF xxx THEN yyy ELSE zzz” que se definen de forma 
+declarativa. Las condiciones se introducen dentro de la propiedad RuleSetReference, por 
+medio del siguiente diálogo: 
+ 
+ 
+El encadenamiento de reglas es un proceso bastante complejo y se define en detalle en 
+el siguiente artículo de la MSDN: http://msdn.microsoft.com/en-us/library/aa480193.aspx 
+ 
+Lo que viene a continuación es un resumen: 
+- 
+Un RuleSet tiene un conjunto de reglas. 
+- 
+La evaluación de cada regla puede efectuar cambios en las propiedades de las 
+actividades del workflow. Estos cambios, pueden afectar a su vez a la evaluación 
+de otras reglas (a esto se le llama reevaluación). 
+- 
+El orden en el que se evalúan y reevalúan las reglas se llama Encadenamiento. 
+- 
+Por defecto, las reglas se evalúan según su orden de prioridad, y cuando una regla 
+se evalúa, se revisan las de menor prioridad que dependan de la propiedad 
+alterada por si su evaluación hubiese cambiado. A este proceso se le llama 
+“Encadenamiento completo”, y como se puede observar, puede ser bastante 
+lento y propenso a errores (nos podemos meter en ciclos infinitos).

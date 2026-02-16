@@ -1,0 +1,37 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8f3d7c1b7f4403ef432458a4ad86d992
+
+---
+deben tener en cuenta para 
+obtener una correcta importación de datos: 
+- 
+Ruta de instalación del servicio de importación: 
+C:\Archivos de programa\Sisteplant\Sisteplant Importer Service. 
+- 
+Fichero de configuración: C:\Archivos de programa\Sisteplant\Sisteplant 
+Importer Service\Sisteplant.Importer.Service.exe.config. 
+- 
+Nombre del fichero de importación: el nombre del fichero es parametrizable, 
+aunque se propone darle el nombre “Captor”. 
+- 
+Carácter separador entre campos del fichero: el carácter separador es 
+parametrizable y se define en el fichero de configuración. 
+Los campos del fichero plano pueden venir separados por un carácter separador 
+o por la longitud fija de sus campos. La forma de determinarlo consiste en la 
+definición del carácter separador; cuando el valor de éste sea blanco o nulo, el 
+fichero será de longitud fija; en caso contrario, el carácter que pongamos como 
+separador será el que determine el principio y fin de los campos de dicho fichero. 
+- 
+Buzón de generación del fichero de OFs parametrizable en el fichero de 
+configuración: 
+C:\Archivos 
+de 
+programa\Sisteplant\Sisteplant 
+Importer 
+Service\IN.

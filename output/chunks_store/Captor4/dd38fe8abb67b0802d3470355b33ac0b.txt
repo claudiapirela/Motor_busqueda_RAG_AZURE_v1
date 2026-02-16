@@ -1,0 +1,38 @@
+DOC_ID: 648e47883afd52b11154
+REL_PATH: Captor4/C_TKG Tracking de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TKG Tracking de planta.pdf
+PAGE: 36
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: dd38fe8abb67b0802d3470355b33ac0b
+
+---
+35 
+ 
+ 
+IMPORTANTE: Este grid siempre aparecerá con todas sus columnas deshabilitadas en el 
+caso de que el puesto este parametrizado con ‘Gestión individual de operarios’. 
+Los botones de la derecha del grid permiten añadir nuevas filas y borrar filas completas. 
+El botón de añadir añadirá una fila por debajo de la fila actual. El botón de borrar se 
+habilitará cuando se seleccione una o varias filas con los botones de cabecera de filas. 
+Permitirá el borrado de más de una fila. 
+ 
+ 
+- 
+Botón Guardar:
+Botón Guardar:
+Botón Guardar:
+Botón Guardar: Guarda los cambios realizados. 
+- 
+Botón Cerrar:
+Botón Cerrar:
+Botón Cerrar:
+Botón Cerrar: Cierra el cuadro de edición dejando unicamente el gantt. 
+ 
+En ocasiones, al visualizar los datos de un turno, nos aparecerá un botón en la parte 
+inferior de la ventana indicando que existen reportes de cantidades perdidos para ese 
+turno, es decir, que existe información referente a piezas fabricadas en el turno 
+correspondiente a órdenes/fases que ya no están presentes (no fabricadas en el turno). 
+Esta pantalla es accesible cuantas veces se desee y estará disponible siempre que quede 
+alguna información pendiente de reasignar.

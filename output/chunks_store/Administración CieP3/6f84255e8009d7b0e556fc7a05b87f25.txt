@@ -1,0 +1,33 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 18
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 6f84255e8009d7b0e556fc7a05b87f25
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+18 
+ 
+ 
+4. Fechas Clave de la Oferta 
+ 
+ 
+5. Datos Económicos 
+ 
+6. Verificación 
+ 
+En la parte inferior de la pantalla se muestran los botones de Cerrar Proyecto 
+(deshabilitado) y de Guardar Información. 
+ 
+ 
+Cuando el proyecto llegue a la fase 4.x, todos los campos y el botón de Guardar 
+Información quedaran deshabilitados mientras que el botón de Cerrar Proyecto 
+aparecerá habilitado. 
+ 
+ 
+Un proyecto cerrado se puede abrir pulsando el botón de reabrir proyecto que se 
+mostrará en lugar del botón Cerrar Proyecto. Esto no provocará un cambio de fase, si 
+se desea volver a una fase anterior a la 4.x habrá que registrar una modificación.

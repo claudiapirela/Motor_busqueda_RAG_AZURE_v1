@@ -1,0 +1,35 @@
+DOC_ID: 79eb20fc7ff120a6988b
+REL_PATH: Prisma4/P4_SUPERVISION CORPORATIVA.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SUPERVISION CORPORATIVA.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6ab3f373c96ae5cb04160e56e7254f32
+
+---
+2 
+ 
+INTRODUCCION 
+Este manual tiene como finalidad explicar las posibles utilizaciones de los distintos 
+programas englobados en el módulo de Supervisión Corporativa de Prisma, así como las 
+pautas para su puesta en marcha. 
+Las principales funcionalidades de este módulo son las siguientes: 
+- 
+Cuadros de Mandos 
+ 
+En el presente documento, además, se exponen diversos ejemplos de Indicadores de 
+Gestión no estrictamente ligados a Mantenimiento pero que sí el mismo departamento 
+debe controlar para no desviarse de sus objetivos. 
+Para poder desarrollarlos el cliente debe disponer del módulo de Gestión de 
+Conocimiento. 
+Finalmente, para poder seguir el presente Anexo, es necesario haber leído previamente 
+el manual de dicho módulo: “Gestión del Conocimiento”. 
+ 
+CUADRO DE MANDO 
+UTILIDADES DE CUADRO DE MANDO 
+El cuadro de mando sirve para unir los diferentes indicadores definidos previamente y 
+mostrarlos en una tabla definida como cuadro de mando. Esto ayudara en la gestión de 
+los KPI´s de una forma global. También se utilizará como herramienta de supervisión 
+corporativa en el caso de tratarse de un grupo de plantas con los mismos criterios de 
+organización y funcionamiento.

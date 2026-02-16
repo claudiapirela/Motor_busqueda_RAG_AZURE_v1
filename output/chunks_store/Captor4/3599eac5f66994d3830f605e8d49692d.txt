@@ -1,0 +1,64 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 19
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3599eac5f66994d3830f605e8d49692d
+
+---
+18 
+ 
+- 
+Tamaño de muestra
+Tamaño de muestra
+Tamaño de muestra
+Tamaño de muestra: indica el número de muestras que pedirá el autocontrol para 
+esta norma. 
+- 
+Número de reportes anteriores a visualizar
+Número de reportes anteriores a visualizar
+Número de reportes anteriores a visualizar
+Número de reportes anteriores a visualizar: indicará el número de reportes 
+anteriores a mostrar en el reporte de autocontrol y en la edición offline. 
+- 
+Pestaña Atributo / Medición
+Pestaña Atributo / Medición
+Pestaña Atributo / Medición
+Pestaña Atributo / Medición: el funcionamiento es el mismo que en el maestro 
+de plantillas de normas. 
+- 
+Pestaña Datos gráficos
+Pestaña Datos gráficos
+Pestaña Datos gráficos
+Pestaña Datos gráficos: el funcionamiento es el mismo que en el maestro de 
+plantillas de normas. 
+- 
+Pestaña Datos extra
+Pestaña Datos extra
+Pestaña Datos extra
+Pestaña Datos extra: el funcionamiento es el mismo que en el maestro de 
+plantillas de normas. 
+ 
+Esta pestaña permite redefinir los ajustes indicados en las pestañas de normas, 
+medición/atributo y datos gráficos para un puesto o referencia/fase concretos. Consiste 
+en un grid en el que se listan como columnas todos los valores que se pueden redefinir 
+para la norma seleccionada. En el caso de un nivel de autocontrol por puesto, en la 
+primera columna se deberá indicar el puesto concreto para el que se redefinirán los 
+valores. Para los niveles de autocontroles por fase o por lote, las dos primeras columnas 
+de este grid obligarán a indicar la referencia y la fase de los lanzamientos 
+correspondientes a este nivel para los que se aplicarán los ajustes redefinidos. Cada vez 
+que se añada una nueva fila en el grid, se rellenarán en la fila para cada columna los 
+valores actuales por defecto. Dejar en una columna un valor en blanco indica que no se 
+aplicará ningún valor para el parámetro y no indicará que se deba aplicar el valor definido 
+por defecto. 
+El modo de introducción de tolerancias (porcentuales o absolutas) se adaptará al modo 
+indicado en la pestaña de medición. Además, las columnas relativas a normas de tipo 
+valor sólo serán visibles cuando aplique. 
+- 
+Pestaña Documentos
+Pestaña Documentos
+Pestaña Documentos
+Pestaña Documentos: el funcionamiento es el mismo que en el maestro de 
+plantillas de normas.

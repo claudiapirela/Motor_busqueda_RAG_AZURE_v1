@@ -1,0 +1,40 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 84
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3359e25733d1932a9c16b6a4ab2facab
+
+---
+83 
+ 
+ 
+ 
+CAMBIO DE CODIGOS MASIVOS 
+En Prisma existe un proceso que permite cambiar los códigos de cualquier concepto 
+(estados de OTs, activos, artículos…). Para realizar dicho cambio, basta con acceder al 
+programa de cambio de códigos, seleccionar el concepto a cambiar e introducir el 
+código viejo y el nuevo. Al pulsar sobre la opción se realiza el cambio de códigos en toda 
+la base de datos. 
+Mediante esta nueva funcionalidad se pretende facilitar este cambio de códigos cuando 
+se pretende realizar de manera masiva. P ej. Supongamos que partimos de una hoja 
+Excel con 3000 artículos a cambiar. En una columna aparece el código viejo y en otra el 
+nuevo. Para realizar el cambio de código de manera masiva se procederá de la siguiente 
+manera: 
+1. Incluir un nuevo campo con el metadataeditor en la tabla principal de la entidad 
+sobre la que se realice el cambio de códigos que se llame igual que el campo a 
+cambiar, pero terminado en “_New”. Así si queremos cambiar códigos de 
+artículos (entidad Item) habrá que crear un campo denominado “item_New” en 
+la tabla Item de la entidad Item. En caso de duda consultar con el departamento 
+CLM para realizar esta acción. Esta acción habrá que realizarla una única vez por 
+entidad y servirá para posteriores cambios de códigos masivos. 
+2. Utilizar la Sisteplant Import para rellenar desde la Excel el nuevo campo creado. 
+En la Sisteplant Import se selecciona la entidad sobre la que se quiere realizar el 
+cambio de códigos y se dejan únicamente las columnas correspondientes al 
+código de la entidad y la nueva columna creada. Se rellenan estas dos columnas 
+y se importa. 
+3. Al acceder al programa de cambio de códigos y seleccionar la entidad sobre la 
+que se ha realizado la importación, el programa detecta que se ha rellenado la 
+nueva columna, y se carga automáticamente la tabla con las claves de los

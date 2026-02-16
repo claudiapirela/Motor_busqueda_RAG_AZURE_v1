@@ -1,0 +1,70 @@
+DOC_ID: cac37102d75d4daee42d
+REL_PATH: Prisma4/P4_VENTAS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_VENTAS.pdf
+PAGE: 18
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7a5ac3c777c0e61eb3767a9f38b6840e
+
+---
+17 
+ 
+- 
+Cambio de la divisa
+Cambio de la divisa
+Cambio de la divisa
+Cambio de la divisa: Se calcula a fecha de factura, pero es modificable por si el cliente 
+negocia un cambio diferente. Para la divisa por defecto siempre es 1 y no es 
+modificable. Modificar el cambio (directamente o al modificar divisa/fecha) implica 
+recalcular el precio de todas las líneas de factura. 
+- 
+Estado de Factura
+Estado de Factura
+Estado de Factura
+Estado de Factura: Para facturas nuevas se sugiere el definido como estado de 
+factura por defecto en el maestro de estados. 
+- 
+El estado de factura determina si ésta es o no modificable/anulable. 
+- 
+Totales de factura de cabecera
+Totales de factura de cabecera
+Totales de factura de cabecera
+Totales de factura de cabecera: Se visualizan los totales de importe de las líneas de 
+factura, el importe IVA y el total de la factura. Todos los importes se visualizan en 
+divisa y moneda. Son datos no editables que se recalculan al insertar/eliminar líneas 
+de factura y/o al modificar la cantidad, el precio, el descuento y el IVA. 
+- 
+Origen de la factura
+Origen de la factura
+Origen de la factura
+Origen de la factura: Dato no editable que identifica si la factura se ha creado de 
+forma manual o se generó de forma automática desde contratos, órdenes de trabajo 
+o desde un proceso externo. 
+- 
+Líneas de Factura
+Líneas de Factura
+Líneas de Factura
+Líneas de Factura: Hay que indicar la fecha de factura antes de insertar líneas (para 
+cambio de divisa, si procede). Existe un diálogo de ayuda que permite introducir en 
+forma de campos los datos de una línea de factura. Se accede a la misma de forma 
+automática al insertar una línea y también mediante un botón del grid. Permite 
+avanzar/retroceder línea e insertar una línea de factura nueva pero no anular: 
+eliminar una línea de factura debe hacerse directamente sobre el grid. 
+ 
+Los chequeos y restricciones que se definen a continuación se aplican tanto en las 
+columnas como en los campos del dialogo auxiliar. 
+ 
+ 
+- 
+N.º de línea
+N.º de línea
+N.º de línea
+N.º de línea: Es un correlativo no editable. Es posible que existan “huecos” en la 
+enumeración si se eliminan líneas de factura. Al insertar una línea se asigna el nº de 
+la línea anterior + 1. 
+- 
+Concepto
+Concepto
+Concepto
+Concepto: Texto libre con el concepto de la

@@ -1,0 +1,76 @@
+DOC_ID: e665271bc7bf487a6385
+REL_PATH: Captor4/C_DMG Gestión Documental.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_DMG Gestión Documental.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6beefad1e9152f8e4fb6024640e83040
+
+---
+9 
+ 
+A nivel de terminal, puesto o referencia puede ser interesante adjuntar planos, de modo 
+que el operario pueda apoyarse en ellos para consultas: 
+ 
+Visualización de una imagen asociada a una OF-fase. 
+ 
+Las opciones que nos permite el visor, mediante la barra superior, son las siguientes: 
+- 
+Flecha hacia la izquierda
+Flecha hacia la izquierda
+Flecha hacia la izquierda
+Flecha hacia la izquierda: Desplaza el documento hacia la izquierda. Únicamente 
+está habilitado si la acción es posible. 
+- 
+Flecha hacia la derecha
+Flecha hacia la derecha
+Flecha hacia la derecha
+Flecha hacia la derecha: Desplaza el documento hacia la izquierda. Únicamente 
+está habilitado si la acción es posible. 
+- 
+Flecha hacia arriba
+Flecha hacia arriba
+Flecha hacia arriba
+Flecha hacia arriba: Desplaza el documento hacia arriba. Únicamente está 
+habilitado si la acción es posible. 
+- 
+Flecha hacia abajo
+Flecha hacia abajo
+Flecha hacia abajo
+Flecha hacia abajo: Desplaza el documento hacia abajo. Únicamente está 
+habilitado si la acción es posible. 
+- 
+Paso a página anterior
+Paso a página anterior
+Paso a página anterior
+Paso a página anterior: Vuelve una página atrás en el documento visualizado. 
+Únicamente está habilitado si la acción es posible. 
+- 
+Paso a página siguiente
+Paso a página siguiente
+Paso a página siguiente
+Paso a página siguiente: Avanza una página en el documento visualizado. 
+Únicamente está habilitado si la acción es posible. 
+- 
+Zoom in
+Zoom in
+Zoom in
+Zoom in: Acerca la visualización del documento. 
+- 
+Zoom out
+Zoom out
+Zoom out
+Zoom out: Aleja la visualización del documento. 
+- 
+Cerrar
+Cerrar
+Cerrar
+Cerrar: Cierra la ventana de visualización de documentos y vuelve al explorador 
+de documentos. 
+- 
+Maximizar/Minimizar
+Maximizar/Minimizar
+Maximizar/Minimizar
+Maximizar/Minimizar: Permite realizar ambas acciones en la ventana 
+contenedora.

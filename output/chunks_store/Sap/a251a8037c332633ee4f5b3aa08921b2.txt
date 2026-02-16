@@ -1,0 +1,36 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 19
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a251a8037c332633ee4f5b3aa08921b2
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+ 
+ 
+ 
+5.2 
+Impresión 
+ 
+El acceso a la impresión de una lista, informe, etc. se puede realizar pulsando el icono 
+correspondiente a esta función: 
+ o a través del menú: Sistema  Lista  Imprimir.

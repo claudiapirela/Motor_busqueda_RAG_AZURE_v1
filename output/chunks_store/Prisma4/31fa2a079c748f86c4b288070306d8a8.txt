@@ -1,0 +1,34 @@
+DOC_ID: 79eb20fc7ff120a6988b
+REL_PATH: Prisma4/P4_SUPERVISION CORPORATIVA.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SUPERVISION CORPORATIVA.pdf
+PAGE: 48
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 31fa2a079c748f86c4b288070306d8a8
+
+---
+47 
+ 
+Definición de Indicadores 
+Se necesita controlar el Tiempo de Parada por concepto en comparación con el ‘Gross 
+Time’ facilitado por Operaciones. 
+Para cada tipo de Parada del Grupo ‘GRUA’ se saca una ratio de paro/grosstime 
+- 
+I1 = Tiempo Paro Avería PORTAINER GRUA / GrossTime1 
+- 
+I2 = Tiempo Paro Avería PORTAINER MANIPULADOR / GrossTime 
+- 
+I3 = Tiempo Paro Avería PORTAINER EXTERNA / GrossTime 
+- 
+… 
+El Indicador totalizado seria = I0 = Σ (I1 + I2 + I3) 
+Para definir los indicadores I1, I2... seguimos el siguiente ejemplo: 
+Gross Time: Tiempo útil de operaciones = Tiempo disponible – Tiempo Paradas 
+Planificadas. 
+- 
+Horas de Operaciones – Gross Time: 
+Generamos el Medidor 
+ 
+ 
+Asociamos el medidor al Activo Prisma

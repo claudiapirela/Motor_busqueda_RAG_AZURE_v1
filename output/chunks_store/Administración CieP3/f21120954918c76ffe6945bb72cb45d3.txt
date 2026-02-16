@@ -1,0 +1,48 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: f21120954918c76ffe6945bb72cb45d3
+
+---
+Índice 
+Página 
+1. 
+INTRODUCCIÓN Y CONTEXTO ................................................... 4 
+2. 
+MANUAL DE USUARIO .............................................................. 5 
+2.1 
+Descripción básica de la interfaz ....................................... 5 
+2.1.1 Cabecera .............................................................. 5 
+2.1.2 Menú lateral ......................................................... 6 
+2.1.3 Contenido ............................................................. 6 
+2.2 
+Login ............................................................................. 7 
+2.3 
+Home / Mis Actividades .................................................... 8 
+2.3.1 Panel de gestión de la actividad ............................. 10 
+2.3.2 Panel de ejecución de la actividad .......................... 11 
+2.3.3 Panel de actividad completada/verificada ................ 15 
+2.4 
+Mis Proyectos ................................................................ 16 
+2.5 
+Información ................................................................... 17 
+2.5.1 Integración con Docuware ..................................... 19 
+2.6 
+Proyecto > Equipo .......................................................... 20 
+2.7 
+Objetivos ...................................................................... 22 
+2.8 
+Proyecto > Plan de proyecto ............................................ 25 
+2.9 
+Proyecto > Actividades ................................................... 30 
+2.10 Proyecto > Homologación PPAP ........................................ 31 
+2.11 Proyecto > Cambio de fase .............................................. 35 
+2.12 Proyecto > Lecciones ...................................................... 39 
+2.13 Lecciones ...................................................................... 41 
+2.14 Visor Multiproyecto ......................................................... 42 
+3. 
+ANEXOS ................................................................................ 43

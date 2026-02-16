@@ -1,0 +1,65 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 49
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a0a696fc6d20ef8e78f7766aea11bde7
+
+---
+48 
+ 
+La función de esta pestaña es análoga a la de la pestaña anterior, pero para tipos de 
+estado. Permite mapear motivos de paro de PLC con motivos de paro de Captor, pero no 
+es posible hacer una búsqueda por código de estado de PLC. 
+ 
+ 
+Mediante esta pestaña, podemos realizar una determinación automática del 
+subconjunto, eligiendo uno de los posibles valores: Ninguno, El primero, El último o Por 
+orden de asociación de subconjunto a puesto. 
+En la pestaña Variables Analógicas – Analógicas PLC – Puestos se pueden asociar las 
+variables analógicas de PLC con códigos de variables analógicas Captor. Esta asociación 
+será válida para el puesto que se esté editando. Debajo del grid disponemos de una ayuda 
+en la que se describe alguno de los campos que aparecen en esta pestaña. 
+ 
+ 
+Los campos de los que disponemos en esta pestaña son los siguientes: 
+- 
+Cód. PLC
+Cód. PLC
+Cód. PLC
+Cód. PLC: : : : Código que coincide con el archivo .xml de configuración del CommPLC. 
+- 
+Variable analógica
+Variable analógica
+Variable analógica
+Variable analógica: : : : Código de la variable analógica de Captor a asociar. 
+- 
+Denominación v
+Denominación v
+Denominación v
+Denominación variable analógica
+ariable analógica
+ariable analógica
+ariable analógica: : : : Denominación de la variable analógica de 
+Captor a asociar. 
+- 
+Unidad de Medida
+Unidad de Medida
+Unidad de Medida
+Unidad de Medida: : : : Unidad de medida asociada a la variable analógica; campo no 
+editable. 
+- 
+Ganancia
+Ganancia
+Ganancia
+Ganancia: Factor decimal que multiplica a la magnitud leída por el PLC. 
+- 
+Of
+Of
+Of
+Offset
+fset
+fset
+fset: Valor decimal que se suma después de multiplicar la ganancia.

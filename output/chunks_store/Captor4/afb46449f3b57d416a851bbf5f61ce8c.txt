@@ -1,0 +1,39 @@
+DOC_ID: e665271bc7bf487a6385
+REL_PATH: Captor4/C_DMG Gestión Documental.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_DMG Gestión Documental.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: afb46449f3b57d416a851bbf5f61ce8c
+
+---
+6 
+ 
+De esta forma, si quisiéramos visualizar un archivo excel, habría que especificar la 
+siguiente ruta: "%programfiles%\Microsoft Office\OFFICE11\excel.exe" %1. Del mismo 
+modo, para visualizar planos con el Autocad 2011 LT, tendríamos que indicar la siguiente 
+ruta: "%programfiles%\Autodesk\AutoCad LT 2011\acadlt.exe” %1. 
+ 
+ANALISIS 
+Con la adquisición de este módulo, en el terminal aparecerá una nueva pestaña llamada 
+Utilidades. En ella, se verán siempre por defecto todas las entidades o todos los niveles a 
+los cuales se puede añadir información: 
+- 
+Puesto
+Puesto
+Puesto
+Puesto: Será necesario seleccionar un puesto, tras lo cual se habilitará el botón 
+Mostrar Documentos (si hay alguno asociado a este nivel). 
+- 
+Fase
+Fase
+Fase
+Fase: Será necesario seleccionar un puesto. Adicionalmente, se mostrará un grid 
+con todas las OF/Fases asociadas actualmente al puesto seleccionado. Si se 
+selecciona una de ellas, podremos acceder a los documentos asociados a la 
+misma. Este grid es un tanto especial, ya que, aunque se muestran por defecto 
+únicamente las OF/Fases asociadas al puesto seleccionado, se puede alterar el 
+criterio de selección, de forma que se pueda seleccionar cualquier OF/Fase dada 
+de alta en Captor. Para alterar el criterio de selección de OF/Fases, habrá que 
+pulsar en el botón señalado en la imagen siguiente:

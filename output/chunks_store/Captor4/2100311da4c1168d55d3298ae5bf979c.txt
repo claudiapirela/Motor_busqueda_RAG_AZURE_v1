@@ -1,0 +1,54 @@
+DOC_ID: 765083da9bdf89c6a2f1
+REL_PATH: Captor4/C_QAS Calidad. Pautas de control.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_QAS Calidad. Pautas de control.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2100311da4c1168d55d3298ae5bf979c
+
+---
+9 
+ 
+CONFIGURACION DE ATRIBUTO 
+ 
+ 
+ 
+- 
+Instrumento de Medida
+Instrumento de Medida
+Instrumento de Medida
+Instrumento de Medida: : : : Instrumento que vamos a utilizar para medir en esa 
+pauta de control. Este dato lo tendremos que haber creado previamente en el 
+maestro de “Instrumentos de medición”. 
+- 
+Unidad de Medida
+Unidad de Medida
+Unidad de Medida
+Unidad de Medida: : : : Unidad en la que se va a realizar dicha medición. Ya que el 
+operario en el terminal solamente introducirá la cifra de la medición. 
+ 
+DATOS GRAFICOS 
+En la pestaña de “Datos Gráficos” tendremos que configurar los siguientes parámetros. 
+ 
+- 
+Numero de reportes a agrupar en Gráfico
+Numero de reportes a agrupar en Gráfico
+Numero de reportes a agrupar en Gráfico
+Numero de reportes a agrupar en Gráfico: : : : Numero de reportes cuyas muestras 
+se van a agrupar en los informas “Informe de carta de control” y “Grafico XR de 
+Autocontroles” dependiendo de la agrupación según norma. 
+- 
+Recorrido
+Recorrido
+Recorrido
+Recorrido: : : : Cuando del valor máximo queremos que pueda recorrer hacia abajo. 
+- 
+Valor máx
+Valor máx
+Valor máx
+Valor máximo gráfico recorrido
+imo gráfico recorrido
+imo gráfico recorrido
+imo gráfico recorrido: : : : Podremos marcar el Valor máximo en el Grafico 
+XR.

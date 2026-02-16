@@ -1,0 +1,65 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 48
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: fe15e87c36dc73f499b17f00c2bb9dc5
+
+---
+47 
+ 
+Este texto cada vez que se cambie el número de cabezales vacíos cambiará su color a rojo 
+durante un instante para llamar la atención del usuario. 
+Los chequeos que se realizan al grabar el registro de puesto son dos: si hay cabezales 
+definidos en su solapa, todas las acciones han de tener un cabezal asociado de entre los 
+definidos, y si no hay cabezales definidos, ninguna asociación deberá tener cabezales. En 
+caso de producirse algún error en estas validaciones, se mostrará un error genérico en la 
+barra de estado inferior del maestro y, si procede, un icono en cada casilla del grid con 
+error; además, si estamos en una pestaña distinta a la de asociaciones de contadores, se 
+cambiará automáticamente a ésta. 
+ 
+ 
+En la pestaña “Tipos de Calidades – Calidades PLC – Puestos”, podremos generar una 
+línea para cada una de las calidades que se quieran contabilizar en el puesto, donde se 
+definirá: 
+- 
+Código PLC
+Código PLC
+Código PLC
+Código PLC: : : : código definido en el PLC para una calidad. 
+- 
+Calidad
+Calidad
+Calidad
+Calidad: : : : Código de la calidad que se quiere contabilizar en este puesto. 
+- 
+Editable
+Editable
+Editable
+Editable: Indica si esa cantidad se podrá editar desde el terminal o no. 
+- 
+Golpes
+Golpes
+Golpes
+Golpes: determina si las cantidades entrantes de dicha calidad generan golpes de 
+puesto o no. 
+- 
+Cont. Golpes
+Cont. Golpes
+Cont. Golpes
+Cont. Golpes: Permite visualizar y cambiar el último valor registrado del contador 
+de golpes de máquina (solo para máquinas manuales y para calidades que 
+registren golpes). 
+- 
+Cabezal
+Cabezal
+Cabezal
+Cabezal: Permite asociar la calidad (contador) a un cabezal concreto de la 
+máquina; dicho cabezal debe estar previamente definido en la pestaña de 
+cabezales. 
+ 
+ 
+En la pestaña Estados de Puestos – Estados PLC – Puestos, se asociará la codificación de 
+los estados del puesto, es decir, las justificaciones automáticas de incidencias desde PLC.

@@ -1,0 +1,38 @@
+DOC_ID: 4be98899f2987716245c
+REL_PATH: Prisma4/P4_EXPLOTACION OT & PRISMET.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT & PRISMET.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: dfe06126180558dcaff37790530745af
+
+---
+8 
+ 
+PROCESOS DE ORDENES DE TRABAJO 
+CREACION DE TRABAJOS 
+En determinadas circunstancias y dependiendo del circuito de trabajos definido en cada 
+caso o de la posición o rol del usuario en la organización puede emplearse como 
+alternativa. 
+ 
+ 
+Se trata del programa con más posibilidades para la estimación de los recursos previstos 
+que son necesarios para la ejecución del trabajo. De modo resumido las pestañas e 
+información disponibles son las siguientes: 
+- 
+Pestaña principal: Muestra los datos principales y obligatorios en toda Orden de 
+Trabajo: N.º, Descripción resumida, Fecha/Hora de edición, Activo, Estado de la 
+OT, Origen… 
+- 
+Otros datos: Gama, Proveedor asignado, Proyecto, Contrato, Plan de seguridad, 
+Lista de artículos a utilizar, Descripción detallada del trabajo u incidencia, 
+Fechas previstas, Tiempo previsto de intervención… 
+- 
+Solicitudes de trabajo: En el caso de editar una OT que procede de una solicitud 
+(véase punto 2.3) se podrá visualizar en esta pestaña. Es posible que varias 
+solicitudes den lugar a una misma OT (o vincular una OT a distintas solicitudes). 
+- 
+Mano de obra prevista: Correspondiente a las horas de mano de obra 
+necesarias. Estas horas pueden estar imputadas a una persona (operario) u 
+oficio (caso de proveedores o de no asignarse el trabajo de modo personal).

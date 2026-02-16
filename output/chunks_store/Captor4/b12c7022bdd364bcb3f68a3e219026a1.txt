@@ -1,0 +1,45 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 30
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b12c7022bdd364bcb3f68a3e219026a1
+
+---
+08/10/2021 
+ 
+ 
+ 
+29 
+ 
+El grid de columnas permite seleccionar las columnas que se mostrarán y que además 
+serán elegibles por índice desde el formato. Las columnas a obtener se añadirán con el 
+botón Add y se quitarán con el botón Remove. 
+La columna inicial de índice será automáticamente calculada indicando el índice de 
+ordenación que ocupa cada una en cada momento (y con el que se hará referencia desde 
+el formato). La columna Fields to Obtain indicará el campo que se obtendrá en esa 
+posición de columna. El valor de esta columna se seleccionará a través de un combo que 
+vendrá cargado con todos los campos disponibles traducidos. 
+Los campos “From date (phase filter)” y “To date (phase filter)” permiten, por medio de 
+fechas relativas a la fecha actual, determinar el rango de presencias de fases a obtener. 
+Por otro lado, los campos “From date (kpi filter)” y “To date (kpi filter)” determinan el 
+rango de turnos a obtener para calcular el KPI de cada fase. 
+En este caso, el campo Format hará referencia a los campos definidos en el grid. 
+ 
+WORKPLACE GROUP AREA 
+Este objeto permite disponer de un área que se corresponde con un grupo de puestos de 
+trabajo modelizado previamente; sobre dicha área, se pueden incorporar más objetos 
+que se explican más adelante y que permitirán aportar información de mayor nivel de 
+detalle sobre el grupo de puestos seleccionado al hacer uso de este objeto. 
+Tras arrastrar el objeto hacia la lámina, aparecerá la siguiente ventana: 
+ 
+El campo Workplace group incorpora un combo de selección para poder elegir el grupo 
+de puestos con el que se quiere trabajar en el diseño. En este combo se muestran las 
+denominaciones de los grupos de puestos almacenadas en base de datos, no los códigos 
+del grupo puestos. 
+Adicionalmente, el campo Label permite modificar el nombre que se mostrará 
+representando al grupo de puestos elegido. Por defecto, al seleccionar un grupo de 
+puestos, este campo coge la denominación del mismo, con lo que coincide con lo que se 
+visualiza en el combo superior, pero es totalmente editable.

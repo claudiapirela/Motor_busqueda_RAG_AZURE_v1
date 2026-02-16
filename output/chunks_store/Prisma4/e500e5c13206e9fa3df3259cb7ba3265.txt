@@ -1,0 +1,39 @@
+DOC_ID: 04f366e3d9a48bfd593c
+REL_PATH: Prisma4/P4_SOFTWARE DEVELOPMENT KIT (SDK).pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SOFTWARE DEVELOPMENT KIT (SDK).pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e500e5c13206e9fa3df3259cb7ba3265
+
+---
+13 
+ 
+Será necesario que relacionemos el textbox que acabamos crear con la tabla Asset y con 
+el campo/columna CustomPhone que hemos creado mediante el programa 
+MetadataEditor, como en la captura adjunta a continuación: 
+ 
+ 
+- 
+Database: Asset 
+- 
+Field: CustomPhone 
+- 
+Datafield: Asset.CustomPhone 
+ 
+Una vez hecho esto solo nos quedaría guardar y reiniciar Prisma. Si accedemos a 
+Parametrización\Equipos\Activos veremos como un nuevo campo Teléfono aparecerá 
+en la parte inferior de la pantalla tal y como definimos en el Screen Designer y los datos 
+quedaran guardados en las tablas tal y como definimos en el Metadata Editor. 
+ 
+REPORT DESIGNER 
+Esta utilidad nos permite realizar modificaciones en los informes (o reports) que 
+veremos en la utilidad Prisma. 
+Los informes los podemos localizar dentro de la carpeta del sitio web Prisma en la 
+carpeta \Reports. Una vez ahí, se subdividen en carpetas es función a las diferentes 
+entidades de la aplicación. 
+Lo primero que encontraremos al abrir la aplicación es una ventana en la que, como en 
+el resto de las utilidades, deberemos indicar el sitio web de nuestra aplicación. El sitio 
+por defecto de la aplicación está en c:\inetpub\wwwroot\prisma, pero este puede ser 
+modificado.

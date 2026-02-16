@@ -1,0 +1,33 @@
+DOC_ID: 4b4d6733bc8e4fce799c
+REL_PATH: Captor4/C_SAA Certificados y autorizaciones.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SAA Certificados y autorizaciones.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6ad074f1aa22ccc08a771f33dbdec888
+
+---
+11 
+ 
+El diálogo validará que el operario exista mostrando un mensaje de error de no existir. 
+ 
+ 
+- 
+Si no requiere password
+Si no requiere password
+Si no requiere password
+Si no requiere password, pero si presencia
+pero si presencia
+pero si presencia
+pero si presencia: Se mostrará un diálogo en el que se 
+deberá introducir el código de operario. (Mismo que el anterior). El diálogo 
+validará que el operario exista mostrando un mensaje de error de no existir. 
+(Mismo que el anterior). Después de identificarse correctamente el sistema 
+intentará saber si el operario identificado tiene permiso para realizar la acción 
+mostrando un mensaje de error de no ser así. 
+Indicando alguna de las 3 razones posibles: 
+Autorización denegada por no inclusión en regla. 
+ 
+ 
+Autorización denegada por expiración de autorización.

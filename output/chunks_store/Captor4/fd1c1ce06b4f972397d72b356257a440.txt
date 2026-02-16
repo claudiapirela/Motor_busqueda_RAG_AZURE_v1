@@ -1,0 +1,54 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 39
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: fd1c1ce06b4f972397d72b356257a440
+
+---
+38 
+ 
+- 
+Forzar un único operario en el puesto
+Forzar un único operario en el puesto
+Forzar un único operario en el puesto
+Forzar un único operario en el puesto: : : : Permite indicar que en los puestos con el 
+modo en cuestión no pueda trabajar más de un operario de forma simultánea. Al 
+asociar un operario a un puesto de este tipo en el terminal, se desasociarían de él 
+los que ya estuviesen antes de asociar el nuevo operario. Esta regla está ligada a 
+un check que existe en el maestro de operarios que indica si se tiene en cuenta a 
+cada operario en esta lógica o no. Un operario que no se tiene en cuenta no sacará 
+a nadie al entrar ni será sacado por nadie de forma automática. Si se activa este 
+check, se deshabilita el de Gestión individual de operarios. 
+- 
+Forzar operario exclusivo en el puesto
+Forzar operario exclusivo en el puesto
+Forzar operario exclusivo en el puesto
+Forzar operario exclusivo en el puesto: Permite establecer que en los puestos con 
+este modo no se pueda trabajar con operarios que estén a la vez trabajando en 
+otros puestos. Si un operario se diese de alta en un puesto de este tipo, sería 
+automáticamente dado de baja en cualquier otro puesto en el que estuviese 
+trabajando. Esta regla está ligada al mismo check que el campo anterior. 
+- 
+Validar acciones automáticas sobre operarios
+Validar acciones automáticas sobre operarios
+Validar acciones automáticas sobre operarios
+Validar acciones automáticas sobre operarios: : : : Cualquiera de los dos checks 
+anteriores (‘Forzar un único operario en el puesto’ y/o ‘Forzar operario exclusivo 
+en el puesto’) pueden producir una acción automática sobre la presencia de 
+operarios, es decir, que al entrar un operario a un puesto se saque al que ya esté 
+(si es que lo hay) o que dicho operario salga de otro puesto. Al marcar uno o 
+ambos checks se habilita el check “Validar acciones automáticas sobre operarios”, , , , 
+marcándolo antes de realizar dichas acciones automáticas se pide confirmación 
+al operario en el terminal, mostrándole una ventana en la que se le pedirá dicha 
+confirmación, pudiéndola dar o cancelar la operación. 
+- 
+Gestión individual de operarios
+Gestión individual de operarios
+Gestión individual de operarios
+Gestión individual de operarios: : : : Check que se utiliza para habilitar los check 
+Permitir una única OF/Fase por operario en cada puesto y No permitir compartir 
+una misma OF/Fase entre varios operarios de un mismo puesto. Además de lo 
+anterior,

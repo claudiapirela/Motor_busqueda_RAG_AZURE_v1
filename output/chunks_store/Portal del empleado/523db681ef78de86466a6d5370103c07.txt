@@ -1,0 +1,12 @@
+DOC_ID: 6172fbec3d88797941b9
+REL_PATH: Portal del empleado/2024_07_11 Manual de Solicitud de Ausencias por Días_ver1.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_07_11 Manual de Solicitud de Ausencias por Días_ver1.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 523db681ef78de86466a6d5370103c07
+
+---
+Y puede Autorizar o Denegar estas ausencias, ya sea individualmente pinchando en cada día 
+solicitado o bien usando los botones de “Autorizar todas” o “Denegar todas”

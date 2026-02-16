@@ -1,0 +1,41 @@
+# Environment variables (SECRETOS - NUNCA subir)
+.env
+.env.local
+.env.*.local
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+*.parquet
+*.faiss
+output/ai_search_documents.jsonl
+output/embeddings.parquet
+
+# Logs
+*.log
+logs/

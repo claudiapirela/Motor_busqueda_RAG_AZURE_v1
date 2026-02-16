@@ -1,0 +1,76 @@
+DOC_ID: b29988e08c3e5bb47a70
+REL_PATH: Captor4/C_Manual Webservices.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Manual Webservices.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6217bb456c1130c245e96dd3b8f64f80
+
+---
+2 
+ 
+INTRODUCCION 
+Un Servicio Web es una colección de protocolos y estándares que sirven para 
+intercambiar datos entre aplicaciones. Distintas aplicaciones de software desarrolladas 
+en lenguajes de programación diferentes, y ejecutadas sobre cualquier plataforma, 
+pueden utilizar los servicios Web para intercambiar datos en redes de ordenadores como 
+Internet. 
+ 
+PASOS PREVIOS A UTILIZAR LA TABLA EXCEL DE TRASPASO DE 
+DATOS 
+Desde Sisteplant
+Sisteplant
+Sisteplant
+Sisteplant se han desarrollado un par de ficheros capaces de interactuar con la 
+aplicación mediante Web Services. 
+ 
+SISTEPLANTIMPORT.XLS 
+En la ruta de instalación de Captor en la carpeta \\UTILS
+UTILS
+UTILS
+UTILS\ encontraremos un documento 
+Excel será con el nombre SisteplantImport.xls
+SisteplantImport.xls
+SisteplantImport.xls
+SisteplantImport.xls. 
+En primer lugar, necesario que nos aseguremos que la ejecución de macros se encuentra 
+habilitada en Excel. Para ello accederemos a: 
+\Herramientas
+Herramientas
+Herramientas
+Herramientas\Macros
+Macros
+Macros
+Macros\Seguridad
+Seguridad
+Seguridad
+Seguridad\ 
+ 
+ 
+Cerraremos Excel y volveremos a abrir el fichero SisteplantImport.xls.
+SisteplantImport.xls.
+SisteplantImport.xls.
+SisteplantImport.xls. 
+Un error muy clásico a la hora de ejecutar el traspaso de datos es que falten librerías 
+auxiliares a Excel. En ese caso se han de descargar del siguiente enlace, seleccionando 
+uno u otro en función del sistema operativo que tenga nuestro equipo: 
+http://www.microsoft.com/downloads/details.aspx?displaylang=es&FamilyID=993c0bcf
+http://www.microsoft.com/downloads/details.aspx?displaylang=es&FamilyID=993c0bcf
+http://www.microsoft.com/downloads/details.aspx?displaylang=es&FamilyID=993c0bcf
+http://www.microsoft.com/downloads/details.aspx?displaylang=es&FamilyID=993c0bcf
+-3bcf
+3bcf
+3bcf
+3bcf-4009
+4009
+4009
+4009-be21
+be21
+be21
+be21-27e85e1857b1
+27e85e1857b1
+27e85e1857b1
+27e85e1857b1 
+ 
+El ejecutable debe instalarse en el equipo que va a lanzar la hoja Excel, no en el servidor

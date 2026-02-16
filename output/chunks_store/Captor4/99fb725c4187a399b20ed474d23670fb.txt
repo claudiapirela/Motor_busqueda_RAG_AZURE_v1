@@ -1,0 +1,83 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 57
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 99fb725c4187a399b20ed474d23670fb
+
+---
+OEE por Referencia, Orden y día/semana/mes
+Informe de OEE por Referencia, Orden y día/semana/mes 
+- 
+Informe de OEE por referencia
+Informe de OEE por referencia
+Informe de OEE por referencia
+Informe de OEE por referencia 
+- 
+Informe de microparadas
+Informe de microparadas
+Informe de microparadas
+Informe de microparadas 
+PERDIDAS DE VELOCIDAD POR BAJO RENDIMIENTO 
+Por grupos de puesto
+Por grupos de puesto
+Por grupos de puesto
+Por grupos de puesto 
+- 
+Informe de OEE de Grupos de Puestos
+Informe de OEE de Grupos de Puestos
+Informe de OEE de Grupos de Puestos
+Informe de OEE de Grupos de Puestos 
+- 
+Informe de OEE por Orden y día/semana/mes
+Informe de OEE por Orden y día/semana/mes
+Informe de OEE por Orden y día/semana/mes
+Informe de OEE por Orden y día/semana/mes 
+- 
+Informe de OEE por Referencia, Orden y día/semana/mes
+Informe de OEE por Referencia, Orden y día/semana/mes
+Informe de OEE por Referencia, Orden y día/semana/mes
+Informe de OEE por Referencia, Orden y día/semana/mes 
+Por puesto
+Por puesto
+Por puesto
+Por puesto 
+- 
+Informe de OEE de Puestos
+Informe de OEE de Puestos
+Informe de OEE de Puestos
+Informe de OEE de Puestos 
+- 
+Informe de OEE por Orden y día/semana/mes
+Informe de OEE por Orden y día/semana/mes
+Informe de OEE por Orden y día/semana/mes
+Informe de OEE por Orden y día/semana/mes 
+- 
+Informe de OEE por Referencia, Orden y día/semana/mes
+Informe de OEE por Referencia, Orden y día/semana/mes
+Informe de OEE por Referencia, Orden y día/semana/mes
+Informe de OEE por Referencia, Orden y día/semana/mes 
+- 
+Informe de OEE por referencia
+Informe de OEE por referencia
+Informe de OEE por referencia
+Informe de OEE por referencia 
+ANALISIS DE LAS INCIDENCIAS DE UNA MAQUINA 
+Por grupos de puesto
+Por grupos de puesto
+Por grupos de puesto
+Por grupos de puesto 
+- 
+Informe de Marcajes de Grupos de Puestos
+Informe de Marcajes de Grupos de Puestos
+Informe de Marcajes de Grupos de Puestos
+Informe de Marcajes de Grupos de Puestos 
+- 
+Informe de Grupos de Marcajes de Grupos de puestos
+Informe de Grupos de Marcajes de Grupos de puestos
+Informe de Grupos de Marcajes de Grupos de puestos
+Informe de Grupos de Marcajes de Grupos de puestos 
+- 
+Informe agrupado de tiempos de estados

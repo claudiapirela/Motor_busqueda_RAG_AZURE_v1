@@ -1,0 +1,39 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 35
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7f6e5113cd5fd9a3e7ba2ae5ba000df7
+
+---
+34 
+ 
+ 
+ 
+- 
+Golpes acumulados (sólo lectura): Muestra el valor que tenía el contador tras el 
+último reporte manual de golpes. Este valor se refiere a la lectura del contador de 
+la máquina, que es un contador parcial que puede resetearse. Puede no coincidir 
+con la cantidad total de golpes que se han dado en ese puesto. 
+- 
+Incremento (sólo lectura): La diferencia entre el valor que tenía el contador de 
+piezas y el que tendrá si se aplica el nuevo valor. 
+ 
+ESTADO DE PUESTO 
+Este botón permite acceder al estado de reposo. Este botón resulta imprescindible para 
+acceder al estado de reposo cuando se configura una lámina como estado de reposo. 
+Acceso a esta opción: Control de puesto/ Estado de puesto
+Control de puesto/ Estado de puesto
+Control de puesto/ Estado de puesto
+Control de puesto/ Estado de puesto 
+ 
+ 
+Para configurar la lámina de reposo habrá que modificar la situación de reposo de 
+‘Sisteplant.Captor.Terminal.exe.config’. 
+ 
+Al abrir el estándar nos encontramos: 
+ 
+ 
+Habría que comentar las dos líneas de ‘plugin’ y añadir la del plugin de monitorización

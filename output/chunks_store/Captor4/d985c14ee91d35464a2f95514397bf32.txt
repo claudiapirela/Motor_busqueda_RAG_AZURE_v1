@@ -1,0 +1,46 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 44
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d985c14ee91d35464a2f95514397bf32
+
+---
+43 
+ 
+- 
+Parámetro de la acción: 
+Parámetro de la acción: 
+Parámetro de la acción: 
+Parámetro de la acción: Campo que se habilita en función de la Acción que se elige 
+con anterioridad, es decir, no toda regla personalizada puede requerir de un 
+parámetro de acción. De esta forma, nos encontramos con las siguientes posibles 
+situaciones: 
+o Si elegimos “sacar todos los operarios como Acción”, se habilitará este campo 
+para que podamos introducir, si lo deseamos, un valor numérico que reflejará 
+el tiempo de cortesía, el cual indicará que se sacará del puesto a todos los 
+operarios que superen este valor en dicho puesto; si la presencia de un 
+operario en todos los puestos de la planta es inferior a este tiempo, éste 
+permanecerá en el puesto. 
+o En caso de elegir “Cambiar estado”, deberemos indicar aquí el estado al que 
+queremos que se pase a partir del momento de ejecución de la acción. La 
+Acción indicada cortará el estado actual e iniciará un nuevo estado del tipo 
+indicado. El estado seleccionado tiene que ser un estado productivo si el 
+estado de origen era productivo, y un estado no productivo si el estado de 
+origen era de paro. Si se quiere indicar un estado de arranque o paro al que 
+se quiera pasar independientemente del estado anterior del puesto, esta 
+acción se puede encadenar a una acción de arranque o paro que se ejecute 
+anteriormente. 
+o Al elegir “justificar estado actual”, deberemos indicar uno de los estados 
+modelizados con el que se justificará el estado actual. Al igual que con la 
+opción anterior, el estado seleccionado tiene que ser un estado productivo si 
+el estado de origen era productivo, y un estado no productivo si el estado de 
+origen era de paro. Tratar de justificar un estado productivo con uno de paro 
+o viceversa provocará un error en tiempo de ejecución. 
+o Si elegimos “Ejecutar WorkFlow de usuario”, habremos de indicar el workflow 
+que se ejecutará en la Acción cuando se produzca el Evento. 
+ 
+En la pestaña “Estados previos al evento” aparece un grid en el que se pueden indicar los 
+estados previos en los que tiene que estar un puesto para que la regla se ejecute

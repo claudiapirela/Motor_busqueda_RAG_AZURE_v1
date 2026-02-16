@@ -1,0 +1,47 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 36
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 80a14ad5c80440199780d092563e03fc
+
+---
+35 
+ 
+En el caso de normas de una única muestra, habrá una correspondencia directa entre 
+normas del grid de normas y el de valores anteriores. Los colores, cuando se trate de una 
+única muestra se comportarán igual que en el modo de edición desglosada. En cambio, 
+cuando se esté en este modo de edición agrupado y la norma requiera más de una 
+muestra, el color se tratará de un resumen de estado de todas las muestras que 
+representa la fila de norma. 
+Las columnas seguirán representando autocontroles, pero sólo se mostrará el icono de 
+notas en la cabecera cuando el reporte correspondiente tuviera notas de autocontrol. 
+A nivel de celda se mostrará el icono de nota cuando la norma correspondiente tuviera 
+una nota asociada o en caso de representar una única muestra, en caso de tener la 
+muestra una nota asociada (si representa más de una norma, no hay nota de norma, pero 
+sí una nota de muestra, no se mostrará el icono de nota porque la celda no representa la 
+muestra). 
+ 
+CONFIRMACION DE MUESTRA ERRONEA 
+Funcionalidad añadida al plugin que permite parametrizar la solicitud de confirmación. 
+En caso de solicitar la confirmación pedirá la escritura de una nota al introducir un valor 
+erróneo de manera opcional u obligatoria. 
+ 
+ 
+Al rellenar muestras asociadas a las normas del autocontrol con valores erróneos o 
+atributos incorrectos, dependiendo del parámetro de compañía “Solicitar confirmación 
+al introducir valores erróneos”, se solicitará o no al usuario que confirme dichos valores: 
+- 
+0: Sin confirmación
+Sin confirmación
+Sin confirmación
+Sin confirmación: no será necesario confirmar las muestras erróneas. 
+- 
+1: Con confirmación y nota opcional
+Con confirmación y nota opcional
+Con confirmación y nota opcional
+Con confirmación y nota opcional: será necesario confirmar por parte del 
+usuario los valores erróneos y mediciones incorrectas. Podrá añadir de manera 
+opcional una nota a la muestra desde el mismo diálogo de confirmación.

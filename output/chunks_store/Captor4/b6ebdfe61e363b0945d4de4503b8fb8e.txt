@@ -1,0 +1,19 @@
+DOC_ID: c7d5a3ab1370dba87443
+REL_PATH: Captor4/C_Resumen_Características_Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Resumen_Características_Autocontroles.pdf
+PAGE: 1
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b6ebdfe61e363b0945d4de4503b8fb8e
+
+---
+DIFERENCIAS AUTOCONTROLES 
+Manual 
+ 
+ SISTEPLANT, S.L. 
+Realizado por: Equipo de consultores de Sisteplant 
+Todos los derechos reservados. Queda prohibida cualquier reproducción total o parcial de este manual, 
+sin permiso escrito del autor, por cualquier medio. 
+ 
+“Made in Spain in the Basque Country"

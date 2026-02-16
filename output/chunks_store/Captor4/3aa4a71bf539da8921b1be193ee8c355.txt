@@ -1,0 +1,40 @@
+DOC_ID: d6de8915cc6e6a3f4d20
+REL_PATH: Captor4/C_ICP Integracion_C4 P4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_ICP Integracion_C4 P4.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3aa4a71bf539da8921b1be193ee8c355
+
+---
+11 
+ 
+ 
+ 
+Las solicitudes visualizadas (en la pantalla de asociar la incidencia a una solicitud abierta) 
+son: 
+- 
+Solicitudes de Trabajo abiertas
+Solicitudes de Trabajo abiertas
+Solicitudes de Trabajo abiertas
+Solicitudes de Trabajo abiertas con estado distinto a Convertida a OT y Rechazada 
+- 
+Solicitudes de Trabajo convertidas a OT
+Solicitudes de Trabajo convertidas a OT
+Solicitudes de Trabajo convertidas a OT
+Solicitudes de Trabajo convertidas a OT con OT no cerrada, no rechazada, ni 
+finalizada. 
+ 
+ 
+- 
+Se selecciona la solicitud
+selecciona la solicitud
+selecciona la solicitud
+selecciona la solicitud a la cual se le va a asociar la incidencia. La solicitud 
+seleccionada aparece en gris. 
+- 
+Se clica e el botón “Aceptar
+Aceptar
+Aceptar
+Aceptar”.

@@ -1,0 +1,47 @@
+DOC_ID: b5c8b4f0fe00e5bfc7de
+REL_PATH: Captor4/AN_Manual de Usuario.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\AN_Manual de Usuario.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 83503ef84c60bdb28dcfc1f29b3f26eb
+
+---
+5 
+ 
+El cliente deberá ofrecer una serie de datos para que desde Sisteplant sepan todo lo que 
+concierne a dicha solicitud. Estos datos son los siguientes: 
+ 
+ 
+Tipo solicitud trabajo: En este apartado el cliente especifica el fin de su solicitud. Clasificaremos 
+la solicitud como: 
+- 
+Consulta: Cuando queramos comunicar a CLM cualquier tipo de duda/consulta sobre el 
+producto. 
+- 
+Cursos: Cuando queramos comunicar a CLM nuestro interés en asistir a una formación 
+de producto (en Sisteplant o en cliente). 
+- 
+Instalación: Cuando queramos comunicar a CLM que se requiere de una instalación. 
+- 
+Misceláneo: Cuando queramos comunicar a CLM cualquier tipo de consulta ajena al 
+producto. 
+- 
+Proceso critico parado: Cuando queramos comunicar a CLM un proceso critico parado en 
+el sistema. 
+- 
+Error: Cuando queramos comunicar a CLM un error en el sistema. 
+- 
+Error urgente: Cuando queramos comunicar a CLM un error urgente en el sistema. 
+- 
+Sugerencia de mejora: Cuando queramos comunicar a CLM una sugerencia de mejora en 
+el sistema para futuras versiones. 
+- 
+Sistema parado: Cuando queramos comunicar a CLM que tenemos el sistema parado. 
+Activo: El cliente debe especificar sobre cuál de todas sus licencias/activos se realiza la petición. 
+A través de la lupa puede consultar todas las licencias adquiridas en una tabla y a través del 
+esquema, en formato de árbol. 
+Denominación: Incluir una muy breve descripción del problema. 
+Descripción: Este campo está destinado a que el cliente describa de forma más precisa el 
+problema que tiene o la consulta que quiere realizar.

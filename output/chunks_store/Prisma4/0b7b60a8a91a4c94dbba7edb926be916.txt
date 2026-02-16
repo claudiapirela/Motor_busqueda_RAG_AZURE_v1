@@ -1,0 +1,39 @@
+DOC_ID: 1ceee9cddff218d0fa84
+REL_PATH: Prisma4/P4_RCM.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_RCM.pdf
+PAGE: 22
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0b7b60a8a91a4c94dbba7edb926be916
+
+---
+21 
+ 
+ANALISIS EVENT TRACK 
+El objetivo del análisis EventTrack es determinar relaciones causales entre 
+eventos/sucesos e indicadores para un activo en un periodo de tiempo. Esto es, cómo 
+influyen eventos puntuales en la evolución temporal de indicadores de un activo (y sus 
+hijos). 
+A la hora de registrar los eventos podemos hacerlo de 3 maneras: 
+- 
+Si el evento corresponde a alguna entidad que queda almacenada en la base de 
+datos, podremos seleccionar la aparición del evento en el momento de obtener 
+el gráfico mediante un Filtro Dinámico de Eventos. 
+- 
+Si el evento sucede en un momento, como consecuencia de una actividad en 
+Prisma, pero después de la cual no queda registro de este (por ejemplo, un 
+activo / gama que cambia de frecuencia), definimos en patrón de eventos de 
+base de datos para que, en el momento que se realice el cambio, registre el 
+evento. 
+- 
+Si el evento no tiene reflejo en base de datos, pero se puede calcular en un 
+momento determinado (por ejemplo, OTs que llevan abiertas más de un 
+determinado tiempo), el sistema permite definir un evento de verificación 
+periódica. Además de definir el evento, habrá que programar su cálculo 
+(mediante la utilidad “TaskLauncher”) 
+- 
+Si el evento, no tiene reflejo en una actividad de la aplicación, el sistema permite 
+registrarlo manualmente, mediante un “Evento Manual”. De esta manera 
+podemos registrar como evento cualquier suceso ajeno a la aplicación, que nos 
+interese reflejar y asociarlo a un activo para realizar un análisis de su impacto.

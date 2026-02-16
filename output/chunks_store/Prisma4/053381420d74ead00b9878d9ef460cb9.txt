@@ -1,0 +1,32 @@
+DOC_ID: d4227abe54f6d0d6a098
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v12.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v12.pdf
+PAGE: 15
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 053381420d74ead00b9878d9ef460cb9
+
+---
+15 
+ 
+4.9 OTRAS MEJORAS EN LA ORDEN DE TRABAJO 
+Disponibles en versión 7 y superiores: 
+1. Visualización de documentos procedentes de gamas (aparte de los asociados 
+directamente a Ots) (disponible desde versión 7, rel. 11 en adelante) 
+2. Reporte de medidores desde Ots: por parámetro (aplica a reléase 11 en adelante) 
+1. De cualquier medidor 
+2. De medidores vinculados al activo de la OT 
+En este caso supone la inclusión en la configuración mobile (proceso de Prisma) 
+la opción de mediciones en la OT. 
+Disponibles en versión 8: 
+3. Edición de la fecha y hora de edición e las órdenes (aplica a todas las releases desde 
+la última de Prisma 3 (8.2.1). 
+4. Reporte secuenciado de normas (transición): aplica a todas las releases de Prisma 
+desde la última de Prisma 3. Permite reportar de modo secuenciado las normas si 
+necesidad de retornar a la lista de normas. 
+ 
+5. Edición de fechas en reportes de materiales varios y de cargos (disponible en versión 
+8 y para todas las releases desde la última de Prisma 3) 
+Nueva barra de comandos 
+para reporte en transición

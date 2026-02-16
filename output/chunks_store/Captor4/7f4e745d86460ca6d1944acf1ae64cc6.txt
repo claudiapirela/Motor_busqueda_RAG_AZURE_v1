@@ -1,0 +1,26 @@
+DOC_ID: a498954bd82345d31064
+REL_PATH: Captor4/C_Extracción de datos Captor para la explotación.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Extracción de datos Captor para la explotación.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7f4e745d86460ca6d1944acf1ae64cc6
+
+---
+7 
+ 
+5- Una vez pinchado en Grabar, aparecerá una ventana informando del número de 
+informe patrón. 
+ 
+CREAR PATRÓN DEL EXCEL A EXPORTAR DESDE CONSULTAS 
+En Modelización/Utilidades/Personalización/Consultas elegir la SQL sobre la cual se 
+quieren exportar los datos. 
+1- Pinchar en Lanzar Consulta 
+ 
+ 
+2- Se abre una ventana. Pinchar en Grabar. 
+ 
+ 
+ 
+Aparecerá de nuevo el mensaje informando del número de Informe creado.

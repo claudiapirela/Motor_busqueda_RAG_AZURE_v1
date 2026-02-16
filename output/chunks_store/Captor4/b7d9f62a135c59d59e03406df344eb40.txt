@@ -1,0 +1,34 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b7d9f62a135c59d59e03406df344eb40
+
+---
+8 
+ 
+ 
+ 
+BARRA COMUN DE ICONOS 
+Es la línea de botones que simbolizan las operaciones más habituales que se pueden 
+realizar a lo largo de los diferentes menús y pantallas de la aplicación. Se visualiza en la 
+parte superior de la ventana. 
+ 
+ 
+Esta barra permite al usuario localizar rápidamente los iconos que realizan una función 
+común y saber en qué lugar de la aplicación se encuentra, ya que bajo los iconos que 
+conforman la barra se muestra la ruta de la pantalla. La “miga” muestra cómo se accede 
+a través del menú a la pantalla actual. La barra común de iconos está compuesta por los 
+elementos que se comentan en los apartados posteriores. 
+ 
+GUARDAR 
+Pulsando este botón, el usuario indica al sistema que considera válidos los datos 
+introducidos por él y solicita que sean grabados en la correspondiente tabla. Si el 
+programa detecta que alguno de los datos es inválido, se lo hará constar al usuario 
+mediante el correspondiente mensaje, debiendo proceder éste a corregir los mismos 
+antes de volver a solicitar que sean archivados. Si los datos introducidos son válidos, el 
+programa grabará el registro y limpiará la ventana, de forma que quede preparada para 
+la introducción de nueva información.

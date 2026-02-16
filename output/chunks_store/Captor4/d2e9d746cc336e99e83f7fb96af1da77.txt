@@ -1,0 +1,33 @@
+DOC_ID: d6de8915cc6e6a3f4d20
+REL_PATH: Captor4/C_ICP Integracion_C4 P4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_ICP Integracion_C4 P4.pdf
+PAGE: 15
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d2e9d746cc336e99e83f7fb96af1da77
+
+---
+14 
+ 
+MODELIZACION PRISMA 
+Desde la aplicación Prisma deberemos realizar una serie de modificaciones en la 
+modelización para poder asociar los KPI´s registrados en Captor, a un medidor asociado 
+a un activo, creado en Prisma. Crearemos un medidor en Prisma, donde iremos 
+registrando el valor procedente del KPI de Captor. Dicha medición podrá hacerse de 
+forma relativa, absoluta o variable; esto es, podremos ir registrando el acumulado de 
+tiempo en una misma variable, o podremos indicarle si queremos que cada vez que lea 
+registre un valor absoluto, o si la variable de lectura va a ser una variable analógica 
+directamente. 
+ 
+ 
+Una vez definido el medidor, lo asociaremos al activo correspondiente de Prisma, al cual 
+queramos asociar el KPI (Indicador de Rendimiento Captor). 
+ 
+A los finales de turnos de Captor, éste enviará el acumulado de los los últimos X días que 
+le marquemos en la modelización. 
+Tlf. 946 021 200
+Internacional: +34 946 021 200 
+info@sisteplant.com 
+www.sisteplant.com 
+©SISTEPLANT 2019 Prisma, Captor, Promind e Itracker son marcas registradas de Sisteplant en España y otros países

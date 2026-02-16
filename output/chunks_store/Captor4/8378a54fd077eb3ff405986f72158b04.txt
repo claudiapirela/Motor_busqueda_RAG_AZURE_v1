@@ -1,0 +1,23 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 26
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8378a54fd077eb3ff405986f72158b04
+
+---
+25 
+ 
+CONTROL DE PUESTO 
+En esta pestaña se encuentra todo lo relativo al funcionamiento de los puestos manuales, 
+así como para la justificación manual de las paradas que se produzcan en los puestos. 
+ 
+ARRANCAR UN PUESTO MANUAL 
+- 
+Control de puesto. 
+- 
+Se selecciona el puesto que se quiere arrancar. 
+- 
+Arrancar. Se generará un nuevo corte en la línea de tiempos del puesto.

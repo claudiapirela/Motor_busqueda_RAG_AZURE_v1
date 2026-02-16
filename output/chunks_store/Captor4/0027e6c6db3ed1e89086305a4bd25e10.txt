@@ -1,0 +1,27 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 54
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0027e6c6db3ed1e89086305a4bd25e10
+
+---
+- 
+Color
+Color
+Color
+Color: Permite seleccionar un color de fondo con el que se representará el estado 
+de puesto en cuestión tanto en el terminal como en la monitorización. 
+- 
+Grupo de OEE
+Grupo de OEE
+Grupo de OEE
+Grupo de OEE: : : : Permite indicar el grupo de OEE en el que se ha de incluir el estado 
+durante el cálculo del OEE. 
+La pestaña “Tipos de Calidades-Calidades PLC – Estados” es similar a la que encontramos 
+de idéntico nombre en el maestro de Puestos. Mediante la misma, podemos generar una 
+línea por cada tipo de calidad que deseamos contar en el puesto, introduciendo el código 
+del PLC que emplearemos para ellos y un código para cada tipo de Calidad, tras lo cual 
+nos aparecerá también la denominación de dicho tipo de calidad.

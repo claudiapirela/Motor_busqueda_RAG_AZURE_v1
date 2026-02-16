@@ -1,0 +1,26 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 16
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 43d9b8a9aee24803a3928856c01ccc59
+
+---
+15 
+ 
+QUITAR OF/FASE (CON CABEZALES) 
+Existen dos maneras de quitar OF/Fases cuando el puesto tiene cabezales: 
+Seleccionando los cabezales: 
+- 
+Al seleccionar un cabezal, nos filtra las OF/Fases presentes en ese cabezal. 
+- 
+Seleccionando la OF/Fase y pulsando en quitar daremos de baja esa OF de ese 
+cabezal. 
+Seleccionando las OF/Fases 
+- 
+Sin seleccionar un cabezal, seleccionar una OF/Fase de la lista. 
+- 
+Pulsar en Quitar se dará de baja la referencia de todos los cabezales en donde 
+estuviese dada de alta:

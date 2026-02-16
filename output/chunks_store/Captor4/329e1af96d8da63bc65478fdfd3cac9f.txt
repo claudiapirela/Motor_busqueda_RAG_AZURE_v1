@@ -1,0 +1,19 @@
+DOC_ID: e30a6902c010efcd4f16
+REL_PATH: Captor4/C_RDR Lector de dispositivos remotos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_RDR Lector de dispositivos remotos.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 329e1af96d8da63bc65478fdfd3cac9f
+
+---
+13 
+ 
+ 
+ 
+En este caso recibe directamente los valores de las primeras dos columnas y calcula el 
+tercero. En función de los valores de las tolerancias introducidas en Captor se mostrarán 
+diferentes colores. Hay que tener en cuenta que a la medida que viene de los dispositivos 
+se le sumarán automáticamente los valores correctivos si así se ha definido en los ficheros 
+de configuración.

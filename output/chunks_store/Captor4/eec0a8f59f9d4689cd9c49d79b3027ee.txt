@@ -1,0 +1,19 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: eec0a8f59f9d4689cd9c49d79b3027ee
+
+---
+(Fases)
+ManufacturingPhase (Fases)
+ManufacturingPhase (Fases)
+ManufacturingPhase (Fases) 
+Si un determinado dato que se obtiene en la importación existe ya en cualquiera de las 
+cuatro entidades anteriores, el sistema lo actualizará, salvo alguna excepción que se 
+comenta a continuación. 
+En cuanto a la información obtenida sobre órdenes de fabricación, se realizarán las 
+siguientes comprobaciones:

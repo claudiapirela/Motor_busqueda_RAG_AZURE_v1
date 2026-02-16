@@ -1,0 +1,45 @@
+DOC_ID: 1b8b6b149819633aad8f
+REL_PATH: Prisma4/P4_ANALISIS DE RESULTADOS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ANALISIS DE RESULTADOS.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 18b395cc1afe59c9df25d39aa20ca532
+
+---
+11 
+ 
+INFORMACION PARA OBTENER 
+Se diferencian los siguientes tipos de movimientos: 
+• OTs: Mano de obra, cargos, materiales externos y herramientas del proveedor 
+• Contratos de Servicios: Cargos generados directamente desde un contrato de 
+servicios: cargos a activos generados al aplicar la parte fija y cargos que se 
+generan automáticamente en el cierre de OTs si así se ha indicado en la 
+definición del contrato. 
+ 
+Nota: Los movimientos creados manualmente en una OT con contrato no aparecen bajo 
+este tipo sino como ‘OTs’. 
+• Activos: Movimientos (cargos/materiales externos) sin OT directos a activos. 
+• Albaranes no facturados. 
+• Facturas: Se acumula el importe de las líneas de factura (cantidad * precio) y los 
+gastos manuales de las mismas. 
+• Gastos asociados a Facturas: Acumula el importe de los gastos. Se tratan de 
+manera separada a las facturas (aunque su tipo de movimiento será el mismo) 
+porque los gastos que no repercuten no se recogen en la línea de factura y, 
+además, es posible asociar gastos de un proveedor diferente al de la factura. 
+ 
+Nota: Por este motivo el mismo N.º de factura podría aparecer asociado a varios 
+proveedores. 
+• Abonos. 
+• Entradas de Almacén 
+ 
+TIPOS DE INFORMES 
+Todos los informes: 
+• Solo aparecen los tipos de movimiento con importe. 
+• Las OT sin importe, tiempos… No aparecen en el informe (opción detalle). 
+• El intervalo de fechas se aplica a las fechas de imputación de los diferentes 
+movimientos. 
+ 
+Nota: En los movimientos de compras el intervalo de fechas se aplica a la fecha del 
+albarán (si no está facturado) o a la de la factura. Por este motivo podría ocurrir que,

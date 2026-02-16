@@ -1,0 +1,44 @@
+DOC_ID: 79eb20fc7ff120a6988b
+REL_PATH: Prisma4/P4_SUPERVISION CORPORATIVA.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SUPERVISION CORPORATIVA.pdf
+PAGE: 20
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ec6404176e0e7c98dc169c7fce805e12
+
+---
+19 
+ 
+Cumplimiento del Preventivo Lanzado por Clase de Trabajo (CUMP) 
+En este caso, de lo que se trata es de obtener una ratio que nos proporcione la 
+información relativa al grado de cumplimiento del preventivo que se ha lanzado a 
+planta. Es decir, trabajaremos con 2 indicadores con los cuales después operaremos: 
+- 
+Número de Órdenes de Preventivo Lanzadas por Clase de Trabajo (NOTS) 
+- 
+Número de Órdenes de Preventivo Realizadas por Clase de Trabajo (NOTRE) 
+ 
+De aquí en adelante, se describirá la forma de obtener ambos indicadores y a 
+continuación obtendremos un tercero fruto de la operación entre ambos. Es importante 
+tener en cuenta que lo que deseamos es obtener el cumplimiento por Clase de Trabajo 
+- 
+NOTS: Número de Órdenes de Preventivo Lanzadas por Clase de Trabajo 
+ 
+Como deseamos obtener la salida de información por Clase de Trabajo, la Entidad 
+Principal deberá ser esta misma. No obstante, es necesario filtrar pues sólo deseamos 
+conocer el cumplimiento de determinadas clases de Trabajo Preventivas, en nuestro 
+caso 02M: PREVENTIVO ORDINARIO y 21: PREVENTIVO LEGAL. 
+Una vez definida la Entidad Principal utilizaremos la Entidad de Cálculo Órdenes de 
+Trabajo, la Tabla Relación con Principal seguirá siendo Órdenes de Trabajo al igual que 
+la Tabla Cálculo Operación. 
+ 
+Por último, contaremos el número de Órdenes de Trabajo, teniendo en cuenta la Fecha 
+Prevista Máxima en función de Tolerancias. 
+- 
+Número de Órdenes de Preventivo Realizadas por Clase de Trabajo 
+ 
+Para hallar el N.º de Órdenes de Preventivo Realizadas trabajaremos igual que en el 
+caso anterior, contando número de OTs, la única diferencia es que no deseamos contar 
+todas, sino aquellas que están realizadas. 
+En nuestro caso, se consideran realizadas aquellas cuyo estado es 14: OT REALIZADA.

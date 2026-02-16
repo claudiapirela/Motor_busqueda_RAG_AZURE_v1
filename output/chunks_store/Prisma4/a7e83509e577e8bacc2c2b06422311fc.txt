@@ -1,0 +1,27 @@
+DOC_ID: 91480480b0baffad80ce
+REL_PATH: Prisma4/P4_Manual Prisma Mobile para V14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_Manual Prisma Mobile para V14.pdf
+PAGE: 19
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a7e83509e577e8bacc2c2b06422311fc
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+19 
+ 
+ 
+ 
+En este sentido existen métodos complementarios como son: 
+a) Configuración de número máximo de descargas al actualizar maestros. Por defecto 
+está definido en 200 pero es un valor que puede ser ajustable en la configuración 
+del producto, y se espera llevar a parámetros en versiones próximas. 
+b) Filtros asociados al rol de usuario: permiten acotar la visualización y descarga de 
+tanto los Activos como de las Solicitudes y Ordenes de Trabajo. En el caso de los Activos puede basarse en una búsqueda asignada al rol de usuario con una segmentación parcial de los activos, y también de la visualización de una rama de activos y de 
+todos los elementos de dicha rama (hijos, nietos ,…). 
+c) Unidades de Negocio asociadas al usuario (rol): también delimitarán tanto la visualización de Activos, Ordenes de Trabajo y Almacenes. 
+ Para acotar más las órdenes representadas se puede recurrir a las búsquedas con 
+restricción de fechas, estados, … en la propia aplicación Prisma Mobile.

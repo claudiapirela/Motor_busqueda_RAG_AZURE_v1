@@ -1,0 +1,47 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ee854ba31b718f7a903d25ac6e6e0925
+
+---
+08/10/2021 
+ 
+ 
+ 
+8 
+ 
+Como se puede apreciar en la imagen superior, las opciones de Captor Edit sheet 
+properties…, Save sheet y Save sheet as… está deshabilitadas hasta que dispongamos de 
+alguna lámina en la zona de diseño, ya sea una nueva o una ya guardada previamente. 
+Tras proceder a abrir una nueva lámina, nos aparecerá la siguiente ventana, sobre la que 
+disponemos de la siguiente información a introducir: 
+ 
+ 
+- 
+Name: Debemos especificar un nombre para la lámina; de lo contrario, no se 
+habilitará el botón Ok para comenzar el diseño. 
+- 
+Description: Podemos aportar información adicional sobre la lámina que vamos a 
+diseñar. 
+- 
+Zoom mode: 
+o None: funcionamiento como hasta ahora, la lámina no va a ajustar el zoom 
+de ninguna manera, sino que cogerá el que tiene el visor. 
+o Show real size (1:1): al cargar la lámina, ésta se mostrará en su tamaño 
+real. 
+o Fit to show sheet completely: carga la lámina ocupando el máximo tamaño 
+del visor viéndose la lámina completa. 
+o Fit to minimize margins: reduce los márgenes al mínimo. Normalmente en 
+este caso hay scroll. 
+- 
+Height: Altura que tendrá la lámina en pixels; por defecto, su valor es 800. 
+- 
+Width: Anchura que tendrá la lámina en pixels; por defecto, su valor es 600. 
+Los botones que aparecen debajo del campo de texto de la descripción permiten 
+modificar los estilos y propiedades por defecto de los formatos de relleno, bordes, 
+sombra y texto de los objetos y figuras de selección de posiciones de útiles que se 
+incorporen posteriormente a la lámina.

@@ -1,0 +1,35 @@
+DOC_ID: b16ec447302f53381b42
+REL_PATH: Prisma4/P4_MTTO PREVENTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MTTO PREVENTIVO.pdf
+PAGE: 40
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6bf9c4c949fc22bf9a5096ebcc038c4b
+
+---
+39 
+ 
+Se pueden presentar casos en los que sobre el mismo activo y en el mismo día se 
+presenten dos tareas. En tal caso se muestran superpuestas en su celda 
+correspondiente. 
+ 
+ 
+Situando el cursor sobre una de las cuadrículas se obtiene más información acerca de la 
+tarea: tipo de tarea, activo, gama, fecha calculada (por la planificación), fecha de 
+realización (si se desplaza), máximas y mínimas (calculadas con la calculada y las 
+tolerancias). Las operaciones posibles son las siguientes: 
+• Desplazamiento de una tarea calculada: pinchando con el ratón y arrastrando a 
+otro día del mismo activo. En estos casos la fecha de realización se modifica a la 
+nueva fecha a la que se desplaza la tarea. 
+• Exclusión de una tarea: estas tareas no darán lugar a una OT. 
+o Haciendo doble clic en la cuadrícula correspondiente a la tarea a excluir. 
+o Haciendo clic con el botón derecho del ratón y seleccionando ‘Excluir 
+tarea’ del menú emergente. 
+• Inclusión de una tarea: estas tareas se emitirán como OT’s. 
+o Haciendo doble clic en la cuadrícula correspondiente a la tarea. 
+o Haciendo clic con el botón derecho del ratón y seleccionando ‘Incluir 
+tarea’ del menú emergente. 
+ 
+La confirmación de las modificaciones se realiza con el botón de guardar, al igual que en 
+el caso del apartado anterior.

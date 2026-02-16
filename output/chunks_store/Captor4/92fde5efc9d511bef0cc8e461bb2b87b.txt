@@ -1,0 +1,90 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 41
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 92fde5efc9d511bef0cc8e461bb2b87b
+
+---
+40 
+ 
+- 
+Desde / Hasta
+Desde / Hasta
+Desde / Hasta
+Desde / Hasta: Periodo de tiempo a mostrar. 
+- 
+Puestos
+Puestos
+Puestos
+Puestos: Filtro de puestos a mostrar, se puede seleccionar una, varias o todas. 
+- 
+Tipos de Calidades
+Tipos de Calidades
+Tipos de Calidades
+Tipos de Calidades: Filtro de tipos de calidades a mostrar, se puede seleccionar 
+una, varias o todas. 
+- 
+Check 
+Check 
+Check 
+Check “Mostrar porcentaje
+Mostrar porcentaje
+Mostrar porcentaje
+Mostrar porcentaje”: Si se selecciona este check en el grafico se muestra 
+también el porcentaje del tipo de pieza seleccionada sobre las totales. 
+- 
+Referencias
+Referencias
+Referencias
+Referencias: Filtro de referencias a mostrar, se puede seleccionar una, varias o 
+todas. 
+- 
+Fases
+Fases
+Fases
+Fases: Selección de fases, se puede introducir una o las que se quiera separadas 
+por; 
+ 
+ 
+INFORME DE CANTIDADES POR PUESTO 
+ 
+ 
+INFORMACION PARA OBTENER EN EL INFORME 
+- 
+Desde / Hasta
+Desde / Hasta
+Desde / Hasta
+Desde / Hasta: Periodo de tiempo a mostrar. 
+- 
+Puestos
+Puestos
+Puestos
+Puestos: Puesto del cual vamos a obtener el gráfico. 
+- 
+Buenas
+Buenas
+Buenas
+Buenas: Cantidad de piezas buenas. 
+- 
+Malas
+Malas
+Malas
+Malas: Cantidad de piezas malas. 
+- 
+Totales
+Totales
+Totales
+Totales: Cantidad de piezas totales. 
+- 
+Gráfico
+Gráfico
+Gráfico
+Gráfico: En este ejemplo hemos seleccionado mostrar el porcentaje. 
+ 
+En la parte superior encontramos el gráfico, las cantidades agrupadas por la calidad de 
+las piezas. 
+En la parte inferior una tabla indicando la cantidad total de piezas y el porcentaje 
+agrupado por la calidad de las piezas.

@@ -1,0 +1,31 @@
+DOC_ID: 8d7ba0537913c8f604c2
+REL_PATH: Prisma4/P4_GESTION DE COMPRAS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE COMPRAS.pdf
+PAGE: 37
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: dddcacafd03c8d589611fab380c5c5a4
+
+---
+36 
+ 
+GESTION DE FACTURAS 
+FACTURACIÓN AUTOMATICA 
+ 
+Desde esta pantalla se podrá hacer una facturación automática, a partir de un albarán o 
+varios albaranes dependiendo de la selección realizada. 
+El filtro de albaranes permite seleccionar los registros a cargar en el gris. 
+Como condición adicional en los filtros, se añade siempre que el albarán no esté ya 
+totalmente facturado y que su estado permita facturas. Estas condiciones se chequean 
+cuando se indica un albarán directamente en la tabla y también se usan como búsqueda 
+por defecto. 
+El usuario debe tener permiso sobre todas las unidades de negocio de las líneas de 
+albarán. Desde el proceso de facturas, podrá facturar las líneas de sus unidades de 
+negocio independientemente del resto, pero desde el proceso automático se considera 
+el albarán completo. 
+Se cargan los registros seleccionados ordenados por proveedor/albarán. Un flag indica 
+si el albarán está parcialmente facturado. El importe que se indica es el del albarán: si 
+está parcialmente facturado no se verá reflejado el importe de las facturas ya 
+existentes. Los registros se cargan con el check de generar factura activado. Un botón 
+‘Cambiar Criterio’ permite cambiar el criterio de las filas de la lista seleccionadas.

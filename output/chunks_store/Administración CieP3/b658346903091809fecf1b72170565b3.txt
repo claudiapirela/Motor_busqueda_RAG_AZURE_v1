@@ -1,0 +1,22 @@
+DOC_ID: 2b7b1814273b538288c9
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Usuario.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Usuario.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: b658346903091809fecf1b72170565b3
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+11 
+ 
+ 
+ 
+ 
+Algunos resultados son obligatorios y otros opcionales. Cuando el resultado es 
+opcional y no se entrega, la herramienta requerirá introducir el motivo: 
+ 
+ 
+ 
+Existen dos tipos de resultados: de registro y documentales.

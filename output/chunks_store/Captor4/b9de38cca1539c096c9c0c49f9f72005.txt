@@ -1,0 +1,37 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b9de38cca1539c096c9c0c49f9f72005
+
+---
+12 
+ 
+fabricadas y el tiempo estándar de fabricación de la OF/Fase de la referencia) /T. 
+Prod: Tiempo productivo (sumatorio de todos los estados productivos) /T. No 
+Prod: tiempo no productivo (sumatorio de todos los estados no productivos). 
+ 
+También podremos obtener este informe por detalle de turno o detalle de turno y los 
+operarios que han estado trabajando por turno. 
+ 
+ 
+- 
+Datos que 
+Datos que 
+Datos que 
+Datos que muestra el informe
+muestra el informe
+muestra el informe
+muestra el informe: Puestos: Código del Puesto /Turno /Referencias. 
+Referencias fabricadas en el puesto /Orden /Fase /Previstas: cantidades previstas 
+(se calcula teniendo en cuenta el tiempo de estado productivos, con el tiempo 
+estándar de fabricación de la OF/fase de la referencia.) /Buenas: piezas buenas 
+fabricadas /Malas: Piezas malas fabricadas /%Cantidad: Piezas Totales Reales/ 
+Piezas Totales previstas /T. Previsto: tiempo previsto (se calcula teniendo en 
+cuenta las piezas totales fabricadas y el tiempo estándar de fabricación de la 
+OF/Fase de la referencia) /Duración: Tiempo de la OF/fase en el puesto por turno 
+/T. Prod: Tiempo productivo (sumatorio de todos los estados productivos) /T. No 
+Prod: tiempo no productivo (sumatorio de todos los estados no productivos).

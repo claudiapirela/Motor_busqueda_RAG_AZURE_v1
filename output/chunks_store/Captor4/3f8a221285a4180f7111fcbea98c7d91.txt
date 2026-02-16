@@ -1,0 +1,38 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 26
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3f8a221285a4180f7111fcbea98c7d91
+
+---
+08/10/2021 
+ 
+ 
+ 
+25 
+ 
+WORKPLACES TRACKER 
+Este objeto proporciona la posibilidad de mostrar, en el modo visor, la historia productiva 
+de un puesto o conjunto de puestos. 
+Tras arrastrar el objeto hacia la lámina y soltarlo sobre cualquier zona de esta, aparecerá 
+la siguiente ventana: 
+ 
+ 
+En la lista de la izquierda, aparecerán todos los puestos seleccionables de los cuales 
+podemos obtener un seguimiento. A la derecha, aparece una lista en vacío en la cual se 
+irán incorporando los puestos que hayamos elegido para realizar el seguimiento. 
+Los dos botones que aparecen entre ambas listas son los que se utilizan para realizar 
+tanto la incorporación de puestos de la lista seleccionable a la lista de puesto a 
+monitorizar como la supresión de puestos a visualizar de la segunda lista. Estos botones 
+se irán habilitando en función de la lista de la cual se tenga seleccionado un puesto. 
+Asimismo, es posible la selección múltiple en ambas listas. 
+El campo Qualities to exclude in the Chart permite introducir los códigos de las calidades 
+que se desean excluir en el cálculo de la producción acumulada en real del gráfico 
+productivo acumulado. Las calidades se especifican separadas por “;”. 
+El campo Automatic refresh cycle (seconds) incorpora un selector de tiempo para 
+introducir, si se desea, un valor de tiempo que indicará el ciclo de tiempo durante el cual 
+la aplicación refrescará la información mostrada. En caso de no especificar ningún valor 
+y dejar el valor por defecto 0, el tracker no dispondrá de refresco automático y habrá que

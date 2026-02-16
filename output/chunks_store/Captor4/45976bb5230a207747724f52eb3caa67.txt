@@ -1,0 +1,50 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 21
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 45976bb5230a207747724f52eb3caa67
+
+---
+20 
+ 
+La definición de lanzamiento periódico se compondrá de bandas, que indicarán una 
+condición de duración de la banda y las condiciones del modo de lanzamiento del 
+autocontrol durante la banda. Estas bandas se irán turnando secuencialmente en orden 
+y una vez terminado con todas ellas se seguirán ejecutando cíclicamente aquellas que 
+tengan informado el campo de “Es ciclo”. 
+La definición de lanzamiento por eventos se compondrá también de bandas, que 
+indicarán unas condiciones de lanzamiento por evento que estarán siempre activas. Se 
+permitirá además dejar los programas vacíos con lo que no se lanzaría el autocontrol 
+automáticamente. 
+ 
+ 
+ 
+El grid de definición de programa tendrán las siguientes columnas: 
+- 
+Tipo de lanzamiento
+Tipo de lanzamiento
+Tipo de lanzamiento
+Tipo de lanzamiento: dice el tipo de lanzamiento que tendrá (aplica a periódicas 
+y por evento). 
+- 
+Descripción
+Descripción
+Descripción
+Descripción: hace un resumen de todas las opciones seleccionadas para el 
+lanzamiento (aplica a periódicas y por evento). 
+- 
+Es Ciclo
+Es Ciclo
+Es Ciclo
+Es Ciclo: indica qué bandas serán tenidas en cuenta en sucesivas iteraciones del 
+programa de lanzamiento. 
+Cuando se selecciona una fila del grid de definición del programa; se cargará su definición 
+en la parte inferior de “Definición de lanzamiento” y se permitirá su modificación. 
+Dependiendo del modo de lanzamiento seleccionado cambiará la introducción de datos 
+para ajustarse a lo requerido por el modo. 
+Dependiendo de la clase de autocontrol (en pestaña de datos generales) el programa de 
+lanzamiento permitirá jugar con diferentes modos de lanzamiento periódicos y por 
+eventos.

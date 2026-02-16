@@ -1,0 +1,12 @@
+DOC_ID: 6172fbec3d88797941b9
+REL_PATH: Portal del empleado/2024_07_11 Manual de Solicitud de Ausencias por Días_ver1.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_07_11 Manual de Solicitud de Ausencias por Días_ver1.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6203f04dcf83ce39286a0d2fb3516037
+
+---
+En el calendario se seleccionan los días a solicitar, día a día, en este caso la semana del 15 al 19 
+de julio, que se quedan marcados con la leyenda de la ausencia seleccionada

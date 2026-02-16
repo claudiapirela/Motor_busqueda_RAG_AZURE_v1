@@ -1,0 +1,83 @@
+DOC_ID: fdd7708d991b8e5c2e46
+REL_PATH: Captor4/C_Análisis de ratios.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Análisis de ratios.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a606922738f60d9be69064cd234b829c
+
+---
+4 
+ 
+INFORME GRAFICO DE OEE DE GRUPOS DE PUESTOS 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Grupos de puestos; Turnos; Fecha desde; Fecha Hasta. 
+- 
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación: Periodo mensual, semanal, diario o por turno. 
+ 
+POR PUESTOS 
+INFORME DE OEE DE PUESTOS 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Puestos; Turnos; Fecha desde; Fecha Hasta. 
+- 
+Opciones de Informes de salida
+Opciones de Informes de salida
+Opciones de Informes de salida
+Opciones de Informes de salida: Informe de OEE por día; Informe de OEE por 
+semana; Informe de OEE por mes; OEE por OF/Fase y día; OEE por OF/Fase y 
+semana; OEE por OF/Fase y mes; OEE por referencia, OF/Fase y día; OEE por 
+referencia, OF/Fase y semana; OEE por referencia, OF/Fase y mes. 
+ 
+INFORME GRAFICO DE OEE DE GRUPOS DE PUESTOS 
+- 
+Filtros
+Filtros
+Filtros
+Filtros de entrada
+de entrada
+de entrada
+de entrada: : : : Puestos; Turnos; Fecha desde; Fecha Hasta. 
+- 
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación: Periodo mensual, semanal, diario o por turno. 
+ 
+GRAFICOS 
+GRAFICO DE EVOLUCIÓN DEL OEE POR PUESTO 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Fecha inicio; Fecha fin; Turnos; Puestos. 
+- 
+Opciones de 
+Opciones de 
+Opciones de 
+Opciones de agrupación
+agrupación
+agrupación
+agrupación: Periodo anual, mensual, semanal o diario. 
+ 
+GRAFICO COMPARATIVO DEL OEE POR PUESTO 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Fecha inicio; Fecha fin; Turnos; Puestos. 
+ 
+OEE POR REFERENCIA 
+POR GRUPOS DE PUESTOS 
+Para sacar esta información, se puede hacer utilizando el Informe de OEE de grupos de 
+puestos, indicando en él los posibles informes de salida que están indicados “por 
+referencia”. Otra opción, es usando el Informe de OEE por referencia, explicado a

@@ -1,0 +1,37 @@
+DOC_ID: b16ec447302f53381b42
+REL_PATH: Prisma4/P4_MTTO PREVENTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MTTO PREVENTIVO.pdf
+PAGE: 45
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 11b4264c960500619dd5eb8e3181c73f
+
+---
+44 
+ 
+DIARIO DE GAMAS PREVISTAS 
+Este informe visualiza las gamas que están previstas de emisión con fecha posterior a la 
+última planificación, pues su interés radica para todo aquel trabajo que no ha sido 
+planificado. 
+ 
+INFORME DE GAMAS RETRASADAS 
+Informe sobre las Gamas cuya ejecución sufre retraso. 
+En primer lugar, será necesario establecer al responsable del lanzamiento de la 
+planificación. En función de la estructura de la empresa, de sus unidades de 
+ 
+CONSULTA DEL CALENDARIO PREVISTO DE UN ACTIVO 
+En esta consulta gráfica se pueden visualizar los trabajos de uno, varios u todos los 
+activos de la empresa. 
+ 
+ 
+La opción de ‘Incluir activos hijos’ permite la visualización de todos los activos a partir 
+del activo principal de la estructura. En el eje ‘y’ se representa el año/mes mientras que 
+en el ‘x’ se muestra el día del mes. La convención de colores seguidas para las 
+cuadrículas es la misma que la explicada en el apartado 2.4. También se permiten las 
+mismas operaciones (desplazamientos, exclusiones e inclusiones) que las mencionadas 
+en dicho apartado, afectando en esta ocasión a las tareas del(os) mes(es) modificado(s). 
+ 
+CONSULTA DEL CALENDARIO PREVISTO DE UN PLAN DE PREVENTIVO 
+Esta consulta es similar a la anterior pero aplicable a los Planes de Preventivos definidos 
+en el módulo de Modelización.

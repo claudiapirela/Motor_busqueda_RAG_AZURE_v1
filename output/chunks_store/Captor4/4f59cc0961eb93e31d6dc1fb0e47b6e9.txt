@@ -1,0 +1,61 @@
+DOC_ID: 9496aa2aa01d961835f7
+REL_PATH: Captor4/C_MLG Mensajería.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MLG Mensajería.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 4f59cc0961eb93e31d6dc1fb0e47b6e9
+
+---
+3 
+ 
+En la pestaña de Destinatarios, se puede definir una lista de destinatarios. 
+- 
+Grupo de agentes
+Grupo de agentes
+Grupo de agentes
+Grupo de agentes: Grid para indicar los grupos de agente (destinatarios) válidos 
+para el tipo de mensaje. 
+- 
+Lista de destinatarios cerrada
+Lista de destinatarios cerrada
+Lista de destinatarios cerrada
+Lista de destinatarios cerrada: Al marcar el check se obliga a que el envío sea a 
+toda la lista, es decir, no se permitirá seleccionar libremente los destinatarios de 
+la lista, se enviará a todos. 
+ 
+GRUPOS DE AGENTES 
+El maestro de grupos de agentes sirve para definir los grupos de agentes capaces de 
+enviar mensajes. 
+ 
+ 
+Los datos para tener en cuenta son: 
+- 
+Grupo de agentes
+Grupo de agentes
+Grupo de agentes
+Grupo de agentes: Código y denominación del grupo de agentes. 
+- 
+Descripción
+Descripción
+Descripción
+Descripción: Descripción del grupo de agentes. 
+- 
+Lista de agentes integrantes del grupo
+Lista de agentes integrantes del grupo
+Lista de agentes integrantes del grupo
+Lista de agentes integrantes del grupo: Grid para indicar la lista de posibles 
+agentes. Dispositivo, Grupo de dispositivos, Puesto, Grupo de puestos, Usuario, 
+Rol, Agente externo. 
+ 
+ 
+En la pestaña “Tipos de mensajes enviables” se definen los tipos de mensajes que se 
+pueden enviar, de los previamente modelizados: 
+- 
+Tipo de mensaje
+Tipo de mensaje
+Tipo de mensaje
+Tipo de mensaje: Grid para indicar los tipos de mensaje válidos para los grupos de 
+agentes. El tipo de mensaje seleccionado determinará tanto la prioridad de este 
+como la lista de destinatarios.

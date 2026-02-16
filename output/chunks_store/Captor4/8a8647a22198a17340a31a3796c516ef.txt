@@ -1,0 +1,58 @@
+DOC_ID: a7a409a4accfaad04356
+REL_PATH: Captor4/C_Carga Masiva desde Excel.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Carga Masiva desde Excel.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8a8647a22198a17340a31a3796c516ef
+
+---
+3 
+ 
+- 
+Al seleccionar el botón de conexión, debemos introducir los datos de conexión 
+necesarios para poder conectar la Excel a nuestro sistema
+sistema
+sistema
+sistema. 
+ 
+ 
+o URL
+URL
+URL
+URL: Debemos introducir la ruta web de conexión a Captor. 
+ http://servidor/captor 
+o User
+User
+User
+User: Usuario de Captor con permisos para editar datos. 
+o Password
+Password
+Password
+Password: Contraseña de acceso al sistema. 
+o Company
+Company
+Company
+Company: Debemos introducir el código
+código
+código
+código de la compañía (no el nombre). 
+ 
+ 
+ Si no conocemos el código de la compañía a la que nos queremos 
+conectar, podremos acceder a la parte web de la aplicación y 
+consultar el registro desde la parametrización de la
+parametrización de la
+parametrización de la
+parametrización de la empresa.
+empresa.
+empresa.
+empresa. 
+ 
+ 
+- 
+Cuando hayamos introducido todos los campos correctamente, pulsaremos en 
+aceptar y se nos habilitaran todos los botones de la parte superior de la pantalla. 
+Si nos hemos equivocado en algún dato de conexión, el sistema nos informara con 
+un mensaje de error.

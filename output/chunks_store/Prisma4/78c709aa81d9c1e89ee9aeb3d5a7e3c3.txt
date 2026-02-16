@@ -1,0 +1,33 @@
+DOC_ID: c56d63db2f7b4320447d
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v15.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v15.pdf
+PAGE: 47
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 78c709aa81d9c1e89ee9aeb3d5a7e3c3
+
+---
+Boletín de nuevas funcionalidades de release 15 de Prisma 
+ 
+ 
+47 
+ 
+15.4.3 MEJORA DE CONSULTA DE SOLICITUDES PENDIENTES 
+Se ha modificado la consulta para que no sea obligatorio indicar el activo ni las fechas. Si 
+la configuración de fechas por defecto es Todas, Desde hoy o Hasta hoy las fechas 
+aparecerán vacías según cada caso. En la configuración Mobile se ha incluido un nuevo 
+campo para definir si en las OTs pendientes el filtro de fecha aplica a la fecha de edición 
+o a la fecha prevista. 
+15.4.4 DETALLE DE SOLICITUDES 
+Nueva pantalla que muestra el detalle de la solicitud y en la que se pueden configurar 
+mediante la configuración mobile igual que en el detalle de la OT los campos que se 
+muestran y las opciones disponibles. Las opciones disponibles son Convertir a OT, 
+Rechazar, Imágenes y posicionar. Esta pantalla es accesible desde Mis Solicitudes, desde 
+Solicitudes Pendientes y también al crear una nueva solicitud. 
+ 
+15.4.5 GEORREFERENCIACIÓN DE SOLICITUDES 
+Nueva opción en detalle de solicitudes para su posicionamiento. Muestra la ubicación 
+de la solicitud y permite editarla en la aplicación de mapas para establecer una nueva 
+ubicación. Por defecto al crear una solicitud hereda la posición del activo y al pasar una 
+solicitud a OT, la OT creada hereda la posición de la solicitud.

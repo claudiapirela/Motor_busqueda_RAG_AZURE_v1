@@ -1,0 +1,49 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 30
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 336cb51b5e03fcaa4d6a5618a5bc9384
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+7. 
+Salida del sistema 
+ 
+Se puede salir del sistema de dos formas diferentes: 
+ 
+ Borrando todos los modos 
+ A través de la opción de menú: Sistema  Salir del sistema 
+ 
+ 
+En ambos casos aparece una ventana de diálogo advirtiendo de la posible pérdida de información en 
+caso de continuar con la operación sin grabar los datos previamente: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Si no se desea salir o se quiere grabar los datos antes de hacerlo, se presiona el botón del No. Si por 
+el contrario se desea salir de SAP, se pulsa Sí. 
+ 
+Al salir de SAP se regresa a la ventana de Administrador de Programas de Windows.

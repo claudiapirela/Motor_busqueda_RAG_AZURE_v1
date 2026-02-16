@@ -1,0 +1,21 @@
+DOC_ID: 3f4d18f25971b4bea2ec
+REL_PATH: Prisma4/P4_SEGURIDAD LABORAL.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SEGURIDAD LABORAL.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 43ca2579ec702550e001bcd8ad04723a
+
+---
+11 
+ 
+ 
+ 
+Al visualizar la orden de trabajo cuando se encuentre en un estado. En ambos casos 
+aparecerá una pantalla al reportar la orden de trabajo que el usuario deberá validar. 
+Una vez validado, se podrá continuar con la actividad. Se ha añadido un parámetro para 
+indicar si es necesario abrir los documentos asociados para determinar si las 
+condiciones de seguridad están aceptadas. Queda registro de cada validación de 
+descargo. Se ha añadido una consulta en todas las órdenes de trabajo para ver las 
+validaciones de descargos realizadas por los diferentes usuarios.

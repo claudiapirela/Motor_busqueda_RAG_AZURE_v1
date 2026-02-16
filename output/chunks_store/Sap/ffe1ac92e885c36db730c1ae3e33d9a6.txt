@@ -1,0 +1,48 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ffe1ac92e885c36db730c1ae3e33d9a6
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+ 
+Por defecto la transacción aparece al final del menú Favoritos. Haciendo un click sobre la misma y arrastrando, 
+se puede llevar a cualquier lugar del menú Favoritos. En este ejemplo arrastraremos la transacción CN21 y la 
+soltaremos sobre la carpeta Grafo. 
+ 
+Accedemos al menú Favoritos  Modificar para modificar el nombre de la transacción. 
+ 
+Pulsamos 
+ . 
+ 
+Si conocemos el código de la transacción que queremos añadir a Favoritos marcaremos la carpeta dentro de la 
+cual queremos añadir la transacción y accederemos al menú Favoritos  Insertar transacción 
+ 
+ 
+ 
+ 
+Introducimos el código de transacción y pulsamos 
+ 
+ 
+Podemos modificar la posición de carpetas y transacciones en el menú Favoritos accediendo al 
+menú Favoritos  Desplazar  Hacia arriba o Favoritos  Desplazar  Hacia abajo

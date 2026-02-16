@@ -1,0 +1,44 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 53
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e1ace00cb46bd8aa513186715e0e38e3
+
+---
+52 
+ 
+- 
+Gráfico
+Gráfico
+Gráfico
+Gráficos %OK
+s %OK
+s %OK
+s %OK: muestra el porcentaje (0%-100%) de las mediciones de los últimos 
+reportes de autocontrol que están dentro de los límites. En el eje X se identificarán 
+cada uno de los reportes por su fecha de ejecución. Se permitirá pulsar en 
+cualquiera de las barras del gráfico mostrando en el infopanel información 
+relativa al reporte seleccionado. Cuando se trate de una agrupación de diferentes 
+reportes la fecha se corresponderá con la mínima fecha de ejecución de los 
+reportes y no se mostrará el detalle en el infopanel. Si se modifica entre versiones 
+la configuración de agrupación, límites o número de muestras, se separará en otra 
+agrupación generando un nuevo punto. 
+ 
+ 
+- 
+Gráfico Sigma
+Gráfico Sigma
+Gráfico Sigma
+Gráfico Sigma: está compuesto por tres gráficos: 
+o Un histograma de frecuencias de muestras (número de muestras en cada 
+rango) donde en el eje X se representan las diferentes áreas de Sigma (σ) 
+desde -5σ hasta +5σ. 0σ se correspondería con la media de las muestras y 
+la anchura de cada rango es la desviación estándar. Los valores que se 
+salen por los extremos son añadidos en los últimos extremos (-5σ y +5σ 
+respectivamente). 
+o Una gráfica lineal que muestra una distribución normal con la misma 
+media y desviación en la misma escala. 
+o Las líneas verticales de los límites definidos traducidos a la escala sigma.

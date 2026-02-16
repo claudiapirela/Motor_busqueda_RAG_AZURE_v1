@@ -1,0 +1,18 @@
+DOC_ID: fdd7708d991b8e5c2e46
+REL_PATH: Captor4/C_Análisis de ratios.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Análisis de ratios.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7058f439102a2f1213482f3058d8d449
+
+---
+. 
+ 
+OEE POR REFERENCIA 
+POR GRUPOS DE PUESTOS 
+Para sacar esta información, se puede hacer utilizando el Informe de OEE de grupos de 
+puestos, indicando en él los posibles informes de salida que están indicados “por 
+referencia”. Otra opción, es usando el Informe de OEE por referencia, explicado a 
+continuación.

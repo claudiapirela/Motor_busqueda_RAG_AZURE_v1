@@ -1,0 +1,23 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 95
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c50e696ef3e232e91cbcf92bf0f4bac3
+
+---
+94 
+ 
+Los códigos de fases se deben introducir separados por “,” o por “;” y deben ser de 
+formato numérico entero. El número máximo de OF/Fases que se pueden mostrar en el 
+editor es de 80. En caso de que los filtros aplicados muestren más de 80, saldrá un 
+mensaje como este en pantalla: 
+ 
+ 
+ 
+Al pulsar sobre el símbolo “+” de una OF/Fase, se despliegan las líneas referentes a los 
+puestos sobre los que ha estado presente la OF/Fase seleccionada. Si se hace Clic sobre 
+uno de los puestos, el botón de edición se activa, y se puede seleccionar qué editor se 
+quiere lanzar. Las opciones disponibles son:

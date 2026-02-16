@@ -1,0 +1,40 @@
+DOC_ID: 73cadcf2fffdee1a26d5
+REL_PATH: Prisma4/P4_CONSULTAS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_CONSULTAS.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: cfe2f6dbb2566639f2e83a21dedbeca6
+
+---
+10 
+ 
+Consulta: OperState 
+Denominación de la consulta: Normas no realizadas de una planificación 
+Sql Consulta: SELECT DISTINCT WOO.workOrder, O.operation, O.operationName, 
+WOO.operationState 
+FROM WorkOrderOperation WOO INNER JOIN Operation O ON O.operation = 
+WOO.operation 
+INNER JOIN WorkOrder W ON W.workOrder = WOO.workOrder 
+WHERE WOO.company = 'PELMAR' AND 
+O.feedbackMode = 1 AND 
+(WOO.operationState is null or WOO.operationState IN ('1','2','3')) AND 
+W.planningNumber = [PLANIF] 
+ORDER BY 1 
+ 
+Nota: En esta consulta de ejemplo, si en el campo WOO.company se hubiera puesto = 
+[COMPANY], el sistema entienda la compañía que está conectada (ya que en una misma 
+BDD puede hacer varias compañías) y no haría falta escribir el nombre compañía. 
+Pestaña “Parámetros Consulta”: 
+ 
+ 
+En esta pantalla el parámetro “PLANIF”, se crea como obligatorio. 
+De esta manera al lanzar la consulta este dato aparecerá en verde (dato obligatorio en 
+la consulta). 
+Parámetro: parámetro que aparecerá en el lanzamiento de la consulta, como 
+parámetro de entrada, en este caso el código de la planificación. 
+Tipo Parámetro: en este caso el parámetro es un “Código”. 
+Texto Parámetro: literal que aparecerá en el campo Parámetro. 
+Entidad: entidad de la cual se obtiene el parámetro. Sólo tiene sentido cuando el tipo de 
+parámetro es “código” o “selección”.

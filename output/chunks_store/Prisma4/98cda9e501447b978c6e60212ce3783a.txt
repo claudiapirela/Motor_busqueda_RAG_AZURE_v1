@@ -1,0 +1,48 @@
+DOC_ID: 1ceee9cddff218d0fa84
+REL_PATH: Prisma4/P4_RCM.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_RCM.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 98cda9e501447b978c6e60212ce3783a
+
+---
+12 
+ 
+Editar Nodo 
+Se accede a una dialogbox para editar el contenido del nodo seleccionado. Se utiliza la 
+misma ventana que en la opción anterior. 
+Eliminar Nodo 
+Borra el nodo seleccionado y todos sus hijos. El nodo raíz no se puede eliminar. 
+Cambiar Posición de los Nodos 
+Dos botones permiten desplazar arriba/abajo el nodo seleccionado dentro de su nivel. 
+Los botones no tienen efecto si se intenta desplazar hacia arriba el primer nodo o hacia 
+abajo el último. 
+Al crear el árbol, el sistema nos creará las funciones y fallos funcionales 
+correspondientes, asociándolo al análisis RCM 
+Haciendo doble click sobre el árbol accederemos al maestro correspondiente. Si el nivel 
+corresponde al fallo funcional, podremos acceder a él para: 
+- 
+Realizar el consiguiente análisis de criticidad para priorizarlo 
+- 
+Realizar la búsqueda de causas raíz y continuar con el análisis RCM. 
+ 
+FALLOS FUNCIONALES 
+En este proceso se registrarán y analizarán los diferentes fallos funcionales. La 
+determinación de un fallo funcional puede provenir de dos orígenes: 
+- 
+Se ha realizado un análisis RCM de un activo o familia de activos y se ha 
+descompuesto en funcionales y fallos funcionales. Para este primer caso se 
+habrá construido el árbol de fallos funcionales en el proceso de Análisis RCM de 
+Activos y se habrán creado tantos registros de fallos funcionales como ramas 
+tenga el árbol. 
+- 
+Existe una problemática concreta repetitiva o crítica que se quiere analizar. En 
+este caso registramos el fallo funcional en este proceso y, opcionalmente, lo 
+asociamos a las órdenes de trabajo donde se ha registrado esa problemática. 
+ 
+Un fallo funcional se puede asociar a un activo o a una familia de activos. 
+Se puede realizar un análisis de la criticidad de un fallo funcional para determinar su 
+criticidad en el proceso “Evaluación de Fallos Funcionales”. En este proceso de Fallos 
+Funcionales se ve la criticidad de la última evaluación.

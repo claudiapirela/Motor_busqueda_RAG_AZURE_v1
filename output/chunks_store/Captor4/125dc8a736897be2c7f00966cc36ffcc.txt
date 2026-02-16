@@ -1,0 +1,46 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 48
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 125dc8a736897be2c7f00966cc36ffcc
+
+---
+08/10/2021 
+ 
+ 
+ 
+47 
+ 
+ 
+En primer lugar, se podrán definir los dos campos genéricos de la figura de monitorización 
+(GridMaxRows y ShowHeaders): 
+- 
+GridMaxRows: Numero de filas que aparecerán en el grid. Si se selecciona el tipo 
+de entidad Query, este campo estará deshabilitado y se sincronizará con el 
+parámetro “Filas a mostrar de la consulta” del editor de parámetros. 
+- 
+ShowHeaders: Indica si se muestran las cabeceras de las columnas. 
+Una vez definidos los aspectos más genéricos de la figura se podrá configurar cada campo 
+que se visualizará en el objeto permitiéndose editar el texto de la cabecera, el ancho, el 
+formato y la alineación. 
+- 
+Header: La cabecera se inicializa por defecto con el mismo valor del selector del 
+campo, pero puede ser editada. 
+- 
+Width: El ancho es dinámico y se intenta ajustar dándole a las filas con anchura 
+vacía un valor hasta llegar al 100%. Por ejemplo, si no se indica la anchura, 
+habiendo 2 campos, estos se rellenarán automáticamente con un 50% de anchura 
+cada uno. Si se estableciese un 20% al primero y al segundo nada, al segundo se 
+le asignaría el 80% restante. Si una vez tenemos los 2 campos con 20% y 80% y 
+añadimos un tercer campo con anchura vacía este se quedará con 0, no 
+mostrándose en el grid. 
+- 
+Format: El formato define la representación del texto que aparece. Funciona igual 
+que en otras figuras con la salvedad de que cada fila es independiente del resto y 
+el formato empieza siempre con el número 0. Es decir, en resultado de lista 
+cuando se quería editar el formato de lista se hacía referencia a los distintos 
+campos mediante {0},{1},{2}, … en este caso al mostrar las columnas un único 
+campo de la lista se deberá llamar siempre mediante el 0.

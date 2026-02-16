@@ -1,0 +1,55 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8e8e79c31ed816771f0fbd4111a252f6
+
+---
+7 
+ 
+- 
+Cantidad teórica/bulto
+Cantidad teórica/bulto
+Cantidad teórica/bulto
+Cantidad teórica/bulto: cantidad teórica que debería traer el bulto. Puede no 
+coincidir con la real. 
+- 
+Cantidad teórica
+Cantidad teórica
+Cantidad teórica
+Cantidad teórica: cantidad teórica total. Puede no coincidir con la real. 
+ 
+Desde esta pantalla se puede acceder a la pestaña de otros datos para poder rellenar 
+datos adicionales. 
+ 
+ 
+- 
+Transportista
+Transportista
+Transportista
+Transportista: Código /Nombre del transportistas. 
+- 
+Matrícula
+Matrícula
+Matrícula
+Matrícula: número matricula de vehículo. 
+ 
+TRANSFERENCIAS ENTRE ALMACENES 
+Permite realizar traspasos de una referencia de un almacén / ubicación a otro almacén / 
+ubicación. 
+ 
+ 
+- 
+Transferencia
+Transferencia
+Transferencia
+Transferencia: campo numérico, lo puede introducir el usuario de forma manual 
+o utilizando el contador. 
+- 
+Fecha
+Fecha
+Fecha
+Fecha: fecha y hora de realización de la transferencia

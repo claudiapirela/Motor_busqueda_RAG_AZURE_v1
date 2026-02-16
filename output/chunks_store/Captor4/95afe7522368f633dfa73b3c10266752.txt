@@ -1,0 +1,46 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 23
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 95afe7522368f633dfa73b3c10266752
+
+---
+22 
+ 
+INFORMACION PARA MOSTRAR EN EL INFORME 
+- 
+Grupo de puestos
+Grupo de puestos
+Grupo de puestos
+Grupo de puestos: Grupo de puestos del cual se obtiene el gráfico. 
+- 
+Rango de fechas
+Rango de fechas
+Rango de fechas
+Rango de fechas: Rango de fechas seleccionadas en el gráfico. 
+- 
+Gráfico
+Gráfico
+Gráfico
+Gráfico: 
+o Primer Pareto: Porcentaje de tiempo de los estados de puesto. 
+o Segundo Pareto: Gráfico de barras de tiempo de los estados de puesto. 
+- 
+Tabla horas
+Tabla horas
+Tabla horas
+Tabla horas: Valores del gráfico de barras representados en una tabla. 
+ 
+INFORME DE PUESTOS 
+INFORME DE OEE DE PUESTOS 
+En esta pantalla introduciremos los parámetros de entrada para poder visualizar el 
+informe de OEE de puestos. 
+ 
+ 
+Este informe se podrá visualizar por mes, por semana o por día. También se incluyen 
+informes de OEE por Orden y día, Orden y semana y Orden y mes. Finalmente, se podrá 
+visualizar el informe por Referencia, Orden y día; Referencia, Orden y semana o bien 
+Referencia, Orden y mes.

@@ -1,0 +1,42 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 118
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2d2a8fcebf9314c91c23635b663de47a
+
+---
+117 
+ 
+Nota importante: Sisteplant orientará y guiará al cliente para la realización de consultas, 
+pero no dará formación en lo relativo al lenguaje SQL. 
+Antes de proceder a crear consultas, comprobar que el “check” de paginación de las 
+consultas está activado. 
+ 
+ 
+Existen 4 pestañas para definir las consultas: 
+Consultas: 
+ 
+ 
+Desde esta pantalla el usuario creará la consulta SQL. 
+- 
+Campo Consulta
+Campo Consulta
+Campo Consulta
+Campo Consulta: código de la consulta que se va a crear. 
+- 
+Denominación Consulta
+Denominación Consulta
+Denominación Consulta
+Denominación Consulta: nombre de la consulta. 
+- 
+SQL Consulta
+SQL Consulta
+SQL Consulta
+SQL Consulta: campo donde se creará la consulta SQL 
+En el ejemplo de la imagen se ha creado una consulta, que muestre todos los datos de la 
+tabla de OPERARIOS, sin condiciones. 
+Una vez creada la consulta, se pulsa en “Lanzar Consulta”, para que el sistema muestre 
+los datos.

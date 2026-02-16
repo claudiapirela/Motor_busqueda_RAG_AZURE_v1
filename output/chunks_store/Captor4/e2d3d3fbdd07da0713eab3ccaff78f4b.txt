@@ -1,0 +1,37 @@
+DOC_ID: 9496aa2aa01d961835f7
+REL_PATH: Captor4/C_MLG Mensajería.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MLG Mensajería.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e2d3d3fbdd07da0713eab3ccaff78f4b
+
+---
+8 
+ 
+Este grid se encarga de mostrar la lista de los mensajes. Los mensajes mostrados 
+dependerán del modo en que se encuentre el plugin. Existen dos modos: usuario 
+autentificado y sin autentificación. Se cambiará de un modo a otro mediante el botón 
+“Incluir mensajes de usuario”. 
+ 
+ 
+Cuando se encuentre sin autentificación, se mostrarán los mensajes dirigidos al terminal 
+(bien porque se hayan mandado al dispositivo en concreto o a su grupo de dispositivos) 
+y los mensajes dirigidos a alguno de los puestos gestionados por el terminal (bien porque 
+se ha mandado el mensaje directamente al puesto o a uno de sus grupos de puestos 
+padre). 
+Cuando se encuentre autentificado, además de los mensajes anteriores, se mostrarán 
+además aquellos que van dirigidos al usuario autentificado (bien porque se le ha 
+mandado directamente o a uno de sus roles). 
+Este grid además permitirá la ordenación por las diferentes columnas y filtrar a través del 
+botón de búsqueda, cambiando la imagen del botón de filtrado dependiendo de si tiene 
+aplicado filtrado o no. 
+ 
+ 
+- 
+InfoPanel de detalle de mensajes:
+InfoPanel de detalle de mensajes:
+InfoPanel de detalle de mensajes:
+InfoPanel de detalle de mensajes: muestra de forma ordenada todos los datos del 
+mensaje seleccionado.

@@ -1,0 +1,43 @@
+DOC_ID: d6f4a28eaf2681bc130a
+REL_PATH: Prisma4/P4_PRISMA MOBILE.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_PRISMA MOBILE.pdf
+PAGE: 56
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7e249a5302b4caac2a719b4e2fe649c6
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+56 
+ 
+ 
+ Prioridad: Por defecto, este campo se completa con la prioridad que tenga el activo 
+sobre el que se va a crear la orden de trabajo. 
+ Proveedor: permite la asignación de la OT a un proveedor de servicios de Mantenimiento. 
+ Proyecto: se permite la asignación a un proyecto. 
+ Descripción: Este campo permite añadir un texto libre adicional a la orden. 
+ ‘Crear y acceder’: Al pulsar este botón, se crea la nueva orden de trabajo con los 
+datos indicados, y se accede a la edición de la misma o a otras opciones presentadas 
+en la edición. 
+ ‘Crear’: Al crear una nueva OT se completa el proceso y se retorna a la pantalla de 
+generación de OT. 
+5.2.3.2 Consulta de Ordenes Pendientes 
+La consulta de órdenes pendientes (disponible en modos online y offline) tiene por objeto 
+presentar todas las órdenes abiertas de acuerdo con una serie de condiciones que pueden 
+ser configurables, según el activo seleccionado, las fechas y los filtros adicionales 
+especificados en la configuración Mobile (según lo indicado en el punto Filtros posibles de 
+la OT). 
+En la actualidad ya no es necesario seleccionar un activo ni fechas, en cuyo caso se 
+presentarán todas las órdenes abiertas que cumplan el resto de las condiciones aplicadas. 
+Si se seleccionara un activo, se presentarán las órdenes abiertas (que cumplan el resto de 
+las condiciones especificadas) del propio activo o de todos los hijos en su línea jerárquica. 
+ 
+ 
+ 
+ 
+Secuencia de pasos para la consulta de órdenes pendientes 
+El combo de selección de estados presenta una particularidad diferencial respecto al resto 
+(Clases de Trabajo, Talleres, …) para que permita seleccionar varios estados a la vez, en las

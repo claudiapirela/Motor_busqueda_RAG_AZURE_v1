@@ -1,0 +1,19 @@
+DOC_ID: a498954bd82345d31064
+REL_PATH: Captor4/C_Extracción de datos Captor para la explotación.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Extracción de datos Captor para la explotación.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9f3d31e4335ce55201deb53afdae9c10
+
+---
+12 
+ 
+ 
+4- Configurar la tarea como en las imagenes: 
+Pestaña General 
+ 
+ 
+Pestaña Desencadenadores: Pinchar en Nuevo y configurar la periodicidad del 
+intercambio.

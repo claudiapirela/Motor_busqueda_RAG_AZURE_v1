@@ -1,0 +1,31 @@
+DOC_ID: f53364870b0e7fa3e1dd
+REL_PATH: Portal del empleado/2024_07_16 Manual Solicitudes de EPIs_ver2.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_07_16 Manual Solicitudes de EPIs_ver2.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: db03f631dfe2cdb10f5a9ddd77d84adf
+
+---
+8 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+En cuanto a los supervisores seleccionados para gestionar las EPIs por empresa (no 
+solo de sus subordinados): 
+ 
+En el caso de NORMA, hemos creado una opción para que Jon Garaizabal pueda 
+visualizar todas las solicitudes de EPIs de los empleados de NORMA. 
+ 
+En el caso de Egaña, hemos creado una opción para Federico Leal para que vea todas 
+las solicitudes de Egaña. 
+ 
+En el caso de Udalbide, hemos creado una opción para Fernando Martínez Orte para 
+que vean todas las solicitudes de Udalbide.

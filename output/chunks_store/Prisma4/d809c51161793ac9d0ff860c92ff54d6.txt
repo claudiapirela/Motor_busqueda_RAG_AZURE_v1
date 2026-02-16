@@ -1,0 +1,23 @@
+DOC_ID: 8d7ba0537913c8f604c2
+REL_PATH: Prisma4/P4_GESTION DE COMPRAS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE COMPRAS.pdf
+PAGE: 20
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d809c51161793ac9d0ff860c92ff54d6
+
+---
+19 
+ 
+Generación de Peticiones de Oferta desde Solicitudes de Pedido: 
+Nos permite acceder a la generación de petición de oferta sin necesidad de navegar por 
+el menú. 
+ 
+ 
+IMPRESION DE PETICIONES DE OFERTA PARA PROVEEDORES 
+Una vez registradas las Peticiones a realizar, se imprimen para envío por FAX o archivo 
+pdf adjunto en email. 
+ 
+ 
+Nota: Se imprimen tantas como proveedores se tengan.

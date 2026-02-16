@@ -1,0 +1,26 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 16
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 481226baa74139fd609712b69ffd45a7
+
+---
+15 
+ 
+ 
+ 
+- 
+Datos que muestra el informe
+Datos que muestra el informe
+Datos que muestra el informe
+Datos que muestra el informe: Estado: nombre del tipo incidencia /Porcentaje: 
+porcentaje de veces que ha ocurrido el tipo de incidencia respecto al total del 
+puesto /Duración: tiempo total de las incidencias del mismo tipo /Número: veces 
+que se ha dado la incidencia /Duración de la incidencia cada vez que ha ocurrido 
+agrupada por día, semana, mes o turno. 
+ 
+INFORME RESUMEN DE CALIDAD DE GRUPOS DE PUESTOS 
+Este informe lista las cantidades para cada puesto, referencia, tipo calidad.

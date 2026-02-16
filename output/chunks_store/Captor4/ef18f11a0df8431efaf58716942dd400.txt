@@ -1,0 +1,56 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ef18f11a0df8431efaf58716942dd400
+
+---
+2 
+ 
+INTRODUCCI
+INTRODUCCI
+INTRODUCCI
+INTRODUCCION 
+Este manual explica todo lo relativo a los informes y gráficos que se pueden obtener a 
+través de Captor para establecer metodologías de análisis de datos de planta. 
+Los datos que se muestran en este documento son ficticios, sólo se muestran para 
+ejemplificar mejor el manual. 
+Algunos informes no se explicarán en este manual puesto que son objeto de otros 
+módulos de Captor que no están incluidos en el estándar. 
+Se desarrolla una metodología de ejemplo, siendo lo más importante el cambio de 
+concepto respecto a los sistemas tradicionales de recogida de datos de planta manual 
+(mediante parte de trabajo, por ejemplo). Las diferencias respecto los sistemas 
+tradicionales son: 
+- 
+Gran cantidad de registros de incidencias y producciones a lo largo de un turno. 
+- 
+Todos los registros o eventos sucedidos en un turno se agrupan o totalizan para 
+simplificar el análisis. 
+ 
+Se establecen 2 puntos de vista a la hora de visualizar la información: 
+En cuanto a la cantidad de datos o registros: 
+- 
+Informes de detalle
+Informes de detalle
+Informes de detalle
+Informes de detalle: Son informes que muestran todos los eventos recogidos en 
+planta para cada uno de los puestos. Es una secuencia de todas las incidencias 
+con su hora inicio y fin recogida. 
+- 
+Informes Acumulados
+Informes Acumulados
+Informes Acumulados
+Informes Acumulados: Son informes que muestran información agrupada o 
+totalizada. 
+ 
+FILTRADO DE INFORMES
+FILTRADO DE INFORMES
+FILTRADO DE INFORMES
+FILTRADO DE INFORMES 
+En casi todos los informes, a la hora de elegir un tipo de dato se ofrecerá la opción de 
+seleccionar un sólo registro, una selección de ellos, o todos los de ese tipo. Cuando se 
+use la segunda opción, “Selección…”, se accederá a una ventana en la que tendremos que 
+hacer una búsqueda. Veamos cómo se haría dicho filtrado:

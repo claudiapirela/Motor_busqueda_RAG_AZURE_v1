@@ -1,0 +1,51 @@
+DOC_ID: c7d5a3ab1370dba87443
+REL_PATH: Captor4/C_Resumen_Características_Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Resumen_Características_Autocontroles.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3061b24ed1e87808ad013853d8212644
+
+---
+4 
+ 
+- 
+Se pueden introducir notas a nivel de autocontrol, norma y muestra 
+- 
+Una vez se completa el reporte de autocontrol se muestra una ventana con el 
+resumen del autocontrol para su revisión y su cierre o edición de este. 
+- 
+La barra de avisos del terminal (parte inferior) se puede configurar para que los 
+avisos de autocontroles pendientes de reporte se muestren de manera individual, 
+priorizados para que se muestren los primeros avisos y para que aparezca una barra 
+de porcentaje restante para el lanzamiento automático (% de avance para 
+preaviso). 
+- 
+Si, por modelización, se permite realizar un reporte parcial del autocontrol, 
+podremos guardar el autocontrol parcialmente completado para finalizarlo más 
+tarde. 
+- 
+Se puede acceder a los documentos de autocontroles y normas directamente 
+desde el reporte de autocontroles. 
+ 
+GRÁFICOS 
+- 
+Se puede acceder a los gráficos por norma desde la ventana de reporte de 
+autocontrol. 
+- 
+Existen gráficos de XR, XS, %OK y Sigma mediante los cuales se pueden visualizar la 
+evolución de los valores de las normas incluyendo múltiples datos estadísticos. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Tlf. 946 021 200
+Internacional: +34 946 021 200 
+info@sisteplant.com 
+www.sisteplant.com 
+©SISTEPLANT 2019 Prisma, Captor, Promind e Itracker son marcas registradas de Sisteplant en España y otros países

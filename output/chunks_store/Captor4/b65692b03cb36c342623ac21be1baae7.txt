@@ -1,0 +1,71 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 71
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b65692b03cb36c342623ac21be1baae7
+
+---
+08/10/2021 
+ 
+ 
+ 
+70 
+ 
+ 
+ANEXO II: FECHAS 
+En muchos de los indicadores que se han presentado en el documento, existe la opción 
+de elegir un rango de fechas. Para aclarar mejor la parametrización de fechas, a 
+continuación, se muestran algunos ejemplos de lo que debería introducirse en los 
+campos From date y To date para obtener información sobre un intervalo de tiempo: 
+3h atrás hasta el momento actual: 
+- 
+From date: @Now-3h 
+- 
+To date: @Now 
+3h atrás completas (por ejemplo, siendo las 11:46, se visualizaría lo ocurrido entre las 
+8:00 y las 11:00): 
+- 
+From date: @Now-3H 
+- 
+To date: @Now-0H 
+24h atrás hasta el momento actual: 
+- 
+From date: @Now-1d 
+- 
+To date: @Now 
+24h atrás completas (por ejemplo, siendo las 11:19, se visualizaría lo ocurrido entre las 
+11:00 del día anterior y las 11:00 del actual) 
+- 
+From date: @Now-1D 
+- 
+To date: @Now-0D 
+Día laboral anterior, teniendo en cuenta que el primer turno comienza a las 6:00 y que se 
+trabaja a 3 turnos de 8 horas cada uno: 
+- 
+From date: @Now-1D+1S 
+- 
+To date: @Now-1D+4S 
+Turno actual: 
+- 
+From date: @Now-0S 
+- 
+To date: @Now 
+Turno anterior: 
+- 
+From date: @Now-1S 
+- 
+To date: @Now-0S 
+Semana laboral actual, es decir, considerando que la semana de trabajo comienza el 
+domingo a las 22:00: 
+- 
+From date: @Now-0W-0S 
+- 
+To date: @Now 
+Semana actual, desde el lunes a las 00:00: 
+- 
+From date: @Now-0W 
+- 
+To date: @Now

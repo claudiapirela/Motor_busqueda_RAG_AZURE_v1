@@ -1,0 +1,46 @@
+DOC_ID: 4be98899f2987716245c
+REL_PATH: Prisma4/P4_EXPLOTACION OT & PRISMET.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT & PRISMET.pdf
+PAGE: 28
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6eb7511a6ea1929494003129d85174c2
+
+---
+27 
+ 
+ 
+Reporte de mano de obra 
+En el caso de que el usuario sea operario se cargará por defecto al insertar una línea. 
+Operario. Si la orden es de contrata, la búsqueda por defecto será los operarios de esta, 
+sino la de operarios del taller de la OT. En ese caso, se permitirá o no reportar mano de 
+obra de operarios propios o de otra contrata en función de lo definido en el parámetro 
+103 “Reportes en OTs con subcontrata”. 
+Si el operario pertenece a un taller diferente al de la OT (si se ha indicado) se da un 
+aviso. 
+Oficio: Es el oficio del operario, no editable. Se usa para cargar los recursos previstos. 
+Tipo de hora: Debe estar definido para el operario. Por defecto se visualiza su tipo 
+principal. 
+Si el parámetro 125 “Reporte de mano de obra concurrente por operario” no permite 
+marcajes concurrentes, se controla que no existan marcajes para el operario en el 
+intervalo de fechas del marcaje. Este chequeo se realiza al modificar el operario y/o las 
+fechas de inicio/fin del marcaje. 
+Si el parámetro 121 “Usuario conectado como operario en el reporte de mano de obra” 
+está habilitado se rellenará automáticamente el campo de operario (con el operario 
+logado en la aplicación si éste lo es), el de oficio y el de tipo de hora, si se cumple que el 
+parámetro 103 “Reportes en OT con subcontrata” está también habilitado y si tiene un 
+tipo de hora definido, en tal caso se pondrá el tipo de hora principal. 
+Mano de obra por Subcontrata 
+Subcontrata: Si la OT tiene contrata en cabecera se toma esa por defecto. Se permitirá 
+o no reportar mano de obra de otra contrata en función de lo definido en el parámetro 
+103 “Reportes en OT con subcontrata”. 
+Oficio / Categoría: Deben estar definidos para la contrata. La búsqueda por defecto de 
+ambos ya tiene en cuenta esa condición. 
+Tipo de hora: Debe estar definido para la subcontrata / oficio / categoría. Por defecto se 
+visualiza su tipo principal. El importe se calcula en función del precio hora, pero es 
+modificable, salvo que la OT sea de un contrato de servicios, el reporte corresponda al 
+proveedor del contrato, el tipo de hora esté contemplado en el mismo y la fecha de 
+movimiento esté dentro de la vigencia del contrato (en este caso el importe se calcula 
+en función del coste fijo y/o precio hora del contrato y no es modificable). 
+IMPORTANTE: No se toma el coste del contrato si el movimiento se

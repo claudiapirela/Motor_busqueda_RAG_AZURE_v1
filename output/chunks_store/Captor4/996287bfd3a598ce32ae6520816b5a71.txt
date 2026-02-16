@@ -1,0 +1,34 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 26
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 996287bfd3a598ce32ae6520816b5a71
+
+---
+25 
+ 
+Cuando se hace clic en uno de estos autocontroles bloqueados se muestra junto al botón 
+un mensaje que identifica el reporte de autocontrol que le está bloqueando. Hasta que 
+ese reporte no se complete no se desbloqueará este autocontrol. 
+ 
+ 
+Al seleccionar un autocontrol, se solicita al operario que se autentique. Se comprobará 
+en servidor la configuración de permisos que tiene el autocontrol existiendo diferentes 
+posibilidades: 
+- 
+Si requiere 
+Si requiere 
+Si requiere 
+Si requiere password,
+password,
+password,
+password, pero no presencia
+pero no presencia
+pero no presencia
+pero no presencia: se mostrará un diálogo de autenticación 
+dónde se pedirá un código de operario y el password del usuario relacionado con 
+el operario. El diálogo validará que el usuario exista y que tenga ese password 
+mostrando el error de no ser así.

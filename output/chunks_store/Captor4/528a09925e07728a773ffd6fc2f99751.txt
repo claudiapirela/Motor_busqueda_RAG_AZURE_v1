@@ -1,0 +1,61 @@
+DOC_ID: 4b4d6733bc8e4fce799c
+REL_PATH: Captor4/C_SAA Certificados y autorizaciones.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SAA Certificados y autorizaciones.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 528a09925e07728a773ffd6fc2f99751
+
+---
+8 
+ 
+Posibles acciones: 
+ 
+ 
+- 
+Añadir of/fase a puesto
+Añadir of/fase a puesto
+Añadir of/fase a puesto
+Añadir of/fase a puesto: Se trata de las entradas de fases, ya sea por una entrada 
+de una of fase directa, como asociación de ofs a operarios, entrada de grupos de 
+fases, resultado de entrada de ofs por ofs automáticas o entrada de fase a cabezal. 
+En todas estas acciones se analizará que fases entran en qué puestos y se realizará 
+el análisis de los permisos. No se admiten parámetros para este tipo de acción, 
+por lo tanto, el parámetro de la acción permanecerá deshabilitado. 
+- 
+Cambio de estado de puesto
+Cambio de estado de puesto
+Cambio de estado de puesto
+Cambio de estado de puesto: Se trata de todos los cambios de estado realizados 
+desde el plugin de “Modificar marcajes” del terminal cuyo estado original sea 
+diferente del de el paro por defecto. El parámetro de la acción, en este caso es 
+opcional, y se refiere al estado destino. Es decir, para securizar sólo los cambios a 
+ciertos estados o todos. 
+- 
+Cerrar estado de of/fase:
+Cerrar estado de of/fase:
+Cerrar estado de of/fase:
+Cerrar estado de of/fase: Se trata de securizar los cierres de fases producidos por 
+acciones lanzadas desde el terminal. Ya sean por una salida de ofs de un puesto 
+con un estado de fase. O por otra entrada de fase (con of fase única) que genera 
+un cambio de estado en la fase saliente. El parámetro en este caso es el estado 
+de cierre específico a establecer. Si se deja vacío securizará todos los cambios de 
+estado de la fase a estados cerrados. 
+- 
+Justificar parada de puesto
+Justificar parada de puesto
+Justificar parada de puesto
+Justificar parada de puesto: Se trata de todos los cambios de estado realizados 
+desde el terminal cuyo estado original sea el paro por defecto del puesto (ya sea 
+a través del plugin de “Modificar marcajes” o como consecuencia de pulsar sobre 
+un aviso de justificación de paradas). El parámetro de la acción, en este caso es 
+opcional y se refiere al estado destino. Es decir, para securizar sólo las 
+justificaciones a ciertos estados o todos. 
+- 
+Reportar autocontrol
+Reportar autocontrol
+Reportar autocontrol
+Reportar autocontrol: Se trata de todos los reportes de autocontrol realizados 
+desde el terminal. El parámetro de la acción es opcional para securizar sólo los 
+reportes de un tipo de autocontrol o todos.

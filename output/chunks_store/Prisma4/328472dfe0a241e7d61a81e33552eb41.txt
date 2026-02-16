@@ -1,0 +1,20 @@
+DOC_ID: b16ec447302f53381b42
+REL_PATH: Prisma4/P4_MTTO PREVENTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MTTO PREVENTIVO.pdf
+PAGE: 25
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 328472dfe0a241e7d61a81e33552eb41
+
+---
+24 
+ 
+ 
+ 
+Desde esta pantalla pinchamos en “Lanzar Planificación”, y el sistema nos genera una 
+OT para cada tarea prevista. 
+ 
+ 
+Éste es el informe que se genera con las OT de cada activo. En la siguiente pantalla 
+podemos ver en detalle las OT de cada activo y las fechas previstas de realización.

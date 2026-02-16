@@ -1,0 +1,18 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 1
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: d87b6d6a814b82217829a8b3c7c87975
+
+---
+Solución singular para optimizar 
+la gestión del P3 del Dpto. Técnico 
+de la Div. Metal Europa 
+ 
+MANUAL DE USUARIO 
+CIE Automotive 
+Proceso Jefe Proyecto 
+24/01/2020

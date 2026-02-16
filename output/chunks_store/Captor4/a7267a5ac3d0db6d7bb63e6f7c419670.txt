@@ -1,0 +1,44 @@
+DOC_ID: 862a268df869dd90babb
+REL_PATH: Captor4/C_KPI Editor KPIs.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_KPI Editor KPIs.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a7267a5ac3d0db6d7bb63e6f7c419670
+
+---
+5 
+ 
+Cuando se utilizan en una fórmula otros indicadores, no se pueden pasar parámetros. 
+Las operaciones permitidas para el cálculo de los indicadores son: 
+- 
++: suma 
+- 
+-: resta 
+- 
+*: multiplicación 
+- 
+/: división 
+- 
+%: módulo 
+ 
+Habrá que indicar de qué tipo va a ser el dato para reflejar por el KPI, que puede ser un 
+número decimal, un número entero, un porcentaje o una duración. 
+Por último, tenemos un check que lo habilitaremos en caso de que el KPI que se está 
+modelizando vaya a ser uno de los utilizados para el cálculo del OEE. 
+La pestaña “Indicadores Padre” nos permite visualizar si el indicador de rendimiento 
+definido tiene otro indicador padre por encima, es decir, que el cálculo de uno dependa 
+para el cálculo del indicador padre. 
+ 
+ 
+Nota: A la hora de dar de alta indicadores de rendimiento mediante la carga masiva con 
+la hoja Excel hay que tener en cuenta la codificación de los tipos de datos. En la columna 
+“Tipo de dato” habrá que introducir un número, que se corresponderá con los diferentes 
+tipos de datos que mostrarán los indicadores. 
+ 
+Los códigos para introducir son: 
+0. Decimal 
+1. Entero 
+2. Porcentaje 
+3. Duración

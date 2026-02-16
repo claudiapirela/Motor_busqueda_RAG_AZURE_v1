@@ -1,0 +1,26 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 20
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9eb3b90e773b3c337a006e59842b4579
+
+---
+19 
+ 
+QUITAR GRUPOS DE OF/FASES 
+- 
+Órdenes Fabricación. 
+- 
+Quitar grupos de OF/Fases (será necesario pulsar la flecha hacia la derecha para ver 
+esta opción). 
+- 
+Seleccionar el puesto del que se quiere quitar el grupo de OF/Fases. 
+- 
+Seleccionar el grupo de OF/Fases que se quiere quitar. 
+- 
+A) Quitar de puesto y cambiar de estado. 
+- 
+B) Quitar de puesto.

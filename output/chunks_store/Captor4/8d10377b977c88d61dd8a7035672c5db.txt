@@ -1,0 +1,41 @@
+DOC_ID: 8530c5020b9dbaed5f40
+REL_PATH: Captor4/C_AQL Calidad. Muestreo por atributos AQL.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AQL Calidad. Muestreo por atributos AQL.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8d10377b977c88d61dd8a7035672c5db
+
+---
+12 
+ 
+- 
+Regis
+Regis
+Regis
+Registrar Defectos de Muestreo
+trar Defectos de Muestreo
+trar Defectos de Muestreo
+trar Defectos de Muestreo: Abre un diálogo similar al reporte de cantidades, 
+que permite indicar las cantidades de defectos de cada tipo detectados hasta el 
+momento. 
+ 
+ 
+- 
+Cierre automático
+Cierre automático
+Cierre automático
+Cierre automático: Si al registrar defectos se supera el límite de defectos permitido 
+por el muestreo, saldrá un aviso indicando que se ha superado el límite de defectos 
+permitidos y el muestreo se cerrará de forma automática. 
+ 
+ 
+Si el usuario acepta el cierre automático se recargará el plugin de muestreos, si el usuario 
+rechaza el cierre, se volverá al diálogo de registros de defectos para que pueda modificar 
+los valores introducidos 
+- 
+Cerrar
+Cerrar
+Cerrar
+Cerrar: Cierra el plugin.

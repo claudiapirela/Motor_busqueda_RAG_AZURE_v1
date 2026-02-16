@@ -1,0 +1,15 @@
+DOC_ID: 1b8b6b149819633aad8f
+REL_PATH: Prisma4/P4_ANALISIS DE RESULTADOS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ANALISIS DE RESULTADOS.pdf
+PAGE: 48
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 88292c3534d7c06ecad1e6c8c694d44d
+
+---
+fila por cada causa no asociada a ninguna gama pero que ha tenido reporte de 
+DCAs en el periodo. Se contabilizan las OTs/DCAs directos con dicha causa. 
+Como se indicó al comienzo de este documento, los activos a visualizar son los mismos 
+que en la otra tabla y podrían aparecer activos sin información (porque su preventivo 
+no ‘mata’ ninguna causa y no han tenido reporte de DCAs en el periodo.

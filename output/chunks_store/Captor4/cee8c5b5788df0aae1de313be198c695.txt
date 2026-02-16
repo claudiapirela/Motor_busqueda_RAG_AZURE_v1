@@ -1,0 +1,41 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 33
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: cee8c5b5788df0aae1de313be198c695
+
+---
+08/10/2021 
+ 
+ 
+ 
+32 
+ 
+Tras arrastrar el objeto hacia la lámina y soltarlo sobre cualquier zona del objeto 
+WorkplaceGroupArea, aparecerá la siguiente ventana: 
+ 
+Como se ha comentado anteriormente, el campo WorkplaceGroup seleccionará por 
+defecto el grupo de puestos asociado al objeto WorkplaceGroupArea. 
+El campo Category incorpora un combo de selección que, por defecto, sólo dispone de la 
+opción General Properties. En caso de tener modelizados indicadores de rendimiento y/o 
+variables analógicas, este combo incorporará también la opción KPIs y/o Analog Variables 
+para su posible selección; en caso contrario, este campo únicamente podrá tomar el valor 
+por defecto. 
+El campo Property es el que se utiliza para indicar el ratio que se desea visualizar 
+mediante este objeto. Además, es el encargado de habilitar el botón Ok, de forma que, 
+hasta que no se elija una propiedad en este campo, no podremos hacer uso de él. 
+Incorpora otro combo de selección, cuyos valores varían en función del tipo de propiedad 
+general seleccionada en el campo anterior. 
+ 
+Así, si elegimos General Properties en el campo Category, la opción que se habilitará en 
+el combo será la siguiente: 
+- 
+Manufacturing phase number: Valor que muestra el número de OF/Fases 
+presentes en el grupo de puestos en un momento determinado. Este valor se 
+refresca cuando se añaden y se quitan OF/Fases del grupo. 
+En caso de haber modelizado indicadores en Captor y haber elegido la opción KPIs en 
+Category, las opciones que se habilitarán para el campo Property se corresponderán con 
+cada uno de los indicadores modelizados.

@@ -1,0 +1,46 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8b8642ed42fcb74af75952163618bfcd
+
+---
+8 
+ 
+ESTABLECIMIENTO DE OBJETIVOS 
+Los objetivos son valores que se pueden asociar a los indicadores registrados según el 
+procedimiento del punto anterior con el fin de poder contrastar los resultados reales 
+frente a los objetivos. Existen dos niveles de objetivos: 
+- Objetivo
+bjetivo
+bjetivo
+bjetivo: utilizado para contrastar en este proceso los valores reales (caso de los 
+presupuestos de Mantenimiento) 
+- Umbral
+mbral
+mbral
+mbral: siendo este el empleado para la activación de algún evento (véase 
+apartado 3: Eventos). 
+ 
+El establecimiento de objetivos se realiza mediante el proceso: Objetivos sobre 
+Objetivos sobre 
+Objetivos sobre 
+Objetivos sobre 
+Indicado
+Indicado
+Indicado
+Indicadores
+res
+res
+res. 
+Cada línea representada se refiere a la clave principal del indicador y a cada unidad 
+temporal base en el periodo seleccionado para la definición del objetivo. 
+El programa permite establecer estos objetivos para tantas líneas como se desee, bien 
+tocando cada línea o a través de selecciones masivas (campos de aplicación y valor 
+objetivo situados en la parte inferior derecha). 
+ 
+ 
+Los objetivos sólo son visibles en los gráficos.

@@ -1,0 +1,35 @@
+DOC_ID: 73483810f4b531d335f6
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Comercial.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Comercial.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 4d5fc1fc22e7b02d91f302b84a0d01de
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+8 
+ 
+ 
+ 
+ 
+El objetivo de esta pantalla es mostrar un panel donde cada usuario visualiza las 
+actividades que tiene asignadas y pendientes, junto con sus fechas de compromiso, 
+además de identificar las actividades retrasadas o que está a punto de cumplirse su 
+fecha. 
+ 
+La pantalla permite filtrar por estado (programadas, en curso, completadas, 
+verificadas o todas), por tipo (nueva, candidata a retraso, retrasada o todas), por 
+planta, por cliente, por fase del proyecto y por origen de la actividad (plan de 
+proyecto, plan de debes, estudio de factibilidad…). 
+ 
+Al pinchar en el menú desplegable de una actividad no completada se muestran las 
+siguientes opciones: 
+ 
+ 
+ 
+ 
+Leida/No leida: Permite marcar la actividad como leida o no leida. 
+ 
+Ejecución: Abre el panel de ejecución de la actividad.

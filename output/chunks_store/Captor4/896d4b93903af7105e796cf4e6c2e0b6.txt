@@ -1,0 +1,32 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 33
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 896d4b93903af7105e796cf4e6c2e0b6
+
+---
+32 
+ 
+La edición de la norma en pop up será igual a la interfaz del reporte desglosado. En el 
+título indicará la norma siendo editada y cargará la información del infopanel 
+(permitiendo también la visualización de los documentos, gráficos y valores anteriores). 
+El diálogo permitirá también la recogida de datos desde dispositivo externo (cuando esté 
+configurado). 
+Permitirá la introducción de datos saltando automáticamente entre muestras según se 
+vayan rellenando (con tecla “Intro” para normas de tipo valor). En caso de llegar a la 
+última muestra y necesitar navegar a la siguiente muestra, el diálogo se cerrará 
+automáticamente e intentará ubicarse en la siguiente muestra de la siguiente norma (si 
+la hubiera). 
+El botón “Cerrar” cerrará el diálogo y deseleccionará la norma actualmente siendo 
+editada. 
+El botón “Pasar a siguiente norma” cerrará el diálogo y seleccionará automáticamente la 
+siguiente norma (si la hubiera) dejando el editor preparado para la edición de sus 
+muestras. 
+ 
+VALORES ANTERIORES 
+Permite ver desde el terminal los valores de las muestras de reportes de autocontrol 
+anteriores. En la pestaña normas autocontrol podremos definir el número de reportes 
+anteriores que se visualizarán en el terminal.

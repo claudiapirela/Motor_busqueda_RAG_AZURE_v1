@@ -1,0 +1,57 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ccc7ab59b5f9136d3111df627239ba0b
+
+---
+5 
+ 
+mediante mensajes MSMQ y éste genera eventos hacia los primeros con la información 
+que solicitan previamente. Permite también actualizar la base de datos. Un Captor Server 
+puede servir a una o varias compañías. Puede haber varios servidores para una misma BB 
+DD, pero nunca 2 servidores de Captor pueden servir a una misma compañía. Al igual que 
+el Servidor Web, este servidor también emplea transacciones distribuidas. 
+ 
+CAPTOR SCHEDULER 
+Es el servicio de Windows encargado de iniciar procesos temporizados en el servidor de 
+Captor, como pueden ser cambios de turno, autocontroles o descansos. Al igual que el 
+servidor anterior, puede haber uno por compañía o uno mismo para todas, y únicamente 
+puede existir uno en cada equipo. Cada Scheduler interactúa con un único servidor de 
+Captor. 
+ 
+SERVICIO COMMPLC 
+Se trata de un servicio de Windows que hace las veces de intermediario entre el Captor 
+Server y el OPC Server. El CommPLC “interroga” al OPC Server y genera mensajes MSMQ 
+con la información correspondiente para enviárselos posteriormente al servidor de 
+Captor. Además, es capaz de escribir información en los PLCs, para lo cual debe estar 
+instalado y configurado en la misma red de la planta. Asimismo, guarda un fichero cada 
+día con los eventos que se han procesado. No es obligatorio, pero si instalamos en un 
+mismo equipo o servidor el CommPLC y el OPC Server, obtendremos un mayor 
+rendimiento. 
+ 
+SERVIDOR OPC 
+Es el servicio de Windows encargado de exponer los servicios OPC que posteriormente 
+serán accedidos desde el CommPLC. Es quien interactúa directamente con los PLCs y, al 
+igual que el CommPLC, debe estar en la misma LAN que éstos. 
+El problema de este servidor es que cada tipo de PLC implica un driver diferente, lo que 
+conlleva un mayor coste, con lo que lo más beneficioso es disponer de un mismo tipo de 
+PLC en la planta. 
+Existen dos modos de funcionamiento en la interacción CommPLC / OPC Server: 
+- 
+Modo pila
+Modo pila
+Modo pila
+Modo pila: El PLC mantiene una pila interna que expone mediante un tag, de la 
+que el CommPLC lee y en la que se almacenan estados y/o cantidades. El estado 
+se puede determinar a partir del tiempo de ciclo que puede provenir de Captor. 
+En este modo no se pierde ningún evento. 
+- 
+Modo OPC directo
+Modo OPC directo
+Modo OPC directo
+Modo OPC directo: Se mapean varios tags directamente que corresponden a 
+direcciones físicas del PLC. Cada tag puede representar el estado

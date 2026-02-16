@@ -1,0 +1,26 @@
+DOC_ID: bd3ec6015b380f181160
+REL_PATH: Prisma4/P4_INTRODUCCION.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_INTRODUCCION.pdf
+PAGE: 18
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 28e51330092fd53d71f58110ed957a35
+
+---
+17 
+ 
+UTILIZACION DE BUSQUEDAS DESDE PROCESOS 
+Resultado de la Búsqueda: : : : Al hacer clic en la lupa de los códigos de los maestros se 
+mostrará la siguiente ventana sobre el maestro correspondiente: 
+ 
+ 
+El sistema permitirá realizar búsquedas pregrabadas, bien por el sistema o por el 
+usuario / administrador. 
+Lista sencilla: Mostrará todos los registros ordenados alfanuméricamente, con su código 
+y denominación. Disponible en todos los maestros. 
+Desde esta pantalla se podrán realizar búsquedas ‘por contenido’, filtrando el código o 
+la denominación. 
+Al posicionarse en la columna de denominación y escribir, por ejemplo, “Antonio”, si se 
+clicase en el botón “Filtrar”, el sistema mostrará todos los registros cuya denominación 
+contengan “Antonio”.

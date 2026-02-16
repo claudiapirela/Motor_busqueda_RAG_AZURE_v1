@@ -1,0 +1,43 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 70
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 224140877b4e9116ea80c53362fa1347
+
+---
+69 
+ 
+- 
+Imprimir en devoluci
+Imprimir en devoluci
+Imprimir en devoluci
+Imprimir en devoluciones de consumo
+ones de consumo
+ones de consumo
+ones de consumo: : : : Se utiliza para indicar el número de 
+etiquetas que se imprimirán cuando se finalice el consumo. Las opciones 
+disponibles son: 
+o No imprimir etiqueta (valor por defecto) 
+o Una etiqueta por devolución de consumo: Se imprime una etiqueta por cada 
+devolución que se realice, sin tener en cuenta la cantidad devuelta. 
+o Una etiqueta por unidad devuelta: Se imprime una etiqueta por cada unidad 
+devuelta de una referencia. 
+ 
+Disponemos también del Grid “Opciones de impresión de etiquetas por fase”, que permite 
+alterar el comportamiento de la impresión de etiquetas en función de la fase de la 
+referencia con la que se esté trabajando. 
+La pestaña Documentos incluye un Grid para poder realizar la gestión documental. Esta 
+pestaña es análoga a la que podemos encontrar en el maestro de Puestos de idéntico 
+nombre. Para más información, consultar el manual de Gestión documental. 
+ 
+ 
+Por último, la pestaña Versiones de Producción permite indicar la versión y el nombre de 
+la versión de la referencia en cuestión. 
+Una referencia puede tener versiones de ruta diferentes en planta, pasando por distintas 
+máquinas o con tiempos de ejecución diferentes. A la hora de fabricarse la referencia, 
+dependiendo de su versión de ruta, ésta pasará por fases de fabricación distintas. En el 
+maestro de Referencias/Fases, en la pestaña Datos de Fabricación, se indica qué fases 
+pertenecen a una determinada versión para la fabricación de una referencia.

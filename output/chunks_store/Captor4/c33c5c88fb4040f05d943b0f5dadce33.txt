@@ -1,0 +1,68 @@
+DOC_ID: afea38be0972cc9475a2
+REL_PATH: Captor4/C_TAT Gestión personal y accesos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TAT Gestión personal y accesos.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c33c5c88fb4040f05d943b0f5dadce33
+
+---
+26/02/2019 
+ 
+ 
+ 
+7 
+ 
+AUTENTICACIÓN CONTRA EL SISTEMA OPERATIVO 
+La Autenticación de usuarios en Captor mediante el Directorio Activo de Windows se 
+puede realizar a 3 niveles distintos: 
+ 
+NIVEL 1 (INTEGRACIÓN PARCIAL / MANTIENE LA PANTALLA DE LOGIN DE CAPTOR) 
+En primer lugar, será necesario que creemos el usuario con el mismo nombre que en el 
+dominio utilizando Captor (imprescindible respetar mayúsculas y minúsculas). Debemos 
+aseguraros de marcar la casilla Comprobar la contraseña contra el sistema operativo
+Comprobar la contraseña contra el sistema operativo
+Comprobar la contraseña contra el sistema operativo
+Comprobar la contraseña contra el sistema operativo tal 
+y como se muestra a continuación: 
+Deberemos añadir los roles
+roles
+roles
+roles que creamos convenientes al mencionado usuario. 
+En segundo lugar, deberemos configurar el archivo web
+web
+web
+web.config
+config
+config
+config correctamente: 
+En el apartado APPLICATION SETTINGS
+APPLICATION SETTINGS
+APPLICATION SETTINGS
+APPLICATION SETTINGS será necesario que añadamos el nombre del 
+directorio activo tal y como se muestra a continuación: 
+ 
+ 
+De esta manera seremos capaces de autenticar la contraseña contra el directorio activo 
+y nos permitirá introducirla y seleccionar la base de datos que queramos utilizar. 
+ 
+NIVEL 2 (INTEGRACIÓN COMPLETA) 
+Dentro del fichero webconfig: 
+Tendremos que seguir el mismo procedimiento que en el Nivel 1
+Nivel 1
+Nivel 1
+Nivel 1 de integración + los 
+pasos descritos a continuación: 
+En el apartado AUTHENTICA
+AUTHENTICA
+AUTHENTICA
+AUTHENTICATION
+TION
+TION
+TION será necesario que modifiquemos la línea 
+<authentication mode="Forms"> POR
+POR
+POR
+POR <authentication mode="Windows"> tal y como se 
+muestra a continuación:

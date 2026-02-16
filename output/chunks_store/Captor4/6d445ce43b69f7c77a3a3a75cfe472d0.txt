@@ -1,0 +1,27 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6d445ce43b69f7c77a3a3a75cfe472d0
+
+---
+08/10/2021 
+ 
+ 
+ 
+3 
+ 
+Shift Acc. Bad Quantity ............................................................................................... 67 
+Shift Acc. TOTAL, Quantity .......................................................................................... 68 
+ANEXO II: Fechas ............................................................................................................. 70 
+ANEXO III: GENERAL PROPERTIES (Workplace Phases KPIs) ........................................... 72 
+Campos en el maestro de Referencias ........................................................................ 72 
+Campos en el maestro de Ordenes ............................................................................. 73 
+Campos en el maestro de Fases .................................................................................. 74 
+Campos en el maestro Familia Productiva: ................................................................. 75 
+Campos en el maestro de Puesto: .............................................................................. 76 
+Campos en el maestro de Indicadores industriales: ................................................... 76 
+ANEXO IV: GENERAL PROPERTIES (KPIs STATISTICS) ....................................................... 77

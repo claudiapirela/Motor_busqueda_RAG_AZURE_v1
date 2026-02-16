@@ -1,0 +1,23 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 42
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: f4c86d428c5e6420e0f2c6c33d97e800
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+42 
+ 
+ 
+2.14 Visor Multiproyecto 
+ 
+El objetivo de esta pantalla es proporcionar una visión consolidada de todos los 
+proyectos del GPI. 
+ 
+El director técnico verá todos los proyectos de CIE, el director de planta los de su 
+planta y el jefe de proyecto los suyos. 
+ 
+La pantalla permitirá ordenar y filtrar, y exportar la información a Excel.

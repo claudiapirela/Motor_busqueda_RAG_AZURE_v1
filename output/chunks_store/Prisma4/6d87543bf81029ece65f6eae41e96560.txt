@@ -1,0 +1,28 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 60
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6d87543bf81029ece65f6eae41e96560
+
+---
+>: Email destino del informe (opcional) 
+OUTDIR
+OUTDIR
+OUTDIR
+OUTDIR:<Directorio Destino>: Directorio del servidor donde ubicar el archivo resultado 
+del informe (opcional). 
+EjEjEjEj: 
+TaskLauncher.exe /TSK:Report /CMP:REAL /USR:PRISMA /COD:12 /FROMDATE:@Now3M /TODATE:@Now /FORMAT:XLS /EMAIL:xxxx@yyyy.com /OUTDIR:C:TEMP Genera un 
+email a la dirección xxxx@yyyy.com y un fichero en c:\temp con el informe 
+parametrizado 12 de los últimos 3 meses en la compañía REAL con el usuario PRISMA. 
+Para los campos FROMDATE y TODATE se utiliza el mismo formato de fechas relativas 
+que en las láminas de monitorización. 
+Gramática: Es una fórmula que debe empezar por el “@Now" más cualquiera de los 
+siguientes datos válidos: 
+-/+xh: Fecha -/+ x horas. 
+-/+xH: Fecha -/+ x horas, pero desde el inicio de la hora (01:00:00) 
+-/+xS: Fecha de inicio de x turnos antes/después. 
+-/+xd: Fecha -/+ x días.

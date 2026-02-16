@@ -1,0 +1,18 @@
+DOC_ID: 862a268df869dd90babb
+REL_PATH: Captor4/C_KPI Editor KPIs.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_KPI Editor KPIs.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 13e8b180eef7edc7d2d9dfaa91e612c3
+
+---
+1 
+ 
+CONTENIDO 
+INTRODUCCION ................................................................................................................. 2 
+GRUPOS DE OEE ................................................................................................................ 2 
+INDICADORES DE RENDIMIENTO (KPI) .............................................................................. 4 
+INDICADORES RECOMENDADOS ................................................................................... 6 
+ANEXO: INDICADORES PREDETERMINADOS ..................................................................... 6

@@ -1,0 +1,24 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 67
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7b10ccea93e80272b21304c757e5c1f2
+
+---
+66 
+ 
+En la primera pestaña, debemos introducir un código y una denominación por cada 
+referencia que queramos modelizar. Disponemos también del check Referencia asociada 
+a programas de fabricación, que permite indicar si la referencia tiene versiones de 
+producción. Si activamos este check, se habilitará la pestaña Versiones de Producción que 
+se comenta más adelante. 
+Opcionalmente, podemos introducir una descripción más detallada de la referencia y 
+seleccionar una familia productiva en la que se agrupe la misma. 
+ 
+ 
+Mediante la pestaña Opciones de Trazabilidad, podemos especificar cómo gestionará 
+Captor la trazabilidad de la referencia. Para más información al respecto, consultar el 
+manual de Trazabilidad.

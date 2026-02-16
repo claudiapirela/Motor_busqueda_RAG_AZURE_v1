@@ -1,0 +1,45 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ae2509a64616a9b3e5f1c0c69171496e
+
+---
+9 
+ 
+GESTION INCIDENCIAS OPERARIO 
+Esta opción permite marcar en el terminal cualquier incidencia que le ocurra al operario, 
+de aquellas que anteriormente se hayan modelizado, como pueden ser, una ausencia por 
+una formación o por un accidente que le exige ausentarse... 
+ 
+ 
+- 
+Seleccionaremos el botón de presencian
+presencian
+presencian
+presencian 
+- 
+Seleccionaremos el botón de gestión de incidencias de operario.
+gestión de incidencias de operario.
+gestión de incidencias de operario.
+gestión de incidencias de operario. 
+- 
+Introduciremos nuestro codigo de operario
+codigo de operario
+codigo de operario
+codigo de operario. 
+- 
+Seleccionaremos el grupo de incidencias de operario
+grupo de incidencias de operario
+grupo de incidencias de operario
+grupo de incidencias de operario que queramos utilizar. 
+- 
+Seleccionaremos la incidencia con la que queremos justificar nuestra usencia. 
+- 
+Seleccionaremos el boton de iniciar incidencia de operario.
+iniciar incidencia de operario.
+iniciar incidencia de operario.
+iniciar incidencia de operario.

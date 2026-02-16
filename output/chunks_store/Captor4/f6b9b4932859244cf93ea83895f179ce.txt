@@ -1,0 +1,44 @@
+DOC_ID: b0fa4e96925a98811976
+REL_PATH: Captor4/C_Instalación Pre-requisitos y Terminal CaptoR4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Instalación Pre-requisitos y Terminal CaptoR4.pdf
+PAGE: 26
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f6b9b4932859244cf93ea83895f179ce
+
+---
+25 
+ 
+1- Arrancamos el “Captor Server Service”. Pulsamos 2º botón del ratón sobre el 
+servicio. 
+ 
+ 
+Iniciar. 
+ 
+ 
+2- Arrancamos el “Captor Scheduler Service” de igual manera que el servicio 
+anterior. 
+ 
+ 
+Una vez instalados los prerrequisitos debemos crear el acceso al Terminal, para ello 
+abrimos el Internet Explorer y escribimos la siguiente dirección URL: 
+<nombre_servidor
+<nombre_servidor
+<nombre_servidor
+<nombre_servidor>  Es el nombre del servidor Captor. 
+http://<nombre_servidor>
+<nombre_servidor>
+<nombre_servidor>
+<nombre_servidor>/Captor/ -> Abriremos la aplicación principal (web) 
+(Modelización…) 
+http://<nombre_servidor>
+<nombre_servidor>
+<nombre_servidor>
+<nombre_servidor>/Captor/publishterminal_<compañía>
+<compañía>
+<compañía>
+<compañía>/Sisteplant.Captor.Ter
+minal.application --> Ejecutaríamos la instalación del Aplicativo Terminal. 
+ 
+Esto instalará y nos creará un acceso al Terminal en la barra de menús de Windows.

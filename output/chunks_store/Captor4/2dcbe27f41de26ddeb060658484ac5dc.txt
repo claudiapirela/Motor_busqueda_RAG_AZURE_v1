@@ -1,0 +1,41 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 89
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2dcbe27f41de26ddeb060658484ac5dc
+
+---
+88 
+ 
+Para ello, debemos indicar, obligatoriamente, un puesto, lo cual podemos hacer 
+mediante el procedimiento habitual o haciendo uso del botón de búsqueda por jerarquía 
+que aparece junto al campo Puesto; además, también debemos especificar turno y una 
+fecha sobre los que queremos realizar alguna modificación. A continuación, pulsaremos 
+el botón Buscar y nos aparecerán todos los resultados que se ajusten a los parámetros 
+indicados. Nos aparecerán tantas líneas como marcajes se hayan dado en el puesto, turno 
+y fecha especificados. 
+Al seleccionar alguna de las líneas que nos aparezca en el grid como resultado, se nos 
+habilitarán los 3 botones que aparecen a la derecha por defecto deshabilitados: Editar, 
+Cortar y Eliminar. 
+El botón Eliminar permite, una vez seleccionada alguna de las líneas del grid de 
+resultados, borrarla. 
+El botón Cortar permite, una vez seleccionada una de las líneas del grid, dividirla en dos 
+líneas de tiempo, de forma que asignaría la mitad del tiempo de la línea inicial cortada a 
+esta misma y a la nueva línea generada. Posteriormente, se podría editar cada una de 
+estas líneas como se ha explicado anteriormente. 
+Al pulsar el botón Editar, nos aparecerá una nueva ventana para realizar las 
+modificaciones pertinentes. 
+Los campos Fecha inicio, Puesto, Fecha de imputación y Turno estarán deshabilitados 
+reflejando la información relativa a los mismos, con lo que información no se podrá 
+editar. Por tanto, sólo podremos modificar los datos referentes a Estado, Fecha fin, Nota 
+y Subconjunto causante. 
+Hay que tener en cuenta que, en el momento de Clicar en los botones Cortar o Eliminar, 
+la información se guarda automáticamente, es decir, no hace falta pulsar después en el 
+botón superior de Guardar. 
+ 
+HISTORICO PRESENCIAS DE OPERARIOS 
+Este maestro permite realizar modificaciones relacionadas con la presencia de los 
+operarios en los puestos.

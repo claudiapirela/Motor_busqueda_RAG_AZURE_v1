@@ -1,0 +1,19 @@
+DOC_ID: afea38be0972cc9475a2
+REL_PATH: Captor4/C_TAT Gestión personal y accesos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TAT Gestión personal y accesos.pdf
+PAGE: 1
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f1bfcf5701ef921a87ac3e2d3e73c088
+
+---
+GESTION PERSONAL Y ACCESOS 
+ 
+ 
+ SISTEPLANT, S.L. 
+Realizado por: Equipo de consultores de Sisteplant 
+Todos los derechos reservados. Queda prohibida cualquier reproducción total o parcial de este manual, sin 
+permiso escrito del autor, por cualquier medio. 
+ 
+“Made in Spain in the Basque Country”

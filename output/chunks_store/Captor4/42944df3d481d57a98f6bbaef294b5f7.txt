@@ -1,0 +1,77 @@
+DOC_ID: 6e9413329bb8a6340659
+REL_PATH: Captor4/C_TMG Gestión de útiles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TMG Gestión de útiles.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 42944df3d481d57a98f6bbaef294b5f7
+
+---
+5 
+ 
+ASIGNACION DE UTILES A PUESTOS 
+Una vez modelizados los diferentes útiles que se vayan a utilizar, será necesario indicar 
+qué puestos van a trabajar con dichos útiles. Para ello habrá que modificar 2 maestros: 
+“Modos de trabajo” y “Puestos”. En el “Modo de trabajo” del puesto indicaremos si se 
+permite la gestión de útiles. 
+ 
+ 
+Si se activa este “check”, permitiendo la gestión de útiles del modo de trabajo, en el 
+maestro de “Puestos” se activará una pestaña con las posiciones de útiles en el puesto. 
+ 
+ 
+ 
+En la pestaña de “Posiciones de útiles en puesto”, se definen los útiles asociadas al puesto 
+de forma genérica, información que luego ser irá rellenando de forma concreta desde el 
+terminal de planta. Esta pestaña contiene un grid con la siguiente información: 
+- 
+Posición de útil
+Posición de útil
+Posición de útil
+Posición de útil: Código de la posición del útil, es el punto del puesto donde se 
+“carga” el útil, cada posición sólo puede cargar útiles de un tipo. 
+- 
+Nombre de la posición
+Nombre de la posición
+Nombre de la posición
+Nombre de la posición 
+- 
+Tipo de úti
+Tipo de úti
+Tipo de úti
+Tipo de útil 
+- 
+Denominación del tipo de útil
+Denominación del tipo de útil
+Denominación del tipo de útil
+Denominación del tipo de útil 
+- 
+Trazable
+Trazable
+Trazable
+Trazable: Al seleccionar el check, desde el terminal de planta habrá que indicar el 
+código de útil concreto. Si no se indica no se rellenará el código de útil. 
+- 
+Principal:
+Principal:
+Principal:
+Principal: Si se selecciona el check, se utilizarán sus cavidades para contar la 
+producción. Si el puesto no tiene cavidades asociadas, sólo se permitirá un útil 
+principal, si tiene cavidades permitirá un útil principal por cada cabezal definido. 
+- 
+Calidad PLC:
+Calidad PLC:
+Calidad PLC:
+Calidad PLC: Calidad PLC asociada al útil. 
+- 
+Cabezal:
+Cabezal:
+Cabezal:
+Cabezal: Cabezal asociado al útil, está deshabilitado, siendo únicamente 
+informativo. 
+- 
+Nombre del cabezal
+Nombre del cabezal
+Nombre del cabezal
+Nombre del cabezal

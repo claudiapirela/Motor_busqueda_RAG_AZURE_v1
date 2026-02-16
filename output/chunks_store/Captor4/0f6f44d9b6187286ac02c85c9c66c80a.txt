@@ -1,0 +1,68 @@
+DOC_ID: 6e9413329bb8a6340659
+REL_PATH: Captor4/C_TMG Gestión de útiles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TMG Gestión de útiles.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0f6f44d9b6187286ac02c85c9c66c80a
+
+---
+2 
+ 
+INTRODUCCION 
+Un útil es un elemento que se asocia a un puesto para realizar un trabajo, por ejemplo, 
+la broca de un taladro. Este módulo permite registrar el uso de los útiles asociados a un 
+puesto. A la hora de registrar el uso de un útil, se puede definir de tipo trazable o no: 
+- 
+No trazable
+No trazable
+No trazable
+No trazable: En este caso la aplicación registra el uso de cada útil en cada puesto, 
+pero sin ser trazable, es decir, sabremos cuando un puesto tenía o no cargada una 
+broca y cuando se cambia, pero no se sabrá que broca concreta en cada 
+momento. 
+- 
+Trazable
+Trazable
+Trazable
+Trazable: Este caso es el más completo, registrándose el uso de cada útil concreto 
+en cada puesto. Siguiendo con el ejemplo anterior, de esta forma sabremos no 
+solo cuando el puesto tiene broca cargada o no, sino también cual es la broca 
+concreta que está en cada momento. 
+ 
+MODELIZACION 
+UTILES DE PUESTO 
+Aquí se definen los diferentes útiles que se van a utilizar en los puestos, como pueden 
+ser: las diferentes brocas que existan, las diferentes plaquitas que existan... 
+ 
+ 
+ 
+En el maestro de útiles se crean, borran y actualizan los útiles que se podrán utilizar en 
+los puestos. Los campos que se utilizan para ello son: 
+- 
+Útil:
+Útil:
+Útil:
+Útil: Código del útil y denominación. 
+- 
+Descripción de útil:
+Descripción de útil:
+Descripción de útil:
+Descripción de útil: Descripción del útil. 
+- 
+Tipo de útil:
+Tipo de útil:
+Tipo de útil:
+Tipo de útil: Define a que tipo pertenece el útil que se está definiendo. Ha de ser 
+uno de los creados en el maestro de tipo de útil. 
+- 
+Cavidades:
+Cavidades:
+Cavidades:
+Cavidades: Define el número de cavidades del útil, por defecto uno. 
+- 
+Estado de útil:
+Estado de útil:
+Estado de útil:
+Estado de útil: Define el estado actual en el que se encuentra el útil.

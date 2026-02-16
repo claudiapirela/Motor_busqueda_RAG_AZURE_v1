@@ -1,0 +1,21 @@
+DOC_ID: 8530c5020b9dbaed5f40
+REL_PATH: Captor4/C_AQL Calidad. Muestreo por atributos AQL.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AQL Calidad. Muestreo por atributos AQL.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b21b278c773c1942c8da5ce59ed33f6f
+
+---
+10 
+ 
+ANALISIS 
+REPORTE DE MUESTREOS EN EL TERMINAL 
+Un sondeo se realiza sobre piezas sacadas de un conjunto de lotes siguiendo un 
+procedimiento estadístico. Es importante entender que un muestreo no es una acción 
+que se realiza de forma puntual, sino que es un procedimiento que se realiza a lo largo 
+de un tiempo. El operario irá indicando los defectos encontrados, y estos defectos se irán 
+acumulando para el cómputo del resultado del sondeo. 
+Para reportarlo desde el terminal se seguirán los siguientes pasos. Primeramente, se 
+accede a la pestaña “Calidad” y luego al icono “Muestreo”:

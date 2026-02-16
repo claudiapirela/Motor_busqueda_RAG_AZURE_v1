@@ -1,0 +1,28 @@
+DOC_ID: eebce8f96fd76b1a3c12
+REL_PATH: Captor4/C_WFE Work Flow editor.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_WFE Work Flow editor.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: de1cb4099e1e0dc125c40393912c6579
+
+---
+10 
+ 
+ACTIVIDADES ESTÁNDAR DISPONIBLES EN EL EDITOR DE WORKFLOWS 
+Las siguientes actividades estándar del .NET Framework pueden ser utilizadas desde el 
+editor de WorkFlows: 
+ 
+CONDITIONEDACTIVITYGROUP 
+ 
+ 
+Dentro de una ConditionedActivityGroup se pueden arrastrar varias actividades hijas. A 
+cada actividad hija, se le asocia una condición (WhenCondition), y esto hace que la 
+actividad hija se ejecute constantemente mientras se de esa condición. Si una actividad 
+no tiene condición asociada, se ejecuta una única vez. 
+Esta actividad es similar a la combinación de varias ParallelActivity anidadas junto con 
+varias WhileActivity. 
+ 
+DELAYACTIVITY 
+Realiza una pausa del tiempo indicado.

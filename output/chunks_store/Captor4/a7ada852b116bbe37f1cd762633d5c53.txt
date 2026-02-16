@@ -1,0 +1,37 @@
+DOC_ID: 9c4cf28154f99304519c
+REL_PATH: Captor4/C_SDK SDK Sisteplant development kit.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SDK SDK Sisteplant development kit.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a7ada852b116bbe37f1cd762633d5c53
+
+---
+13 
+ 
+REPORT DESIGNER 
+Esta utilidad nos permite realizar modificaciones en los informes (o reports) que veremos 
+en la aplicación Captor. 
+Los informes los podemos localizar dentro de la carpeta del sitio web Captor en la carpeta 
+\Reports. Una vez ahí, se subdividen en carpetas es función a las diferentes entidades de 
+la aplicación. 
+Lo primero que encontraremos al abrir la aplicación es una ventana en la que, como en 
+el resto de las utilidades, deberemos indicar el sitio web de nuestra aplicación. El sitio por 
+defecto de la aplicación está en C:\inetpub
+inetpub
+inetpub
+inetpub\wwwroot
+wwwroot
+wwwroot
+wwwroot\Captor
+Captor
+Captor
+Captor, pero este puede ser 
+modificado. 
+ 
+ 
+Una vez indicado el mismo, ya tenemos la aplicación preparada para modificar nuestros 
+informes. Tras realizar la pertinente copia de seguridad del informe original, podemos 
+retocar el informe a nuestro placer. Los campos para tener en cuenta en la aplicación son 
+los siguientes:

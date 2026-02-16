@@ -1,0 +1,22 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ba865a28f1a6eacb78de1a8523c85eea
+
+---
+izable en el fichero de 
+configuración: 
+C:\Archivos de programa\Sisteplant\Sisteplant Importer Service\IN. 
+- 
+Buzón de copia del fichero importado parametrizable en el fichero de 
+configuración: 
+C:\Archivos de programa\Sisteplant\Sisteplant Importer Service\OUT. 
+- 
+Buzón de copia del fichero de errores importado parametrizable en el fichero de 
+configuración: 
+C:\Archivos de programa\Sisteplant\Sisteplant Importer Service\Log. Esta ruta 
+contendrá el log de la importación.

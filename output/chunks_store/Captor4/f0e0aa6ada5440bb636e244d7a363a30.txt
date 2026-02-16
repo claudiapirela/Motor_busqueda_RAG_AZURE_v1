@@ -1,0 +1,34 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 64
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f0e0aa6ada5440bb636e244d7a363a30
+
+---
+63 
+ 
+Debemos introducir un código y una denominación para cada tipo de calidad, además de 
+seleccionar el Tipo de calidad, que puede ser Buena, Mala o Neutra. El campo Porcentaje 
+de bueno va a asociado al tipo de calidad Buena y tiene un valor de 100 por defecto; indica 
+el porcentaje de defecto que se imputa a las piezas buenas. En caso de seleccionar 
+cualquiera de los otros dos tipos de calidad, este campo se deshabilita y su valor pasa a 
+ser 0. 
+Mediante la pestaña Referencias, podemos relacionar los tipos de calidades con las 
+referencias a fabricar. 
+ 
+ 
+Por última, en la pestaña Puestos, se pueden asociar puestos a los tipos de calidades. 
+ 
+ 
+FORMULAS DE TIPOS DE CALIDAD 
+Las fórmulas de tipos de calidad se crean para que el sistema pueda hacer la operación 
+que se defina para el cálculo de las piezas buenas y malas fabricadas. 
+Para ello, en la primera pestaña, introduciremos un código y una denominación por cada 
+fórmula de forma obligatoria y una descripción de manera opcional. 
+ 
+ 
+Mediante la pestaña central, se establece en qué calidad de qué puesto se sustituirá el 
+resultado de la cantidad de la fórmula. Se deben indicar un Puesto y un tipo de Calidad.

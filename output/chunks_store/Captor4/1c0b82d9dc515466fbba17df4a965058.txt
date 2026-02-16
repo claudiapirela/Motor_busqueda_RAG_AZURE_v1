@@ -1,0 +1,36 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 17
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1c0b82d9dc515466fbba17df4a965058
+
+---
+08/10/2021 
+ 
+ 
+ 
+16 
+ 
+Si pulsamos con el botón derecho sobre la zona del objeto, podremos acceder a modificar 
+tanto las propiedades del mismo como el puesto en cuestión, cosa que resulta muy útil 
+en caso de haber elegido un puesto no deseado. Para acceder a cambiar el puesto 
+asociado al objeto, hay que pulsar sobre la opción Configure Captor shape…. 
+ 
+ 
+Siguiendo con el diseño, cada vez que insertemos alguno de los objetos Captor que deban 
+tener asociado un puesto dentro de este objeto, a excepción de otros objetos 
+WorkplaceArea, los objetos insertados tomarán el puesto asociado al objeto 
+WorkplaceArea como referencia. Sin embargo, cuando arrastremos cualquier otro objeto 
+a una zona de la lámina aún no utilizada, deberemos indicar un puesto de los que 
+aparecen en el combo de selección. 
+Otra de las funcionalidades que incorpora este objeto es que, si en algún momento del 
+diseño se modifica el puesto asociado al mismo, todos los objetos situados dentro del 
+área del objeto WorkplaceArea tomarán como puesto de referencia el nuevo puesto 
+asociado en este objeto. Esto nos permitirá ahorrar tiempo de diseño, ya que sólo 
+tendremos que configurar el área de un puesto con toda la información que queramos 
+visualizar y copiar posteriormente esa configuración tantas veces como puestos 
+queramos monitorizar, para cambiar finalmente el puesto asociado a cada objeto 
+WorkplaceArea por los que se desee visualizar.

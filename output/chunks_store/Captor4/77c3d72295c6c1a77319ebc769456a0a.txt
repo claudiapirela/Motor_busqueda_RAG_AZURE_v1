@@ -1,0 +1,63 @@
+DOC_ID: cb544706b05869c4dd71
+REL_PATH: Captor4/C_DAS Señales digitales y analógicas.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_DAS Señales digitales y analógicas.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 77c3d72295c6c1a77319ebc769456a0a
+
+---
+26/02/2019 
+ 
+ 
+ 
+6 
+ 
+- 
+Workplace
+Workplace
+Workplace
+Workplace: Combo para seleccionar el puesto, muestra las denominaciones. 
+(Mismo funcionamiento que hasta ahora) 
+ 
+ 
+- 
+Category
+Category
+Category
+Category: Categoría, habría que seleccionar ‘Analog Variables’. 
+ 
+ 
+ 
+ 
+- 
+Property
+Property
+Property
+Property: Propiedades de las variables analógicas, por cada variable se mostrarán 
+cuatro propiedades; media, último valor, máximo y mínimo. 
+ 
+ 
+ 
+- 
+Format
+Format
+Format
+Format: Se puede establecer un “format string” que definirá cómo se formateará 
+el valor. Si se define un formato erróneo se establecerá el formato por defecto. 
+(Mismo funcionamiento que hasta ahora) 
+ 
+- 
+Parameters
+Parameters
+Parameters
+Parameters: : : : 
+o From Date:
+From Date:
+From Date:
+From Date: Desde que fecha. 
+o To Date:
+To Date:
+To Date:
+To Date: Hasta que fecha.

@@ -1,0 +1,47 @@
+DOC_ID: 6e8c02f26ef780d8d7e2
+REL_PATH: Captor4/C_FGP Identificación por huella digital.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_FGP Identificación por huella digital.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 291b01c4e55f430e8de8339a313ed401
+
+---
+3 
+ 
+ALTA Y BAJA DE OPERARIO 
+Para que un operario se dé de alta en un puesto mediante este procedimiento, 
+primeramente, debe pasar el dedo por el lector de huellas. A continuación, la aplicación 
+mostrará un mensaje en la pantalla del ordenador indicando si la acción se ha completado 
+con éxito o no, es decir, si la lectura de huella se ha realizado correctamente o no. Dicho 
+mensaje desaparecerá pasado un tiempo. 
+De la misma forma, para que un operario se dé de baja de un puesto, debe pasar 
+nuevamente el dedo por el lector de huellas. La aplicación mostrará un mensaje en el PC 
+indicando si la acción se ha completado con éxito o no. El mensaje desaparecerá pasado 
+un tiempo. 
+Dependiendo de la opción elegida previamente para la instalación de la aplicación de 
+huella digital, el operario será dado de baja del puesto con el que interactúe 
+explícitamente o de todos los puestos en los que se encuentre dado de alta. 
+ 
+WEB SERVICE 
+Para obtener un correcto funcionamiento de esta aplicación, es necesario el desarrollo 
+de un servicio web que contenga dos lógicas de funcionamiento: una para el alta y otra 
+para la baja de operarios. 
+Se ha incorporado un nuevo campo en el maestro de Puestos denominado Puesto Baja 
+de Operarios y que se utilizará para la lógica de funcionamiento del servicio web. 
+De esta forma, si se activa este check, siempre que un operario vaya a ser dado de baja, 
+será dado de baja en todos los puestos en los que se haya dado de alta y que tengan este 
+check activado. 
+ 
+ALTA 
+Deberá existir, en cada terminal de trabajo, un lector de huellas que esté conectado por 
+USB al terminal Captor. La relación lectora – puesto será de 1 a 1, por lo que, en principio, 
+sólo se podrá utilizar un mismo lector de huellas para un único puesto por cada terminal. 
+De esta forma, si queremos hacer uso de la aplicación de lectura de huellas digitales para 
+n puestos, necesitaremos n lectores de huellas. 
+Como se ha comentado, el operario pasará el dedo por el lector y la aplicación leerá el 
+dato enviado por el dispositivo por el puerto USB; a continuación, la aplicación residente 
+en el servidor solicitará la información que tiene el dispositivo cliente lector cada minuto. 
+En caso de que se encuentren marcajes del mismo operario dentro del mismo minuto, 
+se considerará que sólo uno de ellos es válido.

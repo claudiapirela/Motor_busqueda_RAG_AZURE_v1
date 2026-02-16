@@ -1,0 +1,25 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 49687975466d752dac922c06068688e2
+
+---
+3 
+ 
+INTRODUCCION 
+Captor hace una captura del trabajo que se está realizando en planta de una manera 
+sencilla y amigable para los operarios, aportando a su vez las herramientas necesarias 
+para poder hacer un riguroso seguimiento de la producción. Captor permite realizar un 
+seguimiento del proceso productivo completo, con tiempos y cantidades reales y con los 
+respectivos marcajes (paradas de máquina, cambios, incidencias de operarios…). 
+Asimismo, puede facilitar información en formato de informes, gráficos, consultas 
+personalizadas… que posteriormente podrá ser analizada para la búsqueda de mejoras 
+o la detección de ineficiencias. 
+ 
+DESPLIEGUE E INFRAESTRUCTURA 
+Captor funciona en entorno Web, por lo que el acceso a su información se consigue de 
+una manera sencilla, admitiendo diversos tipos de arquitectura.

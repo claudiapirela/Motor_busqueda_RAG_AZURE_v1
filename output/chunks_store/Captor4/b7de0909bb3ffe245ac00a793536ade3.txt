@@ -1,0 +1,22 @@
+DOC_ID: 648e47883afd52b11154
+REL_PATH: Captor4/C_TKG Tracking de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TKG Tracking de planta.pdf
+PAGE: 33
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b7de0909bb3ffe245ac00a793536ade3
+
+---
+32 
+ 
+ 
+ 
+El editor permitirá decidir el área de pantalla dedicada al editor y el área de pantalla 
+dedica al Gantt. Para ello habrá que arrastrar el área gris separador entre las dos áreas. 
+Una vez desplegado el editor, éste será independiente del Gantt. Es decir, el Gantt 
+permitirá la navegación y selección de otros elementos sin afectar al editor desplegado. 
+En caso de ejecutar otra acción que utilice la misma área (como otro editor), se cerrará 
+el editor que estuviera abierto para poder abrir el nuevo. 
+ 
+EDICION DE HISTORICOS DESDE GANTT DE FASES

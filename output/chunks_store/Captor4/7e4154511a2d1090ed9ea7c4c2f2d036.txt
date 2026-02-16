@@ -1,0 +1,27 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 35
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7e4154511a2d1090ed9ea7c4c2f2d036
+
+---
+34 
+ 
+mostrará un triángulo rojo en la parte superior derecha para indicar que la cabecera tiene 
+información extendida. Cuando se haga una pulsación larga se mostrará la denominación 
+del operario que completó ese autocontrol y las notas del autocontrol y la norma si las 
+tuviera. 
+Las celdas además mostrarán si la muestra tiene notas asociadas, en cuyo caso mostrarán 
+el icono de notas asociadas y el triángulo de datos adicionales en celda. Al hacer pulsación 
+larga sobre la celda correspondiente mostrará el contenido de la celda. 
+- 
+Con edición agrupada por norma
+Con edición agrupada por norma
+Con edición agrupada por norma
+Con edición agrupada por norma: los datos se corresponderán con los de las 
+normas de los autocontroles anteriores. Mostrando directamente los datos de 
+aquellas normas que tienen un único valor o puntos suspensivos cuando 
+tengan más de uno.

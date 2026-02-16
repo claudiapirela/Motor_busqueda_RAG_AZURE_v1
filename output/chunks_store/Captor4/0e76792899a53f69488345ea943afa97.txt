@@ -1,0 +1,19 @@
+DOC_ID: a7a409a4accfaad04356
+REL_PATH: Captor4/C_Carga Masiva desde Excel.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Carga Masiva desde Excel.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0e76792899a53f69488345ea943afa97
+
+---
+1 
+ 
+CONTENIDO 
+DESCARGAR EXCEL DEL SERVIDOR DE PRISMA ................................................................. 2 
+ABRIR Y CONECTAR LA EXCEL A PRISMA ........................................................................... 2 
+EXCEL CONECTADA A LA APLICACIÓN ............................................................................... 4 
+BARRA SUPERIOR DE BOTONES .................................................................................... 4 
+VOLCAR DATOS DESDE EXCEL ....................................................................................... 4 
+ELIMINAR DATOS DESDE EXCEL .................................................................................... 6

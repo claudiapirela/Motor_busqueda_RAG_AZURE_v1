@@ -1,0 +1,43 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 77
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: dc06e9dcb1dcded06a458a8c83a4726a
+
+---
+76 
+ 
+ 
+Para conseguir la relación de la que se habla al principio, se han de introducir o 
+seleccionar un código de referencia y el código de la fase que queremos asociar a dicha 
+referencia. 
+En la pestaña Datos de Fabricación, podemos introducir información adicional. 
+Los campos de denominación y descripción de fase se corresponden con la fase 
+especificada en la pestaña anterior. El campo Operación, que también aparece en otros 
+maestros, se emplea plara indicar el código de la operación. Este campo aplica en algunos 
+procesos de fabricación en los que, para hacer una operación determinada, hacen falta 
+varias fases. La descripción de la operación se corresponde con la operación indicada. 
+ 
+ 
+Mediante el grid inferior, se pueden indicar más detalles. Podemos indicar la versión de 
+la referencia que se dará en la fase asociada. Como se ha comentado anteriormente, una 
+referencia puede tener versiones de ruta diferentes en planta, pasando por distintas 
+máquinas o con tiempos de ejecución diferentes. A la hora de fabricarse la referencia, 
+dependiendo de su versión de ruta, ésta pasará por fases de fabricación distintas. 
+Disponemos también de un conjunto de campos comunes a los de OF/Fases utilizados 
+para la generación de las mismas; son los siguientes: Puesto, Denominación puesto, Grupo 
+de puestos, Denominación de grupo, Duración estándar (hh:mm), Duración preparación 
+(hh:mm), Prod. estándar media, Cantidad planificada, Factor de cálculo de M1, Cantidad 
+de cierre, Factor PLC y Factor de orden. Además, podemos especificar la siguiente 
+información: 
+- 
+Es fase maestra
+Es fase maestra
+Es fase maestra
+Es fase maestra: Check que permite indicar esta característica de la fase en 
+cuestión. Sólo puede haber una por versión. Si una fase es maestra, se debe 
+especificar una hora de inicio; en caso contrario, hay que especificar el 
+desplazamiento.

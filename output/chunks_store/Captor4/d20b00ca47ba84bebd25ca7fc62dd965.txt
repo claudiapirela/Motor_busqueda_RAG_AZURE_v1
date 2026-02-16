@@ -1,0 +1,25 @@
+DOC_ID: eebce8f96fd76b1a3c12
+REL_PATH: Captor4/C_WFE Work Flow editor.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_WFE Work Flow editor.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d20b00ca47ba84bebd25ca7fc62dd965
+
+---
+11 
+ 
+IFELSEACTIVITY 
+ 
+ 
+ 
+Evalúa una condición. Si es verdadera ejecuta la rama de la izquierda y si es falsa, la de la 
+derecha. La condición se indica seleccionando la rama de la izquierda 
+(ifElseBranchActivity1) e introduciéndola en la propiedad “Condition”. 
+ 
+PARALLELACTIVITY 
+ 
+ 
+Ejecuta dos ramas de forma concurrente (a la vez). Se continúa a la siguiente actividad 
+del flujo cuando todas las ramas han sido ejecutadas.

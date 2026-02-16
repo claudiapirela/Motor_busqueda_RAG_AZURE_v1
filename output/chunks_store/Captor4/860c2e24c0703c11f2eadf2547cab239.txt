@@ -1,0 +1,51 @@
+DOC_ID: 862a268df869dd90babb
+REL_PATH: Captor4/C_KPI Editor KPIs.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_KPI Editor KPIs.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 860c2e24c0703c11f2eadf2547cab239
+
+---
+4 
+ 
+INDICADORES DE RENDIMIENTO (KPI) 
+Desde esta pestaña, podremos definir nuestros propios indicadores de rendimiento 
+pudiendo jugar operativa y lógicamente con los acumulados de tiempo previamente 
+almacenados en los grupos de OEE. Como cualquier maestro en Captor, definiremos cada 
+indicador de rendimiento mediante un código único obligatorio, la fórmula para calcular 
+el KPI, el tipo de dato que reflejará el mismo e indicando también si se trata de un 
+indicador de OEE. Opcionalmente, podremos asignar una denominación al KPI. 
+Al igual que los grupos de OEE, los indicadores son variables que después se emplearán 
+para realizar operaciones, por lo que se imponen los mismos criterios para su 
+codificación: 
+- 
+No utilizar únicamente codificación numérica, ya que el sistema podría 
+interpretarlo como una constante en lugar de una variable. El código podrá ser 
+alfanumérico, pero nunca únicamente numérico, y menos correlativo. 
+- 
+No pueden tener el mismo código que los acumulados de tiempo. 
+ 
+ 
+En el campo Fórmula, definiremos la fórmula que usará CaptoR para el cálculo del 
+indicador siguiendo una serie de pasos. Cuando se crea una fórmula, se pueden utilizar 
+dos tipos de variables: 
+- 
+Variables KPI
+Variables KPI
+Variables KPI
+Variables KPI (Variables independientes predefinidas por Captor) 
+- 
+Otros KPIs
+Otros KPIs
+Otros KPIs
+Otros KPIs (Otros indicadores de rendimiento) 
+Todas las variables deben estar incluidas entre corchetes, independientemente del tipo 
+del que sean. Por ejemplo, si una variable KPI es MICROS y otra FULLPROD, y otro 
+indicador definido es OEE, una fórmula válida podría ser la siguiente: ([MICROS] + 
+[FULLPROD]) * [OEE]. 
+Algunas variables KPI admiten parámetros, los cuales se deben pasar entre paréntesis 
+dentro de los corchetes que delimitan la variable. Como ejemplo, disponemos del 
+siguiente: [PARTSOFQGROUP (GR0001, GR0002, GR0004)]. Para más información, 
+consultar el anexo al final del documento.

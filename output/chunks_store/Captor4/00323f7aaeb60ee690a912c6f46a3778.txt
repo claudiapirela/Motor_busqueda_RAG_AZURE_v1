@@ -1,0 +1,27 @@
+DOC_ID: a498954bd82345d31064
+REL_PATH: Captor4/C_Extracción de datos Captor para la explotación.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Extracción de datos Captor para la explotación.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 00323f7aaeb60ee690a912c6f46a3778
+
+---
+13 
+ 
+Pestaña Acciones: Pinchar en Nueva, Examinar para buscar el archivo, e introducir la 
+ruta donde está el archivo Ej: C:\Program Files (x86)/Sisteplant/ 
+ 
+Con esto ya estaría configurada la tarea programada. 
+ 
+ 
+ 
+ 
+ 
+ 
+Tlf. 946 021 200
+Internacional: +34 946 021 200 
+info@sisteplant.com 
+www.sisteplant.com 
+©SISTEPLANT 2019 Prisma, Captor, Promind e Itracker son marcas registradas de Sisteplant en España y otros países

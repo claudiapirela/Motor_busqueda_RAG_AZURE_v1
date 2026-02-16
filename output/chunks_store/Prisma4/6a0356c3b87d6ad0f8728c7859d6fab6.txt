@@ -1,0 +1,42 @@
+DOC_ID: 91480480b0baffad80ce
+REL_PATH: Prisma4/P4_Manual Prisma Mobile para V14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_Manual Prisma Mobile para V14.pdf
+PAGE: 58
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6a0356c3b87d6ad0f8728c7859d6fab6
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+58 
+ 
+ 
+Otra casuística que se puede presentar es la de disponer de un trabajo ya iniciado. En tal 
+caso, y para evitar una consulta previa (que podría hacerse con el proceso Ordenes en 
+Ejecución) se mejoró en la versión 10 y reléase 14 (2023) el cambio a otro trabajo. En tal 
+caso, al pulsar la opción de inicio desde otro trabajo, se da la opción a finalizar el trabajo en 
+curso, incluso presentando las informaciones solicitadas en la finalización del trabajo, según 
+se presenta en la siguiente secuencia de imágenes. 
+ 
+ 
+ 
+ 
+ 
+Al pulsar play en nueva OT 
+ Confirmar finalización 
+ 
+Nuevo inicio 
+5.2.3.3 DCAs (Defectos, Causas y Acciones) 
+Esta opción, disponible en modos online y offline, da la posibilidad de asociar un defecto, o 
+un defecto-causa-acción para la catalogación de la OT y análisis posterior de impacto de 
+DCAs. La secuencia de operaciones es muy similar (y en lo sucesivo en el resto de las 
+opciones) a lo explicado en el punto de Mano de Obra. 
+En este caso, los defectos, causas y acciones presentados serán los exclusivos de la clase de 
+equipo del activo de la OT, o bien los genéricos que aplican a todas las clases de equipo. 
+La secuencia de operaciones supone que tiene que cumplimentarse cada desplegable 
+(defecto o defecto, causa y acción). Las observaciones son opcionales. 
+Una vez finalizado, se presentan los distintos defectos-causas y acciones (se pueden reportar 
+más de una línea) y se dará la opción de borrado.

@@ -1,0 +1,24 @@
+DOC_ID: 73483810f4b531d335f6
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Comercial.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Comercial.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: afa5958c736e531e9fb944ee0ccb6b95
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+11 
+ 
+ 
+ 
+ 
+Mediante el botón de seleccionar documentos se accede al diálogo para seleccionar 
+ficheros. 
+ 
+ 
+ 
+Tras seleccionar los documentos deseados, se accede al panel que permitirá subirlos. 
+Desde este panel podemos subir los documentos uno a uno o todos a la vez, así 
+como descartar algún documento seleccionado por error (o todos).

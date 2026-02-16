@@ -1,0 +1,41 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 36
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: d79f887fb8e598fb21b0ffec7f66d910
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+36 
+ 
+ 
+Una vez se haya creado la decisión deberemos seleccionar a qué fase ir y hacer click 
+en el botón de aplicar. 
+ 
+ 
+La pantalla visualizará el listado de resultados definido para la fase, con su actividad 
+asociada y su estado: entregado sí o no, verificado sí o no. 
+ 
+ 
+ 
+Por defecto se cargaran los resultados especificados por el administrador para esa 
+fase. No obstante es posible añadir y eliminar resultados manualmente. 
+ 
+Para añadir un resultado se deberá seleccionar un resultado de un listado de 
+resultados y una actividad asociada a ese resultado. 
+ 
+ 
+ 
+Para borrar en cambio se usará el botón de eliminar y tras una confirmación por 
+parte del usuario el resultado se borrará del cambio de fase no así de la actividad. 
+ 
+ 
+ 
+ 
+El jefe de proyecto podrá verificar desde aquí un resultado haciendo click en el 
+nombre del resultado. Esto abrirá el panel de ejecución descrito en actividades. 
+Además de verificar la actividad se podrá cambiar a que actividad se asocia el 
+resultado usando el botón modificar.

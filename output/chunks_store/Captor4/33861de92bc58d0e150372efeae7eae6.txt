@@ -1,0 +1,27 @@
+DOC_ID: 9496aa2aa01d961835f7
+REL_PATH: Captor4/C_MLG Mensajería.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MLG Mensajería.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 33861de92bc58d0e150372efeae7eae6
+
+---
+7 
+ 
+ANALISIS 
+Este plugin se encarga de gestionar la mensajería interna desde el terminal. Permite ver 
+los mensajes destinados, tanto a puestos, al dispositivo, o a usuarios autenticados. Al 
+plugin de mensajería se accede desde: la pestaña ‘Utilidades’, botón ‘Mensajería
+Mensajería
+Mensajería
+Mensajería’. 
+ 
+ 
+La interfaz se compone de los siguientes elementos: 
+- 
+Grid de mensajes: 
+Grid de mensajes: 
+Grid de mensajes: 
+Grid de mensajes:

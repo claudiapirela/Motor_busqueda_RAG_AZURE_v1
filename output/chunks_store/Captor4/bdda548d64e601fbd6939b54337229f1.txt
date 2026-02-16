@@ -1,0 +1,67 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 23
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: bdda548d64e601fbd6939b54337229f1
+
+---
+22 
+ 
+- 
+Añadir prefijos al subir archivos
+Añadir prefijos al subir archivos
+Añadir prefijos al subir archivos
+Añadir prefijos al subir archivos: Indica si se va a añadir un prefijo y/o un número 
+aleatorio a los ficheros a subir. 
+- 
+Autorización de accion
+Autorización de accion
+Autorización de accion
+Autorización de acciones
+es
+es
+es: : : : Activa/desactiva la autorización de acciones en la 
+compañía. 
+- 
+Días de preavisos de calendarios expirados
+Días de preavisos de calendarios expirados
+Días de preavisos de calendarios expirados
+Días de preavisos de calendarios expirados: : : : Días que se tendrán en cuenta para 
+mostrar un aviso de precaución en los puestos del terminal, indicando que para 
+dichos puestos su calendario definido se está acabando. El sistema realizará este 
+chequeo siempre que exista este parámetro y tenga un valor superior a 0, en este 
+caso solo dará por buenos los calendarios que tengan definidos al menos el 
+número de días indicado en el parámetro contados a partir del momento actual. 
+En el terminal, con una pulsación prolongada sobre el puesto se muestra la situación de 
+error que tenga el calendario expirado. Esto mismo es lo que se hace con otras 
+situaciones de error (estado que obliga a presencia de operario y no la tiene, periodos 
+productivos sin orden…): 
+ 
+ 
+- 
+Auditoría de cambios 
+Auditoría de cambios 
+Auditoría de cambios 
+Auditoría de cambios Of
+Of
+Of
+Offline
+fline
+fline
+fline: : : : Permite la opción de auditar cambios realizados por 
+medio del tracking Offline. Existen las siguientes opciones (ver planes de prueba 
+de editores del tracking para ver el comportamiento exacto de cada una de las 
+opciones): 
+o 0/Sin auditoría. 
+o 1/Con auditoría, pero sin pedir motivo. 
+o 2/Auditoría con motivos de cambio opcional. 
+o 3/Auditoría con motivo de cambio obligatorio. 
+ 
+ 
+REGLAS DE PUESTO POR COMPAÑÍA 
+Se permite definir reglas personalizadas a nivel de compañía, de manera que afecte a 
+todos los puestos de la compañía y serían complementarias a las definidas en modo de 
+trabajo.

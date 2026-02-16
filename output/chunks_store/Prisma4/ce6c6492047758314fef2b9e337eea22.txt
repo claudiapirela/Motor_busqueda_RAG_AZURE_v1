@@ -1,0 +1,20 @@
+DOC_ID: d6f4a28eaf2681bc130a
+REL_PATH: Prisma4/P4_PRISMA MOBILE.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_PRISMA MOBILE.pdf
+PAGE: 100
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ce6c6492047758314fef2b9e337eea22
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+100 
+ 
+ 
+ 
+Presentación de lámina con iconos asociados a cada punto en función de los indicadores 
+Permite lanzar la lámina: Abre la lámina para su visualización. Al pulsar sobre un punto de 
+lámina, se cargan los tiles correspondientes al activo.

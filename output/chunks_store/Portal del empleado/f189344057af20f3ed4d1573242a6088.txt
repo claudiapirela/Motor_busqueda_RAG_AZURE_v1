@@ -1,0 +1,30 @@
+DOC_ID: f53364870b0e7fa3e1dd
+REL_PATH: Portal del empleado/2024_07_16 Manual Solicitudes de EPIs_ver2.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_07_16 Manual Solicitudes de EPIs_ver2.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f189344057af20f3ed4d1573242a6088
+
+---
+7 
+ 
+ 
+ 
+Pinchando en la lista de empleados se muestran los subordinados y la pantalla se actualizará 
+mostrando las solicitudes del empleado seleccionado. 
+ 
+ 
+ 
+ 
+Estas serían las solicitudes pendientes de los empleados a las que se accede desde la 
+pantalla de “Validar acciones de subordinados“ 
+ 
+ 
+ 
+ 
+ 
+En caso de querer acceder al histórico de solicitudes de EPIs de los subordinados, 
+aunque no haya solicitudes pendientes en este momento, podemos hacerlo a través de la opción 
+“Solicitud EPIs”

@@ -1,0 +1,71 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 29
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5638e93f22c0515f10091c1707754fe5
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+6. 
+Otros 
+ 
+6.1 
+Símbolos en los campos 
+ 
+Existen dos símbolos de uso frecuente en el sistema que pueden aparecer/emplearse en campos 
+para la introducción de datos: 
+ 
+“?” 
+El signo de interrogación dentro de un campo vacío significa que el campo es de carácter obligatorio 
+y el sistema no permitirá seguir adelante con la operación si no se introduce un valor válido en el 
+mismo. 
+ 
+“*” 
+El asterisco se emplea para seleccionar todos los valores posibles. Este signo se utiliza 
+principalmente en la búsqueda de posibles valores a través de 
+, cuando no se desea restringir la 
+lista de datos válidos. 
+ 
+ 
+ 
+6.2 
+Mensajes del sistema 
+ 
+El sistema puede mostrar mensajes en la barra de estado cuando se realiza una operación. Los 
+mensajes pueden ser de diferente tipo; esta tipología viene representada por una letra que lo 
+precede. 
+ 
+ 
+ 
+ 
+“A”: Proceso abortado; el sistema cancela el proceso y sale de la pantalla. 
+“E”: Proceso erróneo; el sistema no permite continuar hasta que el error se corrija. 
+“I“: Mensaje informativo 
+“S“: Proceso ejecutado satisfactoriamente 
+“W”: Aviso; el sistema advierte de un posible error, se debe comprobar los datos antes de continuar 
+ 
+ 
+Si en alguno de lo casos (especialmente ante mensajes de tipo “A”), el sistema impide salir de la 
+pantalla por la vía habitual (iconos 
+ y 
+), se debe escribir “/n” en el campo de comandos y 
+pulsar INTRO.

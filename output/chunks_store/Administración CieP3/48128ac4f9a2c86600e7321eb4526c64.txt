@@ -1,0 +1,26 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 30
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 48128ac4f9a2c86600e7321eb4526c64
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+30 
+ 
+ 
+2.9 
+Proyecto > Actividades 
+ 
+ 
+ 
+El objetivo de esta pantalla es mostrar un panel donde cada usuario visualice las 
+actividades del proyecto ya lanzadas junto con sus fechas de compromiso, además 
+de identificar las actividades retrasadas o que está a punto de cumplirse su fecha. 
+ 
+La funcionalidad es la misma ya descrita en la pantalla de Mis actividades, solo que 
+en esta visualización únicamente aparecen las actividades del proyecto en el que nos 
+encontramos.

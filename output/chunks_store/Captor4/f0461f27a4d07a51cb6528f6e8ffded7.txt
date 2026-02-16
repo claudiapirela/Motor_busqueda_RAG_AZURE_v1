@@ -1,0 +1,33 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f0461f27a4d07a51cb6528f6e8ffded7
+
+---
+ará la referencia de Entrada. 
+- 
+Descripción Almacén
+Descripción Almacén
+Descripción Almacén
+Descripción Almacén: descripción almacén donde se ubicará la referencia de 
+Entrada. 
+- 
+Denominación Ubicación
+Denominación Ubicación
+Denominación Ubicación
+Denominación Ubicación: denominación de la ubicación donde se ubicará la 
+referencia de Entrada. 
+- 
+Precio
+Precio
+Precio
+Precio: precio de la referencia de entrada. 
+- 
+Etiquetas Bulto
+Etiquetas Bulto
+Etiquetas Bulto
+Etiquetas Bulto: número etiquetas por bulto.

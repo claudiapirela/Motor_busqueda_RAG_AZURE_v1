@@ -1,0 +1,62 @@
+DOC_ID: b21ea704d0d2b0b79b3a
+REL_PATH: Captor4/C_GDP Gestión de precedencias.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_GDP Gestión de precedencias.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ff92e18ef0770aa9fecf70ae22cacbff
+
+---
+5 
+ 
+Puede haber varias reglas para una misma Orden/Fase, pero sólo una regla por cada 
+Orden/Fase y estado de destino. Por lo tanto, para cargar una regla de cambio de estado 
+por OF/Fase deberemos indicar los siguientes campos: 
+- 
+Orden
+Orden
+Orden
+Orden: Es el identificador de la Orden para la que definimos la regla de cambio de 
+estado. 
+- 
+Fase
+Fase
+Fase
+Fase: Identificador de la Fase. La búsqueda mostrará todas las reglas definidas por 
+orden, fase y estado destino definidas y la descripción de cada regla. 
+- 
+Estado destino
+Estado destino
+Estado destino
+Estado destino: Estado al que cambiará la Orden/Fase si se cumplen todas las 
+condiciones de la regla de cambio de estado. 
+- 
+Descripción
+escripción
+escripción
+escripción: Nos permite describir el tipo de regla de forma que nos sea más 
+sencillo saber que regla es y qué cambios realiza. 
+- 
+Condiciones
+Condiciones
+Condiciones
+Condiciones: Grid en el que definiremos las condiciones que se tiene que dar para 
+que se cumpla la regla de cambio de estado. Cada condición estará formada por: 
+o Orden: Identificador de la Orden. 
+o Fase: Identificador de la Fase. 
+o Estado de Orden: Estado que tiene que estar la Orden Fase indicada en el 
+Grid para que se ejecute la regla. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Tlf. 946 021 200
+Internacional: +34 946 021 200 
+info@sisteplant.com 
+www.sisteplant.com 
+©SISTEPLANT 2019 Prisma, Captor, Promind e Itracker son marcas registradas de Sisteplant en España y otros países

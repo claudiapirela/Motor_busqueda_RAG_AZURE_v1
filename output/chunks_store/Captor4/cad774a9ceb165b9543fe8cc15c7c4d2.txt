@@ -1,0 +1,16 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 19
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: cad774a9ceb165b9543fe8cc15c7c4d2
+
+---
+Opción que muestra el código del puesto asociado. 
+En caso de haber modelizado indicadores en Captor y haber elegido la opción KPIs en 
+Category, las opciones que se habilitarán para el campo Property se corresponderán con 
+cada uno de los indicadores modelizados. 
+Si se han modelizado variables analógicas y se selecciona Analog Variables en el combo 
+del campo Category, las opciones de las que dispondremos en el campo Property son

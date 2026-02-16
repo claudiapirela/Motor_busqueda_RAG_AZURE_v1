@@ -1,0 +1,36 @@
+DOC_ID: 79eb20fc7ff120a6988b
+REL_PATH: Prisma4/P4_SUPERVISION CORPORATIVA.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SUPERVISION CORPORATIVA.pdf
+PAGE: 21
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 220ce8f17c8b5da9eeda72032de82f14
+
+---
+20 
+ 
+Una vez obtenidos ambos indicadores obtendremos mediante operación entre 
+indicadores el porcentaje de Preventivo realizado. Para ello Operaremos entre los 
+indicadores de la siguiente forma: 
+IIF (NOTS=0,0,[NOTRE]/[NOTS]*100) 
+ 
+ 
+Cumplimiento del Preventivo Previsto a nivel de Empresa (CUMPT) 
+A diferencia con el caso anterior, en este lo que necesitamos saber es de todo el 
+preventivo que había previsto (incluidas tareas Excluidas) cual se ha cerrado. Por lo 
+tanto, es necesario trabajar con tareas por una parte y con Órdenes de Trabajo por 
+otra: 
+- 
+Número de Tareas Previstas de una Planificación Lanzada (PLA) 
+- 
+Número de Órdenes Preventivas cerradas a nivel de Empresa (NOTRE2) 
+ 
+En ambos casos, lo que haremos será Contar y luego dividiremos ambos conceptos para 
+obtener nuestro indicador de cumplimiento. 
+- 
+PLA: Número de Tareas Previstas de una Planificación Lanzada 
+ 
+Utilizaremos la Entidad Principal Empresa para obtener el citado valor. Esta Entidad 
+tiene relación con la Entidad Planificación y por tanto podremos obtener las tareas 
+correspondientes a planificaciones lanzadas.

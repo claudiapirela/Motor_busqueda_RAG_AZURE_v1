@@ -1,0 +1,35 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e572dda501d7e20812945f645f698170
+
+---
+08/10/2021 
+ 
+ 
+ 
+6 
+ 
+ASPECTOS GENERALES 
+Al igual que otros muchos diseñadores y editores de información, el Diseñador de láminas 
+de Captor posee un conjunto de botones y elementos comunes que se comentarán 
+brevemente a lo largo del manual. Entre estas opciones, encontramos botones como los 
+de edición (Edit), vista (View) o herramientas (Tools), iconos como los de Abrir… o 
+Imprimir, y elementos gráficos de diseño que se incorporan en las librerías que se pueden 
+visualizar en la parte izquierda del diseñador. 
+Por tanto, este manual enfatizará en los elementos propiamente dichos de Captor y de 
+uso más común a la hora de diseñar láminas. 
+La imagen inferior corresponde al diseñador de láminas, tal y como lo visualizamos nada 
+más abrirlo. 
+ 
+ 
+La cabecera de la ventana mostrará en todo momento el nombre de la aplicación y el 
+instante de la monitorización. 
+El menú superior contiene los accesos a todas las funciones del diseñador. Todas las 
+opciones se encuentran categorizadas, aunque únicamente el menú de láminas (Sheet) 
+está adaptado para Captor y el resto son comunes a otros diseñadores, como se ha 
+comentado.

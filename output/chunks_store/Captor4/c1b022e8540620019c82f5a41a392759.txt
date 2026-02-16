@@ -1,0 +1,93 @@
+DOC_ID: 862a268df869dd90babb
+REL_PATH: Captor4/C_KPI Editor KPIs.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_KPI Editor KPIs.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c1b022e8540620019c82f5a41a392759
+
+---
+6 
+ 
+INDICADORES RECOMENDADOS 
+Cuando se cree una empresa nueva se sugiere crear ciertos indicadores que van a ser 
+útiles en cualquier planta. Estos se crearán a partir de los valores acumulados que por 
+defecto vienen definidos en Captor más 3 de los 4 grandes grupos que antes hemos 
+comentado (PROD, PP y PNP). Estos indicadores serán: 
+Acumulado de tiempo
+Acumulado de tiempo
+Acumulado de tiempo
+Acumulado de tiempo 
+Descripción de a
+Descripción de a
+Descripción de a
+Descripción de acumulado de tiempo
+cumulado de tiempo
+cumulado de tiempo
+cumulado de tiempo 
+Fórmula
+Fórmula
+Fórmula
+Fórmula 
+totalAvailableTime 
+T. TOTAL DISPONIBLE 
+[PROD]+[PNP]+[PP] 
+plannedProductionTime 
+T. CARGA 
+[PROD]+[PNP] 
+unplannedDowntime 
+PNP 
+[PNP] 
+planned Downtime 
+PP 
+[PP] 
+microstpsTime 
+Microparos 
+[MICROS] 
+opperatingTime 
+T. BRUTO 
+[PROD] 
+netOperatingTime 
+T. NETO 
+[THEOPROD] 
+fullyProductiveTime 
+T. UTIL 
+[FULLPROD] 
+performanceDowntime 
+PERDIDAS RENDIMIENTO 
+[PROD] – [THEOPROD] 
+qualityDowntime 
+PERDIDAS NO CALIDAD 
+[THEOPROD]-[FULLPROD] 
+ 
+Nota: mirar gráfico de la página 4 para ver a qué corresponde cada indicador. 
+ 
+ANEXO: INDICADORES PREDETERMINADOS 
+Por el momento, las variables KPI que vienen desarrolladas por defecto en Captor y que 
+pueden ser usadas en las fórmulas de los KPIs son las siguientes: 
+- 
+FULLPROD
+FULLPROD
+FULLPROD
+FULLPROD: Obtiene el tiempo teórico de producción de las cantidades buenas en 
+segundos. No admite parámetros. 
+- 
+INSTANTPRODRATE
+INSTANTPRODRATE
+INSTANTPRODRATE
+INSTANTPRODRATE: Obtiene la cadencia ponderada dependiendo del tiempo 
+productivo de cada fase (restando los microparos de cada estado productivo). No 
+admite parámetros. 
+- 
+KNOCKNUMBER
+KNOCKNUMBER
+KNOCKNUMBER
+KNOCKNUMBER: Obtiene el número de golpes recibidos de los contadores 
+automáticos de los PLCs durante estados productivos de puesto para el OEE. No 
+admite parámetros. 
+- 
+MICROS
+MICROS
+MICROS
+MICROS: Obtiene el tiempo de Microparos en segundos (mientras

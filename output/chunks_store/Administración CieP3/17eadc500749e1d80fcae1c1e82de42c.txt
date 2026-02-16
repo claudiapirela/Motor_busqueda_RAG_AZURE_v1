@@ -1,0 +1,53 @@
+DOC_ID: 73483810f4b531d335f6
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Comercial.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Comercial.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 17eadc500749e1d80fcae1c1e82de42c
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+5 
+ 
+ 
+2. 
+MANUAL DE USUARIO 
+ 
+2.1 
+Descripción básica de la interfaz 
+ 
+ 
+ 
+La interfaz de usuario se divide en tres partes: Cabecera, Menú Lateral y Contenido. 
+ 
+2.1.1 Cabecera 
+ 
+ 
+ 
+En la cabecera de la aplicación se visualiza, de izquierda a derecha: 
+ 
+El logotipo de la aplicación. Al pincharlo se volverá a la home de la 
+herramienta (Mis actividades). 
+ 
+Un botón para ocultar/mostrar el Menú Lateral. 
+ 
+El nombre del proyecto, cuando tenemos un proyecto abierto. 
+ 
+Botones para acceder a las siguientes opciones generales: 
+o 
+Mis actividades 
+o 
+Mis proyectos 
+o 
+Lecciones aprendidas 
+ 
+Cambio de idioma 
+ 
+Log-out 
+ 
+2.1.2 Menú lateral 
+ 
+El menú lateral aparece cuando tenemos un proyecto abierto, y nos permitirá 
+acceder a las diferentes opciones.

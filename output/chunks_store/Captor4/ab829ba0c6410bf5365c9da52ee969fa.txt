@@ -1,0 +1,28 @@
+DOC_ID: 765083da9bdf89c6a2f1
+REL_PATH: Captor4/C_QAS Calidad. Pautas de control.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_QAS Calidad. Pautas de control.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ab829ba0c6410bf5365c9da52ee969fa
+
+---
+ímetros, gramos...). 
+- 
+Precisión: 
+Precisión: 
+Precisión: 
+Precisión: Indica los decimales que debe tener la medida tomada. En el terminal 
+no se permite introducir datos con una precisión diferente a la indicada. 
+- 
+Valor nominal: 
+Valor nominal: 
+Valor nominal: 
+Valor nominal: Es el valor teórico que debe tener la medida. 
+- 
+Fondo de medida:
+Fondo de medida:
+Fondo de medida:
+Fondo de medida: para medidas en las que el instrumento de medida no tiene un 
+rango de medida suficiente y se utiliza un zócalo, sería el tamaño del zócalo. Es

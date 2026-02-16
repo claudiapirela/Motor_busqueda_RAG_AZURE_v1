@@ -1,0 +1,73 @@
+DOC_ID: e665271bc7bf487a6385
+REL_PATH: Captor4/C_DMG Gestión Documental.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_DMG Gestión Documental.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3919c7d6779d274248d0aba41d798653
+
+---
+5 
+ 
+La especificación de programas se realiza en la pestaña que se muestra en la imagen 
+superior: 
+- 
+Extensión
+Extensión
+Extensión
+Extensión: Se utiliza para indicar la extensión del tipo de documento a visualizar 
+(doc, jpg, pdf…). 
+- 
+Se abre con
+Se abre con
+Se abre con
+Se abre con: Campo de texto libre que permite indicar el programa con el que se 
+abrirá la extensión asociada en el visor de documentos del terminal. 
+Se puede establecer una aplicación externa, como puede ser el Microsoft® Word, para 
+los documentos con extensión .doc, en cuyo caso habría que introducir en el segundo 
+campo WINWORD %1. 
+También tenemos la opción de indicar que el visor de documentos de Captor sea el 
+encargado de abrir el documento asociado, para lo cual habrá que introducir en el 
+segundo campo <viewer:default> %1. 
+La introducción del conjunto de caracteres %1 en la segunda columna es obligatoria, pero 
+únicamente debe introducirse una vez. Esta cadena será sustituida posteriormente a la 
+hora de visualizar el documento por la ruta del archivo a visualizar. 
+Las aplicaciones externas se buscan en la ruta, pero los programas del paquete Office no 
+entran dentro de esta funcionalidad. En el ejemplo anterior del Microsoft® Word, éste 
+funciona porque existe un alias en Windows que identifica la ruta de acceso al programa. 
+Los alias de programas de Windows más comunes son: 
+- 
+Paint
+Paint
+Paint
+Paint: MSPAINT. 
+- 
+Wordpad
+Wordpad
+Wordpad
+Wordpad: WRITE o WORDPAD. 
+- 
+Bloc de notas
+Bloc de notas
+Bloc de notas
+Bloc de notas: NOTEPAD. 
+- 
+Word
+Word
+Word
+Word: WINWORD. 
+ 
+Para el resto de los programas que se encuentran ubicados en directorios concretos, es 
+posible utilizar cualquiera de las variables de entorno que vayan a estar definidas en el 
+terminal, haciendo referencia a la misma con la cadena %variable%. Las cadenas de 
+variables de las que se puede hacer uso son las siguientes: 
+- 
+Carpeta de instalación de Windows: %WINDIR% o %SYSTEMROOT%. 
+- 
+Archivos de programa: %PROGRAMFILES%. 
+- 
+Carpeta de perfil de usuario conectado actualmente: %USERPROFILE%. 
+- 
+Carpeta de la partición donde el sistema operativo está instalado: 
+%HOMEDRIVE%.

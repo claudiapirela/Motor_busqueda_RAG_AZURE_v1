@@ -1,0 +1,93 @@
+DOC_ID: 648e47883afd52b11154
+REL_PATH: Captor4/C_TKG Tracking de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TKG Tracking de planta.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1c4a428d2c4b0e3921a5cef3a54d5bbf
+
+---
+12 
+ 
+OPERARIOS 
+Al desplegar la pestaña correspondiente a Operarios, se mostrará una línea por cada 
+operario que haya trabajado en el puesto asociado con su código y denominación; a su 
+derecha, se visualizarán las líneas de tiempo correspondientes a cada operario. 
+Al hacer clic sobre cualquier línea correspondiente a una estimación o a resultados ya 
+obtenidos sobre un operario, se mostrará otro “bocadillo” que incluirá la siguiente 
+información: 
+- 
+Puesto
+Puesto
+Puesto
+Puesto: Código y denominación del puesto asociado. 
+- 
+Operario
+Operario
+Operario
+Operario: Código y denominación del operario asociado. 
+- 
+Inicio
+Inicio
+Inicio
+Inicio: Fecha y hora en las que se ha registrado el operario en el puesto asociado. 
+- 
+Fin
+Fin
+Fin
+Fin: Fecha y hora en las que el operario ha abandonado el puesto asociado. 
+- 
+Turno operario
+Turno operario
+Turno operario
+Turno operario: Código y denominación del turno correspondiente al momento 
+en el que se ha registrado el operario en el puesto. 
+- 
+Desc. turno
+Desc. turno
+Desc. turno
+Desc. turno: Descripción del turno indicado en el campo anterior. 
+- 
+Turno máquina
+Turno máquina
+Turno máquina
+Turno máquina: Código y denominación del turno en el que ha comenzado a 
+trabajar el operario en el puesto. 
+- 
+Desc. turno
+Desc. turno
+Desc. turno
+Desc. turno: Descripción del turno indicado en el campo anterior. 
+ 
+AUTOCONTROLES 
+Al desplegar la pestaña correspondiente a Autocontroles, se mostrará una línea por cada 
+modelo de autocontrol con su código y denominación. A su derecha, se visualizará una 
+línea por cada autocontrol que contendrá tantos rombos como instantes de tiempo en 
+los que se lanzaron reportes de ese modelo de autocontrol en el puesto asociado. 
+Los reportes de autocontrol mostrarán un color diferente dependiendo el estado en el 
+que se encuentren: 
+- 
+Amarillo
+Amarillo
+Amarillo
+Amarillo: reportes sin completar. 
+- 
+Rojo
+Rojo
+Rojo
+Rojo: reportes completados con alguna medida fuera de las tolerancias de cliente. 
+- 
+Naranja
+Naranja
+Naranja
+Naranja: reportes completados con alguna medida fuera de las tolerancias 
+internas, pero con todas dentro de las de cliente. 
+- 
+Gris claro
+Gris claro
+Gris claro
+Gris claro: reportes parcialmente completados 
+ 
+Al hacer clic sobre cualquier rombo, se mostrará otro “bocadillo” que incluirá la siguiente 
+información:

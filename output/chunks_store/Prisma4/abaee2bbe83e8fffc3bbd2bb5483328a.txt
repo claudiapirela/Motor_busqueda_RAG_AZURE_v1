@@ -1,0 +1,44 @@
+DOC_ID: bbb723881d42c9cad827
+REL_PATH: Prisma4/P4_GESTION DE STOCKS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE STOCKS.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: abaee2bbe83e8fffc3bbd2bb5483328a
+
+---
+2 
+ 
+INTRODUCCION 
+La existencia de inventarios de repuestos implica incurrir en una serie de costes, por lo 
+que el objetivo de un buen sistema de gestión de stocks es minimizar dichos costes. 
+Este sistema debe proporcionarnos para cada material/artículo y almacén: 
+- 
+La frecuencia con la que debe determinarse el estado de su inventario. 
+- 
+El momento del lanzamiento de una nueva orden de pedido. 
+- 
+La cantidad para pedir en cada orden. 
+- 
+Posibles proveedores y jerarquía de precios. 
+- 
+Equipos donde se ha utilizado habitualmente. 
+- 
+Historial completo de utilización. 
+ 
+Si partimos de la base de un sistema de información en que los estados del inventario se 
+actualizan inmediatamente después de cada transacción (movimiento de stock), 
+entonces es lógico ir hacia un seguimiento con "lote óptimo" - "punto de pedido" que 
+nos proporcionará el momento en que debe emitirse la orden de pedido (a partir del 
+punto de pedido) y la cantidad a pedir (a partir del lote óptimo). Lote optimo= SS+ 
+(Q/360xT) 
+- 
+SS: Stock de Seguridad 
+- 
+Q: Demanda anual 
+- 
+T: Tiempo suministro (días) 
+ 
+El sistema de "Gestión de Stocks" PRISMA ha sido diseñado para resolver la 
+problemática específica existente en los almacenes de mantenimiento.

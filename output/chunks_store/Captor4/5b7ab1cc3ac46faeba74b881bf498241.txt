@@ -1,0 +1,51 @@
+DOC_ID: 8530c5020b9dbaed5f40
+REL_PATH: Captor4/C_AQL Calidad. Muestreo por atributos AQL.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AQL Calidad. Muestreo por atributos AQL.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5b7ab1cc3ac46faeba74b881bf498241
+
+---
+3 
+ 
+MODELIZACION 
+DEFECTOS EN MUESTREO 
+Este maestro permite definir los diferentes defectos que después se asignarán a los 
+muestreos que se hagan, como pueden ser el diámetro, la anchura, el peso, la rugosidad, 
+tapa defectuosa… 
+ 
+ 
+- 
+Defecto de Muestreo
+Defecto de Muestreo
+Defecto de Muestreo
+Defecto de Muestreo: Se da de alta el código y una breve descripción que se le quiera 
+asignar al defecto, por ejemplo, Diametro, Peso, Rugosidad... 
+- 
+Descripción
+Descripción
+Descripción
+Descripción: Aquí se puede detallar más, si se quiere, la información del defecto. 
+ 
+NIVELES DE CALIDAD EN MUESTREO 
+Mediante este maestro se generan los niveles de calidad que vayan a tener los productos, 
+en caso de que estos tuvieran diferentes destinos comerciales, por ejemplo: 
+promocional, alta gama, estándar… 
+ 
+ 
+- 
+Nivel de 
+Nivel de 
+Nivel de 
+Nivel de calidad
+calidad
+calidad
+calidad: Se da de alta el código y una breve descripción de los niveles de 
+calidad que se quieran definir en la empresa. 
+- 
+Descripción
+Descripción
+Descripción
+Descripción: Información ampliada, y obligatoria, del nivel de calidad.

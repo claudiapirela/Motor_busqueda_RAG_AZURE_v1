@@ -1,0 +1,28 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 51
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f3499fc02b9a9246c9a3d8a9c0d1d211
+
+---
+08/10/2021 
+ 
+ 
+ 
+50 
+ 
+VISOR DE LAMINAS 
+Este visor nos permitirá realizar la monitorización de la planta una vez tengamos definida 
+una o más láminas. 
+Como se comenta en el apartado anterior, es posible acceder al visor de láminas desde 
+las opciones que incorpora el propio diseñador. Además, la siguiente imagen muestra 
+otra manera de acceder al visor: 
+ 
+ 
+USO DEL VISOR POR PRIMERA VEZ 
+Al igual que cuando descargamos el diseñador de láminas, cada vez que se haga uso del 
+visor en un PC por vez primera, aparecerá una sucesión de ventanas como la que se 
+detalla a continuación.

@@ -1,0 +1,25 @@
+DOC_ID: 6b1d38e10dcfbdd9c409
+REL_PATH: Prisma4/P4_ROLES DE USUARIO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ROLES DE USUARIO.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6a03a1160b12d185c534a5f89ddd015d
+
+---
+6 
+ 
+Carga de Trabajo Pendiente: 
+ 
+ 
+ 
+Para evitar que pueda ver las búsquedas genéricas para todos los roles, habrá que ir 
+deshabilitando esta opción en las búsquedas correspondientes y asignándolas sólo a los 
+roles que correspondan. 
+ 
+ 
+En esta pantalla, se indica si las características de la búsqueda: Si es la búsqueda por 
+defecto para esa entidad y qué roles de usuario pueden ver esta búsqueda: para ello 
+hay que desactivar el check de “Para todos los roles” y en la pestaña “Roles por 
+Búsqueda” indicar qué roles tendrán acceso a esta búsqueda.

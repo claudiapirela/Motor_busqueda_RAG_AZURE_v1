@@ -1,0 +1,37 @@
+DOC_ID: 4be98899f2987716245c
+REL_PATH: Prisma4/P4_EXPLOTACION OT & PRISMET.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT & PRISMET.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5ed3e6f6e56f589836ce758fc6f376c8
+
+---
+12 
+ 
+• Si la OT a cargar tiene más de una línea de parada se deshabilitan los campos. 
+ 
+1ª pestaña: Operarios ejecutores. 
+- 
+Líneas de operarios que intervinieron en el trabajo. Los datos para reportar: 
+código de operario, fecha de inicio y finalización (incluyen la hora), tiempo 
+empleado (se calcula automáticamente a partir de los campos anteriores), tipo 
+de hora y Observaciones. 
+- 
+Artículos consumidos: fecha de salida del almacén, cantidad empleada y 
+almacén/estante de procedencia. 
+ 
+2ª pestaña: Textos. Descripción OT y Textos de OT. 
+ 
+ 
+3ª pestaña: Normas 
+ 
+ 
+- 
+Reporte de Normas: pudiendo indicar en cada una de ellas la fecha de ejecución, 
+estado de la norma, Medición (si tuviera asociado un tipo de medidor) y 
+Observaciones. 
+- 
+Es posible generar OT’s correctivas para la resolución de las anomalías 
+detectadas en la revisión de las normas.

@@ -1,0 +1,38 @@
+DOC_ID: 2e45d744567ddb2d0969
+REL_PATH: Prisma4/P4_SCADA-PRISMET.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SCADA-PRISMET.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ddf34ef7b311ee6690334ed785d599ef
+
+---
+9 
+ 
+SCADA-PRISMA: MEDIDORES SCADA 
+En caso de elegir la estructura de archivo xml los datos a pasar se describen a 
+continuación. 
+La configuración será realizada para la acción de integrar que los SCADAS importen 
+mediante WS los datos a los medidores de P4. Aquí solo he incluido los campos que son 
+obligatorios. Los nombres de los campos también los puedes sacar de las hojas Excel. 
+Tabla Meter
+Tabla Meter
+Tabla Meter
+Tabla Meter 
+ 
+ 
+ 
+ 
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?> 
+<root> 
+ <table name="Meter"> 
+ <r> 
+ <c name="meter"> </c> alfanumérico de 10 caracteres de longitud 
+ <c name="meterName"> </c> alfanumérico de 40 caracteres de longitud 
+ <c name="meterType"></c> alfanumérico de 10 caracteres de longitud 
+ <c name="measureType"></c>numérico 2 
+ <c name="businessUnit"></c>alfanumérico de 10 caracteres de longitud 
+ </r> 
+ </table> 
+</root>

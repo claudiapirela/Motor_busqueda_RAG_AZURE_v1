@@ -1,0 +1,46 @@
+DOC_ID: 1b8b6b149819633aad8f
+REL_PATH: Prisma4/P4_ANALISIS DE RESULTADOS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ANALISIS DE RESULTADOS.pdf
+PAGE: 48
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c34323ab45da70f25301ec20f75935c2
+
+---
+47 
+ 
+TABLA DE ACTIVOS/GAMAS 
+Se muestra en una tabla todos los activos seleccionados con una columna para cada 
+mes del periodo. Por cada activo/mes se contabilizan las OTs/DCAs directos 
+diferenciadas por tipo (los diferentes tipos se explican más adelante). 
+La tabla aparece ordenada por activo/gama. Para cada activo aparecen las siguientes 
+filas: 
+Fila ‘resumen’ a nivel de activo. Contabiliza los diferentes tipos de OTs/DCAs directos 
+para cada mes del periodo seleccionado. 
+Una fila por gama asociada al activo. Se contabilizan las OTs del activo/gama y también 
+las OTs/DCAs directos con reporte de causas que la gama evita (aunque sean OTs sin 
+gama o de un activo/gama no definido). 
+Causas sin Preventivo. Contabiliza las OTs/DCAs directos de causas que no están 
+asociadas a ninguna gama del preventivo del activo. Esta fila aparece siempre, aunque 
+no tenga datos. Para los activos sin preventivo definido es la única que aparece. 
+En un combo se cargan las causas que han tenido reporte en el periodo. Al seleccionar 
+una causa del combo, se recuadran los elementos que corresponden a dicha causa. 
+Nota: no todas las OTs/DCAs del mes recuadrado tienen porque corresponder a la causa 
+en concreto, con que exista un reporte de la causa en ese mes ya se marca. 
+ 
+TABLA DE ACTIVOS/CAUSAS 
+Se muestra en una tabla todos los activos seleccionados con una columna para cada 
+mes del periodo. Por cada activo/mes se contabilizan las OTs/DCAs directos 
+diferenciadas por tipo (los diferentes tipos se explican más adelante). La tabla aparece 
+ordenada por activo/causa. Para cada activo aparecen las siguientes filas: 
+Fila ‘resumen’ a nivel de activo. Contabiliza los diferentes tipos de OTs/DCAs directos 
+para cada mes del periodo seleccionado. Los datos son los mismos que en la tabla de 
+activos/gamas. 
+Una fila por cada causa asociada a las gamas del preventivo del activo. Se contabilizan 
+las OTs de los activos/gamas con gamas que evitan dicha causa y también el resto de 
+OTs/DCAs directos con reporte de esta. 
+Una fila por cada causa no asociada a ninguna gama pero que ha tenido reporte de 
+DCAs en el periodo. Se contabilizan las OTs/DCAs directos con dicha causa. 
+Como se indicó al comienzo de este documento, los activos a visualizar son los mismos 
+que en la otra tabla y podrían aparecer activos

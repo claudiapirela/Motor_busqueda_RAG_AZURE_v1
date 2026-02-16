@@ -1,0 +1,25 @@
+DOC_ID: 5c06b9b3ffab26223ef6
+REL_PATH: Administración CieP3/Actualización ETPs de proyectos con hoja de carga LoadP3.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\Actualización ETPs de proyectos con hoja de carga LoadP3.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 6b75289d787b86839cd569973fa8fd1a
+
+---
+Volver al primer Excel y pulsando de nuevo en recuadro arriba a la izquierda, con botón 
+derecho seleccionar pegar. Pegará toda la hoja, pero trae todos los vínculos de las fórmulas del 
+Excel de origen. 
+ 
+Ahora hay que cambiar el origen de datos. 
+Seleccionar “Datos” del menú principal, y seleccionar “Editar Vínculos”. 
+ 
+ 
+Se abrirá la siguiente ventana. 
+ 
+Seleccionar la ﬁla que contenga el nombre del archivo de donde se ha seleccionado 
+previamente la hoja LoadP3. Excel con nueva hoja. 
+Y seleccionar la opción de la derecha de “Cambiar origen….” 
+Se abre una ventana de explorador. Buscar y seleccionar el propio archivo sobre el que estáis 
+incluyendo la nueva hoja.

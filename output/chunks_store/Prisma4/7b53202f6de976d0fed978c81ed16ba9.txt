@@ -1,0 +1,57 @@
+DOC_ID: cac37102d75d4daee42d
+REL_PATH: Prisma4/P4_VENTAS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_VENTAS.pdf
+PAGE: 21
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7b53202f6de976d0fed978c81ed16ba9
+
+---
+20 
+ 
+FACTURAS DE VENTA 
+- 
+Se permite seleccionar las facturas de venta a agrupar o incluirlas directamente en 
+la tabla. 
+- 
+Las facturas seleccionadas se cargan con el check de “Agrupar” activado. Un botón 
+permite cambiar el criterio “Agrupar si/no” de las filas del grid seleccionadas. 
+- 
+Las facturas deben estar en un estado que permita agruparlas: se tiene en cuenta al 
+indicar la factura directamente en el grid y se usa como búsqueda por 
+defecto/condición adicional en el botón de filtros de facturas. 
+- 
+Las facturas que se agrupan se borran por lo que si su estado no permite anularlas 
+el proceso de agrupación no se llevará a cabo. NO
+NO
+NO
+NO se añade como condición adicional 
+porque la factura en la que se agrupa las demás no se elimina y su estado si pudiera 
+tener dicha limitación. 
+ 
+Al cargar las facturas desde la opción de filtro se ordenan por el criterio de agrupación, 
+es decir: cliente / delegación / contrato de venta / divisa. Se añade también la fecha de la 
+factura al criterio de ordenación porque las facturas se agrupan sobre la primera. 
+ 
+Las facturas seleccionadas en el grid se agrupan por cliente/delegación /contrato/divisa. 
+La factura “agrupadora” es la de menor fecha. 
+ 
+FACTURA “AGRUPADORA” 
+Mantiene su número y los datos de cabecera, salvo el estado que cambia al definido como 
+estado de agrupación en el maestro de estados. 
+Las líneas de factura y de movimientos de OT de las diferentes facturas a agrupar se 
+añaden recalculándose los totales de cabecera. Las facturas se agrupan por divisa, pero 
+podrían tener cambios diferentes. Si es así se recalculan los importes en moneda base 
+tomando siempre el cambio de la factura agrupadora. 
+Las observaciones se concatenan lo mismo que los textos teniendo en cuenta en ambos 
+casos que no se exceda el tamaño máximo de los mismos. 
+Los documentos también se añaden teniendo en cuenta los duplicados y teniendo en 
+cuenta que solo puede existir un documento principal: si la factura “agrupadora” tiene 
+uno se mantiene ese sino se coge el de la primera factura que se añada. 
+ 
+FACTURAS “AGRUPADAS” 
+Las facturas ya agrupadas se anulan. 
+Las facturas eliminadas y sus líneas se registran en las tablas de auditoria. 
+Si las facturas anuladas estaban asociadas a alguna factura predefinida de contrato se 
+modifica la referencia con el número de factura “agrupadora”.

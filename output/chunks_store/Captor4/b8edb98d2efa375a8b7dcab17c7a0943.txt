@@ -1,0 +1,57 @@
+DOC_ID: cbbc7f439bced006b6a1
+REL_PATH: Captor4/C_SFP Programación de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SFP Programación de planta.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b8edb98d2efa375a8b7dcab17c7a0943
+
+---
+26/02/2019 
+ 
+ 
+ 
+5 
+ 
+ 
+En la primera pestaña, disponemos de la opción de guardar las condiciones de búsqueda, 
+sólo para el usuario actual o también para el resto según parámetro, de tal forma que no 
+habrá que volver a poner nuevamente los filtros que se hayan aplicado. Además, es 
+posible enviar los resultados de búsqueda a una hoja de Excel. Una vez guardada una 
+búsqueda, es posible: 
+- 
+Extenderla a otros roles. 
+- 
+Hay que indicar que es la búsqueda por defecto para ese concepto para un rol 
+concreto o para todos. 
+- 
+Añadir más tablas para incluir condiciones o campos a visualizar. 
+- 
+Indicar si se debe ejecutar de manera automática o permitir antes modificar 
+condiciones. 
+El universo de operadores disponibles para especificar en un filtro y su significado lo 
+forman los siguientes: 
+- 
+<: el campo debe ser menor que el valor especificado. 
+- 
+>: el campo debe ser mayor que el valor especificado. 
+- 
+=: el campo especificado debe ser idéntico al valor indicado por el usuario. 
+- 
+! =: el campo especificado debe ser diferente al valor indicado por el usuario. 
+- 
+<=: el campo debe ser menor o igual que el valor especificado. 
+- 
+>=: el campo debe ser mayor o igual que el valor especificado. 
+ 
+No tenemos más que pinchar sobre los puestos que queramos, sin necesidad de hacer 
+uso de la tecla Control, y pulsar el botón Selección Registros… en el momento en que 
+hayamos seleccionado los puestos deseados. Tras esto, volveremos a la pantalla de la 
+aplicación en la que nos encontrábamos antes de acceder a esta ventana. 
+- 
+Todos
+Todos
+Todos
+Todos: Al activar esta opción, el sistema seleccionará automáticamente todos los 
+puestos que estén almacenados en base de datos para su monitorización.

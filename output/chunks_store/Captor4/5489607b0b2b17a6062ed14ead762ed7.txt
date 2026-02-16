@@ -1,0 +1,59 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 87
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5489607b0b2b17a6062ed14ead762ed7
+
+---
+86 
+ 
+Asignando este horario al día N, estaríamos indicando lo siguiente: 
+00:00-05:00 – Turno B01 con Día de Imputación Anterior: franja de tiempo imputada al 
+día N-1, NO al día N. 
+05:00-17:00 – Turno A01 con Día de Imputación Actual: franja de tiempo imputada al día 
+N. 
+17:00-00:00 – Turno B01 con Día de Imputación Actual: franja de tiempo imputada al día 
+N. 
+Hora Inicio 
+Hora Fin 
+Día de imputación
+Turno 
+Denominación de turno 
+0:00 
+5:00 
+Anterior 
+C00 
+C00 
+5:00 
+17:00 
+Actual 
+A01 
+A01 
+17:00 
+0:00 
+Actual 
+B01 
+B01 
+ 
+Asignando este horario al día N, estaríamos indicando lo siguiente: 
+00:00-05:00 – Turno C00 con Día de Imputación Anterior: franja de tiempo imputada al 
+día N-1, NO al día N. 
+05:00-17:00 – Turno A01 con Día de Imputación Actual: franja de tiempo imputada al día 
+N. 
+17:00-00:00 – Turno B01 con Día de Imputación Actual: franja de tiempo imputada al día 
+N. 
+En resumen, independientemente del orden en el que se den de alta los turnos (franjas 
+de tiempo), el sistema los ordenará por hora de inicio de menor a mayor hora y, una vez 
+ordenados, aplicará la condición del día de imputación. 
+En la pestaña Modos de Auto-Justificación, podremos asignar uno de estos modos 
+modelizados previamente a un determinado intervalo de tiempo, de forma que se tenga 
+en cuenta en el calendario modelizado y seleccionado en la pestaña anterior. 
+Aunque ya se ha comentado en el apartado correspondiente del maestro de Puestos, un 
+modo de auto-justificación es un conjunto de reglas de justificación de estados de puesto 
+que se ejecutan en función del estado que tuviese el puesto antes del inicio del modo de 
+auto-justificación. Cuando un modo de auto-justificación se encuentra activo y se 
+produce un paro desconocido, se justifica el paro utilizando el motivo de paro indicado. 
+Esta justificación se realiza en el momento de finalización del período.

@@ -1,0 +1,43 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 49
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 54897fef3ec7a5ce4f9b03ac1679453a
+
+---
+48 
+ 
+ 
+ 
+La pestaña de “Parámetros de visualización” permite decidir cómo se visualizarán los 
+gráficos. El check “Establecer parámetros de visualización por defecto” indica si 
+prevalecerá la configuración de los gráficos introducida en UIConfiguration.config (o 
+custom si lo hubiera) o si por lo contrario prevalecerá la configuración de los gráficos 
+introducida en esta pestaña. 
+Cuando se deselecciona el check habilitará cada una de las secciones de configuración 
+relativas a cada tipo de gráfico mostrado en el análisis. 
+- 
+Sección de gráfico superior:
+Sección de gráfico superior:
+Sección de gráfico superior:
+Sección de gráfico superior: Hace referencia a las opciones gráficos configurables 
+para el gráfico principal (el situado en la parte superior). 
+o Mostrar todos los elementos: Indica que se crearán tantas columnas como 
+sean necesarias dependiendo de los datos. Cuando se deselecciona habilita el 
+check de “Acumular el resto de los elementos en barra de otros” y el campo 
+de número de barras a mostrar, haciendo este último de obligatorio 
+cumplimiento. En caso deseleccionarlo limpiará el campo de número de 
+barras a mostrar y el check de “Acumular el resto de los elementos en barra 
+de otros”. 
+o Acumular el resto de los elementos en barra de otros: Indica si el gráfico 
+mostrará una barra extra con los datos de los elementos que no han podido 
+ser visualizados acumulados. Sólo estará habilitada si está sin establecer el 
+campo “Mostrar todos los elementos”. 
+o Número de barras a mostrar: Indica el número máximo de elementos que se 
+mostrarán como barras (sin contar la opcional de “otros”). Sólo estará 
+habilitado cuando no esté establecido el campo “Mostrar todos los 
+elementos”. Y además en caso de estar habilitado será de obligatorio 
+cumplimiento.

@@ -1,0 +1,28 @@
+DOC_ID: 0d70bd306a05eafb13af
+REL_PATH: Prisma4/P4_MODELIZACION.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MODELIZACION.pdf
+PAGE: 28
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d1edbe6af4c65459e53bd2a40af4d0e7
+
+---
+27 
+ 
+TIPO SOLICITUDES 
+Se trata de una propiedad que permitirá la clasificación de Solicitudes en función de su 
+origen, prioridad y comportamiento (parada de servicio / producción, incidencia de 
+producción, sugerencia de mejora...) 
+ 
+ 
+• Prioridad: Se definirá la prioridad asociada a cada tipo: con dicha prioridad más 
+la prioridad del activo (si se ha indicado en el tipo de solicitud) se calculará la 
+prioridad real de la orden de trabajo. 
+• Tipo parada: Obligatorio si se indicara que las solicitudes del tipo generen 
+parada, y deshabilitada si no fuese así. El tipo de Solicitud ayudará a identificar 
+los Tiempos de Respuesta y la Parada Real de máquina imputable a la OT. 
+ 
+ 
+Ej. Para los Tipos de Solicitud que requiriesen identificación de Máquina Parada se 
+modelizará según se muestra a continuación:

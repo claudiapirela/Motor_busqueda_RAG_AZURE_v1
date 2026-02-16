@@ -1,0 +1,28 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 20
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 2fc39f0cd8e7ebd227f6082257fe72eb
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+20 
+ 
+ 
+2.6 
+Proyecto > Equipo 
+ 
+El jefe de proyecto puede rellenar y actualizar el Equipo del Proyecto, el Equipo de la 
+Planta de Industrialización (opción solo disponible si las plantas de desarrollo y de 
+industrialización son distintas) y el Equipo del Cliente, mientras el proyecto no se 
+encuentre en la fase 4.x. 
+ 
+ 
+ 
+Pulsando en el botón Añadir, se accederá al panel para añadir miembro. 
+ 
+En el caso de la Planta de Desarrollo y de la Planta de Industrializacion se mostrará 
+la siguiente pantalla:

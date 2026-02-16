@@ -1,0 +1,31 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 31
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 0f88d64fe6165fad92baafa534f4f5ac
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+31 
+ 
+ 
+2.10 Proyecto > Homologación PPAP 
+ 
+ 
+ 
+El objetivo de esta pantalla es proporcional un panel donde el Jefe de Proyecto pueda 
+establecer y verificar que están todos los entregables de la homologación PPAP y 
+generar un registro de la misma en el momento de la entrega al cliente. 
+ 
+Para lanzar una nueva homologación PPAP usaremos el botón Añadir PPAP que 
+añadirá una nueva pestaña de PPAP al listado. 
+ 
+ 
+ 
+ 
+ 
+En esta pestaña se indica el estado, cuándo se ha creado la homologación PPAP y su 
+nivel.

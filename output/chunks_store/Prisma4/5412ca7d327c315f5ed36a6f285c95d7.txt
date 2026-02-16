@@ -1,0 +1,29 @@
+DOC_ID: c56d63db2f7b4320447d
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v15.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v15.pdf
+PAGE: 23
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5412ca7d327c315f5ed36a6f285c95d7
+
+---
+Boletín de nuevas funcionalidades de release 15 de Prisma 
+ 
+ 
+23 
+ 
+activo padre más cercano con posición definida y en el caso de las OT si se generan desde 
+una solicitud se hereda la posición de la solicitud. También se ha añadido una consulta 
+para acceder al posicionamiento en modo consulta. 
+ 
+7.10 LIMITES EN CONSULTA Y GRÁFICO DE MEDICIONES 
+En el gráfico de evolución de medidores si se selecciona un único medidor y tiene límites 
+definidos se muestran las líneas que representan los límites. 
+ 
+En la consulta de mediciones si el medidor seleccionado tiene límites definidos y alguna 
+medición se sale de los límites se mostrará un flag rojo. 
+7.11 ASIGNACIONES DE OPERARIOS 
+En el proceso de asignación de operarios, una vez cargada la tabla de operarios, al pinchar 
+dos veces sobre cualquier día de la tabla, se accede al programa de programación de 
+trabajo en jornada.

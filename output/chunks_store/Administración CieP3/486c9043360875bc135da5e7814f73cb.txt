@@ -1,0 +1,31 @@
+DOC_ID: 73483810f4b531d335f6
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Comercial.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Comercial.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 486c9043360875bc135da5e7814f73cb
+
+---
+HOJA DE REVISIONES 
+ 
+ 
+Solución singular para optimizar la gestión del P3 del 
+Dpto. Técnico de la Div. Metal Europa 
+ 
+MANUAL DE USUARIO 
+ 
+CIE AUTOMOTIVE 
+ 
+Proceso Comercial 
+ 
+Código de proyecto: 17804131.5 
+ 
+ 
+Nº Revisión 
+Fecha 
+Revisión 
+00 
+20/01/2020 
+Primera versión

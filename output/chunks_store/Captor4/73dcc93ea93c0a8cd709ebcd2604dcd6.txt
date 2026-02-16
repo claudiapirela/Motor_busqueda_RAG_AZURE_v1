@@ -1,0 +1,34 @@
+DOC_ID: 2155d20c8e4479ae553d
+REL_PATH: Captor4/C_Colas de Trabajo.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Colas de Trabajo.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 73dcc93ea93c0a8cd709ebcd2604dcd6
+
+---
+9 
+ 
+- Asignación OF/Fase a Cola - 
+Asignación de puesto a Cola 
+FASES 
+Opciones que configurar por fase: 
+- 
+Posibles colas de trabajo: Por cada fase se define la posible/s colas de trabajo que 
+pueden dar servicio a la OF/Fase. 
+ 
+De esta forma se asigna la OF/Fase a la cola. Como desde el maestro de Colas de 
+trabajo ya se habrán asignado los puestos a la cola, las OF/Fase quedan asignadas 
+automáticamente a los puestos: 
+ 
+ 
+ 
+- 
+Siguientes fases: Se define para cada fase cuál es su fase posterior siguiendo la ruta 
+de fabricación, de esta forma Captor podrá enrutar automáticamente la fase 
+posterior una vez cerrada esta. 
+ 
+ 
+ 
+OF/Fases asignadas a puestos

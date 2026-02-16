@@ -1,0 +1,45 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 51
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f8ab901e9e061747ebded2c2bef45064
+
+---
+50 
+ 
+ 
+ 
+La ventana cuenta con los siguientes tres grids de información: 
+ 
+ 
+El grid principal situado en la parte superior muestra, de forma paginada, los marcajes 
+registrados para el puesto, rangos de tiempo y turnos aplicados en el gráfico de análisis 
+desde el que se ha lanzado la ventana. Cada fila tendrá como color de fondo el asignado 
+en el maestro al tipo de estado que representa. Este grid incluye las siguientes columnas 
+calculadas: 
+- 
+Duración:
+Duración:
+Duración:
+Duración: tiempo transcurrido entre el inicio y fin del marcaje. No se mostrará 
+valor si el marcaje está abierto. 
+- 
+Número de operarios
+Número de operarios
+Número de operarios
+Número de operarios: cantidad de operarios dentro del puesto en el intervalo de 
+tiempo del marcaje. 
+- 
+Número de fases
+Número de fases
+Número de fases
+Número de fases: cantidad de fases dentro del puesto en el intervalo de tiempo 
+del marcaje. 
+- 
+Nota
+Nota
+Nota
+Nota: indica si el marcaje tiene asociado o no una nota.

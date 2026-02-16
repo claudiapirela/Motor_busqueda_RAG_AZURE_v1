@@ -1,0 +1,88 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 56
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 63abc6e3b3c5c4cc0f8377d8bdb2047b
+
+---
+55 
+ 
+Pestaña de presencia (WorkplaceStatusMonitor): Los campos estándar a visualizar son: 
+ 
+ 
+ 
+FECHA INICIO 
+ESTADO 
+FECHA IMPUTACION 
+FECHA FIN 
+N.º DEL COLOR 
+TURNO 
+NOMBRE ESTADO 
+ES PRODUCTIVO 
+GRUPO OEE 
+DESCRIPCION 
+ES EDITABLE 
+BLOQUEA ESTADOS 
+DURACION 
+COMPAÑÍA 
+BLOQUEA PIEZAS 
+NOTA 
+PUESTO 
+ 
+ 
+1- Pestaña de Ordenes Fab: Botón Añadir OF/Fase a puesto 
+(ManufacturingOrderAddingMonitor): los campos estándar a visualizar son: 
+ 
+ 
+ 
+ORDEN 
+DENOMINACION DEL ESTADO 
+DESCRIP.OPERACION 
+FASE 
+NOMBRE FASE 
+FECHA INICIO 
+DESCRIPCION ORDEN 
+NOMBRE FASE 
+FECHA FIN 
+DESCRIPCION FASE 
+OPERACIÓN 
+FECHA INICIO REAL 
+ESTADO DE ORDEN 
+NOMBRE OPERACIÓN 
+FECHA FIN REAL 
+CANTIDAD PLANIFICADA 
+FASE DE CAIDA 
+FECHA REQUERIDA 
+CANTIDAD TOTAL 
+REFERENCIA 
+VERSION 
+ 
+2- Pestaña de Ordenes Fab: Botón Quitar OF/Fase a puesto 
+(ManufacturingOrderRemovingMonitor): Los campos estándar a visualizar son: 
+ 
+ 
+ 
+ORDEN 
+DENOMINACION DEL ESTADO 
+DESCRIPCION OPERACION 
+FASE 
+NOMBRE FASE 
+FECHA INICIO 
+DESCRIPCION ORDEN 
+NOMBRE FASE 
+FECHA FIN 
+DESCRIPCION FASE 
+OPERACIÓN 
+FECHA INICIO REAL 
+ESTADO DE ORDEN 
+NOMBRE OPERACIÓN 
+FECHA FIN REAL 
+CANTIDAD PLANIFICADA 
+FASE DE CAIDA 
+FECHA REQUERIDA 
+CANTIDAD TOTAL 
+REFERENCIA 
+VERSION

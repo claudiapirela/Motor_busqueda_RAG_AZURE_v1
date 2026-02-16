@@ -1,0 +1,19 @@
+DOC_ID: 2b7b1814273b538288c9
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Usuario.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Usuario.pdf
+PAGE: 16
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 6eff774356bfb6963b000e48c5d66143
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+16 
+ 
+ 
+ 
+ 
+ 
+ 
+Desde esta pantalla se visualizaran los datos del proyecto en modo consulta.

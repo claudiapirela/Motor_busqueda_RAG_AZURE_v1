@@ -1,0 +1,46 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 16
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 599a8a5ca45db2914a9fa6f722cadb1f
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+La ventana de diálogo de arriba indica la existencia de dos modos activos: uno en la contabilización 
+de documentos y otro en el menú principal. 
+ 
+ 
+4.2 
+Borrar modo 
+ 
+Existen varias formas de borrar un modo: 
+ Emplear la pantalla arriba mostrada y, situándose sobre el número que indica el modo a borrar, 
+pulsar el botón de 
+. 
+ Utilizar la barra de menú: Sistema  Borrar modo, tras situarse en la pantalla que se desea 
+cerrar. 
+ Pulsar Alt+F4.

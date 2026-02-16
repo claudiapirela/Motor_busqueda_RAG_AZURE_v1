@@ -1,0 +1,66 @@
+DOC_ID: fdd7708d991b8e5c2e46
+REL_PATH: Captor4/C_Análisis de ratios.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Análisis de ratios.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ec2efa13c1989d9df742dec07d3f7250
+
+---
+6 
+ 
+CALIDAD 
+La información relativa a la calidad se puede obtener de los mismos informes en los que 
+se puede obtener el OEE. Estos son: Informe de OEE de grupos de puestos, Informe de 
+OEE de puestos, Informe de OEE por referencia, Gráfico evolución del OEE por puesto, 
+Gráfico comparativo del OEE por puesto. 
+Además, existen otras opciones para analizar esta ratio, expuestas a continuación. 
+ 
+POR GRUPOS DE PUESTO 
+INFORME DE SEGUIMIENTO DE GRUPOS DE PUESTOS 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Grupos de puestos; Turnos; Fecha desde; Fecha Hasta; 
+Referencias; Órdenes. 
+- 
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación: Ordenar puestos dentro del grupo. 
+- 
+Opciones de Informes de salida
+Opciones de Informes de salida
+Opciones de Informes de salida
+Opciones de Informes de salida: Seguimiento de Grupos de puestos; Seguimiento 
+de Grupos de Puestos por turno; Detalle de Grupos de Puestos por turno. 
+ 
+INFORME DE PIEZAS PRODUCIDAS POR GRUPOS DE PUESTO 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Grupos de puestos; Turnos; Fecha desde; Fecha Hasta; 
+Referencias; Órdenes; Tipos de calidad buena o mala (con posibilidad de incluir el 
+porcentaje); Periodo de agrupación mensual, semanal, diario o por turno. 
+- 
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación: Periodo mensual, semanal, diario o por turno. 
+ 
+INFORME DE CANTIDADES POR GRUPOS DE PUESTO 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Grupos de puestos; Turnos; Fecha desde; Fecha Hasta; Tipos de 
+calidades; Referencias; Fases. 
+- 
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación: Comparar la producción de grupo de puestos respecto al 
+total (en porcentaje).

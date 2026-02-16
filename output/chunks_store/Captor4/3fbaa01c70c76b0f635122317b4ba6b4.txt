@@ -1,0 +1,30 @@
+DOC_ID: 648e47883afd52b11154
+REL_PATH: Captor4/C_TKG Tracking de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TKG Tracking de planta.pdf
+PAGE: 25
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3fbaa01c70c76b0f635122317b4ba6b4
+
+---
+24 
+ 
+Una vez seleccionados los operarios en el formulario, al pulsar aceptar, se muestran la 
+ventana del tracking los estados de puesto en los que han estado presentes dichos 
+operarios. 
+ 
+ 
+También se puede seleccionar el check de “Estados de puesto sin operario” que mostrará 
+los estados de puesto en los que no ha habido presencia de operario. 
+El botón de Aceptar estará deshabilitado mientras no se seleccione un operario de la lista 
+y/o se seleccione el check de “Estados de puesto sin operario”. 
+ 
+ 
+FILTRO DE REFERENCIAS 
+Tras acceder a los filtros del tracking se muestra la siguiente opción: 
+ 
+ 
+ 
+El filtro de selección de referencias muestra sólo los elementos en los que han estado 
+cargadas las referencias seleccionadas a través de una ventana emergente.

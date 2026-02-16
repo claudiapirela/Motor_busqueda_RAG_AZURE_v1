@@ -1,0 +1,60 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 17
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5517be71fca8d564878d9778b18ca267
+
+---
+16 
+ 
+CREACION Y GENERACION DE ETIQUETAS 
+Desde esta pantalla el usuario seleccionará el informe de etiquetas previamente creado 
+con el diseñador de informes. 
+ 
+ 
+- 
+Informe
+Informe
+Informe
+Informe: nombre del archivo que hace referencia al informe de etiquetas. 
+- 
+Manejador de Informe
+Manejador de Informe
+Manejador de Informe
+Manejador de Informe: ruta del archivo del informe. 
+- 
+Tamaño de Página Específico:
+Tamaño de Página Específico:
+Tamaño de Página Específico:
+Tamaño de Página Específico: Este check indica que el sistema tendrá en cuenta 
+el tamaño de la etiqueta que se ha dado en el diseño de la etiqueta. 
+- 
+Creado por el usuario o Modificado por el usuario:
+Creado por el usuario o Modificado por el usuario:
+Creado por el usuario o Modificado por el usuario:
+Creado por el usuario o Modificado por el usuario: permite al sistema mantener 
+el diseño de la etiqueta creada o modificada por el usuario al hacer 
+actualizaciones. 
+ 
+ASOCIACION ETIQUETAS/ REFERENCIAS 
+Desde esta pantalla el usuario podrá asociar las etiquetas creadas para cada referencia. 
+ 
+ 
+En la pestaña de Impresión de Etiquetas se parametrizará el uso de etiquetas por 
+referencia, y la asociación de la etiqueta a la referencia. 
+- 
+Imprimir en entrada:
+Imprimir en entrada:
+Imprimir en entrada:
+Imprimir en entrada: Se parametrizará en el caso de que la referencia se da 
+“Entrada”. 
+o No imprimir etiqueta: por defecto viene activada. Caso en el que no se 
+trabaja con etiquetas 
+o Una etiqueta por bulto: se activará en el caso de imprimir una etiqueta 
+por bulto. Si en el campo de, número de bulto, en el maestro de entrada 
+de materiales aparece 3, el sistema sacara 3 etiquetas. 
+o Una etiqueta por entrada: se activará en el caso de imprimir una etiqueta 
+por entrada de material.

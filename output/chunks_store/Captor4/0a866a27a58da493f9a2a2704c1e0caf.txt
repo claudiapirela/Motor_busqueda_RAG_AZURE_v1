@@ -1,0 +1,24 @@
+DOC_ID: a498954bd82345d31064
+REL_PATH: Captor4/C_Extracción de datos Captor para la explotación.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Extracción de datos Captor para la explotación.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0a866a27a58da493f9a2a2704c1e0caf
+
+---
+5 
+ 
+Al comenzar a grabar la macro, pinchar en DatosActualizar todo 
+ 
+ 
+Una vez se actualice, pinchar en Programador  Detener Macro y así se nos quedará 
+guardada. 
+ 
+ 
+Para ejecutar la macro: Programador Macros  Seleccionar la Macro Ejecutar 
+ 
+ 
+6- Guardar el archivo con formato.xlsm en la siguiente ruta del servidor de CaptoR: 
+C:\inetpub\wwwroot\Captor3Empresa\Reports\ReportsExcelTemplate

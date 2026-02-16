@@ -1,0 +1,18 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: da53d7bde826beab6f9b507ed7d1a009
+
+---
+a partir del tiempo de ciclo que puede provenir de Captor. 
+En este modo no se pierde ningún evento. 
+- 
+Modo OPC directo
+Modo OPC directo
+Modo OPC directo
+Modo OPC directo: Se mapean varios tags directamente que corresponden a 
+direcciones físicas del PLC. Cada tag puede representar el estado o una cantidad.

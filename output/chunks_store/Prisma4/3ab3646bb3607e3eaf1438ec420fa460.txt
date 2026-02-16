@@ -1,0 +1,21 @@
+DOC_ID: 1b8b6b149819633aad8f
+REL_PATH: Prisma4/P4_ANALISIS DE RESULTADOS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ANALISIS DE RESULTADOS.pdf
+PAGE: 27
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3ab3646bb3607e3eaf1438ec420fa460
+
+---
+26 
+ 
+ 
+ 
+ANALISIS DE RESPUESTA DE LOS ACTIVOS 
+Esta pantalla muestra dos gráficos: 
+• Tiempo de respuesta en cada mes para los activos seleccionados en un año de 
+intervalo de tiempo. 
+• Pareto de tiempo de respuesta para los activos seleccionados. Se muestra desde 
+el activo de mayor tiempo de respuesta hasta el activo de menor tiempo de 
+respuesta

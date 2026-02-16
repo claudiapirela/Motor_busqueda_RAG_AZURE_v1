@@ -1,0 +1,44 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 8b11203bc8ff0e38b9d3e26d174a21a3
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+4 
+ 
+ 
+ 
+1. 
+INTRODUCCIÓN Y CONTEXTO 
+ 
+El presente documento es una guía de uso de la Solución singular para optimizar la 
+gestión del P3 del Dpto. Técnico de la Div. Metal Europa de CIE AUTOMOTIVE. 
+ 
+Esta herramienta ha sido desarrollada con el objetivo de dar respuesta a las 
+siguientes necesidades: 
+ 
+ Ayudar a incrementar la capacidad operativa del Dpto. Técnico. Trabajar 
+mejor: más proyectos con la misma gente / los mismos proyectos con menos 
+sobrecarga. 
+ Potenciar la gestión de la cartera de proyectos, necesidades de recursos en el 
+tiempo y la gestión del desarrollo de los proyectos. 
+ Proporcionar visión multiproyecto (GPI), visión de proyecto y gestión de 
+actividades. 
+ Respuesta personalizada a las necesidades de cada perfil: Miembro de equipo 
+(Q, P…), JP, Comercial, Director Técnico, Gerente Planta. 
+ Estandarizar y asegurar la entrega de documentación de los proyectos en 
+Docuware, con foco en el cumplimiento de la normativa IATF. 
+ Mejorar la gestión de las “lecciones aprendidas”. Facilitar el aprendizaje de los 
+errores y aciertos. 
+ 
+Para definir el enfoque del proyecto se tomó como punto de partida el Proceso 3 de 
+CIE Automotive donde se define como Industrializar nuevos Productos. A partir de 
+aquí se ha diseñado un sistema que soporta la planificación, seguimiento y 
+entrega de la documentación de la ejecución del proceso, la consolidación de 
+lecciones aprendidas, así como el reporte mensual de objetivos que 
+proporciona la visión multiproyecto (GPI)

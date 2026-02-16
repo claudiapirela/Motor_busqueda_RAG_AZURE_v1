@@ -1,0 +1,60 @@
+DOC_ID: a7a409a4accfaad04356
+REL_PATH: Captor4/C_Carga Masiva desde Excel.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Carga Masiva desde Excel.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c572629190c2ac4a7546ab2881226de1
+
+---
+4 
+ 
+EXCEL CONECTADA A LA APLICACIÓN 
+BARRA SUPERIOR DE BOTONES 
+En la barra superior tendremos habilitados los botones para operar con la Excel de carga. 
+ 
+ 
+- 
+Connection
+Connection
+Connection
+Connection: Botón que utilizaremos para conectar la Excel a la aplicación. 
+- 
+Add 
+Add 
+Add 
+Add Sheet
+Sheet
+Sheet
+Sheet: Contiene todas las tablas de los campos de captor en formato Excel. 
+Este botón lo tendremos que utilizar para poder conseguir una tabla vacía con la 
+que queramos volcar información. 
+- 
+Process
+Process
+Process
+Process: Una vez hayamos introducido la información correctamente en la tabla, 
+pulsaremos este botón para volcar los datos de la Excel a Captor. 
+- 
+Cancel
+Cancel
+Cancel
+Cancel: Este botón sirve para parar el proceso de volcado de datos. 
+ 
+VOLCAR DATOS DESDE EXCEL 
+1- Seleccionaremos el botón de Add Sheet
+Add Sheet
+Add Sheet
+Add Sheet. 
+2- Escogeremos una tabla
+Escogeremos una tabla
+Escogeremos una tabla
+Escogeremos una tabla en el desplegable que se nos mostrará en pantalla. 
+ 
+3- Una vez tengamos la tabla en pantalla, debemos empezar a completarla con la 
+información que queremos volcar a la aplicación. 
+Importante
+Importante
+Importante
+Importante: Debemos respetar la información de cada columnas.

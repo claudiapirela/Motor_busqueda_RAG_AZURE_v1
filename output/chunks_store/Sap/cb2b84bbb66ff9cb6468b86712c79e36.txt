@@ -1,0 +1,52 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 25
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: cb2b84bbb66ff9cb6468b86712c79e36
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+ 
+Cuando se ejecuta un programa de SAP, el sistema muestra una pantalla de selección de datos 
+específica. 
+ 
+Si el mismo programa se ejecuta con cierta periodicidad empleando los mismos datos de selección, 
+puede resultar de interés guardar esos datos, evitando la necesidad de introducirlos cada vez, a fin 
+de reducir errores. 
+ 
+En otras ocasiones, el usuario deseará limitar las opciones de selección con fines a simplificar la 
+pantalla, o ampliarlas. 
+ 
+Estas necesidades se pueden cubrir con la creación de variantes por el usuario. 
+ 
+La creación o modificación de una variante se inicia desde el Editor de ABAP/4: Herramientas  
+Workbench ABAP/4  Desarrollo. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Se introduce el nombre del programa cuya variante asociada se desea crear/modificar, se marca el 
+indicador de Variantes y se pulsa el botón 
+.

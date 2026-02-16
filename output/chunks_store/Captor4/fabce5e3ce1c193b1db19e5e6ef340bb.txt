@@ -1,0 +1,46 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 41
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: fabce5e3ce1c193b1db19e5e6ef340bb
+
+---
+40 
+ 
+A la izquierda de la pantalla se mostrarán los botones “Imprimir” y “Scroll” (el propio visor 
+también permitirá hacer acroy arrastrando y con la propia barra de Scroll). Además, si se 
+hace doble clic sobre el área de visión se permitirá la navegación rápida a páginas 
+específicas. 
+ 
+ 
+El informe se encargará de mostrar toda la información introducida y aún sin guardar. El 
+cuerpo del informe se compondrá de tres áreas: 
+- 
+Cabecera de autocontrol: muestra los datos de cabecera del autocontrol y se 
+corresponde con el área con fondo gris. Dependiendo de la clase de autocontrol 
+mostrará u ocultará campos para sólo mostrar los campos de entidad cuando 
+apliquen. 
+ 
+ 
+Así para las diferentes clases de autocontrol mostrará diferentes campos: 
+- 
+Autocontrol por puesto
+Autocontrol por puesto
+Autocontrol por puesto
+Autocontrol por puesto: mostrará sólo los datos de código y denominación del 
+puesto asociado al reporte de autocontrol. 
+- 
+Autocontrol por fase
+Autocontrol por fase
+Autocontrol por fase
+Autocontrol por fase: mostrará el código y denominación del puesto; y el código 
+de referencia, la orden y la fase asociada. 
+- 
+Autocontrol por lote
+Autocontrol por lote
+Autocontrol por lote
+Autocontrol por lote: mostrará el código y denominación del puesto; el código de 
+referencia, la orden y la fase del lote; y el lote asociado.

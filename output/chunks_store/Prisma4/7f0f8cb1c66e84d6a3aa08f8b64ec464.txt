@@ -1,0 +1,23 @@
+DOC_ID: 04f366e3d9a48bfd593c
+REL_PATH: Prisma4/P4_SOFTWARE DEVELOPMENT KIT (SDK).pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SOFTWARE DEVELOPMENT KIT (SDK).pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7f0f8cb1c66e84d6a3aa08f8b64ec464
+
+---
+12 
+ 
+Una vez hecho esto modificaremos el manejador del programa para que apunte hacia el 
+archivo xui que vamos a modificar, de este modo ya estaremos listos para comenzar a 
+modificar la ventana. 
+ 
+ 
+Abriremos ahora el Screen Designer y seleccionaremos el archivo Asset.Custom.xui 
+ 
+ 
+Una vez abierta la pantalla deberemos añadir un label y un textbox en los que 
+indicaremos la información que deseamos, en este caso la info. referente al teléfono del 
+taller:

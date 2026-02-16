@@ -1,0 +1,71 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 74
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 96bd8fc8f3941d389612df339113e3c4
+
+---
+73 
+ 
+- 
+Factor de cálculo de M1
+Factor de cálculo de M1
+Factor de cálculo de M1
+Factor de cálculo de M1: : : : El M1 es una funcionalidad del PLC que permite generar 
+arranques y paros automáticos en base al contador de piezas de una máquina. 
+Cuando llegue la primera pieza después de un paro, el PLC mandará una señal de 
+arranque, y cuando pase cierto tiempo sin señales de piezas, se considerará que 
+la máquina se encuentra en paro y mandará la señal. Para el cálculo de ese 
+tiempo, existen diferentes posibilidades que se configuran en el modo de trabajo 
+del puesto. 
+- 
+Factor de orden
+Factor de orden
+Factor de orden
+Factor de orden: : : : Permite indicar el valor por el que se multiplicará para el cálculo 
+de las piezas a fabricar para la fase frente a las piezas de la orden. 
+ 
+En la pestaña Planificación de fase, disponemos de una serie de campos adicionales y 
+opcionales: 
+ 
+ 
+- 
+Puesto
+Puesto
+Puesto
+Puesto: : : : Permite seleccionar el puesto en el que se va a realizar la fase asociada. 
+Este campo se puede rellenar únicamente si la ruta de fabricación es por puesto. 
+- 
+Grupo de puestos
+Grupo de puestos
+Grupo de puestos
+Grupo de puestos: : : : Permite seleccionar el grupo de puestos donde se va a realizar 
+dicha fase. Al igual que el campo anterior, se puede rellenar sólo si la ruta de 
+fabricación es por grupo de puesto. Se planifica a nivel de grupo de puestos y se 
+decide en qué puesto se va a fabricar en el momento en el que se va a producir. 
+Se utiliza para puestos funcionales homogéneos. 
+- 
+Fecha inicio
+Fecha inicio
+Fecha inicio
+Fecha inicio: : : : Se utiliza para indicar la fecha de inicio planificada. 
+- 
+Fecha fin
+Fecha fin
+Fecha fin
+Fecha fin: : : : Se emplea para indicar la fecha estimada de finalización de la fase. 
+- 
+Cantidad planificada
+Cantidad planificada
+Cantidad planificada
+Cantidad planificada: : : : Permite indicar el número de piezas estimado que se han 
+de fabricar. 
+- 
+Cantidad de cierre
+Cantidad de cierre
+Cantidad de cierre
+Cantidad de cierre: : : : Permite indicar la cantidad con la que el servidor debiera 
+cerrar automáticamente la fase al superarse dicha cantidad.

@@ -1,0 +1,27 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 33
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: ae0b729c715228ca76cf36c8156a4ca2
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+33 
+ 
+ 
+El jefe de proyecto podrá verificar desde aquí un resultado haciendo click en el 
+nombre del resultado. Esto abrirá el modal de ejecución descrito en actividades. 
+ 
+Además de verificar la actividad se podrá cambiar a qué actividad se asocia el 
+resultado usando el botón modificar. 
+ 
+ 
+ 
+ 
+ 
+Si todos los resultados están entregados y verificados, el jefe de proyecto podrá 
+congelar este registro y entregar la homologación PPAP al cliente, pasando el estado 
+a Pendiente de Firma PSW.

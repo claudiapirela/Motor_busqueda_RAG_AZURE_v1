@@ -1,0 +1,50 @@
+DOC_ID: 9c4cf28154f99304519c
+REL_PATH: Captor4/C_SDK SDK Sisteplant development kit.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SDK SDK Sisteplant development kit.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 07051f856cdab38914f4b74ea12e083a
+
+---
+11 
+ 
+Pulsaremos F7 
+F7 
+F7 
+F7 y haremos una búsqueda por la palabra Asset 
+Asset 
+Asset 
+Asset y pulsaremos Filtrar
+Filtrar
+Filtrar
+Filtrar 
+ 
+ 
+Una vez hecho esto modificaremos el manejador del programa para que apunte hacia el 
+archivo xui
+xui
+xui
+xui que vamos a modificar, de este modo ya estaremos listos para comenzar a 
+modificar la ventana. 
+ 
+ 
+Abriremos ahora el Screen Designer
+Screen Designer
+Screen Designer
+Screen Designer y seleccionaremos el archivo Asset.Custom.xui 
+Asset.Custom.xui 
+Asset.Custom.xui 
+Asset.Custom.xui 
+ 
+ 
+Una vez abierta la pantalla deberemos añadir un label 
+label 
+label 
+label y un textbox 
+textbox 
+textbox 
+textbox en los que 
+indicaremos la información que deseamos, en este caso la info. referente al teléfono del 
+taller:

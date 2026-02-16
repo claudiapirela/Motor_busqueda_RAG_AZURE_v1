@@ -1,0 +1,28 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 34
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 204c625ca9548b21e5d3ed2a25689c0c
+
+---
+33 
+ 
+INFORME AGRUPADO DE TIEMPOS DE ESTADOS DE PUESTOS 
+En esta pantalla introduciremos los parámetros de entrada para poder visualizar el 
+Informe Agrupado de Tiempos de Estados de Puestos. 
+ 
+ 
+Existe la opción de elegir el periodo de agrupación: Mes, Semana, Día, Turno. 
+ 
+ 
+- 
+Datos que muestra el informe:
+Datos que muestra el informe:
+Datos que muestra el informe:
+Datos que muestra el informe: Puesto. Incidencia. % del tiempo de la incidencia 
+mostrada. Duración de la incidencia. Número de veces que se ha producido la 
+incidencia en el periodo de tiempo seleccionado. Columnas que representan la 
+escala de tiempo seleccionada en la que se muestra el tiempo de la incidencia.

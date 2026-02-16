@@ -1,0 +1,39 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 28
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 48362c7b0d14f2812a65c18de22cbb5d
+
+---
+27 
+ 
+GRUPOS DE DISPOSITIVOS 
+En este maestro se pueden crear distintos grupos a los que pertenecerán los dispositivos 
+de la empresa que se crearán posteriormente. 
+ 
+ 
+Hay que asignar, obligatoriamente, un código al grupo de dispositivos y una 
+denominación, siendo opcional la asignación de una descripción y la selección de una 
+Configuración. 
+Otro dato para elegir es el tipo de grupo de dispositivos, campo predefinido que 
+únicamente puede tomar uno de estos dos valores: 
+- 
+PLCs
+PLCs
+PLCs
+PLCs: indica que el grupo en cuestión estará formado por autómatas 
+- 
+Terminales
+Terminales
+Terminales
+Terminales: indica que el grupo estará formado por PCs, portátiles, terminales de 
+planta… 
+La pestaña Láminas permite asociar a los grupos de dispositivos las diferentes láminas de 
+monitorización que se creen. Para ello, hay que seleccionar los códigos de las láminas 
+correspondientes, teniendo en cuenta siempre que las que indiquemos en esta pestaña 
+se asociarán al grupo de dispositivos que tengamos seleccionado en la pestaña anterior. 
+El check ‘Por Defecto’, indica qué lámina se mostrará por defecto en el plugin de láminas 
+del terminal. Sólo una lámina del grupo podrá tener establecido el campo “Por defecto”.

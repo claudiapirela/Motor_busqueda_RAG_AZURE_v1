@@ -1,0 +1,26 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 526222e18f67f206222a18dd44b27b8e
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+11 
+ 
+ 
+2.3.2 Panel de ejecución de la actividad 
+ 
+En esta pantalla el usuario debe reportar el avance de la actividad. Algunas 
+actividades permiten reportar el avance en incrementos (0%, 25%, 50%, 75% y 
+100%) mientras que otras únicamente permiten reportar si están completadas o no 
+(0% o 100%). También se podrán indicar unas observaciones. 
+ 
+ 
+ 
+La actividad puede tener asociados una serie de resultados que el usuario deberá 
+entregar para poder completarla. En ese caso, en el panel aparecerá un listado con 
+los mismos.

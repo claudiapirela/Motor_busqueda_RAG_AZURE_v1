@@ -1,0 +1,38 @@
+DOC_ID: cbbc7f439bced006b6a1
+REL_PATH: Captor4/C_SFP Programación de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SFP Programación de planta.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: df957c6904ba28600b23edbe1bf5f91d
+
+---
+26/02/2019 
+ 
+ 
+ 
+2 
+ 
+INTRODUCCION 
+Los trackings de monitorización que proporciona Captor son otra herramienta de la 
+aplicación que nos permite obtener información sobre los resultados que se han 
+obtenido en la planta en un momento determinado. 
+Son una herramienta similar a las láminas por el hecho de que también son herramientas 
+visuales, pero su apariencia varía, así como el modo en que muestran la información. 
+Además, a diferencia de las láminas, los trackings no son personalizables, con lo que 
+podremos acceder a ellos partiendo desde el módulo general de Análisis. 
+ 
+USO DEL TRACKING DESDE CAPTORWEB Y POR PRIMERA VEZ 
+Cada vez que se haga uso de alguno de los trackings en un PC por vez primera, aparecerá 
+una sucesión de ventanas como la que se detalla a continuación. 
+ 
+ 
+La primera ventana se corresponde con la imagen superior; no requiere de una 
+interacción del usuario, ya que estará visible durante unos pocos segundos. Esta ventana 
+informa de que la aplicación está comprobando si el equipo sobre el que se va a lanzar el 
+diseñador tiene los requisitos para ello; en caso de no ser así, aparecerá un mensaje de 
+error. Asimismo, esta ventana aparecerá cada vez que vayamos a descargar algún 
+tracking. 
+Si no hay ningún problema con el equipo, la ventana que aparecerá tras desaparecer la 
+primera será la siguiente:

@@ -1,0 +1,38 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d99faa7d268fd82d612d0bdea9c5d2a2
+
+---
+13 
+ 
+- 
+Datos que muestra el informe
+Datos que muestra el informe
+Datos que muestra el informe
+Datos que muestra el informe: Operarios con su hora inicio – hora fin /Orden 
+/Fase /Referencias: Referencias fabricadas en el puesto /Fecha inicio – Fecha fin 
+de la OF/Fase /Factor PLC: valor de la tabla de OF/Fases, por el cual se multiplica 
+cada pulso del contador de piezas /Previstas: cantidades previstas (se calcula 
+teniendo en cuenta el tiempo de estado productivos, con el tiempo estándar de 
+fabricación de la OF/fase de la referencia.) /Buenas: piezas buenas fabricadas 
+/Malas: Piezas malas fabricadas /%Cantidad: Piezas Totales Reales/ Piezas Totales 
+previstas /T. Previsto: tiempo previsto (se calcula teniendo en cuenta las piezas 
+totales fabricadas y el tiempo estándar de fabricación de la OF/Fase de la 
+referencia) /Duración: tiempo de la OF/ Fase en el intervalo de tiempo (Fecha 
+inicio – Fecha fin) /Fecha inicio – Fecha fin del estado /Código del estado. 
+ 
+Denominación de estado. 
+- 
+Duración
+Duración
+Duración
+Duración: tiempo del estado en el intervalo de tiempo (Fecha inicio – Fecha fin). 
+ 
+INFORME DE BONOS DE OPERARIO POR GRUPOS 
+En esta pantalla se introduce los parámetros de entrada para poder visualizar el informe 
+de Bonos de operario por grupos.

@@ -1,0 +1,48 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 32
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d6404a8ff87a36b75f9fd5f5fa562cb5
+
+---
+31 
+ 
+No se mostrará un icono de resultado de norma como en el modo desglosado. Se 
+representará el estado sólo con colores: 
+- 
+Blanco
+Blanco
+Blanco
+Blanco: la muestra está vacía o hay alguna muestra sin rellenar. 
+- 
+Gris
+Gris
+Gris
+Gris: la norma no aplica. 
+- 
+Verde
+Verde
+Verde
+Verde: la muestra es válida o todas las muestras de la norma están completas y 
+están bien. 
+- 
+Naranja
+Naranja
+Naranja
+Naranja: la muestra está fuera de tolerancia interna pero dentro de la de cliente 
+o todas las muestras están completas y no hay ninguna fuera de tolerancia de 
+cliente, pero hay alguna fuera de tolerancia interna. 
+- 
+Rojo
+Rojo
+Rojo
+Rojo: la muestra está fuera de tolerancia de cliente o todas las muestras están 
+completas y hay alguna muestra fuera de tolerancia de cliente. 
+La navegación entre muestras será igual que con el modo desglosado, con cambio de 
+muestra y de norma automático según se van completando las muestras (en campos de 
+tipo valor pasa al siguiente con la tecla “Intro”). 
+Al estar en este modo de reporte agrupado y seleccionar una norma con más de una 
+muestra se lanzará la edición en popup.

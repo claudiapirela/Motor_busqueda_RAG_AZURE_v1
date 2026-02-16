@@ -1,0 +1,35 @@
+DOC_ID: a498954bd82345d31064
+REL_PATH: Captor4/C_Extracción de datos Captor para la explotación.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Extracción de datos Captor para la explotación.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6714a0c8cb70989e8c2b83cea080463b
+
+---
+11 
+ 
+Previamente hay que crear un archivo .bat donde se pone el origen y el destino del 
+archivo (subrayado en amarillo): 
+@echo off 
+setlocal enabledelayedexpansion 
+set X=16 
+set FOLDER_PATH=C:\Program Files (x86)\Sisteplant\ExcelfindeturnoSIT 
+pushd %FOLDER_PATH% 
+for %%f in (*) do if %%f neq %~nx0 ( 
+ 
+ set "filename=%%~nf" 
+ 
+ set "filename=!filename:~,-%X%!" 
+ 
+ ren "%%f" "!filename!%%~xf" 
+ 
+ xcopy "!filename!%%~xf" "C:\Program Files (x86)\Sisteplant\ExcelfindeturnoSEN" /y 
+ 
+ del "!filename!%%~xf" 
+) 
+popd 
+xcopy E:\WebCaptor3\SGMC\*.xlsx \\srvdc02\datos$\produccion\captor\SGMC\ /y 
+ 
+3- Una vez abierto, pinchar en crear tarea:

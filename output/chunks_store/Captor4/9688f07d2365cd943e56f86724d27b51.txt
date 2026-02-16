@@ -1,0 +1,57 @@
+DOC_ID: 2155d20c8e4479ae553d
+REL_PATH: Captor4/C_Colas de Trabajo.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Colas de Trabajo.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9688f07d2365cd943e56f86724d27b51
+
+---
+2 
+ 
+Tiempo laborable de un puesto T
+Tiempo laborable de un puesto T
+Tiempo laborable de un puesto T
+Tiempo laborable de un puesto Tlplplplp 
+El tiempo laborable de un puesto será la diferencia entre el momento de hoy y la fecha 
+de entrega teniendo en cuenta el calendario del puesto (excluyendo los turnos festivos y 
+periodos excluidos de planificación). 
+ 
+ 
+Tiempo laborable de una cola T
+Tiempo laborable de una cola T
+Tiempo laborable de una cola T
+Tiempo laborable de una cola Tlqlqlqlq 
+El tiempo laborable de una cola será la media aritmética de los tiempos laborables de 
+todos los puestos que conforman una cola de trabajo. 
+ 
+ 
+Tiempo laborable de una OF T
+Tiempo laborable de una OF T
+Tiempo laborable de una OF T
+Tiempo laborable de una OF Tlof
+lof
+lof
+lof 
+El tiempo laborable de una OF será la media aritmética de los tiempos laborables de las 
+posibles rutas de todas las fases restantes de una OF, es decir, todas las fases de las 
+pendientes de fabricar. 
+ 
+ 
+ 
+Se podrá elegir entre dos formas de cálculo para el CR (Representación numérica de la 
+viabilidad de acabar la fase en tiempos adecuados respecto de la fecha requerida de 
+entrega de la OF). La elección de método de cálculo para CR se hará a través del 
+parámetro de compañía 106. 
+Critical Ratio 1: CR
+Critical Ratio 1: CR
+Critical Ratio 1: CR
+Critical Ratio 1: CRf1
+f1f1
+f1 
+El primero de ellos tendrá en cuenta la duración teórica de la propia fase y todas las fases 
+posteriores hasta terminar la orden de fabricación 
+ 
+Dependiendo de la situación de la fase que se esté evaluando la parte resaltada en rojo 
+puede variar. En esa parte se está evaluando el tiempo de ciclo de las fases restantes de

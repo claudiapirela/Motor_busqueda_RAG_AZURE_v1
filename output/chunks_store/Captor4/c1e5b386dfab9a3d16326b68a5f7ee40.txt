@@ -1,0 +1,32 @@
+DOC_ID: b0fa4e96925a98811976
+REL_PATH: Captor4/C_Instalación Pre-requisitos y Terminal CaptoR4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Instalación Pre-requisitos y Terminal CaptoR4.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c1e5b386dfab9a3d16326b68a5f7ee40
+
+---
+1 
+ 
+CONTENIDO 
+INSTALACION REQUERIMIENTOS MINIMOS CAPTOR ....................................................... 2 
+DISTRIBUCIONES WINDOWS ......................................................................................... 2 
+WINDOWS MESSAGE QUEUE (MSMQ) ......................................................................... 2 
+WINDOWS SERVER 2008 R2 ...................................................................................... 4 
+CONFIGURACIÓN DEL MSDTC (WINDOWS 2000 / XP) .................................................. 4 
+PARA WINDOWS 2000 / 2003 SERVER / XP: ............................................................. 4 
+PARA WINDOWS VISTA / 7 / 2008: ........................................................................... 5 
+DESINSTALACIÓN DE SERVICIOS DE CAPTOR ................................................................ 8 
+INSTALAR IIS 7.5 EN WINDOWS SERVER® 2008 R2 ........................................................... 8 
+INSTALACIÓN SITIO WEB. .................................................................................................. 9 
+CREAR “POOL CAPTOR” (ACONSEJABLE SÓLO EN EL CASO DE QUE EL SERVIDOR WEB 
+TENGA COMPARTIDAS OTRAS APLICACIONES) ............................................................... 13 
+CREAR USUARIO CAPTOR EN SQL-SERVER COMO OWNER ............................................. 14 
+PUBLICACIÓN DE LAS APLICACIONES DE CAPTOR (TERMINAL Y MONITORIZACIÓN) ..... 16 
+INSTALACION SERVICIOS CAPTOR ................................................................................... 18 
+CONFIGURACION DEL ARCHIVO SISTEPLANT. CAPTOR. SERVER. EXE. CONFIG .............. 20 
+INSTALAR SERVICIO CAPTOR SCHEDULER ....................................................................... 22 
+CONFIGURACION DEL ARCHIVO SISTEPLANT. CAPTOR. SCHEDULER. EXE. CONFIG ....... 23 
+ARRANCAR SERVICIOS ..................................................................................................... 24

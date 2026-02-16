@@ -1,0 +1,37 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 54
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f2e1840e86e5599f4e90fbdaefc7d40a
+
+---
+53 
+ 
+Al abrir el terminal, carga directamente la monitorización con la lámina por defecto, si se 
+tiene indicada una. Esto se indica en el maestro “Grupo de dispositivos”, marcando el 
+check “Por Defecto”. 
+ 
+PARAMETRIZACIÓN COLUMNAS TERMINAL 
+Con la funcionalidad de parametrización de columnas del terminal tendremos la 
+posibilidad de realizar las siguientes acciones: 
+- 
+Determinar que campos de todos los posibles que nos ofrece el estándar de esa 
+pantalla queremos visualizar y cuales ocultar. 
+- 
+Definir el orden de presentación de las columnas a visualizar en pantalla. 
+- 
+Determinar el tamaño del campo de las columnas en %. Es decir, un campo podrá 
+ocupar por ejemplo un 20% de la pantalla del terminal. 
+- 
+Cambiar el nombre del campo que aparece en las columnas. Esto no implica ni 
+cambio de formato de letra ni tamaño de la fuente. 
+- 
+Determinar el nº de columnas que van a estar fijas (que se van a visualizar siempre 
+en pantalla) y a partir de las cuales se podrán ver las siguientes moviéndose con las 
+flechas. 
+ 
+Estas modificaciones se realizarán a través del fichero UIConfiguration.config desplegado 
+en la carpeta del Terminal. Una vez abierto tiene el siguiente aspecto:

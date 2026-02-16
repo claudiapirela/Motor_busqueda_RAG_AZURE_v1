@@ -1,0 +1,34 @@
+DOC_ID: eebce8f96fd76b1a3c12
+REL_PATH: Captor4/C_WFE Work Flow editor.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_WFE Work Flow editor.pdf
+PAGE: 16
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8da61b0ffe39b807419ecb6009e78ef8
+
+---
+15 
+ 
+ 
+ 
+Luego, para cada faultHandlerActivity se puede definir un conjunto de actividades 
+independiente que se encargará de manejar el error. 
+ 
+ALMACENES DE DATOS Y PASO DE PARÁMETROS ENTRE ACTIVIDADES 
+Los workflows de usuario no se lanzan para procesar un tipo de mensaje específico, sino 
+que se lanzan con un mensaje genérico que “ejecuta un workflow de usuario”. Este 
+mensaje, pone a disposición del workflow un conjunto de datos que llegan 
+empaquetados en un diccionario de pares clave-valor al que llamaremos “DataStore”. 
+Podemos decir entonces que, para un Workflow de Usuario, un DataStore es un almacén 
+de datos que guarda datos clasificados por un identificador de texto. 
+ 
+El DataStore más importante de cualquier Workflow de Usuario es el GlobalDataStore. 
+Este es un almacén de datos que pertenece al workflow en sí mismo, y que se alimenta 
+inicialmente con los datos que llegaban en el mensaje que lanzó el Workflow. Aquí 
+empieza el primer problema... ¿con qué datos y con qué claves se crea inicialmente el 
+GlobalDataStore? La respuesta es que tenemos que saberlo de antemano (confiando en 
+la documentación que se proporcione junto con Captor), o bien podemos utilizar la 
+actividad de traceo que proporciona Sisteplant para volcar a la salida de trazas de 
+CaptorServer el contenido del GlobalDataStore (ver los planes de prueba de las 
+actividades de customización).

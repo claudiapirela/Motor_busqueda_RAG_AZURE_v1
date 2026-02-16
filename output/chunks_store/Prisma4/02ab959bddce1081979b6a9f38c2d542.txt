@@ -1,0 +1,31 @@
+DOC_ID: 91480480b0baffad80ce
+REL_PATH: Prisma4/P4_Manual Prisma Mobile para V14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_Manual Prisma Mobile para V14.pdf
+PAGE: 57
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 02ab959bddce1081979b6a9f38c2d542
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+57 
+ 
+ 
+ 
+Mensaje de superación del tiempo total posible 
+En el caso de que se superase, y sólo en ese, será posible editar la fecha y hora de 
+finalización, a efectos de evitar la intervención de terceros, aunque con los campos de 
+auditoría de Prisma sería posible detectar en qué casos se han hecho estas modificaciones 
+por superación de límites. 
+En la finalización, se presentarán los datos requeridos según la configuración Mobile (sólo 
+aplicará a los modos de reporte en tiempo real), entre los cuales se puede encontrar el 
+estado de OT (para dar opción a un estado diferente al definido por defecto), el tipo de 
+hora y las observaciones de la línea de mano de obra: 
+ 
+ 
+Datos requeridos en la finalización 
+El texto visualizado y actualizado en las observaciones, se corresponderá al indicado en el 
+parámetro 115 (textos que se visualizan en el feedback de operarios).

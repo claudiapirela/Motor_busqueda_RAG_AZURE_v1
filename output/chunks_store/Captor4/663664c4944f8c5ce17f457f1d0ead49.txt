@@ -1,0 +1,27 @@
+DOC_ID: cb544706b05869c4dd71
+REL_PATH: Captor4/C_DAS Señales digitales y analógicas.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_DAS Señales digitales y analógicas.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 663664c4944f8c5ce17f457f1d0ead49
+
+---
+26/02/2019 
+ 
+ 
+ 
+5 
+ 
+TRACKING 
+Ej. variables analógicas: 
+ 
+ 
+MONITORIZACION DE VARIABLES ANALOGICAS 
+Ahora todas las variables analógicas que se definan aparecerán como propiedades del 
+puesto. Si bien tan solo dará valores para aquellas que sean configuradas para el puesto 
+que le corresponda. 
+ 
+MONITORIZACION 
+Seleccionamos la figura: “WorkplaceTextProperty”.

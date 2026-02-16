@@ -1,0 +1,23 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 34
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 06a8d061b56f7c1f7e685ad52deed3eb
+
+---
+1, por ejemplo, a 1.3, 
+se creará un tiempo de cortesía de 2.85 segundos ((9.5 * 1.3) - 12) ajustando el número 
+de microparos del proceso para este puesto. De esta manera, se ajustan el proceso y los 
+microparos generados por esta situación. 
+- 
+Forzar la calidad de los lotes creados
+Forzar la calidad de los lotes creados
+Forzar la calidad de los lotes creados
+Forzar la calidad de los lotes creados: Check que permite determinar que, al 
+generar lotes, se generen reportes automáticos de piezas de la calidad 
+seleccionada en el campo Calidad de los lotes. Si se activa este check, se habilita 
+el campo Permitir al operario cambiar el tipo de calidad y se establece como 
+obligatorio el campo Calidad de los lotes.

@@ -1,0 +1,31 @@
+DOC_ID: a7a409a4accfaad04356
+REL_PATH: Captor4/C_Carga Masiva desde Excel.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Carga Masiva desde Excel.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a0082d8e8d67d4919405e6edad28c174
+
+---
+6 
+ 
+ELIMINAR DATOS DESDE EXCEL 
+1- Debemos introducir una “D” al comienzo de la línea que queremos eliminar. 
+ 
+2- Una vez hayamos escrito la “D” seleccionaremos el botón de “Process”. 
+ 
+ 
+3- Si el dato se ha borrado correctamente, nos mostrará un “Ok” al final de cada 
+línea eliminada. Si el dato no se ha podido eliminar, nos mostrará el motivo por el 
+que no se ha podido eliminar. 
+ 
+ 
+ 
+ 
+ 
+Tlf. 946 021 200
+Internacional: +34 946 021 200 
+info@sisteplant.com 
+www.sisteplant.com 
+©SISTEPLANT 2019 Prisma, Captor, Promind e Itracker son marcas registradas de Sisteplant en España y otros países

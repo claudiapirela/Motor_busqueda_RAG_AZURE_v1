@@ -1,0 +1,72 @@
+DOC_ID: 765083da9bdf89c6a2f1
+REL_PATH: Captor4/C_QAS Calidad. Pautas de control.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_QAS Calidad. Pautas de control.pdf
+PAGE: 18
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e089996de9437fe375d30668317b3c1f
+
+---
+17 
+ 
+- 
+Eventos afectan a duración
+Eventos afectan a duración
+Eventos afectan a duración
+Eventos afectan a duración: : : : Indicaremos si queremos que un autocontrol lanzado 
+mediante un evento afecte a la duración. (Ej. Podemos configurar en la segunda 
+pestaña que se lance un autocontrol por un cambio de estado de puesto.) 
+o Por tiempo productivo de Puestos: Tiempo que transcurre un puesto en 
+un estado productivo. 
+o Por tiempo Real de Puestos: Tiempo que transcurre en cualquier estado. 
+o Por Golpes de Puesto: Por golpes realizados sobre ese puesto. 
+ 
+- 
+Duración
+Duración
+Duración
+Duración: : : : Es el número de veces que se va a lanzar esa línea. 
+- 
+Intervalo
+Intervalo
+Intervalo
+Intervalo: : : : Cada cuanto se va a lanzar esa línea. Podremos configurar el modo de 
+lanzamiento de los autocontroles. 
+ 
+EXPIRACION 
+En esta pestaña podremos configurar la expiración de un autocontrol. 
+ 
+ 
+- 
+Expirar autocontroles por 
+Expirar autocontroles por 
+Expirar autocontroles por 
+Expirar autocontroles por relanzamiento
+relanzamiento
+relanzamiento
+relanzamiento: : : : Si este mismo autocontrol se lanza de 
+nuevo y el anterior esta sin completar, este desaparecerá porque relanzamiento. 
+- 
+Expirar autocontroles al cerrar l
+Expirar autocontroles al cerrar l
+Expirar autocontroles al cerrar l
+Expirar autocontroles al cerrar la fase
+a fase
+a fase
+a fase: : : : Si hay un autocontrol en el terminal sin 
+completar, y cerramos la fase que estamos produciendo, el autocontrol 
+desaparecerá del puesto. 
+- 
+Expirar autocontroles al cambiar de turno
+Expirar autocontroles al cambiar de turno
+Expirar autocontroles al cambiar de turno
+Expirar autocontroles al cambiar de turno: : : : Si existe un autocontrol sin realizar y 
+hay un cambio de turno, este desaparecerá al cambiar de turno. 
+- 
+Expirar autocontroles al sacar fase de puesto
+Expirar autocontroles al sacar fase de puesto
+Expirar autocontroles al sacar fase de puesto
+Expirar autocontroles al sacar fase de puesto: : : : Si existe un autocontrol sin 
+completar y sacamos la fase de un puesto, este desaparecerá del terminal. 
+Podremos configurar la expiración de la norma de control.

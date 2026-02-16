@@ -1,0 +1,84 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1ddbdb9ed8a44f9a2fd98ca0e1255149
+
+---
+4 
+ 
+- 
+Si el campo Estado no se baja en 
+Si el campo Estado no se baja en 
+Si el campo Estado no se baja en 
+Si el campo Estado no se baja en la interface
+la interface
+la interface
+la interface y la OF a importar no está en el 
+y la OF a importar no está en el 
+y la OF a importar no está en el 
+y la OF a importar no está en el 
+estado por defecto
+estado por defecto
+estado por defecto
+estado por defecto, dicho campo estado no debe de actualizarse. 
+- 
+Si el campo Estado se baja en 
+Si el campo Estado se baja en 
+Si el campo Estado se baja en 
+Si el campo Estado se baja en la interface
+la interface
+la interface
+la interface, habrá que definir si
+, habrá que definir si
+, habrá que definir si
+, habrá que definir si es necesario o no 
+es necesario o no 
+es necesario o no 
+es necesario o no 
+actualizar dicho campo
+actualizar dicho campo
+actualizar dicho campo
+actualizar dicho campo; para ello, consultar la gestión de estados de las fases. 
+Hay que tener presente que cierta información de la OF no se puede modificar, como son 
+los 
+campos 
+OFS_F_INI_REAL, 
+OFS_F_FIN_REAL. 
+Esta 
+información 
+la 
+rellena 
+automáticamente Captor, por lo que es independiente de la información que se le 
+proporcione al sistema. 
+En cuanto a la información obtenida sobre fases, se realizarán las siguientes 
+comprobaciones: 
+- 
+Si la OF tiene fecha de inicio real, no se 
+Si la OF tiene fecha de inicio real, no se 
+Si la OF tiene fecha de inicio real, no se 
+Si la OF tiene fecha de inicio real, no se actualizará el campo Estado
+actualizará el campo Estado
+actualizará el campo Estado
+actualizará el campo Estado; en cualquier 
+caso, habrá que comprobar si es necesario. 
+- 
+Si la OF tiene fecha de inicio real y se obtiene de nuevo desde el ERP
+Si la OF tiene fecha de inicio real y se obtiene de nuevo desde el ERP
+Si la OF tiene fecha de inicio real y se obtiene de nuevo desde el ERP
+Si la OF tiene fecha de inicio real y se obtiene de nuevo desde el ERP, no deberán 
+de actualizarse los campos correspondientes a cantidad producida y estado de la 
+orden. 
+ 
+CONFIGURACION DEL SERVICIO DE IMPORTACION 
+A continuación, se detallan ciertos parámetros que se deben tener en cuenta para 
+obtener una correcta importación de datos: 
+- 
+Ruta de instalación del servicio de importación: 
+C:\Archivos de programa\Sisteplant\Sisteplant Importer Service. 
+- 
+Fichero de configuración: C:\Archivos de programa\Sisteplant\Sisteplant 
+Importer Service\Sisteplant.Importer.Service.exe.config

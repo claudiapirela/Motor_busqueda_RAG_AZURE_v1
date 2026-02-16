@@ -1,0 +1,46 @@
+DOC_ID: d6f4a28eaf2681bc130a
+REL_PATH: Prisma4/P4_PRISMA MOBILE.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_PRISMA MOBILE.pdf
+PAGE: 46
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a3498a013a1dbd8c17077ba76254c1e7
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+46 
+ 
+ 
+ 
+ 
+ 
+ 
+Secuencia de pasos en el registro de salidas de artículos en una OT (incluyendo la búsqueda por clave) 
+Una vez seleccionado el artículo se presentará la ubicación (almacén y estante) si sólo se 
+encuentra en una única ubicación, o bien permitirá seleccionarlo del desplegable de 
+almacenes y estantes si el artículo se encontrara en varias ubicaciones (más de un almacén 
+y/o más de un estante). 
+Si el artículo no se encuentra en ninguna ubicación, no habrá ningún almacén ni estante a 
+presentar en los desplegables. De la misma forma si no hubiera stock del artículo en la 
+ubicación, se notificará al grabar el movimiento. En este caso esto será una restricción y no 
+se permitirá grabar el registro pues no pueden existir cantidades negativas. 
+Estas representaciones de artículos pueden ser configuradas según los valores del 
+parámetro 601, que puede aplicar a artículos stockables o a la totalidad de artículos a 
+descargar en la utilización de la app. 
+Una opción disponible desde la reléase 13 es la de leer todos (o parte) de los campos de 
+esta pantalla (principalmente artículo, almacén y estante) contenidos en una etiqueta con 
+el escaneo del código de barras en dicha etiqueta. Esta opción se explica con más detalle 
+en el punto Lectura de etiquetas con un separador entre los campos. 
+5.1.4 NOTIFICACIONES 
+Las notificaciones son uno de los elementos de comunicación inmediato más demandados 
+(requieren la capa funcional de EVENTOS Y ALARMAS para poder ser configurados y 
+utilizados) y es complementario a otros modos de gestionar las excepciones (como son los 
+paneles de usuario y las tarjetas asociadas a los mismos, los informes enviados de modo 
+automático, correos sobre eventualidades e incluso sms’s para dispositivos móviles que no 
+cuenten con la aplicación móvil descargada. 
+Las notificaciones son de tipo push (es decir, no requiere el acceso del usuario para su 
+consulta, aunque lo permite) y pueden ser visualizadas de varias formas utilizando las 
+capacidades nativas de dispositivos Android e IOS para los que están diseñadas:

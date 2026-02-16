@@ -1,0 +1,35 @@
+DOC_ID: 2155d20c8e4479ae553d
+REL_PATH: Captor4/C_Colas de Trabajo.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Colas de Trabajo.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f4870e7ff86477c91a9619cbc8a2c85f
+
+---
+3 
+ 
+fabricar de la OF. Dependiendo de la situación de esa fase sin fabricar, su tiempo de ciclo 
+será diferente: 
+- 
+Sin ruta asignada: si la fase sin fabricar no tiene aún una ruta definitiva asignada (ni 
+puesto, ni grupo de puesto, ni cola definitiva) el cálculo del tiempo de ciclo será el 
+expresado en la fórmula, de todos los posibles caminos, el que menos tiempo lleve, 
+es decir el mínimo de los tiempos de ciclo de esa fase por todas sus posibles colas. 
+ 
+- 
+Fase asignada a un puesto: si la fase a fabricar ya tiene un puesto asignado, su 
+tiempo de ciclo será el de la fase en ese puesto. 
+Ttfp 
+- 
+Fase asignada a un grupo de puestos: si la fase a fabricar ya tiene un grupo de 
+puestos asignado, su tiempo de ciclo será la media aritmética del tiempo de ciclo 
+de la fase en todos los grupos del puesto. 
+ 
+- 
+Fase asignada a una cola: si la fase a fabricar ya tiene una cola de trabajo definitiva 
+asignada, su tiempo de ciclo será el de la fase en esa cola. 
+ 
+Si tuviera más de un elemento de ruta asignado tomará el más restrictivo siguiendo la 
+siguiente preferencia: primero puesto, luego cola y por último grupo de puestos.

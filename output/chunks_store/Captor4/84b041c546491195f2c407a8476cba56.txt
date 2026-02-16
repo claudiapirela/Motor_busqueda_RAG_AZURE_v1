@@ -1,0 +1,96 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 84b041c546491195f2c407a8476cba56
+
+---
+8 
+ 
+Dentro del grid de la parte inferior de la pantalla se indican las líneas de la transferencia, 
+con los siguientes campos: 
+- 
+Referencia
+Referencia
+Referencia
+Referencia: Código de la referencia a transferir. La referencia debe estar 
+modelizada como “Gestión de almacenes” en el maestro de referencias. 
+- 
+Denominación referencia
+Denominación referencia
+Denominación referencia
+Denominación referencia: Denominación de la referencia a transferir. Se carga 
+automáticamente con el código de la referencia. 
+- 
+Identificador de Lote
+Identificador de Lote
+Identificador de Lote
+Identificador de Lote: Código identificador de lote. Obligatorio solo en el caso de 
+que la referencia esté modelizada con “Gestión de Cantidades”. 
+- 
+Cantida
+Cantida
+Cantida
+Cantidad: Cantidad a transferir. Nunca se podrá transferir mayor cantidad de la 
+que el almacén origen tenga almacenada. 
+- 
+Almacén Origen
+Almacén Origen
+Almacén Origen
+Almacén Origen: Código del almacén origen. 
+- 
+Nombre Almacén Origen
+Nombre Almacén Origen
+Nombre Almacén Origen
+Nombre Almacén Origen: Nombre del almacén origen. Se carga automáticamente 
+con el código de almacén origen. 
+- 
+Ubicación Origen
+Ubicación Origen
+Ubicación Origen
+Ubicación Origen: Ubicación del almacén origen. 
+- 
+Almacén Destino
+Almacén Destino
+Almacén Destino
+Almacén Destino: Código del almacén destino. 
+- 
+Nombre Almacén Destino
+Nombre Almacén Destino
+Nombre Almacén Destino
+Nombre Almacén Destino: Nombre del almacén destino. Se carga 
+automáticamente con el código de almacén destino. 
+- 
+Ubicación Destino
+Ubicación Destino
+Ubicación Destino
+Ubicación Destino: Ubicación del almacén destino. 
+ 
+TRANSPORTES 
+Desde esta pantalla se dará de alta los códigos de los elementos que transportan las 
+referencias (contenedores, cajas...). 
+ 
+ 
+- 
+Transportes
+Transportes
+Transportes
+Transportes: código del transporte. 
+- 
+Vaciar al inicio del consumo
+Vaciar al inicio del consumo
+Vaciar al inicio del consumo
+Vaciar al inicio del consumo: Check que permite vaciar el transporte al iniciarse el 
+consumo de la referencia que están contenidas en dichos transportes. 
+- 
+Lote interno actual
+Lote interno actual
+Lote interno actual
+Lote interno actual: dato informativo. Es un lote que se genera en el momento de 
+ubicar las piezas fabricadas. 
+- 
+Vaciar transporte
+Vac

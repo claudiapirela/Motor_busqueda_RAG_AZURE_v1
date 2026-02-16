@@ -1,0 +1,36 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 28
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 378db540bcc665b15e6e253e6f76f0ac
+
+---
+08/10/2021 
+ 
+ 
+ 
+27 
+ 
+WORKPLACE LIST PROPERTY 
+Este objeto proporciona la posibilidad de visualizar información referente a órdenes de 
+trabajo y a operarios en el puesto. 
+Tras arrastrar el objeto hacia la lámina y soltarlo sobre cualquier zona del objeto 
+WorkplaceArea, aparecerá la siguiente ventana: 
+ 
+ 
+Como se ha comentado en casos anteriores, el campo Workplace seleccionará por 
+defecto el puesto asociado al objeto WorkplaceArea. 
+Al igual que ocurre con el objeto WorkplaceColorProperty, el campo Category, a pesar de 
+incorporar un combo de selección, sólo dispone de la opción General Properties. 
+El campo Property incorpora un combo de selección en el cual encontramos tres 
+opciones. En el momento en que seleccionemos alguna de ellas, se habilitará el botón Ok 
+y aparecerá la opción Date junto al campo Parameters para que introduzcamos, en caso 
+de que así lo queramos, una fecha. 
+Si se elige la propiedad Manufacturing Phase List, podremos visualizar la lista de OF/Fases 
+que haya en el puesto en un momento dado. Es posible obtener todos los datos de la 
+orden, aunque se puede especificar el formato de visualización el campo siguiente. La 
+información visualizada se actualizará al añadir y quitar órdenes del puesto y al modificar 
+la fase de las órdenes; asimismo, es posible su refresco de forma periódica.

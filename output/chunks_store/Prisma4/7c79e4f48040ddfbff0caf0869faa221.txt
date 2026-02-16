@@ -1,0 +1,20 @@
+DOC_ID: d4227abe54f6d0d6a098
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v12.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v12.pdf
+PAGE: 17
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7c79e4f48040ddfbff0caf0869faa221
+
+---
+17 
+ 
+ 
+ 
+ Escritura palabra clave Selección de Artículo 
+ 
+ Almacenes con stock Autoselección estante 
+4.10 BÚSQUEDA DE ALMACENES 
+Se aplican las mismas mejoras de búsqueda de artículos (con desplegables dinámicos en 
+función de las selecciones previas) al proceso de búsqueda o localización de artículos.

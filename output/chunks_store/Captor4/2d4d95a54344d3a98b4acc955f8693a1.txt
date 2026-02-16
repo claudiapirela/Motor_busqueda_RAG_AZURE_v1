@@ -1,0 +1,82 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2d4d95a54344d3a98b4acc955f8693a1
+
+---
+4 
+ 
+- 
+Finalizar consumo automáticamente
+Finalizar consumo automáticamente
+Finalizar consumo automáticamente
+Finalizar consumo automáticamente: 
+o Finalizar consumos de la misma familia (el sistema finalizará de forma 
+automática los consumos de las referencias de la misma familia de la 
+referencia que se está consumiendo). 
+o Finalizar consumos de la misma Referencia (el sistema finalizará de forma 
+automática los consumos de las referencias de la misma referencia que se 
+está consumiendo). 
+o Nunca: la finalización del consumo se realizará manualmente. 
+ 
+CONSUMOS PLANIFICADOS POR REFERENCIA 
+Desde esta pantalla el usuario podrá planificar el consumo de una referencia para la 
+fabricación de una Referencia. 
+ 
+ 
+- 
+Código
+Código
+Código
+Código: código de la planificación 
+- 
+Referencia a Fabricar
+Referencia a Fabricar
+Referencia a Fabricar
+Referencia a Fabricar: código de la Referencia a fabricar 
+- 
+Fase a Fabricar
+Fase a Fabricar
+Fase a Fabricar
+Fase a Fabricar: código de la Fase a fabricar 
+- 
+Referencia a consumir
+Referencia a consumir
+Referencia a consumir
+Referencia a consumir: código de la referencia a consumir 
+- 
+Identificador Lote
+Identificador Lote
+Identificador Lote
+Identificador Lote: código del lote de la referencia a consumir 
+- 
+Cantidad
+Cantidad
+Cantidad
+Cantidad: cantidad que se va a consumir 
+- 
+Almacén
+Almacén
+Almacén
+Almacén: Almacén donde está ubicada la referencia que se va a consumir 
+- 
+Denominación Ubicación
+Denominación Ubicación
+Denominación Ubicación
+Denominación Ubicación 
+- 
+Finalizar consumo automáticamente
+Finalizar consumo automáticamente
+Finalizar consumo automáticamente
+Finalizar consumo automáticamente: existen 3 opciones: 
+o Finalizar consumos de la misma familia (el sistema finalizará de forma 
+automática los consumos de las referencias de la misma familia de la 
+referencia que se está consumiendo). 
+o Finalizar consumos de la misma Referencia (el sistema finalizará de forma 
+automática los consumos de las referencias de la misma referencia que se 
+está consumiendo). 
+o Nunca: la finalización del consumo se realizará manualmente.

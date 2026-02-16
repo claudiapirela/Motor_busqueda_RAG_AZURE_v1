@@ -1,0 +1,44 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 53
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ee6d9e179da0c8b4a564bfb46005bb51
+
+---
+52 
+ 
+GRUPO DE ESTADOS DE PUESTO 
+Mediante este maestro, se crearán los grupos que posteriormente agruparán los posibles 
+estados de los puestos y se podrá asociar grupos de estados de puesto a puestos 
+individuales 
+ 
+ 
+En la primera pestaña de este maestro, deberemos introducir, obligatoriamente, un 
+código de grupo y una denominación para el mismo, y una descripción más detallada de 
+manera opcional. 
+- 
+Pestaña de “Estados de puestos
+Estados de puestos
+Estados de puestos
+Estados de puestos”, podremos asociar los estados de puesto que 
+deseemos al grupo en cuestión. 
+- 
+Pestaña “Grupos de Puestos
+Grupos de Puestos
+Grupos de Puestos
+Grupos de Puestos”, se asocian los grupos de puestos en los cuales se 
+va a visualizar en el terminal los estados pertenecientes a este grupo. 
+- 
+Pestaña “Puestos
+Puestos
+Puestos
+Puestos” se permite asociar los grupos de estados de puestos 
+directamente a los puestos. 
+ 
+ESTADOS DE PUESTO 
+Mediante este maestro, se crearán los distinto estados de puesto en los que puede estar 
+un puesto de trabajo en un momento dado y permitirá asociar directamente estados de 
+puestos a puestos.

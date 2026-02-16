@@ -1,0 +1,66 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 66
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c94960827d174f6ae400e69116873770
+
+---
+65 
+ 
+Debemos introducir un código de estado obligatoriamente y una denominación de 
+manera opcional. Además, disponemos de los siguientes checks: 
+- 
+Estado Cerrado:
+Estado Cerrado:
+Estado Cerrado:
+Estado Cerrado: Permite definir la OF como cerrada, por lo que ya no aparecerá 
+en el terminal. 
+- 
+Permitir la transición a este estado desde el terminal:
+Permitir la transición a este estado desde el terminal:
+Permitir la transición a este estado desde el terminal:
+Permitir la transición a este estado desde el terminal: Una funcionalidad más 
+asociada a las órdenes de fabricación, tal y como dice su nombre. 
+- 
+Limitar transiciones a otros estados: 
+Limitar transiciones a otros estados: 
+Limitar transiciones a otros estados: 
+Limitar transiciones a otros estados: Al marcar el check se habilita la segunda 
+pestaña ‘Transiciones estado’ para indicar los estados a los que se va a permitir 
+transitar desde este. La pestaña de ‘Transiciones estado’ carga un grid, en el que 
+introducir los códigos (automáticamente al introducir el código carga la 
+denominación) de los estados a los que va a poder transitar. 
+ 
+Tanto en el maestro de Órdenes como en el de Fases, a la hora de cambiar el estado, 
+pueden darse 3 circunstancias que afectan a la búsqueda del nuevo estado: 
+- 
+Si la orden o fase es nueva
+Si la orden o fase es nueva
+Si la orden o fase es nueva
+Si la orden o fase es nueva, se lanzará la búsqueda correspondiente a estados que 
+pueden ser iniciales para una orden o fase, mostrándose solo éstos. 
+- 
+Si la orden o fase ya existe y está en un estado que no limita transiciones
+Si la orden o fase ya existe y está en un estado que no limita transiciones
+Si la orden o fase ya existe y está en un estado que no limita transiciones
+Si la orden o fase ya existe y está en un estado que no limita transiciones, se lanza 
+la búsqueda por defecto de la entidad, pudiéndose elegir cualquiera de los 
+estados existentes. 
+- 
+Si la orden o fase existe y está actualmente en un estado 
+i la orden o fase existe y está actualmente en un estado 
+i la orden o fase existe y está actualmente en un estado 
+i la orden o fase existe y está actualmente en un estado que
+que
+que
+que si limita transiciones
+si limita transiciones
+si limita transiciones
+si limita transiciones, 
+se lanzará la búsqueda de estados limitados para él, es decir, en los definidos en 
+la solapa de estados limitados del maestro de estados de orden/fase. 
+- 
+Mo

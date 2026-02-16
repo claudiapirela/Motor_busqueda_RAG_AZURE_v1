@@ -1,0 +1,46 @@
+DOC_ID: 79eb20fc7ff120a6988b
+REL_PATH: Prisma4/P4_SUPERVISION CORPORATIVA.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SUPERVISION CORPORATIVA.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9660514d2f0e58725d50d13f4ea4660a
+
+---
+11 
+ 
+Definición de la Entidad de Cálculo: 
+- 
+Entidad de cálculo: A través de este campo se indica la entidad de la cual se 
+desea obtener la información para el indicador. Existe la posibilidad de hacer 
+Filtros, por ejemplo, si queremos obtener horas de intervención por activo en 
+trabajos de naturaleza correctiva (en el momento en que se producen) la 
+entidad principal será el Activo, la entidad de cálculo las Órdenes de Trabajo y el 
+filtro a aplicar una selección sobre las clases de trabajo. 
+- 
+Tabla Relación con Principal: Selección de la tabla que relaciona la entidad de 
+cálculo con la entidad principal. Por ejemplo, si queremos obtener las horas de 
+intervención por activo de nivel 2 (incluyendo las horas de intervención de sus 
+hijos) tenemos que definir como entidad principal el Activo (Filtrado a nivel 2), la 
+entidad de cálculo las Órdenes de Trabajo y Tabla Relación con Principal Activos 
+por OT. De esta forma, y a través de la tabla Activos por OT obtendremos la 
+relación entre las OTs y los activos, incluyendo la relación con los activos padre, 
+es decir, con esta relación se consigue no solo tener en cuenta las Órdenes de 
+Trabajo de activos de nivel 2, sino también la de todos sus hijos. 
+- 
+Tabla Cálculo Operación: Selección de la tabla a utilizar para el cálculo de entre 
+todas las tablas disponibles en la entidad de cálculo. Siguiendo con el ejemplo 
+anterior deberíamos elegir Valores Por Fecha /OT. 
+ 
+Definición de las Operaciones de cálculo: 
+- 
+Campo fecha Entidad de cálculo: Se indica la fecha que va a ser tenida en cuenta 
+a la hora de sacar el indicador. La fecha se obtiene de la Tabla Cálculo 
+Operación. Las posibilidades son varias Fecha Creación, Fecha Edición, Fecha 
+Imputación, etc. Siguiendo con el ejemplo descrito podríamos utilizar la fecha de 
+imputación ya que queremos obtener los datos en el momento que se han 
+producido, es decir, asociaríamos por ejemplo el coste de Mano de Obra al 
+momento en que se ha producido esa intervención (en función de la línea de 
+Feedback) en lugar de hacerlo según Fecha de Edición de OT o Fecha Creación 
+de esta.

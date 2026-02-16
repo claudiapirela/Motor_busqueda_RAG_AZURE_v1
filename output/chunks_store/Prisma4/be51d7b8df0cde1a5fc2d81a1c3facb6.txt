@@ -1,0 +1,35 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 38
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: be51d7b8df0cde1a5fc2d81a1c3facb6
+
+---
+37 
+ 
+ 
+ 
+CREACION DE EVENTOS DE VERIFICACIÓN PERIODICA 
+Estos Eventos tienen en cuenta las permanencias de determinados estados de registros. 
+Es decir, al contrario que el caso anterior no se activa con las grabaciones, alteraciones 
+o anulaciones de registros, sino con la no modificación de estados. Casos típicos 
+aplicables para estos eventos son las siguientes situaciones: 
+- 
+Permanencia de una solicitud en un estado (pendiente) más de un período x de 
+tiempo. 
+- 
+Permanencia de una orden de trabajo asignada a una subcontrata en un estado 
+(pendiente) más de un período x de tiempo. 
+- 
+Superación de la fecha prevista de entrega de un pedido por parte del proveedor. 
+ 
+Para la creación de eventos periódicos es necesario que se verifiquen ciertas 
+condiciones. Las condiciones para verificar se modelizan de la misma forma que lo 
+haríamos con un Evento de Base de Datos, pero en este caso la verificación no se hará 
+cuando exista un suceso en Base de Datos sino a través de tarea programada, por ello la 
+pestaña “Condiciones Verificación del Patrón Eventos” debe permanecer vacía. En el 
+ejemplo que se muestra a continuación modelizamos un evento para que aquellas 
+Órdenes de Trabajo con Estado 00 y Prioridad 1 pasen a tener una Prioridad igual a 0.

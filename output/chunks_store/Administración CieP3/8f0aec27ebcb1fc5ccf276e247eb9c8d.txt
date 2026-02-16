@@ -1,0 +1,27 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 8f0aec27ebcb1fc5ccf276e247eb9c8d
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+10 
+ 
+ 
+2.3.1 Panel de gestión de la actividad 
+ 
+En esta pantalla el jefe de proyecto puede modificar los datos de lanzamiento de una 
+actividad o anular el lanzamiento de una actividad. 
+ 
+En esta pestaña es posible modificar la función y la persona que llevaran a cabo la 
+actividad así como las fechas de lanzamiento y compromiso. 
+ 
+ 
+ 
+En esta pantalla se puede anular el lanzamiento de una actividad. Una vez anulado el 
+lanzamiento se podrá modificar su planificación y volver a lanzar desde el plan de 
+proyecto, o bien anular la actividad.

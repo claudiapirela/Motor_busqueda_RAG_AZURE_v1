@@ -1,0 +1,86 @@
+DOC_ID: e665271bc7bf487a6385
+REL_PATH: Captor4/C_DMG Gestión Documental.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_DMG Gestión Documental.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 560fc5073434391ed249107abd747900
+
+---
+2 
+ 
+INTRODUCCION 
+Este manual explica todo lo referente al módulo C_DMG Gestión documental. Este 
+módulo permite a los usuarios de Captor añadir documentación a diferentes niveles: 
+- 
+Compañía
+Compañía
+Compañía
+Compañía: Ej. Un documento con los valores de la compañía, o el calendario 
+laboral, visible en todos los terminales de la compañía. 
+- 
+Terminal
+Terminal
+Terminal
+Terminal: Ej. Un diagrama con los puestos que van a realizar marcajes en dicho 
+terminal. 
+- 
+Puestos
+Puestos
+Puestos
+Puestos: Ej. Un pequeño documento referente a la limpieza y mantenimiento de 
+este. 
+- 
+Órdenes, fases y referencias
+Órdenes, fases y referencias
+Órdenes, fases y referencias
+Órdenes, fases y referencias: Ej. Planos o archivos CAD de consulta. 
+ 
+MODELIZACION 
+Captor nos permite asociar documentos a diferentes entidades para su posterior 
+visualización en el terminal: 
+- 
+Documentos asociados a la compañía (Empresas)
+Empresas)
+Empresas)
+Empresas) 
+- 
+Documentos asociados al propio terminal (Dispositivos)
+Dispositivos)
+Dispositivos)
+Dispositivos) 
+- 
+Documentos asociados a un puesto de trabajo (Puestos)
+Puestos)
+Puestos)
+Puestos) 
+- 
+Documentos asociados a una OF (Ordenes)
+rdenes)
+rdenes)
+rdenes) 
+- 
+Documentos asociados a una Fase (Fases)
+Fases)
+Fases)
+Fases) 
+- 
+Documentos asociados a una Referencia (Referencias)
+Referencias)
+Referencias)
+Referencias) 
+ 
+En todas estas rutas hay una pestaña llamada “Documentos” en la que se añaden los 
+documentos que se quiera. En todos los casos se modeliza de la misma manera, pero a 
+modo de ejemplo haremos el de empresa. 
+Ej.
+Ej.
+Ej.
+Ej. Añadir documentos a nivel de empresa: 
+ 
+ 
+Lo primero que debemos hacer es pulsar sobre el botón Insertar, tras lo cual surgirá una 
+línea en el grid para que podamos introducir la información necesaria. Cada vez que 
+queramos añadir un documento que se vaya a visualizar después en algún terminal, 
+deberemos pulsar ese mismo botón y añadir el documento que queramos.

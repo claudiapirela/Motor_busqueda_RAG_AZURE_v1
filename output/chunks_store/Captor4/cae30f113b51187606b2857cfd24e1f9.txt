@@ -1,0 +1,39 @@
+DOC_ID: 9496aa2aa01d961835f7
+REL_PATH: Captor4/C_MLG Mensajería.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MLG Mensajería.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: cae30f113b51187606b2857cfd24e1f9
+
+---
+9 
+ 
+- 
+Botonera
+Botonera
+Botonera
+Botonera 
+ 
+ 
+Incluir mensajes de usuario: Se encarga de cambiar de modo autentificado a modo sin 
+autentificación y viceversa. Al intentar cambiar a modo autentificado mostrará el diálogo 
+de autentificación de usuarios. 
+ 
+ 
+- 
+Borrar mensaje:
+Borrar mensaje:
+Borrar mensaje:
+Borrar mensaje: Realiza un borrado lógico del mensaje seleccionado. (El mensaje 
+no será borrado, pero dejará de ser mostrado para el destinatario.) 
+- 
+Marcar como leído:
+Marcar como leído:
+Marcar como leído:
+Marcar como leído: Este botón se encarga de marcar como leído o como no leído 
+los mensajes seleccionados. El botón mostrará diferentes mensajes dependiendo 
+del estado del mensaje. Si el mensaje seleccionado se encuentra en estado “No 
+Leído” mostrará el texto “Marcar como leído”; y si se encuentra en estado “Leído” 
+mostrará el texto “Marcar como no leído”.

@@ -1,0 +1,83 @@
+DOC_ID: 9496aa2aa01d961835f7
+REL_PATH: Captor4/C_MLG Mensajería.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MLG Mensajería.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2ad20e3faf182faa29798e6412319928
+
+---
+10 
+ 
+- 
+Nuevo mensaje:
+Nuevo mensaje:
+Nuevo mensaje:
+Nuevo mensaje: Este botón se encarga de sacar el diálogo de envío de mensajes. 
+ 
+ 
+- 
+Emisor:
+Emisor:
+Emisor:
+Emisor: si en la pantalla anterior no se ha autenticado ningún usuario de web de 
+Captor, el emisor será el Terminal (se mostrará el nombre del terminal). De estar 
+un usuario autenticado, el emisor será el usuario (se mostrará el nombre del 
+usuario). 
+- 
+Tipo de 
+Tipo de 
+Tipo de 
+Tipo de mensaje:
+mensaje:
+mensaje:
+mensaje: Dependiendo del emisor, se cargarán los tipos de mensajes 
+soportados para cada uno teniendo en cuenta que cuando el emisor es un 
+usuario, se cargarán los tipos de mensajes del terminal más los del usuario. 
+- 
+El tipo del mensaje indicará la prioridad de los mensajes, la descripción del tipo 
+de mensaje, si debe ser firmado, los destinatarios posibles y si se podrán editar 
+los destinatarios. 
+- 
+Destinatarios:
+Destinatarios:
+Destinatarios:
+Destinatarios: Cuando no se permite la edición de los destinatarios, el selector de 
+destinatarios aparecerá deseleccionado y el selector tendrá todos los 
+destinatarios seleccionados. Si no, estará habilitado y se permitirá seleccionar los 
+destinatarios que se deseen, o todos. 
+- 
+Prioridad:
+Prioridad:
+Prioridad:
+Prioridad: La prioridad del tipo de mensaje. 
+- 
+Desc. Tipo de mensaje:
+Desc. Tipo de mensaje:
+Desc. Tipo de mensaje:
+Desc. Tipo de mensaje: Descripción del tipo de mensaje. 
+- 
+Asunto:
+Asunto:
+Asunto:
+Asunto: Asunto del mensaje. 
+- 
+Texto:
+Texto:
+Texto:
+Texto: Texto del mensaje. 
+- 
+Enviar:
+Enviar:
+Enviar:
+Enviar: Estará deshabilitado mientras no indique un destinatario y se rellene el 
+asunto. 
+- 
+Si el tipo de mensaje no indica que debe ser firmado el mensaje se envía, cuando 
+indica que debe ser firmado se dan dos comportamientos: 
+- 
+Cuando el emisor es un usuario:
+Cuando el emisor es un usuario:
+Cuando el emisor es un usuario:
+Cuando el emisor es un usuario: El mensaje se firma con el usuario y se envía.

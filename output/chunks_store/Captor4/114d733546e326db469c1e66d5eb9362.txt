@@ -1,0 +1,43 @@
+DOC_ID: d6de8915cc6e6a3f4d20
+REL_PATH: Captor4/C_ICP Integracion_C4 P4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_ICP Integracion_C4 P4.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 114d733546e326db469c1e66d5eb9362
+
+---
+9 
+ 
+La siguiente pantalla que se muestra: 
+ 
+ 
+- 
+No asociar a solicitud de mantenimiento
+No asociar a solicitud de mantenimiento
+No asociar a solicitud de mantenimiento
+No asociar a solicitud de mantenimiento: esta opción permite justificar el paro sin 
+enviar solicitud a Prisma. 
+- 
+Abrir nueva solicitud de mantenimiento
+Abrir nueva solicitud de mantenimiento
+Abrir nueva solicitud de mantenimiento
+Abrir nueva solicitud de mantenimiento: esta opción permite generar una nueva 
+solicitud a Prisma a partir de la justificación del paro. 
+- 
+Asociar a Solicitud de mantenimiento Abierta
+Asociar a Solicitud de mantenimiento Abierta
+Asociar a Solicitud de mantenimiento Abierta
+Asociar a Solicitud de mantenimiento Abierta: esta opción permite asociar esa 
+parada que vamos a justificar a una solicitud ya abierta, de manera que no 
+dispongamos de solicitudes duplicadas… En este caso si los marcajes llevan 
+asociados distintos paros, éstos se podrán transmitir a Prisma a la misma orden 
+de trabajo con su correspondiente justificación, según el tipo de paro asociado al 
+tipo de solicitud que está emparejado con el estado de puesto. 
+ 
+Se muestra la siguiente pantalla donde el usuario, podrá elegir el activo. 
+En la modelización habremos fijado si queremos incluir o no los hijos del activo 
+relacionado al puesto de Captor, de manera que, al generar nueva solicitud, aparecerá el 
+activo padre asociado al puesto, así como sus activos hijos, pudiendo asociar la solicitud 
+tanto al padre, como a cualquiera de sus hijos.

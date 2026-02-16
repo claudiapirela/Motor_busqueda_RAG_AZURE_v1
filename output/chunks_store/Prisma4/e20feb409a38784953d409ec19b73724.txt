@@ -1,0 +1,19 @@
+DOC_ID: 2e45d744567ddb2d0969
+REL_PATH: Prisma4/P4_SCADA-PRISMET.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SCADA-PRISMET.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e20feb409a38784953d409ec19b73724
+
+---
+en Prisma y su código y 
+denominación coincidirán con los del SCADA. Cuando se produzca una alarma se 
+enviará junto al código del activo (que hemos definido en un campo anterior) el 
+código del defecto que es verdaderamente la señal de alarma. 
+- 
+Clase de trabajo: Desde el SCADA es posible enviar directamente la clase de 
+trabajo que está asociada a la alarma en cuestión. Para ello previamente estarán 
+dadas de alta en Prisma. En la integración se enviará el código de la Clase de 
+trabajo correspondiente.

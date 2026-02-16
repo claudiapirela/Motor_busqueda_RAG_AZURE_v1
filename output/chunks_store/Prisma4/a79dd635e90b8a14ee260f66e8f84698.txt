@@ -1,0 +1,26 @@
+DOC_ID: d6f4a28eaf2681bc130a
+REL_PATH: Prisma4/P4_PRISMA MOBILE.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_PRISMA MOBILE.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a79dd635e90b8a14ee260f66e8f84698
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+12 
+ 
+ 
+ 
+Opciones de la Orden de Trabajo 
+3.5 SOLICITUDES DE TRABAJO 
+Nueva pestaña incorporada en reléase 15 que permitirá acotar y ordenar las opciones de las 
+Solicitudes de Trabajo: 
+ 
+Pestaña de opciones de las Solicitudes de Trabajo de la Configuración de Prisma Mobile 
+Por defecto los usuarios que tenían acceso a solicitudes pendientes tendrán acceso a 
+Convertir y rechazar y los que tenían acceso a Crear solicitudes tendrán acceso a Imágenes 
+y localización.

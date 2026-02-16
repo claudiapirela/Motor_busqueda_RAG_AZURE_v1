@@ -1,0 +1,32 @@
+DOC_ID: 2155d20c8e4479ae553d
+REL_PATH: Captor4/C_Colas de Trabajo.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Colas de Trabajo.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2f4db2f6890dfa17d166e76c2894af2d
+
+---
+13 
+ 
+ 
+PUESTOS 
+Desde el maestro de puestos, en la pestaña Planificación, se indica el método para el 
+cálculo de tiempo restante: Se podrá elegir qué método se quiere usar para obtener el 
+factor para el cálculo de tiempo restante: 
+- 
+Indicador de puesto (en cuyo caso se habilitarán los campos “Indicador para cálculo 
+de tiempo restante” y “Periodo desde para cálculo de tiempo restante”). 
+- 
+Valor constante (en cuyo caso se deberá rellenar el campo rendimiento para cálculo 
+de tiempo restante. Este campo es un factor que se aplicará para calcular el tiempo 
+restante del cálculo dinámico del fin de fase). 
+ 
+ 
+TERMINAL 
+DISPONIBILIDAD DE COLAS DE TRABAJO 
+Plugin que permite visualizar todas las colas de trabajo asignadas a un puesto. El color de 
+la cola vendrá marcado por el nivel de saturación de esta. Se podrá activar o desactivar 
+una cola de trabajo seleccionándola y pulsando el botón inferior (Activar cola de 
+trabajo/Desactivar cola de trabajo).

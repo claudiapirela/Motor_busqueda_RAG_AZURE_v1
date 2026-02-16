@@ -1,0 +1,81 @@
+DOC_ID: 782b470b513b2e5b2b9b
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v14.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 58db43cfe1232140c2f6cbc3f717a6b8
+
+---
+4 
+ 
+7 
+CORRECTIVO: SOLICITUDES Y ÓRDENES DE TRABAJO ............................................. 26 
+7.1 
+Taller en Consulta y Modificación de OTs en Lista 
+26 
+7.2 
+Clase de Trabajo en Cierre de OTs en Lista 
+27 
+7.3 
+Procesos de OTs en Lista 
+27 
+7.4 
+Fecha y duración previstas en paso de Solicitud a Orden 
+29 
+7.5 
+Duración de OTs en consulta gráfica de carga 
+29 
+7.6 
+Feedback de Normas 
+30 
+7.7 
+Salidas 
+30 
+7.8 
+Crear OTs/Solicitudes desde Procesos de OTs 
+30 
+7.9 
+Resumen Impreso de OTs 
+31 
+7.10 
+Grupos de Tipos de Solicitudes de Trabajo 
+32 
+7.11 
+Solicitudes de Trabajo: datos a asociar y cambio en procesos 
+33 
+8 
+PREVENTIVO ............................................................................................................ 35 
+8.1 
+Planificaiones Automáticas 
+35 
+8.2 
+Consulta Carga/Capacidad 
+37 
+9 
+MEDICIONES ........................................................................................................... 37 
+9.1 
+Reinicio de medidores relativos 
+37 
+10 GESTIÓN DE STOCKS ............................................................................................... 38 
+10.1 
+Estante por defecto por Almacén/Artículo 
+38 
+10.2 
+Recuentos con múltiples almacenes 
+38 
+10.3 
+Check de número de serie automático 
+39 
+10.4 
+Mejora del proceso de Corrección de Movimientos Externos 
+39 
+11 GESTIÓN DE COMPRAS ........................................................................................... 40 
+11.1 
+Albaranes 
+40 
+11.2 
+Desestimación de Ofertas de Pedido 
+40 
+12 CAPTURA ................................................................................................................. 41

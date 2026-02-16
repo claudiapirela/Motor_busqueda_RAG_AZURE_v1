@@ -1,0 +1,44 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 17
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 37882e8c7df1915fac430c03f941fc35
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+5. 
+Funciones / Conceptos de Interés general 
+ 
+5.1 
+Búsqueda de posibles valores 
+ 
+Al situarse sobre un campo que tenga valores posibles, aparece un pequeño icono a su derecha: 
+. 
+ 
+ 
+ 
+ 
+Este icono (y su equivalente tecla de funciones F4) representa la opción que el sistema ofrece de 
+visualizar los posibles valores de entrada antes de su introducción manual. 
+ 
+En ocasiones, la lista de valores no se obtiene de forma inmediata, apareciendo previamente una 
+pantalla de criterio de selección:

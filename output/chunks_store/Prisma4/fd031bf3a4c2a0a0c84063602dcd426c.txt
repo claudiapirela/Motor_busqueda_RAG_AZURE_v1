@@ -1,0 +1,34 @@
+DOC_ID: d6f4a28eaf2681bc130a
+REL_PATH: Prisma4/P4_PRISMA MOBILE.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_PRISMA MOBILE.pdf
+PAGE: 81
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: fd031bf3a4c2a0a0c84063602dcd426c
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+81 
+ 
+ 
+5.2.4.17 PDF/Email 
+Esta opción de la OT, disponible en modo online, permite forzar el envío de un correo 
+electrónico con la OT en un formato impreso de los existentes en los procesos de impresión 
+de la OT. La OT se enviaría en pdf en el formato seleccionado. El destinatario puede ser 
+editado con el campo solicitante, aunque se requeriría que el solicitante disponga de un 
+campo de correo electrónico alimentado correctamente, y que la instalación de Prisma 
+cuente con el servicio Alarm Sender que gestiona las comunicaciones por correo. 
+ 
+ 
+Secuencia de envío de correo con la OT 
+5.2.4.18 Operarios Cercanos 
+Esta opción de la OT, disponible en modo online desde la reléase 12 y versión 8 (2021), 
+permite la asignación (o desasignación) de una OT a un operario visualizado en un mapa, 
+según su última intervención registrada en Prisma con la app Prisma Mobile. 
+ 
+ 
+ 
+Secuencia de asignación a operarios cercanos

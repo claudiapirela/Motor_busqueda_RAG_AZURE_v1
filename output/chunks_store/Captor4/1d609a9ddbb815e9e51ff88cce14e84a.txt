@@ -1,0 +1,63 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 36
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1d609a9ddbb815e9e51ff88cce14e84a
+
+---
+35 
+ 
+- 
+Permitir al operario cambiar el tipo de calidad
+Permitir al operario cambiar el tipo de calidad
+Permitir al operario cambiar el tipo de calidad
+Permitir al operario cambiar el tipo de calidad: Check que se habilita únicamente 
+si se activa el check Forzar la calidad de los lotes creados. Permite indicar si se le 
+da permiso al operario de cambiar el tipo de calidad asociado por defecto en 
+función del valor asignado. 
+- 
+Calidad de los lotes
+Calidad de los lotes
+Calidad de los lotes
+Calidad de los lotes: Campo que se hace obligatorio si se activa el check Forzar la 
+calidad de los lotes creados. Permite indicar el tipo de calidad al que hacen 
+referencia los check comentados anteriormente. 
+- 
+Estado para fases al ser iniciadas en puesto
+Estado para fases al ser iniciadas en puesto
+Estado para fases al ser iniciadas en puesto
+Estado para fases al ser iniciadas en puesto: el estado indicado en el campo 
+determina el estado al que se cambiarán las fases cuando se den de alta en un 
+puesto que tenga este modo de trabajo. 
+ 
+Si se deja vacío el campo, las fases no cambiarán de estado, manteniendo el que tenían. 
+En la pestaña “Estados a Verificar” se puede detectar rápidamente desde el terminal 
+situaciones sin OF ni Operario que nos interese controlar: 
+ 
+ 
+Para ello en la pestaña “Estados a verificar” encontramos la tabla “Estados que requieren 
+operario y fase” que incluye la lista de estados en los cuales se realizará la verificación. 
+Estas reglas de verificación no son activables por independiente: están activadas siempre 
+para los estados incluidos en la tabla. Todas las reglas se aplican a todos los estados, y la 
+única forma de que las reglas no se apliquen es quitar todos los estados de la tabla. 
+Las reglas de negocio de verificación implementadas son las siguientes: 
+Verificar los estados que requieren operario: 
+- 
+Se aplica únicamente al estado abierto
+Se aplica únicamente al estado abierto
+Se aplica únicamente al estado abierto
+Se aplica únicamente al estado abierto. Verifica que, si el estado abierto 
+pertenece a uno de los estados de la tabla, haya al menos un operario presente 
+en el puesto. Si la verificación no se cumple, se mostrará una alerta en el terminal 
+de Captor. 
+- 
+Si hay operarios en incidencia dentro del pue
+Si hay operarios en incidencia dentro del pue
+Si hay operarios en incidencia dentro del pue
+Si hay operarios en incidencia dentro del puesto
+sto
+sto
+sto, se considerará que están

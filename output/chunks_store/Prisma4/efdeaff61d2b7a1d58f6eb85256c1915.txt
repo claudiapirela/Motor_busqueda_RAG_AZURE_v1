@@ -1,0 +1,70 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 67
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: efdeaff61d2b7a1d58f6eb85256c1915
+
+---
+66 
+ 
+ 
+En la segunda, en función que le demos al valor de Sist
+Sist
+Sist
+SisteplantL
+eplantL
+eplantL
+eplantLogLevel
+ogLevel
+ogLevel
+ogLevel, habilitaremos el 
+logeo total o parcialmente 
+Simplemente nos queda iniciar el servicio Sisteplant Alarm Sender. 
+ 
+REQUISITOS DE ARQUITECTURA 
+El servidor de prisma y el servidor de correo electrónico de la empresa se encuentran 
+en la misma red. Lo destinatarios de los correos son direcciones de correo del servidor 
+de correo electrónico. 
+ 
+ 
+Solamente es necesario tener acceso desde el servidor de Prisma al servidor de correo 
+electrónico. 
+- Definición
+Definición
+Definición
+Definición de
+de
+de
+de con
+con
+con
+consul
+sul
+sul
+sultas desde 
+tas desde 
+tas desde 
+tas desde búsquedas
+búsquedas
+búsquedas
+búsquedas: Consultar manual de Utilidades Prisma. 
+- Gene
+Gene
+Gene
+Generación de informes desde 
+ración de informes desde 
+ración de informes desde 
+ración de informes desde consultas
+consultas
+consultas
+consultas de Pr
+de Pr
+de Pr
+de Prisma
+isma
+isma
+isma: Consultar manual de 
+Utilidades Prisma.

@@ -1,0 +1,54 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 126
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c5e05a2e4e7a484b6cb6b1ff04e19e7e
+
+---
+125 
+ 
+RANGOS TEMPORALES 
+ 
+ 
+Se ha creado el maestro de ‘Rangos temporales’ para la creación de etiquetas que 
+identifiquen rangos con fechas de inicio y fin definidas por medio de una sintaxis aplicada 
+a la fecha en la que se emplee dicho rango. 
+- 
+Rango temporal
+Rango temporal
+Rango temporal
+Rango temporal: Código del rango temporal. 
+- 
+Denominación del rango temporal
+Denominación del rango temporal
+Denominación del rango temporal
+Denominación del rango temporal: Descripción del rango temporal. 
+- 
+Fórmula fech
+Fórmula fech
+Fórmula fech
+Fórmula fecha desde
+a desde
+a desde
+a desde: Fórmula que permitirá calcular la fecha de inicio del rango 
+a partir de la fecha de referencia. 
+- 
+Fórmula fecha hasta
+Fórmula fecha hasta
+Fórmula fecha hasta
+Fórmula fecha hasta: Fórmula para el cálculo de la fecha de fin del rango. 
+ 
+Para facilitar la introducción de las fórmulas, en la parte inferior se muestra un cuadro 
+con la sintaxis admitida. 
+ 
+CAMBIOS DE TURNO 
+Permite consultar o recrear las tareas de cambio de turno programadas para su ejecución 
+con el Scheduler. 
+Normalmente las tareas de cambio de turno se crean de forma automática cuando se 
+dan de alta calendarios en Captor, y no hay que actuar de ninguna forma sobre ellas. Sin 
+embargo, puede que, en determinadas circunstancias, queramos comprobar si se han 
+ejecutado las tareas de cambio de turno o queramos volver a crear las tareas de cambio 
+de turno que ya hubiesen sido ejecutadas.

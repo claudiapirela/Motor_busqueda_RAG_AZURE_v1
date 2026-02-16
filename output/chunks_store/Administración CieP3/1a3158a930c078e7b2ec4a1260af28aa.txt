@@ -1,0 +1,34 @@
+DOC_ID: 73483810f4b531d335f6
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Comercial.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Comercial.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 1a3158a930c078e7b2ec4a1260af28aa
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+13 
+ 
+ 
+ 
+ 
+El objetivo de esta pantalla es mostrar los proyectos a los que tiene acceso cada 
+usuario. Se muestra el nombre del proyecto, la fase en que se encuentra, el jefe de 
+proyecto, la planta, el cliente, la fecha fin y el número de actividades nuevas y de 
+actividades retrasadas o en peligro de retrasarse. 
+ 
+Al pinchar en un proyecto, se cargará el proyecto deseado en la herramienta, es 
+decir, se mostrará el título del proyecto en la cabecera, aparecerá el menú de 
+Proyecto y se accederá al menú de Información. 
+ 
+Para proceder con la transferencia de un proyecto nuevo al P3, utilizaremos el botón 
+situado en la parte inferior 
+ 
+2.5 
+Transferir proyecto / Información 
+ 
+El primer paso para transferir un proyecto al P3 es completar el formulario de 
+transferencia. Para poder guardar y así continuar con el proceso han de reflejarse 
+todos los aspectos obligatorios del proyecto.

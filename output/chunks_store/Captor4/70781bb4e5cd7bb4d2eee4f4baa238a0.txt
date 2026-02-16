@@ -1,0 +1,60 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 32
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 70781bb4e5cd7bb4d2eee4f4baa238a0
+
+---
+31 
+ 
+ 
+- 
+Finalizar modo especial de producción
+Finalizar modo especial de producción
+Finalizar modo especial de producción
+Finalizar modo especial de producción: Finaliza el modo especial con la hora/fecha 
+actual, en el puesto e intervalo seleccionado: 
+o Cuando se finaliza un modo especial, el puesto seguirá en el estado 
+productivo o no productivo que estuviera antes de finalizar el modo especial. 
+ 
+- 
+Borrar modo especial de 
+Borrar modo especial de 
+Borrar modo especial de 
+Borrar modo especial de producción
+producción
+producción
+producción: Finaliza el modo especial en el puesto e 
+intervalo seleccionado: 
+o Este botón es completamente análogo al anterior (Finalizar modo especial de 
+producción), con una diferencia: 
+ “Finalizar modo especial” coge como hora de fin la del fin del estado 
+seleccionado. 
+ “Borrar modo especial” coge como hora de fin la del inicio del estado 
+seleccionado. 
+Veamos un ejemplo de esto último para que quede más claro: 
+ 
+Los modos especiales se identifican por medio de banderas de colores. Los marcajes que 
+tengan un modo especial asociado tendrán una banderita coloreada en el selector de 
+estados de puesto del plugin de modos especiales. 
+Adicionalmente, en la parte inferior, aparece un panel informativo que muestra 
+información relativa a lo que pasaría si se pulsan los diferentes botones. 
+Se pueden mostrar los siguientes datos: 
+- 
+Si se ha seleccionado un marcaje que tiene asociado un modo especial de 
+producción, indica la fecha/hora a la que se inició el modo especial de producción. 
+- 
+Si la selección actual permite iniciar un modo especial de producción, aparece una 
+descripción de qué modo y a qué hora se iniciará en caso de que se pulse el botón 
+de “Iniciar modo especial de producción”. 
+- 
+Si la selección actual permite finalizar el modo especial de producción asociado a 
+un marcaje, aparece una descripción de qué modo y a qué hora se finalizará en caso 
+de que se pulse el botón de “Finalizar modo especial de producción”. 
+- 
+Si la selección actual permite borrar el modo especial de producción asociado a un 
+marcaje, aparece una descripción de qué modo y a qué hora se borrará (finalizará) 
+en caso de que se pulse el botón de “Borrar modo especial de producción”.

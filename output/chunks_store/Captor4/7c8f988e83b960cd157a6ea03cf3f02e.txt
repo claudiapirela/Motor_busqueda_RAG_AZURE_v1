@@ -1,0 +1,92 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 24
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7c8f988e83b960cd157a6ea03cf3f02e
+
+---
+23 
+ 
+IMPORTACION MEDIANTE TABLAS INTERMEDIAS 
+IMPORTACION MEDIANTE DOS TABLAS 
+Las tablas de las cuales se va a importar la información para Captor son las siguientes: 
+- 
+ImportManufacturingOrder
+ImportManufacturingOrder
+ImportManufacturingOrder
+ImportManufacturingOrder 
+- 
+ImportManufacturingPhase
+ImportManufacturingPhase
+ImportManufacturingPhase
+ImportManufacturingPhase 
+El servicio Sisteplant Importer introducirá la información obtenida del ERP en las 
+siguientes tablas de Captor: 
+- 
+ManufacturingReference (Referencia)
+ManufacturingReference (Referencia)
+ManufacturingReference (Referencia)
+ManufacturingReference (Referencia) 
+- 
+ManufacturingOrder (OF)
+anufacturingOrder (OF)
+anufacturingOrder (OF)
+anufacturingOrder (OF) 
+- 
+ManufacturingPhase (Fases)
+ManufacturingPhase (Fases)
+ManufacturingPhase (Fases)
+ManufacturingPhase (Fases) 
+En estas tres tablas, existirá un campo semáforo que determinará cuándo se ha 
+modificado algún dato; así, sabremos si es necesario volver a importar dicho dato. 
+ 
+FORMATO DE LAS TABLAS IMPORTADAS 
+Las tablas que el servicio de importación obtendrá del ERP están compuestas por las 
+siguientes columnas: 
+- 
+Campo
+Campo
+Campo
+Campo: nombre del campo en el modelo de datos 
+- 
+TD
+TD
+TD
+TD: tipo de dato en el modelo de datos. 
+- 
+Length
+Length
+Length
+Length: longitud máxima del campo. 
+- 
+Precision
+Precision
+Precision
+Precision: número de decimales que se mostrarán, en caso de que el campo 
+contenga un valor decimal. 
+- 
+Required
+Required
+Required
+Required: indica si el dato es obligatorio o no. 
+- 
+PK
+PK
+PK
+PK: indica si el campo es la clave de la tabla o no. 
+- 
+Tabla destino
+Tabla destino
+Tabla destino
+Tabla destino: tabla de Captor en la que se incluirá el campo. 
+- 
+Forma de carga
+Forma de carga
+Forma de carga
+Forma de carga: detalles acerca del modo en que se actualizará el campo en la 
+tabla de Captor. 
+En las siguientes páginas, se muestra el formato las dos tablas de las que se obtendrá la 
+información para Captor.

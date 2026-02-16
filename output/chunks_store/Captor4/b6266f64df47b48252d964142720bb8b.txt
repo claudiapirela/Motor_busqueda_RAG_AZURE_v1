@@ -1,0 +1,62 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 34
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b6266f64df47b48252d964142720bb8b
+
+---
+33 
+ 
+- 
+Modo de registro de cantidades
+Modo de registro de cantidades
+Modo de registro de cantidades
+Modo de registro de cantidades: 
+o Registro parcial: permite imputar cantidades a marcajes de OF/Fase en lugar 
+de a turnos completos. Cuando se activa este check, se habilita una pestaña 
+adicional llamada “Registro parcial de cantidades”. 
+o Registro por lote: se realiza el reporte de cantidades del puesto asociando las 
+cantidades a un lote. 
+o Registro por turno: el reporte de cantidades a una OF/Fase se realiza contra 
+una línea que representa todo el turno. 
+- 
+Modo de cálculo de
+Modo de cálculo de
+Modo de cálculo de
+Modo de cálculo de M1
+M1
+M1
+M1: Parámetro que se emplea en puestos automáticos 
+únicamente. El M1 es el tiempo ficticio durante el que la máquina está arrancada 
+en base al tiempo teórico de ciclo de fabricación. Es un campo que debe tomar 
+uno de estos 3 valores: 
+o Fijo: Valor que obtenemos de la configuración del servicio CommPLC. 
+o Paralelo: Máximo valor de los tiempos de ciclo de las fases presentes en un 
+momento dado en el puesto. 
+o Serie: Suma de los tiempos de ciclo de las fases presentes en un momento 
+dado en el puesto. 
+- 
+Factor de cálc
+Factor de cálc
+Factor de cálc
+Factor de cálculo de M1
+ulo de M1
+ulo de M1
+ulo de M1: Valor por el que se va a multiplicar el parámetro M1. 
+Para los puestos de trabajo en los que el tiempo de ciclo teórico pueda ser inferior 
+al tiempo de ciclo real del puesto durante algunos instantes de tiempo en 
+producción, para evitar que se genere un exceso de microparos para ese puesto, 
+se debe incrementar el factor de cálculo del M1 y así ajustar el tiempo que 
+mantendrá la señal de producción. 
+Ej.
+Ej.
+Ej.
+Ej. Si el ciclo teórico de un puesto es de 9.5 segundos y el tiempo de ciclo real puede llegar 
+a ser de 12 segundos, cada vez que el tiempo de ciclo sea 12 segundos, se generará 1 
+microparo de 2.5 segundos. Definiendo el Factor de cálculo del M1, por ejemplo, a 1.3, 
+se creará un tiempo de cortesía de 2.85 segundos ((9.5 * 1.3) - 12) ajustando el número 
+de microparos del proceso para este puesto. De esta manera, se ajustan el proceso y los 
+microparos generados por esta situación.

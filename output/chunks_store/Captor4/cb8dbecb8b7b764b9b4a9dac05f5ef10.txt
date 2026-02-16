@@ -1,0 +1,46 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 17
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: cb8dbecb8b7b764b9b4a9dac05f5ef10
+
+---
+16 
+ 
+Se obtendrá un listado filtrado por los parámetros de entrada introducidos previamente 
+con los siguientes campos: 
+ 
+ 
+- 
+Informe de Acumulados de Tipos de Calidades
+Informe de Acumulados de Tipos de Calidades
+Informe de Acumulados de Tipos de Calidades
+Informe de Acumulados de Tipos de Calidades 
+o Puesto: Código del puesto. 
+o Denominación Puesto: Nombre del puesto. 
+o Referencia: Código de la referencia. 
+o Denominación Referencia: Nombre de la referencia. 
+o Calidad: Código del tipo de calidad. 
+o Denominación calidad: Nombre del tipo de calidad. 
+o Cantidad: Cantidad que se ha reportado. 
+o Tiempo: Cantidad * (Duración Standard / Producción Standard). 
+ 
+- 
+Informe de Detalles de Tipos de Calidades
+Informe de Detalles de Tipos de Calidades
+Informe de Detalles de Tipos de Calidades
+Informe de Detalles de Tipos de Calidades 
+o Puesto: Código del puesto. 
+o Denominación Puesto: Nombre del puesto. 
+o Referencia: Código de la referencia. 
+o Denominación Referencia: Nombre de la referencia. 
+o Fecha imputación: Fecha en la que se ha introducido el reporte de 
+cantidades. 
+o Turno: Turno en que se ha introducido el reporte de cantidades. 
+o Calidad: Código del tipo de calidad. 
+o Denominación calidad: Nombre del tipo de calidad. 
+o Cantidad: Cantidad que se ha reportado 
+o Tiempo: Cantidad * (Duración Standard / Producción Standard)

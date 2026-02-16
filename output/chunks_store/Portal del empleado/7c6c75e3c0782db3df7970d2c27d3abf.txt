@@ -1,0 +1,17 @@
+DOC_ID: 6172fbec3d88797941b9
+REL_PATH: Portal del empleado/2024_07_11 Manual de Solicitud de Ausencias por Días_ver1.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_07_11 Manual de Solicitud de Ausencias por Días_ver1.pdf
+PAGE: 1
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7c6c75e3c0782db3df7970d2c27d3abf
+
+---
+Ausencias por Días - Empleado 
+ 
+Se ha habilitado la nueva opción de “Ausencias por días”: 
+ 
+ 
+Cuando se accede a esta opción, lo primero es seleccionar el motivo de la ausencia. Por ahora 
+solo está disponible “Días Libre Disposición”.

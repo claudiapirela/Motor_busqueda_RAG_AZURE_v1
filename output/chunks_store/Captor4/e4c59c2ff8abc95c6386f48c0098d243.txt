@@ -1,0 +1,39 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 46
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e4c59c2ff8abc95c6386f48c0098d243
+
+---
+08/10/2021 
+ 
+ 
+ 
+45 
+ 
+Los parámetros que disponemos: 
+- 
+From date/To date: Permiten establecer un rango de fechas del que se mostrará 
+el ratio indicado en el campo Property (ver Anexo: Fechas). 
+- 
+Min/Max Value: Permite establecer entre que rangos se va a visualizar el objeto 
+(por defecto 0.000 y 1.000 para tener el 100%) 
+ 
+QUERY LIST PROPERTY 
+Se ha añadido una nueva figura en la monitorización llamada “Query List Property”. Este 
+objeto permite mostrar en láminas queries creadas en la web previamente. 
+Al insertar la figura aparecerá la pantalla de configuración donde se configurará la query 
+que se desea mostrar, el formato de la misma, el nº máximo de resultados (0-100) y el 
+filtro de parámetros (si la consulta tiene parámetros). La visualización será una lista de 
+los resultados de la consultado formateados con el formato indicado: 
+ 
+GRID PROPERTY 
+Se ha añadido una nueva figura que permite visualizar mediante el nuevo objeto de 
+monitorización llamado “GridProperty” los resultados de propiedades de tipo lista de 
+cualquier tipo de entidad que tenga propiedades de tipo lista (puesto, grupo de puesto y 
+consultas). 
+Si se selecciona el objeto y es arrastrado el objeto a la lámina que se esté diseñando 
+aparecerá un cuadro de configuración como el siguiente:

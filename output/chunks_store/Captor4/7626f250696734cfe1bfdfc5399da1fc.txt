@@ -1,0 +1,26 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 49
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7626f250696734cfe1bfdfc5399da1fc
+
+---
+08/10/2021 
+ 
+ 
+ 
+48 
+ 
+- 
+Alignment: La alineación define el lado de la celda donde se establecerá el texto. 
+Por defecto es el centro, pero puede definirse por cada fila si es derecha o 
+izquierda. 
+En la sección inferior del diálogo de configuración se puede editar el color de relleno de 
+cada tipo de fila (cabecera, filas pares, filas impares) a través de los selectores de relleno. 
+No se podrán establecer imágenes a las filas. 
+Se puede también dar un estilo de relleno al grid, si por ejemplo queremos establecer 
+una imagen como el fondo del grid. Este fondo se verá siempre por debajo del estilo de 
+relleno de las filas, que por defecto son transparentes.

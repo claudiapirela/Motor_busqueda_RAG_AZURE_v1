@@ -1,0 +1,55 @@
+DOC_ID: 9496aa2aa01d961835f7
+REL_PATH: Captor4/C_MLG Mensajería.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MLG Mensajería.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0c4a32a581a15345bf41b22b247c6663
+
+---
+5 
+ 
+Al seleccionar una fila del grid se cargarán los campos del asunto y el cuerpo del mensaje 
+(de la parte inferior de la pantalla) que seleccionemos. 
+ 
+ 
+En las filas del Grid se muestra la siguiente información: 
+- 
+Nuevo:
+Nuevo:
+Nuevo:
+Nuevo: Indica si un mensaje es nuevo, cada vez que llegue un nuevo mensaje este 
+aparecerá con el check marcado en la columna nuevo. Para indicar que el mensaje 
+ya se ha leído habrá que hacerlo explícitamente con el botón “Marcar como leído” 
+/ “no leído”. 
+- 
+Prioridad:
+Prioridad:
+Prioridad:
+Prioridad: Muestra la prioridad del mensaje. 
+- 
+Fecha envío:
+Fecha envío:
+Fecha envío:
+Fecha envío: Muestra la fecha y hora en la que fue enviado el mensaje. 
+- 
+Emisor: 
+Emisor: 
+Emisor: 
+Emisor: Muestra el código del emisor del mensaje. 
+- 
+Asunto:
+Asunto:
+Asunto:
+Asunto: Muestra el asunto del mensaje. 
+ 
+A la derecha del Grid, hay unos botones con las siguientes funciones: 
+ 
+ 
+- 
+Nuevo mensaje:
+Nuevo mensaje:
+Nuevo mensaje:
+Nuevo mensaje: Lanza un diálogo con un formulario para el envío de nuevos 
+mensajes de usuario.

@@ -1,0 +1,24 @@
+DOC_ID: bbb723881d42c9cad827
+REL_PATH: Prisma4/P4_GESTION DE STOCKS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE STOCKS.pdf
+PAGE: 28
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e66e7d86cb5d1a2ff2ef5df541175e8a
+
+---
+27 
+ 
+Una vez guardado, accedemos de nuevo e imprimimos 
+ 
+ 
+Para imprimir el Listado del Recuento, antes hay que guardar el número de Recuento 
+Realizado. 
+Ajustes del Recuento: Una vez realizado el recuento y anotadas las cantidades reales se 
+utilizará el programa de ‘Ajustes del Recuento’ para la corrección de las cantidades 
+almacenadas. 
+La cantidad contada deberá ser indicada en el campo “Cantidad Real”. Tras el reporte 
+de todas las cantidades y a través del botón Ajustar, Prisma realizará los movimientos 
+internos para la corrección de las desviaciones detectadas. Para el recuento definido 
+previamente, cargamos los artículos y damos las cantidades reales:

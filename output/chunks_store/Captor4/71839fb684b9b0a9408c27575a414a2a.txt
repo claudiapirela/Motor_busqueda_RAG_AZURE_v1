@@ -1,0 +1,45 @@
+DOC_ID: 999fa228c0590e97fa8f
+REL_PATH: Captor4/C_Ratios_Indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Ratios_Indicadores.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 71839fb684b9b0a9408c27575a414a2a
+
+---
+8 
+ 
+OEE REFERENCIA 
+Los cálculos por referencia se harán con cada una de la Of´s de la referencia. 
+Lo mismo ocurre para los cálculos de Familia. 
+ 
+DISPONIBILIDAD 
+ 
+Disponibilidad = Tiempo Operación / Tiempo Útil de Trabajo 
+ 
+O lo que es lo mismo 
+ 
+ 
+ 
+ 
+ 
+ 
+ OF Tiempo Marcajes Productivos 
+ Disponibilidad = 
+_____________________________________________________ 
+OF Tiempo Marcajes – OF Tiempo Paros Planificados 
+ 
+RENDIMIENTO 
+ 
+ 
+ 
+ 
+ 
+OF Cantidad Piezas Totales * Tiempo Unitario 
+Estándar 
+ Rendimiento = _____________________________________________ 
+ 
+ 
+ 
+OF Tiempo Marcajes Productivos

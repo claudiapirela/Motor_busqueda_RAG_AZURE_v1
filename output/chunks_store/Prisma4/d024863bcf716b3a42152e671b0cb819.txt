@@ -1,0 +1,33 @@
+DOC_ID: b16ec447302f53381b42
+REL_PATH: Prisma4/P4_MTTO PREVENTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MTTO PREVENTIVO.pdf
+PAGE: 34
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d024863bcf716b3a42152e671b0cb819
+
+---
+33 
+ 
+Por tanto, hay que considerar en cada caso y en base a los posibles cambios de los 
+procedimientos preventivos (gamas) la frecuencia más oportuna, aunque la más 
+extendida suele ser la mensual. 
+Por último, se debe establecer un día para la planificación: por ejemplo, el último 
+viernes/jueves de cada mes/trimestre. 
+Una vez determinados estos tres aspectos se puede continuar con la Generación de 
+Tareas. 
+ 
+GENERACION DE TAREAS 
+Este proceso genera Tareas a partir de las condiciones de modelización de las Gamas. 
+Las Tareas representan una pre-orden de trabajo que pueden ser modificadas para su 
+posterior confirmación y conversión a órdenes. 
+ 
+ 
+En la primera pestaña habrá que indicar la siguiente información: 
+• N.º de planificación (auto numérico con el botón de ayuda) 
+• Descripción de la planificación 
+• Estado inicial (por defecto ‘00’) 
+• Período de planificación: Es importante tener presente que la aplicación permite 
+definir planificaciones a Fecha pasada, pero únicamente en el caso de 
+Activos/Gamas de Fechas...

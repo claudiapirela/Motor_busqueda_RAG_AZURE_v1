@@ -1,0 +1,29 @@
+DOC_ID: 73483810f4b531d335f6
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Comercial.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Comercial.pdf
+PAGE: 16
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: b17cab373d87cebd3ca7e553c82cfec2
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+16 
+ 
+ 
+ 
+ 
+En caso de que cambie alguno de estos datos (por ejemplo, al obtener un código de 
+SAP que estaba pendiente), el usuario deberá renombrar la carpeta correspondiente 
+también en Docuware, de tal forma que no se duplique la estructura de carpetas. 
+ 
+2.6 
+Proyecto > Equipo 
+ 
+El comercial deberá rellenar el Equipo del cliente, mientras el proyecto se encuentre 
+en la fase 2.7. 
+ 
+ 
+ 
+Pulsando en el botón Añadir, se accederá al panel para añadir miembro.

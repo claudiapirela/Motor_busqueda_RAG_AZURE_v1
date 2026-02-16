@@ -1,0 +1,12 @@
+DOC_ID: 6172fbec3d88797941b9
+REL_PATH: Portal del empleado/2024_07_11 Manual de Solicitud de Ausencias por Días_ver1.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_07_11 Manual de Solicitud de Ausencias por Días_ver1.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 755fee5f1cd900a36882373964358dfd
+
+---
+Una vez enviado el justificante, los días solicitados se pueden ver de color verde oscuro 
+(Pendientes de verificar) y con un * que significa que tienen asociado un justificante

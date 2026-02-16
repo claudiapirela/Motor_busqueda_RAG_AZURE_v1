@@ -1,0 +1,51 @@
+DOC_ID: bbb723881d42c9cad827
+REL_PATH: Prisma4/P4_GESTION DE STOCKS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE STOCKS.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6c83b9bc04f2fd02b605cb8a7be0e706
+
+---
+9 
+ 
+ 
+Otras clasificaciones: que tienen en cuenta otros aspectos dentro de los Artículos 
+Stockables, y en función de su vida media: 
+- 
+Repuestos: materiales de una vida media media-alta. A través de la distinción del 
+Artículo como Repuesto es posible asociar al mismo a los Activos como 
+Repuesto. Del mismo modo Prisma registra a cada uno de estos elementos 
+como Repuesto del Activo en el que es utilizado. 
+ 
+ Aquellos materiales que tienen activado el check “Repuesto”, al hacer una salida del 
+material contra un activo, automáticamente se cuelga el repuesto en la estructura de 
+activos. 
+El árbol de activos permite visualizar los repuestos asociados a cada activo. 
+Los botones que muestran el árbol de activos permiten mostrar información relativa a 
+los repuestos asociados al activo, así como la cantidad de artículos en almacén. Esta 
+funcionalidad se puede activar o desactivar a través del parámetro 119. 
+A través del parámetro 313 se permite establecer si se van a actualizar las cantidades 
+del repuesto en la ficha del Activo y/o Equipo cuando se hace una salida sobre ese 
+artículo. 
+- 
+Consumibles: material de vida media baja y normalmente reducido coste de 
+adquisición. Son considerados como tales los Artículos no catalogados como 
+Repuestos (tornillería, aceites, lubricantes, productos de limpieza…). 
+- 
+Amortizables o No amortizables (consumibles): dependiendo del modo de 
+imputar el coste de adquisición del Artículo. 
+- 
+Según su peligrosidad: Peligrosos o No Peligrosos. Para estos articulos el 
+parametro 307 tendrá en cuenta si se permiten entradas de artículos/números 
+de serie peligrosos si el proveedor no es un gestor homologado. Se aplica en las 
+entradas de almacén y en los procesos de compras. 
+- 
+En función de a qué concepto del coste afecten: Material externo u Otros 
+conceptos (Mano de Obra, Cargo…). Si se activa el “check” de Paso a material 
+Externo desde albarán, el sistema carga automaticamente los datos del albarán 
+a la pestaña de materiales externos de la OT. 
+- 
+Tipo de rotacion: Se tendra en cuenta para articulo serializables y se indica si el 
+número de serie es obligatorio en todos los movimientos o solo en la estructura.

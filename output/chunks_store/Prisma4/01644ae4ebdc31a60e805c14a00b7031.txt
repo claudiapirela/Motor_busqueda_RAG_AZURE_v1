@@ -1,0 +1,43 @@
+DOC_ID: b16ec447302f53381b42
+REL_PATH: Prisma4/P4_MTTO PREVENTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MTTO PREVENTIVO.pdf
+PAGE: 33
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 01644ae4ebdc31a60e805c14a00b7031
+
+---
+32 
+ 
+• Una empresa que disponga de equipamiento distribuido geográficamente (caso 
+de empresas mantenedoras con distintas delegaciones regionales o con activos 
+propios: sector de Inmuebles, Infraestructuras, Parques Eólicos...), con una serie 
+de responsables por delegaciones, puede disponer de un responsable para cada 
+una de las delegaciones geográficas. 
+• En el caso de una empresa ubicada en una planta (por ejemplo, una Planta de 
+Mecanizado), lo recomendable es optar por un único responsable para las 
+planificaciones. 
+• Una tercera opción podría ser la de una empresa con distintas actividades o 
+unidades de negocio, algunas de las cuales pueden estar ubicadas en una misma 
+planta o centro productivo y otras dispersas (normalmente se trata de grandes 
+corporaciones). En este caso se podría recurrir a un responsable por cada una de 
+las actividades, aunque en último caso siempre se puede establecer una 
+asignación de responsabilidades acorde a la estructura organizativa de la 
+empresa. 
+• Una vez esta figura haya sido marcada el siguiente paso es determinar la 
+frecuencia de planificación. Esta frecuencia establece cuándo se deben ejecutar 
+los procesos de Prisma para la generación de las órdenes de trabajo. 
+• Trabajar con grandes frecuencias (superiores al mes) presenta la ventaja de 
+reducir los trabajos administrativos, pero puede presentar otros inconvenientes: 
+• Las OT’s emitidas no tienen en cuenta los cambios posteriores que puedan 
+realizarse sobre normas, gamas o frecuencias de ejecución. Tampoco se generar 
+nuevas OT’s de modo automático con la incorporación de nuevas gamas, ni se 
+eliminan OT’s de gamas suprimidas (el sistema ni siquiera lo permitiría). Para ello 
+sería preciso realizar la planificación exclusivamente de las nuevas gamas 
+incorporadas. 
+• Tampoco se tienen en cuenta los cierres de OT’s con posterioridad al 
+lanzamiento de la planificación para el cálculo de las fechas de próxima 
+intervención (caso de modelizar la planificación con secuencia de cierre). 
+• Por el contrario, planificar con pequeñas frecuencias (inferiores al mes) puede 
+suponer una alta carga administrativa.

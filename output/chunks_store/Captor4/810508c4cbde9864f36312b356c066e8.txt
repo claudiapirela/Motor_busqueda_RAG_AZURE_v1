@@ -1,0 +1,48 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 810508c4cbde9864f36312b356c066e8
+
+---
+08/10/2021 
+ 
+ 
+ 
+4 
+ 
+ 
+ 
+INTRODUCCION 
+La monitorización es un módulo de Captor que permite diseñar y visualizar de forma 
+sencilla láminas y cuadros de mando con una elevada riqueza gráfica. El usuario puede 
+personalizar su visión de la planta y “animarla” con entidades conectadas en tiempo real 
+a la situación productiva. 
+La arquitectura de la visualización permite la monitorización a pie de máquina, en el 
+terminal del operador o de forma remota a través de la plataforma web. 
+ 
+DISEÑADOR DE LAMINAS 
+El servicio de diseño de láminas permite recoger en cada lámina una sección de la planta 
+general; la cantidad de información que se muestre en la lámina dependerá de lo que el 
+usuario diseñador quiera que se muestre, es decir, aunque la sección sobre la cual se esté 
+diseñando una lámina sea grande, el usuario puede perfectamente crear una lámina que 
+muestre información sobre una parte concreta de la sección. 
+El diseñador de Captor, como se explica más adelante, permite realizar una navegación 
+entre láminas, es decir, permite que pasemos de visualizar una lámina con información 
+sobre una sección de la planta a otra lámina correspondiente a una sección distinta. 
+ 
+ 
+USO DEL DISEÑADOR POR PRIMERA VEZ 
+Cada vez que se haga uso del diseñador en un PC por vez primera, aparecerá una sucesión 
+de ventanas como la que se detalla a continuación. 
+La primera ventana se corresponde con la imagen superior; no requiere de una 
+interacción del usuario, ya que estará visible durante menos de 1 segundo. Esta ventana 
+informa de que la aplicación está comprobando si el equipo sobre el que se va a lanzar el 
+diseñador tiene los requisitos para ello; en caso de no ser así, aparecerá un mensaje de 
+error. Asimismo, esta ventana aparecerá cada vez que vayamos a descargar el diseñador 
+de láminas. 
+Si no hay ningún problema con el equipo, la ventana que aparecerá tras desaparecer la 
+primera será la siguiente:

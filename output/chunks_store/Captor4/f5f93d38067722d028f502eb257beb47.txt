@@ -1,0 +1,33 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 35
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f5f93d38067722d028f502eb257beb47
+
+---
+08/10/2021 
+ 
+ 
+ 
+34 
+ 
+ 
+Como en objetos anteriores, el campo Workplace group mostrará el grupo de puestos 
+asociado al objeto. El grid de Variables que aparece en el centro permite crear variables 
+que vayamos a usar después en la expresión. Se creará una variable cada vez que 
+pulsemos el botón Add, y en el momento en que tengamos, al menos, una variable 
+creada, se habilitará el botón Remove. El orden en que se creen las variables es 
+indiferente. 
+El campo Expression permite definir la expresión que determinará el valor a mostrar. Esta 
+expresión admite todas las gramáticas de las expresiones de las columnas de los 
+dataTables, con la una única restricción de que el resultado sea acorde con el tipo 
+indicado en el siguiente campo. 
+El campo Variable type incorpora un combo con todos los tipos de datos soportados por 
+la aplicación para elegir el que se desee para la expresión indicada. 
+El campo Format es análogo al que encontramos en otros objetos. 
+El botón Parameters se habilitará en el momento en que creemos una variable y 
+seleccionemos un ratio que admita parámetros en el combo que aparece en la columna 
+Variable type. Al pulsar sobre este botón, aparecerá una ventana como la siguiente:

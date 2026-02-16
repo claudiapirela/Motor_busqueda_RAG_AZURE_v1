@@ -1,0 +1,45 @@
+DOC_ID: b16ec447302f53381b42
+REL_PATH: Prisma4/P4_MTTO PREVENTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MTTO PREVENTIVO.pdf
+PAGE: 21
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: dbb0ea722462942a508d432fce59e3f8
+
+---
+20 
+ 
+• Multiplicador del intervalo base: la frecuencia multiplicadora se aplica al 
+intervalo de fechas. 
+Ej.
+Ej.
+Ej.
+Ej. Para un plan con intervalo de 15 días los activos/gamas de frecuencia 
+multiplicadora 2, tiene un intervalo de 30, los de frecuencia multiplicadora 3 de 
+45... 
+• Peso Reparto: Porcentaje para reparto de mano de obra de la OT padre entre las 
+OTs hijas. Se puede indicar para todos los activos/gamas menos para el 
+activo/gama padre. Aunque es un % no es necesario que la suma de los pesos de 
+las líneas sea 100. 
+• Este reparto de horas se hará en el momento de cierre de la OT padre. 
+• Prioridad: por defecto será la del activo 
+• Proveedor: Tiene que ser una contrata, es decir, un proveedor de servicios. La 
+búsqueda por defecto ya tiene en cuenta esta condición. 
+Si el activo7gama es de proveedor se indica si los artículos necesarios son 
+propios o de la contrata. No se puede marcar el check si el activo/gama es 
+‘propio’. 
+• Almacén: Obligatorio si está activo el parámetro 305 de reserva de materiales 
+(Se indica si se va a gestionar o no la reserva de artículos en almacén). 
+Es necesario para realizar las reservas de material de forma automática al lanzar 
+el preventivo. Si no pertenece a la unidad de negocio del activo se da un aviso. 
+La búsqueda por defecto visualiza los almacenes de dicha unidad de negocio. 
+• Contrato de Servicios: El contrato debe estar abierto. La búsqueda por defecto 
+visualiza los contratos abiertos del activo. Si ha pasado su fecha de vigencia y/o 
+el activo no está incluido en el contrato se avisa al usuario, pero se permite. El 
+aviso de activo solo tiene sentido para contratos con parte fija. Si se indica 
+contrato se asocia al proveedor de este al activo/gama y no es modificable. 
+• Peso Reparto: Porcentaje para reparto de mano de obra de la OT padre entre las 
+OTs hijas. Se puede indicar para todos los activos/gamas menos para el 
+activo/gama padre. Aunque es un % no es necesario que la suma de los pesos de 
+las líneas sea 100.

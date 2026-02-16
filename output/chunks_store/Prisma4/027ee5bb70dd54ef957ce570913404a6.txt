@@ -1,0 +1,44 @@
+DOC_ID: 91480480b0baffad80ce
+REL_PATH: Prisma4/P4_Manual Prisma Mobile para V14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_Manual Prisma Mobile para V14.pdf
+PAGE: 74
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 027ee5bb70dd54ef957ce570913404a6
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+74 
+ 
+ 
+Para cálculo de la ruta óptima se requiere estar suscrito a la función de rutas dinámicas de 
+Google. 
+ 
+Visualización de rutas en base a órdenes de trabajo favoritas o a realizar en la jornada 
+Ambas opciones sólo están disponibles si se cuenta con la app de Google Maps instalado en 
+el dispositivo que cuenta con la app de PRISMA. 
+5.3 PROCESOS DE ALMACÉN 
+En este apartado se describen los procesos de Almacén, procesos destinados a los técnicos 
+operadores o gestores en Almacenes de artículos de stock de Mantenimiento, y permiten 
+realizar movimientos de entradas (altas), salidas (bajas), transferencias (cambios de 
+ubicación) y ajustes en las unidades por inventarios parciales o totales. La mayoría de estos 
+(a excepción del movimiento de Entradas) se encontraban disponibles en la descatalogada 
+aplicación PRISMA WAREHOUSE (discontinuada desde el 2022 y retirada de las tiendas) y 
+operan de un modo muy similar a como lo hacía aquella aplicación, pero con actualización 
+directa de datos en la base de datos en modo online. Conservan la posibilidad de trabajar 
+en modo desconectado (u offline) con sincronización posterior por comunicación con el 
+servidor de Prisma (modo online). 
+Estos procesos tienen varios elementos en común, como son la posibilidad de reconocer 
+códigos de barras (lineales o bidimensionales) y tags NFCs asociados a los artículos, así como 
+a las posiciones en el almacén (almacén/estante). También se ha incorporado esta 
+posibilidad al campo documento de dichos movimientos para poder registrar en los mismos 
+otros documentos vinculados a los movimientos (como puede ser el caso de un albarán de 
+proveedor en procesos de entrada). En estos dos últimos casos (posiciones y documento) 
+sólo se ha asociado el escáner de códigos de barras. 
+5.3.1 INVENTARIOS 
+Este proceso, herencia de la anterior app PRISMA WAREHOUSE ha sido trasladado a la app 
+PRISMA MOBILE para permitir el ajuste, parcial o total, de unidades en stock a partir de 
+procesos de recuento o inventario de artículos de stock. El proceso es accesible

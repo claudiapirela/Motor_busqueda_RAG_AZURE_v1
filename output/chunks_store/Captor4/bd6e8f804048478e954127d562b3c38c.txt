@@ -1,0 +1,52 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 21
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: bd6e8f804048478e954127d562b3c38c
+
+---
+20 
+ 
+INFORME DE CANTIDADES POR GRUPOS DE PUESTO 
+ 
+ 
+ 
+INFORMACION PARA OBTENER EN EL INFORME 
+- 
+Desde / Hasta:
+Desde / Hasta:
+Desde / Hasta:
+Desde / Hasta: Periodo de tiempo a mostrar. 
+- 
+Grupos de puestos:
+Grupos de puestos:
+Grupos de puestos:
+Grupos de puestos: Grupo de puestos del cual vamos a obtener el gráfico. 
+- 
+Buenas
+Buenas
+Buenas
+Buenas: Cantidad de piezas buenas. 
+- 
+Malas
+Malas
+Malas
+Malas: Cantidad de piezas malas. 
+- 
+Totales
+Totales
+Totales
+Totales: Cantidad de piezas totales. 
+- 
+Gráfico
+Gráfico
+Gráfico
+Gráfico: En este ejemplo hemos seleccionado mostrar el porcentaje. 
+ 
+En la parte superior encontramos el gráfico, las cantidades agrupadas por la calidad de 
+las piezas. 
+En la parte inferior una tabla indicando la cantidad total de piezas y el porcentaje 
+agrupado por la calidad de las piezas.

@@ -1,0 +1,19 @@
+DOC_ID: c56d63db2f7b4320447d
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v15.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v15.pdf
+PAGE: 42
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d4e8e19f8bbdb3adb778f45a0b880cfc
+
+---
+Boletín de nuevas funcionalidades de release 15 de Prisma 
+ 
+ 
+42 
+ 
+ 
+15.3.1 DETALLE DEL EQUIPO 
+Se muestra debajo de la denominación del activo el código y denominación del equipo si 
+lo tiene.

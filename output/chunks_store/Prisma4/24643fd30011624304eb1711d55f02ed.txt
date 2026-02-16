@@ -1,0 +1,55 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 66
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 24643fd30011624304eb1711d55f02ed
+
+---
+65 
+ 
+<add name="SourceConnection" 
+connectionString="Provider=MSDAORA;Data Source=; 
+User Id=PRISMA;Password=prisma" 
+providerName="System.Data.OleDb" / > 
+</connectionStrings> 
+ 
+Los campos para rellenar son: 
+- Data Source
+Data Source
+Data Source
+Data Source: cadena de conexión a la base de datos de Prisma. 
+- InInInInicial Catalog
+icial Catalog
+icial Catalog
+icial Catalog: Nombre de la base de datos (solo SQLServer). 
+- User ID
+User ID
+User ID
+User ID: Usuario con acceso a la base de datos. 
+- Passw
+Passw
+Passw
+Password
+ord
+ord
+ord: Password del usuario. 
+ 
+Configuraremos el nivel de logeo que deseamos de la aplicación: 
+Nos fijamos en dos líneas: 
+<add key="LogFile" value="c:\prisma.log.html" /> 
+ 
+En la primera definimos la ruta donde se deja el Log de la aplicación. Si solo lo dejamos 
+con extensión log lo deja en texto plano, que es más rápido y ocupa menos 
+<system.diagnostics> 
+<switches> 
+<! -- Valores de LogLevel --> 
+<! -- 0 desactiva el logeo --> 
+<! -- 1 solo mensajes de error --> 
+<! -- 2 mensajes de error y de adventencia --> 
+<! -- 3 mensajes de error, de advertencia e informativos--> 
+<add name="SisteplantLogLevel" value="3" /> 
+</switches> 
+</system.diagnostics>

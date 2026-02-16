@@ -1,0 +1,35 @@
+DOC_ID: 4b4d6733bc8e4fce799c
+REL_PATH: Captor4/C_SAA Certificados y autorizaciones.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SAA Certificados y autorizaciones.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7b721015becf588798b771065bceeff3
+
+---
+10 
+ 
+ 
+El diálogo validará que el usuario exista y que el password introducido sea el correcto, 
+mostrando error de no ser así. 
+ 
+ 
+- 
+Si requiere password y presencia
+Si requiere password y presencia
+Si requiere password y presencia
+Si requiere password y presencia: : : : Se mostrará un diálogo de autenticación dónde 
+se pedirá un código de operario y el password del usuario relacionado con el 
+operario. (Mismo que el anterior). El diálogo validará que el usuario exista y que 
+tenga ese password mostrando el error de no ser así. (Mismo que el anterior). El 
+diálogo validará que el usuario esté presente actualmente en el puesto de la 
+acción, mostrando un error de no ser así. 
+ 
+ 
+- 
+Si no requiere password ni presencia
+Si no requiere password ni presencia
+Si no requiere password ni presencia
+Si no requiere password ni presencia: Se mostrará un diálogo en el que se deberá 
+introducir el código de operario.

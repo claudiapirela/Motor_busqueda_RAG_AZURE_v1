@@ -1,0 +1,33 @@
+DOC_ID: 8530c5020b9dbaed5f40
+REL_PATH: Captor4/C_AQL Calidad. Muestreo por atributos AQL.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AQL Calidad. Muestreo por atributos AQL.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: eccbdc20cd339fc5ca154583dfe84db5
+
+---
+6 
+ 
+ 
+ 
+Si esta casilla NO está marcada se deberá hacer manualmente. 
+- 
+Nivel de inspección:
+Nivel de inspección:
+Nivel de inspección:
+Nivel de inspección: este valor está tabulado por la norma. Existen unas tablas para 
+determinar el nivel de inspección a llevar a cabo. Hay 3 niveles de inspección para uso 
+general: I, II, III. Si no se especifica otra cosa se usará el II. El I y el III se usarán cuando 
+sea necesaria una menor o mayor discriminación. Existen 4 niveles especiales S-1, S2, S-3, S-4, que pueden utilizarse cuando sean necesarios tamaños de muestra 
+relativamente pequeños y puedan o deban tolerarse mayores riesgos en el muestreo. 
+Será la autoridad responsable la que determine el nivel de inspección requerido. 
+- 
+Nivel de calidad:
+Nivel de calidad:
+Nivel de calidad:
+Nivel de calidad: se indica el nivel de calidad que le vamos a exigir a este 
+procedimiento de control. 
+En la tabla se introducirán todos aquellos defectos y severidades (de las ya definidas en 
+los pasos anteriores) que vayan a tenerse en cuenta en el procedimiento de control.

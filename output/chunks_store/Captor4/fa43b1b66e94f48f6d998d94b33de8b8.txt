@@ -1,0 +1,18 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 74
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: fa43b1b66e94f48f6d998d94b33de8b8
+
+---
+08/10/2021 
+ 
+ 
+ 
+73 
+ 
+ 
+CAMPOS EN EL MAESTRO DE ORDENES

@@ -1,0 +1,26 @@
+DOC_ID: 3663c9dc7f5d0372b174
+REL_PATH: Prisma4/P4_BI OPERACIONAL.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_BI OPERACIONAL.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 934f5879e8a1624fcd5a0929d6989a3b
+
+---
+13/02/2020 
+ 
+Consejos Prácticos para el uso del servicio de BI Operacional de Prisma 
+ 
+13 
+ 
+La navegación por la jerarquía puede realizarse de dos maneras, o bien desplegando 
+todos los niveles de la jerarquía simultáneamente o navegando dentro de una categoría 
+de la jerarquía descendiendo a los niveles inferiores de la misma. 
+ 
+Para revertir la función de navegar por una categoría de la jerarquía, deseleccionar el 
+icono “Drill Mode”. 
+Desagregar métricas clave 
+Podemos utilizar la pestaña “Decomposition” para explorar el desglose de métricas clave 
+por distintas dimensiones de análisis para comprender qué factores tienen más 
+relevancia y cómo se desagrega en distintas categorías de una misma dimensión.

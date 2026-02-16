@@ -1,0 +1,43 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 115
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6740649745b05ec6e4c4b1b7f1159eb7
+
+---
+114 
+ 
+- 
+Condiciones de Búsqueda
+Condiciones de Búsqueda
+Condiciones de Búsqueda
+Condiciones de Búsqueda: : : : Solo es posible acceder a la definición si el usuario 
+tiene permisos, esto quiere decir, si la búsqueda tiene activa la opción de ‘Todos 
+los Roles’ o si alguno de los roles del usuario está incluido en la tabla de roles con 
+permiso de modificación. 
+ 
+Pestaña “Tablas posibles de la Búsqueda”: 
+ 
+ 
+Desde esta pestaña el usuario podrá seleccionar entre las tablas propias de la entidad y 
+las relacionadas con la misma. No es posible indicar tablas si no se ha especificado la 
+entidad sobre la que se realiza la búsqueda. Pestaña “Roles por Búsqueda”: 
+ 
+ 
+En esta pestaña el usuario podrá definir los roles que tienen acceso a la búsqueda, 
+indicando si es la búsqueda por defecto para el rol (con la marca ‘Principal’) y si los 
+usuarios del mismo pueden o no modificar la definición de la búsqueda o anularla (les 
+dará opción a crear una búsqueda particular de usuario). Si se ha definido que la 
+búsqueda es accesible por todos los roles no se podrán insertar líneas. 
+ 
+MENUS PERSONALIZADOS 
+Este maestro permite definir menús personalizados. En cada menú se indicará los 
+programas que lo compondrán y permitirá definir los menús (dados previamente de alta) 
+que serán submenús del menú actual, de este modo podremos definir menús de varios 
+niveles. 
+Una vez definidos los menús se podrán asociar a los roles, de esta forma, si inicia sesión 
+un usuario que en alguno de sus roles tiene definido algún menú personalizado, se 
+mostrará éste en lugar del menú estándar de la aplicación.

@@ -1,0 +1,60 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 57
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f5ffacc16511cc05b40374a654483bff
+
+---
+56 
+ 
+La siguiente imagen se corresponde con la tercera pestaña de este maestro: 
+ 
+ 
+- 
+Estado Inicial
+Estado Inicial
+Estado Inicial
+Estado Inicial: : : : Estado en el que se encuentra el puesto antes del estado 
+autojustificado. 
+- 
+Estado
+Estado
+Estado
+Estado: : : : Denominación del Estado Inicial seleccionado. 
+- 
+Justificación Auto
+Justificación Auto
+Justificación Auto
+Justificación Auto: : : : Estado al que se va a pasar automáticamente el puesto. 
+- 
+Estado
+Estado
+Estado
+Estado: : : : Denominación del estado indicado en la columna anterior. 
+- 
+Justificación final
+Justificación final
+Justificación final
+Justificación final: : : : Estado en el que se dejará el puesto si, al finalizar el período de 
+autojustificación, éste se encontrase en su estado de paro por defecto según su 
+modo de trabajo. Únicamente se aplica a estados no productivos. 
+- 
+Estado
+Estado
+Estado
+Estado: : : : Denominación del estado seleccionado en la columna anterior. 
+ 
+Por último, la siguiente imagen se corresponde con la cuarta pestaña de este maestro: 
+ 
+ 
+Las tareas que establecen los periodos de auto-justificación se podrán generar de dos 
+maneras diferentes dependiendo si el modo está asociado a calendarios o a puestos. El 
+campo Mecanismo de lanzamiento, el cual incorporará un combo de selección con las 
+opciones Asociado a horario de calendario y Asociado a puesto, permitirá especificar este 
+aspecto. 
+Cuando se asocie la creación de tareas de autojustificación a puesto, habrá que 
+especificar los puestos y periodos de justificación mediante los grids Asociaciones a 
+puestos y Periodos.

@@ -1,0 +1,53 @@
+DOC_ID: 4b4d6733bc8e4fce799c
+REL_PATH: Captor4/C_SAA Certificados y autorizaciones.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SAA Certificados y autorizaciones.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e80923b9974f9aa1c48ae66898272c9f
+
+---
+3 
+ 
+- 
+Operario:
+Operario:
+Operario:
+Operario: Identificador y denominación del operario. 
+- 
+Fecha inicio:
+Fecha inicio:
+Fecha inicio:
+Fecha inicio: Fecha de inicio del periodo de validez (campo obligatorio) indica el 
+inicio del periodo. 
+- 
+Fecha fin:
+Fecha fin:
+Fecha fin:
+Fecha fin: Indica el fin del periodo de validez y podrá estar vacío cuando la 
+certificación del operario no caduque. 
+ 
+TERMINAL 
+ 
+La entrada de un operario en un puesto puede requerir que este disponga de un 
+certificado. Existen dos contextos en los cuales la acción de entrada de operario en 
+puesto puede ser denegada: 
+- 
+El puesto requiere una certificación y el operario no cuenta con ella. 
+- 
+Hay presente una OF/Fase que requiere certificación y el operario no cuenta con 
+ella. 
+ 
+Estas dos circunstancias pueden darse al mismo tiempo, se mostrará el error de 
+certificado para el puesto, es decir, no se muestran todos los errores del certificado. Se 
+muestra un error por puesto, operario, certificación. 
+En caso de que no se requieran certificaciones o se cumplan, la grabación sería la 
+habitual, si falla algún certificado no se produce la entrada del operario en el puesto y se 
+muestra un mensaje con el error, ejemplo: 
+ 
+ 
+Si el modo de trabajo del puesto tiene Gestión individual de operarios la comprobación 
+de certificaciones de las referencias/fases será contra el operario no contra el puesto. En 
+la Gestión individual de operarios la entrada de órdenes se produce contra el operario no 
+contra el puesto.

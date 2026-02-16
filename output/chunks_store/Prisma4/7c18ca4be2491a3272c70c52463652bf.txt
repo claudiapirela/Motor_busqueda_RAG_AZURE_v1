@@ -1,0 +1,31 @@
+DOC_ID: c56d63db2f7b4320447d
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v15.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v15.pdf
+PAGE: 27
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7c18ca4be2491a3272c70c52463652bf
+
+---
+Boletín de nuevas funcionalidades de release 15 de Prisma 
+ 
+ 
+27 
+ 
+8.4 GENERACIÓN Y CONSULTA DE TAREAS 
+Se ha incluido una barra de progreso en el proceso que muestra el progreso de cada parte 
+del proceso de generación de tareas. 
+Se ha añadido un botón para acceder al lanzamiento de la planificación desde el proceso 
+de generación de tareas y desde los procesos de consulta y modificación de tareas 
+planificadas. 
+En la generación de tareas el botón se habilita cuando las tareas se han creado y mientras 
+la planificación no esté ya lanzada: 
+En los procesos de Consulta y Modificación el botón solo estará habilitado si la 
+planificación no está lanzada: 
+ 
+Se ha añadido también un control previo a la generación para comprobar que existen 
+calendarios definidos o para los activos/gamas o para la compañía sin definición para el 
+intervalo de planificación: 
+Si existen calendarios sin definición para el intervalo de planificación pregunta si 
+realmente se quiere planificar:

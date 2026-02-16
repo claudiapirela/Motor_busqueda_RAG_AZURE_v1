@@ -1,0 +1,74 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 38
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 119ee3c58a091e63c75ada7890504ea4
+
+---
+37 
+ 
+En la pestaña “Reglas de puesto”, se pueden activar una serie de reglas de puesto 
+predeterminadas: 
+ 
+ 
+- 
+Arrancar puestos manuales con operario y orden
+Arrancar puestos manuales con operario y orden
+Arrancar puestos manuales con operario y orden
+Arrancar puestos manuales con operario y orden: : : : Se utiliza para indicar que, en 
+el momento en el que un puesto manual tenga asignados un operario y una orden 
+de fabricación, comenzará a trabajar. 
+- 
+Parar puestos manuales sin operario u orden
+Parar puestos manuales sin operario u orden
+Parar puestos manuales sin operario u orden
+Parar puestos manuales sin operario u orden: : : : Se emplea para indicar que 
+cualquier puesto manual que deje tener asignado un operario o una orden de 
+fabricación detenga su funcionamiento. 
+- 
+Estado para puestos sin operario u orden
+Estado para puestos sin operario u orden
+Estado para puestos sin operario u orden
+Estado para puestos sin operario u orden: : : : Permite indicar un estado que se 
+asignará a cualquier puesto que esté parado y no tenga operarios u órdenes 
+asignados, independientemente de que sea manual o automático. 
+- 
+Forzar una única 
+Forzar una única 
+Forzar una única 
+Forzar una única OF
+OF
+OF
+OF/Fase en e
+/Fase en e
+/Fase en e
+/Fase en el puesto
+l puesto
+l puesto
+l puesto: Permite establecer que los puestos que 
+trabajen en el modo de trabajo en cuestión no puedan trabajar con más de una 
+orden de forma simultánea. Al introducir una orden en un puesto de este tipo 
+desde el terminal, se sacarían de él las que ya estuviesen antes de meter la nueva. 
+Si se activa este check, se deshabilita el de Gestión individual de operarios. 
+- 
+Comportamiento de 
+Comportamiento de 
+Comportamiento de 
+Comportamiento de OF
+OF
+OF
+OF saliente
+saliente
+saliente
+saliente: : : : Permite establecer el comportamiento de la fase 
+saliente del puesto, siempre que se trabaje con “Forzar una única OF/Fase en el 
+puesto” o con “Permitir una única OF/Fase por operario en cada puesto: 
+o Cierre opcional: Al sacar la fase anterior muestra un diálogo en el terminal 
+permitiendo cambiar el estado de la fase antes de sacarla del puesto o 
+simplemente sacarla del puesto. 
+o Forzar cierre: Al sacar la fase anterior muestra un diálogo en el terminal 
+obligando a seleccionar un estado antes de sacar la fase anterior del puesto. 
+o No cerrar

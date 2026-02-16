@@ -1,0 +1,26 @@
+DOC_ID: 1b8b6b149819633aad8f
+REL_PATH: Prisma4/P4_ANALISIS DE RESULTADOS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ANALISIS DE RESULTADOS.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7a1f97d01f18591f56f5c2a0a9da85a9
+
+---
+8 
+ 
+ 
+ 
+POLITICA ECONOMICA 
+Con esta opción es posible obtener de la BDD cualquier tipo de información relacionada 
+con los costes generados por Mantenimiento y sus tiempos de intervención en las 
+diferentes agrupaciones existentes. 
+ 
+INFORME DE GASTOS POR ACTIVO 
+Este proceso permite imprimir todos los gastos/ horas para una activo o activo de nivel 
+precedente en un intervalo de fechas seleccionado. 
+La información para obtener es la siguiente: 
+Filtra los activos seleccionados que cumplan el filtro (si existe) y que tengan alguna 
+hora/coste en el periodo a analizar. Si no tiene filtro de OTs tiene que sacar los costes 
+totales y no sólo los que vayan contra OT.

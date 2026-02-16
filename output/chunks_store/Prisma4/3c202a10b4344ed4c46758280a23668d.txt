@@ -1,0 +1,34 @@
+DOC_ID: 7e182bc1cfe2541160db
+REL_PATH: Prisma4/P4_ACTIVOS LINEALES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ACTIVOS LINEALES.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3c202a10b4344ed4c46758280a23668d
+
+---
+8 
+ 
+ARBOL DE ACTIVOS 
+A la hora de visualizar el árbol de activos, los hijos de un activo lineal aparecerán 
+ordenados por posición (inicio) y no por código como en el resto de los activos. 
+Los activos lineales no se diferencian de ninguna forma en el árbol, pero el texto de sus 
+hijos si varia: “Inicio – Fin (Sentido) – Código activo – Denominación (Equipo). 
+ 
+Nota – Si el usuario tiene restricciones de negocio y no tiene acceso al activo de primer 
+nivel se cargan como nodos iniciales todos los padres del nivel más arriba al que tenga 
+acceso. Puede ocurrir que algunos de estos activos tengan un ascendente lineal y otros 
+no y/o que siendo lineales sean de distinta clase, distinto rango de posiciones…. Para los 
+descendientes de activos lineales se visualiza posición y sentido, pero los activos 
+iniciales aparecen ordenados por código de activo. 
+ 
+ 
+ACTIVOS/GAMAS 
+• Al definir un preventivo sobre un activo/gama lineal se identificarán los N tramos 
+(inicio-fin) a los que afecta y el sentido de cada uno. El grid de tramos está en 
+una solapa independiente que estará oculta si no está el módulo activo. 
+• Solo es posible insertar líneas en el grid si el activo es un activo lineal. 
+• Es obligatorio indicar al menos un tramo en el grid (para que pase a las OTs en el 
+lanzamiento porque inicio/fin/sentido son datos obligatorios en OTs de activos 
+lineales).

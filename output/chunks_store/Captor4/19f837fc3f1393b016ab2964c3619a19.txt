@@ -1,0 +1,39 @@
+DOC_ID: cbbc7f439bced006b6a1
+REL_PATH: Captor4/C_SFP Programación de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SFP Programación de planta.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 19f837fc3f1393b016ab2964c3619a19
+
+---
+26/02/2019 
+ 
+ 
+ 
+3 
+ 
+Esta segunda ventana sí que requiere de la interacción del usuario. Además de mostrar 
+el componente del que se va a hacer uso (campo Name) y el servidor del que se va a 
+descargar dicho componente (campo From), se muestran habilitados los botones Run y 
+Don’t Run. 
+Si el usuario desea continuar con la descarga y hacer uso del tracking correspondiente, 
+deberá pulsar el primer botón. En caso contrario, si se accedió a la descarga por 
+equivocación o no se va a hacer uso realmente del tracking, habrá que pulsar el segundo 
+botón para cancelar la descarga. 
+Tras pulsar sobre el primer botón, aparecerá una ventana que muestra la evolución de la 
+descarga del tracking como la siguiente: 
+ 
+ 
+Como se puede ver, en esta ventana aún es posible anular la descarga mediante el botón 
+Cancel. 
+Tras finalizar la descarga, aparecerá la ventana del tracking correspondiente. 
+ 
+TRACKING DE PLANIFICACION 
+Este tracking permite visualizar el Gantt de planificación de las OF’s que han estado 
+presentes en algún puesto. Además, este tracking es el encargado de mostrar la 
+planificación real estimada en base a los tiempos restantes productivos estimados y los 
+períodos excluidos de planificación. La imagen que se muestra a continuación muestra el 
+modo de acceso a este tracking. Tras pulsar en la opción mostrada arriba, accederemos 
+a una pantalla como la siguiente:

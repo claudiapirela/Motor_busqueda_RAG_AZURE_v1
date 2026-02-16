@@ -1,0 +1,44 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7609b5c7be29ac6cf2dd89280e0a3edb
+
+---
+13 
+ 
+QUITAR OF/FASE 
+ 
+ 
+- 
+Seleccionaremos el botón de órdenes.
+órdenes.
+órdenes.
+órdenes. 
+- 
+Seleccionaremos el botón de quitar OF/Fase.
+quitar OF/Fase.
+quitar OF/Fase.
+quitar OF/Fase. 
+- 
+Seleccionaremos el puesto
+puesto
+puesto
+puesto del que queramos quitar la orden. 
+o Cuando seleccionamos el puesto, veremos todas las ordenes que estén 
+cargadas en ese momento en el puesto. 
+ 
+- 
+Seleccionaremos la orden 
+orden 
+orden 
+orden que queramos quitar del puesto. 
+- 
+Tenemos 2 opciones de quitar una orden del puesto: 
+o Quitar del puesto y cambiar de estado: Con esta opción podremos quitar la 
+OF/Fase del puesto, y cambiar el estado de esta a un estado de “cerrada”. 
+o Quitar del puesto: Con esta opción, quitamos la OF/Fase del puesto, pero no 
+se cierra.

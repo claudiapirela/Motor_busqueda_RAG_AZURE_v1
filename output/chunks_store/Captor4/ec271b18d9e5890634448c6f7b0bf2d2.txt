@@ -1,0 +1,56 @@
+DOC_ID: 9c4cf28154f99304519c
+REL_PATH: Captor4/C_SDK SDK Sisteplant development kit.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SDK SDK Sisteplant development kit.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ec271b18d9e5890634448c6f7b0bf2d2
+
+---
+9 
+ 
+METADATA UPDATE 
+Tras la incorporación al proceso Metadata Editor de la utilidad, esta herramienta dejara 
+de ser utilizada. Aun así, mantendremos la explicación de esta utilidad. Este proceso sirve 
+para actualizar los metadatos e incluirlos los cambios en la base de datos. 
+Una vez tengamos el campo añadido y definido correctamente y las opciones necesarias 
+marcadas, accederemos al programa Metadata Update 
+Metadata Update 
+Metadata Update 
+Metadata Update dentro de las herramientas SDK: 
+ 
+ 
+Dependiendo de donde se hayan realizado los cambios, se selecciona el directorio raíz de 
+la aplicación (buscará la capeta en la cual se encuentra la estructura de los metadatos 
+C:
+C:C:
+C:\Inetpub
+Inetpub
+Inetpub
+Inetpub\wwwroot
+wwwroot
+wwwroot
+wwwroot\Captor
+Captor
+Captor
+Captor\Schemas
+Schemas
+Schemas
+Schemas) y después pulsaremos sobre el botón Connect
+Connect
+Connect
+Connect. 
+ 
+ 
+Una vez conectados pulsaremos sobre el botón Get S
+Get S
+Get S
+Get Script
+cript
+cript
+cript y por último sobre la opción 
+Update
+Update
+Update
+Update con lo que la estructura de la base de datos quedara modificada.

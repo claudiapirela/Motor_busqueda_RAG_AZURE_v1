@@ -1,0 +1,63 @@
+DOC_ID: cbbc7f439bced006b6a1
+REL_PATH: Captor4/C_SFP Programación de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SFP Programación de planta.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2cecd212baa118981ed061b589a52c50
+
+---
+26/02/2019 
+ 
+ 
+ 
+11 
+ 
+Esta ventana facilita la búsqueda de fases para permitir añadirlas a la estimación en el 
+puesto asociado. El título de la ventana informará en todo momento del puesto al que se 
+está añadiendo la fase. 
+La ventana mostrada en la página anterior dispone de diferentes opciones de filtrado 
+para realizar la búsqueda de la fase a añadir: 
+- 
+Orden de fabricación
+Orden de fabricación
+Orden de fabricación
+Orden de fabricación: Permite indicar un filtro de OF por el que debe empezar el 
+código de orden de la fase a buscar. 
+- 
+Fase de fabricación
+ase de fabricación
+ase de fabricación
+ase de fabricación: Permite especificar los dígitos (no caracteres) por los que 
+empieza el código de la fase a buscar. 
+- 
+Referencia
+Referencia
+Referencia
+Referencia: Permite indicar un filtro de código por el que debe empezar el código 
+de la referencia de la fase a buscar. 
+- 
+Filtro de ruta
+Filtro de ruta
+Filtro de ruta
+Filtro de ruta: Consiste en tres opciones de ruta entre las que buscar las fases: 
+o Fases en ruta del puesto: Busca entre las fases cuyo puesto planificado es el 
+que tenemos seleccionado. Esta opción está habilitada por defecto y es con 
+la que aparecerá precargado el diálogo. 
+o Fases en ruta de grupos de puestos del puesto: Busca entre las fases que 
+tienen asignado alguno de los grupos de puestos padre del puesto que 
+tenemos seleccionado. 
+o Todas las fases: Busca entre todas las fases. 
+ 
+El botón de búsqueda (lupa) que aparece a la derecha de estas tres últimas opciones se 
+encarga de cargar en el grid inferior los parámetros de filtros seleccionados. 
+El botón añadir fase añadirá en el Gantt en la posición de fecha y puesto seleccionados la 
+fase seleccionada en el grid, una vez que éste ha sido cargado mediante las opciones de 
+filtro y búsqueda, y cerrará la ventana. 
+ 
+Tlf. 946 021 200
+Internacional: +34 946 021 200 
+info@sisteplant.com 
+www.sisteplant.com 
+©SISTEPLANT 2019 Prisma, Captor, Promind e Itracker son marcas registradas de Sisteplant en España y otros países

@@ -1,0 +1,29 @@
+DOC_ID: d6de8915cc6e6a3f4d20
+REL_PATH: Captor4/C_ICP Integracion_C4 P4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_ICP Integracion_C4 P4.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c46379a9baef11afd1b5b9e9f45587a2
+
+---
+12 
+ 
+TRASPASO DE TIEMPOS DE MARCAJES DE CAPTOR A MEDIDORES 
+DE PRISMA 
+La integración Prisma/Captor permite el traspaso de tiempos de marcaje de los “estados 
+de puesto” de Captor justificados desde el terminal, a medidores asociados a activos en 
+Prisma. 
+Desde la aplicación de Captor tendremos que hacer una serie de registros en cuanto a 
+modelización, para poder relacionarlo con los activos de la aplicación de Prisma. 
+Relacionaremos los KPI´s (Indicadores de rendimiento de Captor) por cada puesto, 
+registrando estos valores en medidores asociados a activos de Prisma; de manera que, al 
+generar la solicitud desde Captor, apuntando al activo relacionado en PRISMA, este activo 
+llevará asociado ese medidor donde vayamos registrando los valores del KPI de Captor. 
+ 
+MODELIZACION CAPTOR 
+Desde Captor definiremos los indicadores de rendimiento oportunos para registrar en 
+ellos los tiempos de marcajes deseados. 
+Para esto, disponemos de los “Estados de puesto” de Captor, que a su vez están asociados 
+a un “Grupo de OEE”.

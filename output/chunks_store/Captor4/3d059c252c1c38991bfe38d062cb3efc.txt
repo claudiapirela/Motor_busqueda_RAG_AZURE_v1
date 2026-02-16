@@ -1,0 +1,38 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 43
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3d059c252c1c38991bfe38d062cb3efc
+
+---
+42 
+ 
+Cada columna del gráfico superior se corresponderá con un puesto, que podrá ser 
+seleccionado haciendo clic en cualquier parte de dicha columna. Automáticamente los 
+dos gráficos inferiores pasarán a ofrecer información relativa a ese puesto 
+exclusivamente. Para volver de nuevo a la situación en la que estos gráficos muestran 
+datos acumulados de todos los puestos, habrá que deseleccionar la columna del puesto 
+en el gráfico superior haciendo clic de nuevo en cualquier parte de su área. 
+Este informe de producciones permite ver sus datos de marcajes medidos en dos 
+unidades o dimensiones diferentes, por número de estados productivos o por tiempo de 
+duración de dichos estados. Se puede alternar entre la visualización de una dimensión u 
+otra por medio de los botones de la parte inferior izquierda. 
+Cuando se selecciona un puesto en el gráfico superior, se habilitará el botón Detalle. Este 
+botón permitirá abrir la ventana de detalle de análisis de turno para el puesto, rangos 
+horarios y turnos seleccionados en este gráfico. 
+ 
+MICROPAROS 
+El informe de microparos del turno proporciona información sobre los microparos en 
+marcajes productivos que se realizan en cada puesto asociado al terminal. 
+ 
+ 
+Este informe consta de los siguientes tres gráficos: 
+- 
+El gráfico superior indicará el tiempo/número de microparos para cada puesto. 
+- 
+El gráfico inferior izquierda consiste en un desglose de tiempo/número de 
+microparos clasificado por los diferentes tipos de marcajes productivos para uno o 
+varios puestos.

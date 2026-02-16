@@ -1,0 +1,43 @@
+DOC_ID: 4b4d6733bc8e4fce799c
+REL_PATH: Captor4/C_SAA Certificados y autorizaciones.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SAA Certificados y autorizaciones.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 27d188c3d4b0fc147b37d1dd05bdfee1
+
+---
+9 
+ 
+- 
+Sacar of/fase de puesto
+Sacar of/fase de puesto
+Sacar of/fase de puesto
+Sacar of/fase de puesto: Se trata de las salidas de fases de puestos, ya sea por una 
+salida realizada desde el terminal de una fase individual de un puesto, o por 
+salidas de grupos de ofs, o por des asociaciones de fases de operarios. No se 
+admiten parámetros para este tipo de acción, por lo tanto, el parámetro de la 
+acción permanecerá deshabilitado. 
+ 
+TERMINAL 
+ 
+ 
+Antes de realizar la grabación, el sistema comprobará si existe alguna regla de 
+autorización definida sobre la acción en el puesto. Si existe alguna, analizará si en esta 
+regla requerirá password y presencia para sacar el diálogo de autorización 
+correspondiente: 
+ 
+- 
+Si requiere 
+Si requiere 
+Si requiere 
+Si requiere password,
+password,
+password,
+password, pero no presencia
+pero no presencia
+pero no presencia
+pero no presencia: Se mostrará un diálogo de autenticación 
+dónde se pedirá un código de operario y el password del usuario relacionado con 
+el operario.

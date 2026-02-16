@@ -1,0 +1,75 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 60
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1c74d0ef974b4c9f8a986d844b2773ae
+
+---
+59 
+ 
+valor máximo de ellas). Es muy importante entender que este tipo de cierre automático 
+solo funciona para el modo especial que este activo, no funcionará para modos que se 
+introduzcan ha pasado, aunque sea desde el terminal. 
+- 
+Acción por tiempo / Acción por go
+Acción por tiempo / Acción por go
+Acción por tiempo / Acción por go
+Acción por tiempo / Acción por golpes
+lpes
+lpes
+lpes: Las acciones automáticas que pueden 
+ejecutarse por tiempo o golpes son las siguientes: 
+ 
+ 
+ 
+- 
+Cerrar el modo
+Cerrar el modo
+Cerrar el modo
+Cerrar el modo: Cierra el modo especial de producción. 
+- 
+Cerrar el modo y abrir otro
+Cerrar el modo y abrir otro
+Cerrar el modo y abrir otro
+Cerrar el modo y abrir otro: Cierra el modo y comienza otro de forma consecutiva. 
+- 
+Justificar modo
+Justificar modo
+Justificar modo
+Justificar modo: Justifica el modo por otro, indicado en el propio maestro. 
+- 
+Ninguna
+Ninguna
+Ninguna
+Ninguna: No realiza ninguna acción por tiempo o golpes indicado. 
+- 
+Modo especial
+Modo especial
+Modo especial
+Modo especial: : : : Al seleccionar las acciones ‘cerrar modo y abrir otro’ y ‘justificar 
+modo’ se habilita este campo, para indicar qué modo se debe iniciar o por qué 
+modo hay que justificar. 
+- 
+Tipo de tiempo / Número de golpes
+Tipo de tiempo / Número de golpes
+Tipo de tiempo / Número de golpes
+Tipo de tiempo / Número de golpes: El tipo de tiempo o número de golpes puede 
+ser constante o variable, entendiendo como variable un valor tomado de base de 
+datos. 
+ 
+ 
+- 
+Constante
+Constante
+Constante
+Constante: : : : Al seleccionar esta opción se habilitará el campo para indicar el tiempo 
+fijo o los golpes para la acción automática 
+- 
+Variable (desde base de datos):
+Variable (desde base de datos):
+Variable (desde base de datos):
+Variable (desde base de datos): Al seleccionar esta opción se habilitará el combo 
+de tiempo o golpes variables en base de datos.

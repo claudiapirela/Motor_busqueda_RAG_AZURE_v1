@@ -1,0 +1,38 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 45
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: fb98767c9d9ffa233532f6b9395c9db5
+
+---
+Segunda Pe
+Segunda Pestaña: 
+staña: 
+staña: 
+staña: Condiciones de Iconos de Láminas
+Condiciones de Iconos de Láminas
+Condiciones de Iconos de Láminas
+Condiciones de Iconos de Láminas 
+Se definen las condiciones sobre el valor del indicador o el porcentaje de cumplimiento 
+sobre objetivo. Se define el icono/etiqueta/tooltip a visualizar en cada caso. Es posible 
+indicar más de una condición para que, por ejemplo, se visualice un icono si el valor del 
+indicador es mayor que 0, otro si es mayor de 2... 
+ 
+La búsqueda del icono visualiza la lista de imágenes definidas en /Images/SheetIcons. 
+Para mostrar etiquetas / tooltips se pueden mostrar valores relativos al indicador. Estos 
+son: 
+- [KEY]
+[KEY]
+[KEY]
+[KEY]: Clave entidad sobre el que se calcula el indicador. 
+- [VALUE]
+[VALUE]
+[VALUE]
+[VALUE]: Valor del indicador calculado. 
+- [TARGET]
+[TARGET]
+[TARGET]
+[TARGET]: Objetivo del indicador para el periodo.

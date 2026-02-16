@@ -1,0 +1,69 @@
+DOC_ID: cac37102d75d4daee42d
+REL_PATH: Prisma4/P4_VENTAS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_VENTAS.pdf
+PAGE: 22
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3da9d321e66ad3ed9d7fdcf73fba87b8
+
+---
+21 
+ 
+EMISION DE FACTURAS DE VENTAS 
+Proceso por el cual se emiten facturas de venta, asignándole una fecha de emisión, un 
+año fiscal y calculando su código en base al criterio de codificación. 
+- 
+Fecha emisión Factura
+Fecha emisión Factura
+Fecha emisión Factura
+Fecha emisión Factura: Fecha de emisión que se asignará las facturas que se emitan. 
+Por defecto es la fecha actual. La fecha de emisión de la factura no puede ser inferior 
+a la fecha de emisión de la última factura emitida del criterio de codificación/año 
+fiscal. 
+- 
+Año fiscal
+Año fiscal
+Año fiscal
+Año fiscal: Año fiscal al que se asignará la factura. Es el año de la fecha de emisión y 
+no es editable. Existe como campo independiente para simplificar la codificación. 
+- 
+Criterio de codificación
+Criterio de codificación
+Criterio de codificación
+Criterio de codificación: Criterio con el que se generará el código de factura externa. 
+Por defecto el definido como tal en el maestro de criterios de codificación. 
+- 
+Filtro de Facturas de Vent
+Filtro de Facturas de Vent
+Filtro de Facturas de Vent
+Filtro de Facturas de Venta: Un botón de filtro permite cargar las facturas a emitir. A 
+las posibles condiciones definidas por el usuario se añade siempre que la factura 
+esté en un estado que permita emitirla (es la búsqueda por defecto). 
+ 
+Las facturas seleccionadas se cargan en el grid ordenadas por número de factura. 
+Se cargan con el check de emitir activado. Un botón permite cambiar el criterio de las 
+filas del grid seleccionadas. 
+ 
+Se permite insertar facturas directamente en el grid. 
+- 
+La factura debe estar en un estado que permita emitirla. Es la búsqueda por 
+defecto. 
+- 
+La fecha de emisión no puede ser posterior a la fecha de vencimiento de la factura 
+y si la factura se generó desde un contrato tampoco puede ser anterior a la fecha 
+de inicio de este. Este chequeo también se realiza si se modifica la fecha de 
+emisión de cabecera una vez existan facturas cargadas en el grid. 
+- 
+Además, se controla que no se inserte la misma factura varias veces. 
+ 
+PROCESOS DE PRISMA AFECTADOS POR EL MODULO DE VENTAS 
+En este documento se resumen los procesos de la aplicación relacionados de una forma 
+u otra con el módulo de ventas. 
+Los comentarios de este están documentados en el plan de pruebas de cada proceso 
+concreto. 
+- 
+Formas de Pago
+Formas de Pago
+Formas de Pago
+Formas de Pago: Nuevas consultas de clientes con esa forma

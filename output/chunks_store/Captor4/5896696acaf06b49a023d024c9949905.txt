@@ -1,0 +1,86 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5896696acaf06b49a023d024c9949905
+
+---
+5 
+ 
+Este informe mostrará para cada puesto/Grupo de Puestos el OEE, Disponibilidad, 
+Rendimiento y Calidad. 
+ 
+Datos que muestra el informe: 
+- 
+T. total disponible
+T. total disponible
+T. total disponible
+T. total disponible: Suma de todos los tiempos. 
+- 
+T. útil de trabajo
+T. útil de trabajo
+T. útil de trabajo
+T. útil de trabajo: Es el acumulado de tiempo “tiempo de Carga”. Suma de todos 
+los tiempos exceptuando aquellos No OEE. 
+- 
+T. perdido paros
+T. perdido paros
+T. perdido paros
+T. perdido paros: Es el acumulado de tiempo “Tiempo paro no planificado”. Suma 
+de todos aquellos tiempos PNP. 
+- 
+T. de operación
+T. de operación
+T. de operación
+T. de operación: Todos aquellos tiempos productivos. 
+- 
+Pérdidas de rendimiento
+Pérdidas de rendimiento
+Pérdidas de rendimiento
+Pérdidas de rendimiento: Es el acumulado de tiempo productivo – T. neto 
+operación. 
+- 
+T. efectivo operación
+T. efectivo operación
+T. efectivo operación
+T. efectivo operación: Es el tiempo neto de operación. Cantidad TOTAL por turno 
+* (Tiempo Estándar / Tiempo productivo) 
+- 
+Pérdidas calidad
+Pérdidas calidad
+Pérdidas calidad
+Pérdidas calidad: (Cantidad TOTAL por turno * * (Tiempo Estándar / Tiempo 
+productivo)) – (Cantidad BUENAS por turno * * (Tiempo Estándar / Tiempo 
+productivo)). 
+- 
+T. EF. OP. Val. Aña.
+T. EF. OP. Val. Aña.
+T. EF. OP. Val. Aña.
+T. EF. OP. Val. Aña.: Es el acumulado tiempo T. Útil. Cantidad BUENAS por turno * 
+* (Tiempo Estándar / Tiempo productivo). 
+- 
+Disp. (%)
+Disp. (%)
+Disp. (%)
+Disp. (%): Disponibilidad del maestro de ratios OEE de Captor. T. Productivo / (T. 
+Productivo + Paros No planificados). 
+- 
+Rdto. (%)
+Rdto. (%)
+Rdto. (%)
+Rdto. (%): Rendimiento del maestro de ratios OEE de Captor. T. neto productivo / 
+Tiempo Productivo. 
+- 
+Calidad (%)
+Calidad (%)
+Calidad (%)
+Calidad (%): Calidad del maestro de ratios OEE de CaptoR. Piezas Buenas / Piezas 
+Totales. 
+- 
+OEE
+EE
+EE
+EE: Producto de Dispon

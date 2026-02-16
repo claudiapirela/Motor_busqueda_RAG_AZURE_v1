@@ -1,0 +1,21 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 507bc97ba1bc3fe2a1c6465974c5e73a
+
+---
+2 
+ 
+INCIDENCIAS ............................................................................................................... 36 
+TIEMPOS PRODUCTIVOS ............................................................................................. 40 
+MICROPAROS .............................................................................................................. 42 
+CANTIDADES ............................................................................................................... 45 
+OEE .............................................................................................................................. 47 
+DETALLE DE LOS ANÁLISIS GRÁFICO DE TURNO ......................................................... 49 
+ANEXO: PARAMETRIZACIÓN DEL TERMINAL ................................................................... 52 
+PARAMETRIZACIÓN DE LÁMINA DE INICIO ................................................................. 52 
+PARAMETRIZACIÓN COLUMNAS TERMINAL ............................................................... 53

@@ -1,0 +1,94 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 120
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 18b05363d498e164b02eae2b1fcc8f96
+
+---
+119 
+ 
+Una vez escrita la consulta SQL, se parametriza la pestaña “Parámetros Consulta”. 
+ 
+ 
+- 
+Parámetro
+Parámetro
+Parámetro
+Parámetro: : : : Nombre con el que aparecerá el parámetro dentro de la SQL. 
+- 
+Tipo de Parámetro
+Tipo de Parámetro
+Tipo de Parámetro
+Tipo de Parámetro: : : : Se muestra una lista con las opciones que puede tener el 
+parámetro, en este caso, “Código”. 
+ 
+Los posibles parámetros que puede tomar esta columna: 
+- 
+Desde fecha
+Desde fecha
+Desde fecha
+Desde fecha: : : : Parámetro de entrada en el caso de elegir periodos de tiempo. 
+- 
+Hasta fecha
+Hasta fecha
+Hasta fecha
+Hasta fecha: Parámetro de entrada en el caso de elegir periodos de tiempo. 
+- 
+Código
+Código
+Código
+Código: Parámetro de entrada en el que aparecerá una “lupa” en la búsqueda 
+de los registros del código definido. Para este parámetro hay que rellenar la 
+columna “Entidad”. 
+- 
+Selección
+Selección
+Selección
+Selección: : : : Parámetro de entrada que permite tener una selección de datos en la 
+búsqueda del código definido. Es una selección del tipo “uno “, “todos”, 
+“selección”. Para este parámetro hay que rellenar la columna “Entidad”. En este 
+caso la SQL tomará la forma de: <Campo> IN [PARÁMETRO] 
+Ej. Worker.category IN [CATEGORIA] 
+- 
+String
+String
+String
+String: : : : Parámetro del tipo cadena, para poder buscar valores contenidos en la 
+cadena. 
+- 
+Entero
+Entero
+Entero
+Entero: Parámetro número entero 
+- 
+Decimal
+Decimal
+Decimal
+Decimal: Parámetro que permite decimales 
+- 
+Fecha/Hora
+Fecha/Hora
+Fecha/Hora
+Fecha/Hora: : : : parámetro para introducir fecha/hora 
+- 
+Lista Valores
+Lista Valores
+Lista Valores
+Lista Valores: : : : parámetro que permite mostrar en un desplegable de selección 
+solamente los datos que interese. Para ello hay que rellenar la columna “Datos 
+parámetros”. Ej. Estados de la OF 01 (iniciada), 99 (cerrada). 
+01|Iniciada@99|Cerrada 
+- 
+Texto Parámetro
+Texto Parámetro
+Texto Parámetro
+Texto Parámetro: : : : Literal que aparecerá en la pantalla de entrada 
+- 
+Entidad
+Entidad
+Entidad
+Entidad: : : : Entidad de la cual se obtiene el parámetro. Sólo tiene sentido cuando el 
+tipo de parámetro es “c

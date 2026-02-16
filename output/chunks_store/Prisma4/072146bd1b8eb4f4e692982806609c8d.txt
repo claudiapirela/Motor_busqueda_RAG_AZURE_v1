@@ -1,0 +1,40 @@
+DOC_ID: d6f4a28eaf2681bc130a
+REL_PATH: Prisma4/P4_PRISMA MOBILE.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_PRISMA MOBILE.pdf
+PAGE: 55
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 072146bd1b8eb4f4e692982806609c8d
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+55 
+ 
+ 
+Frente a la versión web los datos solicitados son los obligatorios y los opcionales más 
+frecuentes. Por defecto se completan varios de los campos, de manera que la creación de 
+una orden desde la app de Prisma Mobile sea ágil. 
+ 
+ 
+ 
+Relación de campos posibles en la creación de una OT (versión 10/reléase 14-año 2023) 
+Los campos requeridos, en el orden que se muestran en la imagen, son: 
+ Denom OT: Denominación que se le quiere dar a la orden. 
+ Activo: Si se ha accedido a la generación de órdenes de trabajo desde el árbol de 
+activos, o si existe un activo posicionado, este campo aparecerá completado por defecto. Si no se dan estos casos, será necesario escribir el código o leerlo desde un 
+código de barras. 
+ Solicitante: se presenta el solicitante vinculado por defecto al usuario, aunque se 
+permite el cambio del solicitante. 
+ Fecha de edición y hora: Por defecto, este campo se completa con la fecha del día y 
+hora actual. 
+ Gama: opción de asociar una gama del activo o cualesquiera de las gamas de la compañía, para lo cual hay que desmarcar el Check de mostrar sólo gamas del activo. 
+Este Check aparece una vez que se selecciona el activo sobre el cual se crea la OT. 
+Esta opción podrá ser deshabilitada a través de la configuración Mobile asociada al 
+usuario. 
+ 
+ Estado de la OT: Por defecto, este campo sugiere el estado de orden que está definido como “Estado inicial por defecto” en el maestro “Estado de órdenes de trabajo” 
+en Prisma. 
+ Clase de trabajo

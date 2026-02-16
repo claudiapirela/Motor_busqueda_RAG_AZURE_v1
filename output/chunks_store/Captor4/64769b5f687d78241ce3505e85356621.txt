@@ -1,0 +1,41 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 64769b5f687d78241ce3505e85356621
+
+---
+10 
+ 
+ACTIVIDAD DE OPERARIO 
+Esta opción muestra un recorrido de los puestos en los que ha estado un operario, así 
+como las OF/Fase con las que ha trabajado y cuándo se produjo dicha actividad. 
+ 
+ 
+- 
+Seleccionaremos el botón de presencia.
+presencia.
+presencia.
+presencia. 
+- 
+Seleccionaremos la opción de actividad de operario.
+actividad de operario.
+actividad de operario.
+actividad de operario. 
+- 
+Debemos introducir nuestro codigo de operario. 
+- 
+Seleccionaremos la linea temporal que queramos analizar.
+inea temporal que queramos analizar.
+inea temporal que queramos analizar.
+inea temporal que queramos analizar. 
+o Una vez seleccionada la linea, nos aparecera la informacion del operario en 
+la columna de la derecha del terminal de planta. 
+- 
+Cuando hayamos finalizado la consulta, seleccionaremos el boton de cerrar.
+cerrar.
+cerrar.
+cerrar.

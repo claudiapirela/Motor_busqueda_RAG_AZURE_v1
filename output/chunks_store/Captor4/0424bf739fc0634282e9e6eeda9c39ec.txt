@@ -1,0 +1,35 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 52
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0424bf739fc0634282e9e6eeda9c39ec
+
+---
+08/10/2021 
+ 
+ 
+ 
+51 
+ 
+La primera ventana se corresponde con la imagen superior; no requiere de una 
+interacción del usuario, ya que estará visible durante menos de 1 segundo. Esta ventana 
+informa de que la aplicación está comprobando si el equipo sobre el que se va a lanzar el 
+visor tiene los requisitos para ello; en caso de no ser así, aparecerá un mensaje de error. 
+Asimismo, esta ventana aparecerá cada vez que vayamos a descargar el diseñador de 
+láminas. 
+Si no hay ningún problema con el equipo, la ventana que aparecerá tras desaparecer la 
+primera será la siguiente: 
+ 
+ 
+Esta segunda ventana sí que requiere de la interacción del usuario. Además de mostrar 
+el componente del que se va a hacer uso (campo Name) y el servidor del que se va a 
+descargar dicho componente (campo From), se muestran habilitados los botones Run y 
+Don’t Run. 
+Si el usuario desea continuar con la descarga y hacer uso del visor, deberá pulsar el primer 
+botón. En caso contrario, si se accedió a la descarga por equivocación o no se va a hacer 
+uso realmente del visor, habrá que pulsar el segundo botón para cancelar la descarga. 
+Tras pulsar sobre el primer botón, aparecerá una ventana que muestra la evolución de la 
+descarga del diseñador como la siguiente:

@@ -1,0 +1,58 @@
+DOC_ID: 6e9413329bb8a6340659
+REL_PATH: Captor4/C_TMG Gestión de útiles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TMG Gestión de útiles.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 23a664863cddf508a16856a4aa261f22
+
+---
+10 
+ 
+- 
+Selección gráfica 
+Selección gráfica 
+Selección gráfica 
+Selección gráfica (previa modelización de la lámina asociada): 
+- 
+Órdenes Fabricación
+Órdenes Fabricación
+Órdenes Fabricación
+Órdenes Fabricación. 
+- 
+Seleccionar el puesto 
+Seleccionar el puesto 
+Seleccionar el puesto 
+Seleccionar el puesto al que se desea sustituir el útil. 
+- 
+Sustituir útil 
+Sustituir útil 
+Sustituir útil 
+Sustituir útil (será necesario pulsar la flecha hacia la derecha para ver esta opción). 
+ 
+En la pantalla se mostrará la lámina diseñada, que contendrá las posiciones dibujadas. 
+Pulsando sobre el útil deseado se queda seleccionado para ser sustituido. 
+- 
+Sustituir útil.
+Sustituir útil.
+Sustituir útil.
+Sustituir útil. 
+ 
+ 
+Una vez pulsado “Sustituir útil” pueden pasar 2 cosas: 
+- 
+Que la posición no sea trazable:
+Que la posición no sea trazable:
+Que la posición no sea trazable:
+Que la posición no sea trazable: se cambiará el útil actual por uno nuevo del 
+mismo tipo y no se pedirá al usuario ningún dato más. Si la posición no tenía 
+ningún útil, se añadirá un útil. Sin embargo, una vez cargado no habrá forma de 
+sacarlo, sólo se podrá sustituir por otro del mismo tipo. 
+- 
+Que la posición sea trazable:
+Que la posición sea trazable:
+Que la posición sea trazable:
+Que la posición sea trazable: se cambiará el útil actual por uno nuevo del mismo 
+tipo, pero esta vez se preguntará al operario por el útil concreto que se va a cargar 
+en la posición. Aparecerá una ventana como esta:

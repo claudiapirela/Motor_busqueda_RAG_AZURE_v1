@@ -1,0 +1,77 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 85
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9ba1fbcf17e1529e07fba5c5d0947582
+
+---
+84 
+ 
+HORARIOS 
+Mediante este maestro, se definirán los intervalos de tiempos de cada turno. Se pueden 
+definir tantos intervalos de tiempo para cada turno como sean necesarios. 
+ 
+ 
+En la primera pestaña, deberemos indicar un código único que identifique al horario y 
+una denominación para el mismo. Cada línea que insertemos en el grid corresponderá a 
+un turno que formará parte del horario. Por tanto, por cada turno que queremos añadir 
+al horario en cuestión, habrá que especificar la Hora inicio y la Hora fin de este, y el Día 
+de imputación de dicho turno, cuyo valor puede ser Actual, Anterior o Siguiente. A 
+continuación, se incluyen algunos ejemplos: 
+Si la empresa trabaja a tres turnos de 8 horas, el primer turno empieza a las 06:00h y 
+acaba a las 14:00h, el turno de tarde empieza a las 14:00h y finaliza a las 22:00h, y el 
+turno de noche comienza a las 22:00h y acaba a las 06:00h del siguiente día; aun así, se 
+desea que desde las 00:00h hasta las 06:00h sea el mismo día que desde las 22:00h a 
+00:00h, esta parametrización se correspondería con la siguiente imagen: 
+ 
+ 
+Si la empresa trabaja de lunes a viernes en 3 turnos de 8h y los fines de semana a dos 
+turnos de 12h, introducimos la siguiente información: 
+Hora Inicio 
+Hora Fin 
+Día de imputación
+Turno 
+Denominación de turno 
+6:00 
+14:00 
+Actual 
+T1 
+Turno Mañana 
+14:00 
+22:00 
+Actual 
+T2 
+Turno Tarde 
+22:00 
+0:00 
+Actual 
+T3 
+Turno Noche 
+0:00 
+6:00 
+Anterior 
+T3 
+Turno Noche 
+Hora Inicio 
+Hora Fin 
+Día de imputación
+Turno 
+Denominación de turno 
+6:00 
+18:00 
+Actual 
+T4 
+Turno A 12h fin de semana 
+18:00 
+0:00 
+Actual 
+T5 
+Turno B 12h fin de semana 
+0:00 
+6:00 
+Anterior 
+T5 
+Turno B 12h fin de semana

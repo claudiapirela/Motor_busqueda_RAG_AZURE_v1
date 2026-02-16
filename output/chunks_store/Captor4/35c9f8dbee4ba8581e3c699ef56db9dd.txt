@@ -1,0 +1,44 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 63
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 35c9f8dbee4ba8581e3c699ef56db9dd
+
+---
+62 
+ 
+En esta imagen se ve que como el parámetro de prioridad de avisos de autocontrol es 1 
+y el de avisos de parada de puesto es 2, el aviso de autocontrol se muestra a la izquierda 
+de los avisos de parada de puesto, aunque estos se habían lanzado antes. 
+ 
+SERVICIO DE AUTENTICACION PLUGEABLE 
+Se ha implementado un mecanismo plugueable que permite modificar el mecanismo de 
+autenticación interno. 
+Sisteplant.Captor.Terminal.exe.config
+Sisteplant.Captor.Terminal.exe.config
+Sisteplant.Captor.Terminal.exe.config
+Sisteplant.Captor.Terminal.exe.config 
+Ejemplo de configuración del plugin autenticación estándar: 
+<!—Plugin de autenticación --> 
+<workerAuthenticationPlugins> 
+<plugin assembly="Sisteplant.Captor.Terminal" 
+namespace="Sisteplant.Captor.Terminal" 
+serviceClass="WorkerAuthenticationService" /> 
+</workerAuthenticationPlugins > 
+Las características de este plugin son: 
+- 
+A pesar de que está en una sección independiente, por el momento sólo puede 
+contener un elemento de tipo plugin (si se añaden más, el terminal no arrancará). 
+Es posible que en el futuro se puedan establecer distintos plugins de 
+autenticación para distintas situaciones, pero por el momento sólo se permite 
+uno. 
+- 
+No tiene atributo “name”. Si se indica un “name” no pasa nada… se ignora. No 
+tiene sentido mientras sólo pueda haber un único plugin. 
+- 
+La clase que da el servicio se indica con el atributo “serviceClass”, y no 
+“controllerClass” (este tipo de plugins no contiene un par de clases controladorvista, el menos de forma obligatoria, sino que se implementa por medio de un 
+servicio del terminal).

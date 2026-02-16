@@ -1,0 +1,28 @@
+DOC_ID: 2155d20c8e4479ae553d
+REL_PATH: Captor4/C_Colas de Trabajo.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Colas de Trabajo.pdf
+PAGE: 17
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 92d3c86e13427ea24cb9585a1bf941f5
+
+---
+16 
+ 
+ 
+ 
+MONITORIZACIÓN 
+A la hora de la monitorización mediante láminas, existen dos figuras que representan las 
+colas de trabajo: 
+- 
+WorkQueueColorProperty: muestra el color en el que se encuentra la cola de 
+trabajo. El color viene marcado por el nivel de saturación de esta. 
+WorkQueueTextProperty: muestra datos referentes a la cola de trabajo. Los datos que 
+puede mostrar son: Real WorkLoad, Saturation Level, Standard duration, Work queue y 
+Work queue Name. 
+Realizado por: Equipo de consultores de Sisteplant 
+Todos los derechos reservados. Queda prohibida cualquier reproducción total o parcial 
+de este manual, sin permiso escrito del autor, por cualquier medio. 
+ 
+“Made in Spain in the Basque Country

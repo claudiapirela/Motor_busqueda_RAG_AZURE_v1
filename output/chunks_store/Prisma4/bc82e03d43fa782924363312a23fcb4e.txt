@@ -1,0 +1,34 @@
+DOC_ID: 7e182bc1cfe2541160db
+REL_PATH: Prisma4/P4_ACTIVOS LINEALES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ACTIVOS LINEALES.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: bc82e03d43fa782924363312a23fcb4e
+
+---
+5 
+ 
+SENTIDOS 
+Se definen los sentidos a especificar en los activos hijos de los activos lineales de la clase 
+y en su definición de preventivo, solicitudes, OTs... Aunque lo más lógico parece que 
+solo existan dos sentidos, se deja abierto como un grid (Ej. Una vía de tren que tenga 
+izquierda/derecha y vía única). Un sentido no se puede eliminar si: 
+• Existen hijos de activos lineales de esa clase con dicho sentido asignado. 
+• Existe preventivo de activos lineales de esa clase con dicho sentido. 
+• El sentido se ha asignado en solicitudes/OTs (el sentido se visualiza en un 
+combo: si no estuviera definido en la clase no se cargaría en el combo y no se 
+visualizarían los sentidos de OTs ya grabadas). 
+ 
+Nota: Si el activo además de lineal es descendiente de lineales no hay que controlar 
+nada: en ese caso el sentido de la OT/Solicitud es uno de los sentidos de la clase del 
+ascendiente no de la suya propia (en este caso el error saltará por el primer control, el 
+de los activos hijos). 
+ 
+ 
+SENTIDO UNICO 
+Si se marca el check de sentido único se carga el sentido definido como tal en el 
+maestro de sentidos y no será posible modificar el grid de sentidos. 
+Al desmarcar el check no se limpia el grid (se permite asignar el sentido único como 
+sentido de una clase que no tiene dicha marca).

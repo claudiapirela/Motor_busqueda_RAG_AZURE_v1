@@ -1,0 +1,49 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1bcbc9d2df4f43df8f81119bc32806f9
+
+---
+6 
+ 
+La configuración del CommPLC se guarda en el Device.config y, en caso de emplear 
+variables analógicas, habría que utilizar el modo OPC directo. 
+TERMINAL DE PLANTA 
+El Servicio Web es el encargado de publicar estos terminales. Se puede acceder a ellos 
+mediante URL o mediante Clic Once. 
+El terminal interroga al servidor de Captor a través del protocolo TCP/IP y mediante 
+mensajes MSMQ, y este último genera eventos hacia el terminal. 
+Como curiosidad, la zona horaria que aparece en los terminales viene dada por la 
+compañía, aunque el idioma lo especifica el puesto en cuestión. A pesar de esto, estas 
+opciones se pueden personalizar, así como las columnas de las tablas que se visualizan 
+en el terminal. 
+Existen dos modos de acceso a los terminales. 
+- 
+Maestro web
+Maestro web
+Maestro web
+Maestro web: El Servicio Web descarga este maestro en un directorio temporal y 
+lo ejecuta. 
+- 
+Clic
+Clic
+Clic
+Clic Once
+Once
+Once
+Once: Existen varias publicaciones con diferentes configuraciones. El Servicio 
+Web lo descarga en un directorio temporal y crea un acceso directo. En el 
+momento en Captor Server se detiene durante dos minutos, se comprueba si 
+existe una nueva versión. 
+ 
+FUNCIONAMIENTO GENERAL 
+Aquí se explica el funcionamiento general de Captor, que encontraremos en cada una de 
+sus pantallas, de manera que el usuario se pueda ir familiarizando con la aplicación. 
+ 
+CRITERIO DE CODIFICACION 
+En Captor se seguirá un criterio de codificación a través de iconos en los campos que aparecerán 
+en cada una de las pantallas de la aplicación.

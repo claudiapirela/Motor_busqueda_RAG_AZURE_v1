@@ -1,0 +1,58 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 36
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f9e7d9cbbdc1bdcffcb6e900867c88d8
+
+---
+35 
+ 
+VALIDACIONES AL IMPORTAR TABLAS 
+Como se ha comentado al inicio del documento, sabremos si la importación se realizará 
+utilizando tablas o ficheros mediante el parámetro TIPO_ IMPORT. Además, el campo 
+VALOR_IMPORT tomarán un valor u otro en función de cómo ha ido el proceso de 
+importación mediante el uso de tablas. El siguiente cuadro muestra la relación entre los 
+valores que puede tomar el campo VALOR_IMPORT y sus significados: 
+Valor 
+Descripción 
+-1
+Fase reinsertada 
+0
+Correcto 
+1
+Error general al insertar la fase 
+2
+Campo Fase inexistente 
+3
+Campo Orden inexistente 
+4
+Campo Tiempo Preparación inexistente 
+5
+Campo Tiempo Producción inexistente 
+6
+Campos Puesto y GFH inexistentes 
+7
+Campo Puesto no pertenece a ningún GFH en CP_GFH 
+8
+Campo Puesto no existe en CP_PUESTO 
+9
+Campo Puesto no tiene GFH asociado en CP_PUESTO 
+10
+Campo Orden de la fase no existe en CP_OF 
+13
+Campo Valor PLC inexistente 
+16
+Campo Factor de orden inexistente 
+17
+Campo Cadencia inexistente 
+18
+Campo Es fase de caída inexistente 
+19
+Fase ya existente en BB DD 
+20
+Fase cerrada 
+100
+Formato no válido

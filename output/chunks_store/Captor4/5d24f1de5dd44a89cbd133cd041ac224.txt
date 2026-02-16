@@ -1,0 +1,67 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 19
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5d24f1de5dd44a89cbd133cd041ac224
+
+---
+08/10/2021 
+ 
+ 
+ 
+18 
+ 
+- 
+Workplace name: Opción que muestra la denominación asignada al puesto 
+asociado. 
+- 
+Knock number in period: Ratio que muestra el número de golpes que se han dado 
+en el puesto durante un período establecido. Este valor se actualiza 
+periódicamente. 
+- 
+Knock number in the shift: Ratio que muestra el número de golpes acumulado en 
+el turno actual. Este valor se actualiza periódicamente. 
+- 
+Knock/hour in the shift: Valor que muestra el número de golpes por hora en el 
+turno actual o en los turnos abarcados en el rango indicado en el campo 
+Parameters. Este valor se actualiza periódicamente. 
+- 
+Manufacturing phase number: Valor que muestra el número de OF/Fases 
+presentes en el puesto en un momento determinado. Este valor se refresca 
+cuando se añaden y se quitan OF/Fases del puesto. 
+- 
+Max. production percentage by phase: Valor que muestra el porcentaje del 
+máximo valor de producción que se esté dando en la fase de la orden con la que 
+se esté trabajando en el puesto. 
+- 
+Production time: Valor que indica el tiempo de producción que se está dando en 
+el puesto asociado. Este valor se actualiza periódicamente. 
+- 
+Shift Acc. Bad Quantity: Ratio que indica el número de piezas de mala calidad que 
+se están fabricando en el puesto asociado. Este valor se actualiza con los eventos 
+de cambio de turno en el puesto o periódicamente. 
+- 
+Shift Acc. Good Quantity: Ratio que indica el número de piezas de buena calidad 
+que se están fabricando en el puesto asociado. Este valor se actualiza con los 
+eventos de cambio de turno en el puesto o periódicamente. 
+- 
+Shift Acc. Total, Quantity: Ratio que indica el número de piezas totales que se 
+están fabricando en el puesto asociado. Este valor se actualiza de igual forma que 
+las dos propiedades anteriores. 
+- 
+State code: Identificador que muestra el código del estado en el que se encuentra 
+el puesto asociado. Este valor se actualiza cada vez que se arranca y se para el 
+puesto y cada vez que se justifica un cambio de estado. 
+- 
+Worker number: Valor que indica el número de operarios que se encuentran 
+asignados en el puesto asociados. Este valor se actualiza cada vez que se da de 
+alta, de baja o se cambia un operario de puesto. 
+- 
+Workplace: Opción que muestra el código del puesto asociado. 
+En caso de haber modelizado indicadores en Captor y haber elegido la opción KPIs en 
+Category, las opciones que se habilitarán para el campo Property se corresponderán con 
+cada uno de los indicadores modelizados. 
+Si se han modelizado variables analógicas y se selecciona Analog Variables

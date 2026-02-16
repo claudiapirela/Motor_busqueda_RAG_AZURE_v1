@@ -1,0 +1,36 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 38
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 11fb6c5cf9cb93b8c2eca4ae0621f6ba
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+38 
+ 
+ 
+Para añadir un firmante se usará el botón de Añadir Firmante y tras seleccionar una 
+función y una persona se añadirá al listado de firmantes. 
+ 
+ 
+ 
+ 
+ 
+Cuando todos los resultados están entregados y verificados, el jefe de proyecto 
+podrá lanzar el cambio de fase tras seleccionar el tipo de decisión (correcta, 
+condicional o rechazada), proceso que creará las actividades de firma a cada perfil. 
+En estos dos últimos casos habrá que rellenar el campo Observaciones. 
+ 
+ 
+ 
+ 
+ 
+ 
+Cuando el último de los usuarios firme la decisión (complete la actividad), se 
+completará el cambio de fase. 
+ 
+El Jefe de Proyecto podrá también cancelar la decisión, siempre y cuando esté 
+todavía en proceso de firmas.

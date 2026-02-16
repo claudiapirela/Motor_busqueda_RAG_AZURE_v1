@@ -1,0 +1,22 @@
+DOC_ID: cac37102d75d4daee42d
+REL_PATH: Prisma4/P4_VENTAS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_VENTAS.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3e858b1b70ab1406a8cf18b09bf8f338
+
+---
+2 
+ 
+INTRODUCCION 
+Se utiliza en empresas que dan servicios a terceros para facturar trabajos a clientes y 
+analizar márgenes en ventas de servicios. 
+Por una parte, los trabajos que se realizan en las OTs asignándose el coste y a partir de 
+estas OTs y las condiciones de ventas que podrán estar reflejadas o no en un contrato se 
+generarán las facturas de venta. 
+Los márgenes los calculará el sistema contrastando las facturas de venta generadas 
+contra los costes incurridos, también reflejados en el sistema. 
+ 
+CIRCUITO VENTAS

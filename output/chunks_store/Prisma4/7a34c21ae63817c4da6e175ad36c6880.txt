@@ -1,0 +1,35 @@
+DOC_ID: d6f4a28eaf2681bc130a
+REL_PATH: Prisma4/P4_PRISMA MOBILE.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_PRISMA MOBILE.pdf
+PAGE: 19
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7a34c21ae63817c4da6e175ad36c6880
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+19 
+ 
+ 
+ 
+Aspecto de las fechas de edición y previstas de las órdenes de trabajo 
+ 
+3.9.5 NAVEGACIÓN POR DESLIZAMIENTO DE PANTALLAS 
+Dentro de las órdenes de trabajo se ha incorporado la posibilidad (en la release 15) de 
+cambiar a las distintas opciones (reportes y consultas) por deslizamiento lateral de la 
+pantalla en los dos sentidos, hacia la izquierda o hacia atrás, tomando como referencia el 
+orden de visualización definido en la configuración Mobile. 
+ 
+3.10 GESTIÓN DE LA DOCUMENTACIÓN 
+Prisma Mobile tiene permite subir documentos y adjuntarlos a una orden de trabajo y a 
+activos. Estos documentos pueden ser fotos sacadas directamente con la cámara o 
+documentos en la memoria del dispositivo. 
+Para que estas acciones se puedan llevar a cabo, en Prisma hay que configurar el parámetro 
+de empresa número 6 “Path por defecto para los documentos” y una configuración más 
+compleja en el servidor de Prisma relativa al usuario que realiza esta operación. Para lo 
+primero, hay que acceder a Prisma, a través de la ruta: 
+Modelización / Parametrización / Empresas 
+Una vez en esa pantalla seleccionar la pestaña “Parametrización”.

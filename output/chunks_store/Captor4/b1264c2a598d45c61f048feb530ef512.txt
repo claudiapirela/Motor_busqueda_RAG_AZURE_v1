@@ -1,0 +1,101 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 92
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b1264c2a598d45c61f048feb530ef512
+
+---
+91 
+ 
+HISTORICO DE ORDENES DE FABRICACIÓN POR TURNO 
+Este maestro permite la edición de histórico y órdenes de fabricación que soporte la 
+edición de OF/Fases con reportes parciales de cantidades. 
+- 
+Puesto
+Puesto
+Puesto
+Puesto: Puesto del que se quiere cargar la historia de OF/Fases. 
+- 
+Fecha de imputación
+Fecha de imputación
+Fecha de imputación
+Fecha de imputación: : : : Fecha de imputación a cargar. 
+- 
+Al rellenar estos dos campos se auto rellenan los siguientes: 
+- 
+Turno
+Turno
+Turno
+Turno: : : : Combo con los turnos de la fecha de imputación. 
+- 
+Hora inicio
+Hora inicio
+Hora inicio
+Hora inicio: : : : Combo con la hora de inicio del rango del turno. (Una fecha de 
+imputación/turno puede tener varios rangos.) 
+- 
+Cargar
+Cargar
+Cargar
+Cargar: : : : Cuando todos los campos de entrada están rellenos se habilita este botón. 
+Al pulsarlo se cargan en el grid de edición de marcajes todos aquellos marcajes 
+que concuerdan con los parámetros de entrada. 
+ 
+Sobre este grid se realizan las operaciones de inserción, edición o borrado de marcajes, 
+el funcionamiento es el mismo que el del histórico de órdenes de fabricación. 
+Al editar un marcaje, después de guardar los cambios cuando se pierden los reportes 
+manuales asignados a ese marcaje se muestra un diálogo con todos los que se han 
+perdido para reasignarlos. 
+- 
+Puesto
+Puesto
+Puesto
+Puesto: Código y denominación del puesto a reasignar las piezas. 
+- 
+Desde
+Desde
+Desde
+Desde: Fecha de inicio menor de los marcajes. 
+- 
+Hasta
+Hasta
+Hasta
+Hasta: Fecha de fin mayor de los marcajes. 
+ 
+En el Grid: 
+- 
+Fecha reporte
+Fecha reporte
+Fecha reporte
+Fecha reporte: Fecha en la que se realizó el reporte manual. 
+- 
+Orden reporte
+Orden reporte
+Orden reporte
+Orden reporte: Orden que tiene asignada el reporte perdido. 
+- 
+Calidad
+Calidad
+Calidad
+Calidad: Calidad del reporte perdido. 
+- 
+Cantidad
+Cantidad
+Cantidad
+Cantidad: Cantidad del reporte perdido. 
+- 
+Nueva 
+Nueva 
+Nueva 
+Nueva OF
+OF
+OF
+OF Fase
+Fase
+Fase
+Fase: Combo que permite seleccionar la nueva OF Fase a la que 
+asignaremos el reporte para que no permanezca perdido. El combo muestra las 
+OF/fases presentes actualmente en turno del reporte

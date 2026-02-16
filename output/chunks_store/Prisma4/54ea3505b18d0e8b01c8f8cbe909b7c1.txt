@@ -1,0 +1,82 @@
+DOC_ID: 782b470b513b2e5b2b9b
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v14.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 54ea3505b18d0e8b01c8f8cbe909b7c1
+
+---
+3 
+ 
+1 CONTENIDO 
+1 
+CONTENIDO .............................................................................................................. 3 
+1.1 
+Introducción (recordatorio) 
+7 
+2 
+SETUP ........................................................................................................................ 7 
+2.1 
+Eliminación del proveedor ‘SQLNCLI’ 
+7 
+3 
+INICIO DE SESIÓN ...................................................................................................... 8 
+3.1 
+Control de Acceso 
+8 
+4 
+PARAMETRIZACIÓN Y CONFIGURABILIDAD ............................................................... 9 
+4.1 
+Cambios en gestión de licencias 
+9 
+4.2 
+Usuarios Ligeros 
+10 
+4.3 
+Configuración Mobile 
+12 
+4.4 
+Roles de Usuario 
+13 
+4.5 
+Logging (Traceo) 
+13 
+5 
+EXPERIENCIA DE USUARIO ...................................................................................... 14 
+5.1 
+Indicativo de empresa de pruebas 
+14 
+5.2 
+Aplicación de color a Entidades de Tipo Estado 
+15 
+5.3 
+Gestión Documental 
+16 
+5.4 
+Check en cabecera de columnas booleanas 
+18 
+5.5 
+Contador de caracteres 
+19 
+5.6 
+Widget de edición en campos de tipo ‘tiempo’ 
+20 
+5.7 
+Escritura de texto por Dictado de voz 
+21 
+5.8 
+Fecha y usuario de impresión en informes 
+21 
+5.9 
+Visualización de 6 decimales en Tiles de mediciones 
+22 
+6 
+ORDENES DE TRABAJO: PROGRAMACIÓN DE ACTIVIDADES ................................... 22 
+6.1 
+Asignación a operarios 
+22 
+6.2 
+Programación de trabajo en jornada (nuevo proceso) 
+25

@@ -1,0 +1,30 @@
+DOC_ID: d9ddddc448517910b43f
+REL_PATH: Prisma4/P4_ISO 14000.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ISO 14000.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d900cbd5d791f26709dfb1b338d51f27
+
+---
+5 
+ 
+ 
+GESTION DE TRABAJOS 
+En la gestión de trabajos a realizar se pueden definir una serie de operaciones que 
+cumplan con las buenas prácticas medioambientales, como, por ejemplo: 
+- 
+Limpieza del puesto de trabajo. 
+- 
+Recogida y tratamiento de artículos, envases, vertidos, etc. que así lo requieran. 
+- 
+Gestión de los residuos generados: almacenamiento, etiquetado, envasado. 
+ 
+Estas tareas se pueden dar de alta en Prisma a través del maestro de ‘Normas’: 
+ 
+ 
+Estas normas se agruparán en gamas las cuales se asociarán a posteriori a los activos 
+para la generación de órdenes de trabajo. En estas gamas es posible asignar los Planes 
+de Seguridad necesarios para el desarrollo del trabajo a realizar, teniendo la opción de 
+imprimir esta información junto a la orden de trabajo.

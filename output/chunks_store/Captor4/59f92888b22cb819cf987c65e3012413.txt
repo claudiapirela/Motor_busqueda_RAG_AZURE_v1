@@ -1,0 +1,70 @@
+DOC_ID: 862a268df869dd90babb
+REL_PATH: Captor4/C_KPI Editor KPIs.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_KPI Editor KPIs.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 59f92888b22cb819cf987c65e3012413
+
+---
+7 
+ 
+- 
+PARTSOFQTYPE
+PARTSOFQTYPE
+PARTSOFQTYPE
+PARTSOFQTYPE: Obtiene el número de piezas de un determinado tipo de calidad. 
+Como parámetros, admite los identificadores de tipo de calidad. Permite también 
+indicar varios de ellos. De esta forma, si creamos un KPI con la fórmula 
+[PARTSOFQTYPE (Good;Bad)], éste almacenará la suma de las piezas buenas y 
+malas fabricadas. 
+- 
+PARTSQRANK
+PARTSQRANK
+PARTSQRANK
+PARTSQRANK: Obtiene el número de piezas de un determinado rango de calidad. 
+Permite el uso de los siguientes parámetros: 0 = Buenas; 1 = Malas, 2 = Neutras. 
+Permite también indicar varios de ellos. Así, si creamos un KPI con la fórmula 
+[PARTSQRANK (0;1)], éste almacenará el número de piezas que se encuentre 
+dentro del rango establecido. 
+- 
+STATETYPENUMBER
+STATETYPENUMBER
+STATETYPENUMBER
+STATETYPENUMBER: Obtiene el número de un determinado tipo de marcajes. 
+Como parámetros, admite tipos de marcaje. Por ejemplo, si creamos un indicador 
+con 
+la 
+fórmula 
+[STATETYPE(PRODUCTION)]+[STATETYPE(UNKNOWN)], 
+almacenará la suma de los marcajes de producción y los desconocidos que se 
+hayan dado. 
+- 
+STGROUPSTARTNUMBEREXCL
+STGROUPSTARTNUMBEREXCL
+STGROUPSTARTNUMBEREXCL
+STGROUPSTARTNUMBEREXCL: Obtiene el número de veces que se ha iniciado un 
+conjunto de marcajes de puesto consecutivos de un determinado grupo. Es 
+obligatorio indicar un grupo de marcajes como parámetro. Además, se pueden 
+"excluir" grupos de marcajes, de forma que no se consideren. Por tanto, como 
+parámetros, además del grupo de marcajes obligatorio, permite indicar uno o más 
+grupos a excluir. De esta forma, si creamos un indicador de rendimiento con la 
+fórmula [STGROUPSTARTNUMBEREXCL(Preparacion;Descanso)], almacenará el 
+número de marcajes de preparación que se hayan dado sin tener en cuenta los 
+posibles descansos que se hayan marcado. 
+- 
+STGROUPTIME
+STGROUPTIME
+STGROUPTIME
+STGROUPTIME: Obtiene el tiempo que un puesto ha estado en marcajes de un 
+determinado grupo. Como parámetros, permite el uso de uno o varios grupos de 
+puestos. 
+Por 
+ejemplo, 
+si 
+a 
+un 
+KPI 
+le 
+asignamos

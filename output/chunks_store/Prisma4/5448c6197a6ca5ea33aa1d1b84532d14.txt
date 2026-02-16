@@ -1,0 +1,27 @@
+DOC_ID: 0d70bd306a05eafb13af
+REL_PATH: Prisma4/P4_MODELIZACION.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MODELIZACION.pdf
+PAGE: 27
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5448c6197a6ca5ea33aa1d1b84532d14
+
+---
+26 
+ 
+ 
+ 
+Al pulsar sobre una opción se recuperará toda la información correspondiente a 
+Defecto / Causas y Acción de la rama seleccionada (hasta el punto raíz). 
+ 
+GRUPOS DE CLASE DE TRABAJO 
+Los Grupos de Clases de Trabajo serán clasificaciones de trabajos de Mantenimiento 
+atendiendo a su naturaleza, urgencia o valor añadido. 
+Ej. Correctivo, Preventivo, Mejora, Asistencia a Producción, Instalación… 
+ 
+ 
+CLASES DE TRABAJO 
+Especificación más detallada del tipo de trabajo. Por ejemplo: 
+• Correctivo: : : : Correctivo Urgente, Correctivo Mecánico, Correctivo Eléctrico… 
+• Preventivo: Preventivo Normativo/Obligatorio, Preventivo Recomendado...

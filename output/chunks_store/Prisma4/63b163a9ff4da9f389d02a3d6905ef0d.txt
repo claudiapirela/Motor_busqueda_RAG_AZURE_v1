@@ -1,0 +1,38 @@
+DOC_ID: 79eb20fc7ff120a6988b
+REL_PATH: Prisma4/P4_SUPERVISION CORPORATIVA.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SUPERVISION CORPORATIVA.pdf
+PAGE: 17
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 63b163a9ff4da9f389d02a3d6905ef0d
+
+---
+16 
+ 
+La Entidad de Cálculo en este caso será Paradas, en esta entidad se dispone de la 
+información correspondiente a las Horas de Paro independientemente desde el 
+programa que se introduzcan en Prisma. Para obtener la relación entre las paradas y los 
+activos a los cuales corresponden las mismas, incluidos activos padre, utilizaremos la 
+Tabla Relación con Principal Activos por Paradas (su función es la misma que Activos por 
+OT que se utilizaba en el caso de las Órdenes de Trabajo). La Tabla Cálculo Operación 
+será Paradas y de ella obtendremos los datos requeridos para operar. 
+ 
+ 
+En nuestro caso, imputaremos la parada a la Fecha/Hora Fin de esta, por lo que 
+introduciremos este valor en Campo Fecha Entidad Cálculo. Lo que haremos, por tanto, 
+será Sumar (Tipo Operación Agregado) los valores de las paradas obteniendo los datos 
+en segundos por lo que en la Operación de Cálculo procederemos a transformar las 
+unidades a horas: [TP]/3600 donde TP es igual a Tiempo de Parada según tabla 
+definición de Claves. 
+ 
+Tiempo Medio de Intervención por Avería (TMR) 
+Este indicador de servicio nos permite determinar la capacidad de respuesta de la 
+compañía ante paradas. Este indicador se obtendrá como resultado de operar con 2 
+indicadores: 
+- 
+Tiempo que transcurre desde 1ª a última LOT de Órdenes de Trabajo cuya clase 
+de trabajo nos indique que se trata de una Avería (TTR) 
+- 
+Nº de Órdenes de Trabajo cuya clase de trabajo nos indique que se trata de una 
+Avería (NOTP)

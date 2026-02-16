@@ -1,0 +1,29 @@
+DOC_ID: fdd7708d991b8e5c2e46
+REL_PATH: Captor4/C_Análisis de ratios.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Análisis de ratios.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f6879160a4fd8b41da5a8ca118260d86
+
+---
+2 
+ 
+INFORME DE GRUPOS DE MARCAJES DE GRUPOS DE PUESTOS ........................................... 8 
+INFORME AGRUPADO DE TIEMPOS DE ESTADOS DE GRUPOS DE PUESTOS ......................... 9 
+INFORME DE INCIDENCIAS POR GRUPOS DE PUESTO ........................................................... 9 
+POR PUESTO .............................................................................................................................. 9 
+INFORMES DE MARCAJES DE PUESTOS ................................................................................. 9 
+INFORME DE GRUPOS DE MARCAJES DE PUESTOS ............................................................... 9 
+INFORME AGRUPADO DE TIEMPOS DE ESTADOS DE PUESTOS ............................................ 9 
+INFORMES DE INCIDENCIAS POR PUESTO ............................................................................. 9 
+GRAFICOS ................................................................................................................................ 10 
+GRAFICO DE INCIDENCIAS DE GRUPOS DE PUESTOS .......................................................... 10 
+TIEMPOS DE OPERARIOS ............................................................................................................. 10 
+POR GRUPOS DE PUESTO ........................................................................................................ 10 
+INFORME DE BONOS DE OPERARIO POR GRUPOS .............................................................. 10 
+INFORME DE ESTADOS DE GRUPOS DE PUESTOS POR OPERARIO ...................................... 10 
+POR PUESTO ............................................................................................................................ 10 
+INFORME DE BONOS DE OPERARIO POR PUESTO............................................................... 10 
+INFORME DE ESTADOS DE PUESTOS POR OPERARIO .......................................................... 11

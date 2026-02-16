@@ -1,0 +1,46 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 42
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 84cc46816c019c17b58bdcf6f468c142
+
+---
+41 
+ 
+Cabecera de norma: muestra los datos de cabecera de norma (código, denominación, 
+color de estado y nota). 
+ 
+ 
+- 
+Mediciones
+Mediciones
+Mediciones
+Mediciones: se encargará de mostrar todos los valores para cada norma. Esta área 
+tendrá dos layouts diferentes dependiendo del tipo de norma: 
+o Para normas de tipo atributo se mostrará el color del estado de la muestra, 
+el número de muestra y el valor (Ok, No Ok) 
+ 
+o Para normas de tipo valor se mostrará el color del estado de la muestra, 
+el número de muestra, el valor, los límites de valores y el valor nominal. 
+ 
+ 
+En el área inferior se mostrarán los errores relacionados con la introducción de datos del 
+autocontrol: 
+- 
+“El autocontrol no está completado”
+“El autocontrol no está completado”
+“El autocontrol no está completado”
+“El autocontrol no está completado”: se muestra cuando tiene normas (que no se 
+les ha establecido que no aplican) que no tienen todas sus muestras completadas. 
+- 
+“El au
+“El au
+“El au
+“El autocontrol tiene normas con precisión incorrecta”
+tocontrol tiene normas con precisión incorrecta”
+tocontrol tiene normas con precisión incorrecta”
+tocontrol tiene normas con precisión incorrecta”: Se muestra cuando tiene 
+normas con una precisión mínima indicada.

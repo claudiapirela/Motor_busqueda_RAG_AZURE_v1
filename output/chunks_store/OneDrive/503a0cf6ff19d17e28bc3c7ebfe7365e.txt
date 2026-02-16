@@ -1,0 +1,17 @@
+DOC_ID: 1a1a0fd954f4f227cce3
+REL_PATH: OneDrive/Manual_Configurar_y_usar_OneDrive.pdf
+AREA: OneDrive
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\OneDrive\Manual_Configurar_y_usar_OneDrive.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 503a0cf6ff19d17e28bc3c7ebfe7365e
+
+---
+Podremos elegir que carpetas básicas subir y sincronizar de manera automáca con OneDrive. 
+ 
+ 
+Una vez iniciada la sesión y terminado el asistente de bienvenida, accederemos al explorador de 
+archivos y veremos que tenemos ahí nuestro directorio de OneDrive. 
+Podemos desde ya crear ﬁcheros nuevos ahí mismo, o arrastrar y soltar en él cualquier archivo 
+o carpeta que queramos salvar en la nube.

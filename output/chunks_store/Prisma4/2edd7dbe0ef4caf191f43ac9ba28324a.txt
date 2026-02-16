@@ -1,0 +1,33 @@
+DOC_ID: 4be98899f2987716245c
+REL_PATH: Prisma4/P4_EXPLOTACION OT & PRISMET.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT & PRISMET.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2edd7dbe0ef4caf191f43ac9ba28324a
+
+---
+4 
+ 
+También se podrán añadir los datos de código, nombre, teléfono 1, teléfono 2, 
+ubicación y e-mail desde la pestaña de datos del solicitante. 
+ 
+ 
+En función del nuevo parámetro 505, se podrá modificar o no el registro desde esta 
+ventana, por defecto no se podrá hacer. 
+ 
+ 
+Lo que no se podrá modificar es ni el código ni la denominación, solamente los 
+teléfonos, la ubicación y el e-mail. Además, se ha añadido otra pestaña en esta ventana 
+de Prisma. Es una ventana de visualización de solicitudes. En función del parámetro 506 
+esa ventana nos mostrará las solicitudes del solicitante o las de sus unidades de 
+negocio. 
+ 
+ 
+Esta pestaña nos mostrará las 20 últimas solicitudes ordenadas por fecha/hora 
+descendente. Las condiciones que cumplen las solicitudes son las siguientes: 
+• Se aplica el filtro de solicitudes por rol. 
+• Activo. Solicitudes de activos accesibles por el usuario (filtro de rol). 
+• Si el solicitante no es el usuario conectado hay que filtrar también las solicitudes 
+y activos accesibles para el solicitante.

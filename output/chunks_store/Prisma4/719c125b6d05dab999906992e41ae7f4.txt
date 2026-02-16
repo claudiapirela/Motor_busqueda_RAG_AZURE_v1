@@ -1,0 +1,28 @@
+DOC_ID: abe30f78c48326cec82f
+REL_PATH: Prisma4/P4_EXPLOTACION OT.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT.pdf
+PAGE: 32
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 719c125b6d05dab999906992e41ae7f4
+
+---
+31 
+ 
+Una vez cerradas las órdenes de trabajo no podrán ser alteradas. Para cualquier 
+modificación posterior será necesario utilizar el proceso de Reapertura de OT’s. 
+Se incluye el control de seguridad tipo “aviso” para avisar al usuario si intenta cerrar 
+ordenes con marcajes abiertos. 
+ 
+REAPERTURA DE TRABAJOS 
+Este proceso permite la reapertura de órdenes para la modificación de sus datos. Los 
+pasos para seguir son bastante similares a los descritos para el cierre: 
+- 
+Selección de Órdenes. Es posible realizar la inserción línea a línea. 
+- 
+Marcado de órdenes a reabrir. 
+ 
+ 
+- 
+Confirmar a través de el botón de “Reabrir OT’s”

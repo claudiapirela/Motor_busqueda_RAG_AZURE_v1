@@ -1,0 +1,54 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 44
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5f9010998a26065c5830042bbc812ecb
+
+---
+43 
+ 
+Una vez definida la lámina se pueden realizar las siguientes inserciones sobre la misma 
+(botón izquierdo del ratón sobre la lámina): 
+- 
+Inserción de iconos (Con o sin indicador asociado) 
+- 
+Establecimiento del icono vinculado al indicador, si así lo requiere. 
+- 
+Acción sobre el icono: 
+o Lanzamiento de sub-láminas 
+o Ejecución de programa de Prisma o programa externo 
+o Consultas del registro 
+ 
+En los iconos ya creados, con el botón derecho se accede a un menú que permite editar 
+su definición, borrarlo o duplicarlo. 
+ 
+- Con Indicador asociado
+Con Indicador asociado
+Con Indicador asociado
+Con Indicador asociado: Check de “Tiene Indicador Asociado” activado. 
+ 
+ 
+Pestaña Principal: Iconos de Lámin
+Pestaña Principal: Iconos de Lámin
+Pestaña Principal: Iconos de Lámin
+Pestaña Principal: Iconos de Láminas
+as
+as
+as 
+- El Indicador
+Indicador
+Indicador
+Indicador puede ser inmediato o un indicador de base temporal (mes, semana, 
+año). 
+- Clave Entidad
+Clave Entidad
+Clave Entidad
+Clave Entidad: Se indica el código de la entidad principal de la entidad del 
+indicador. Debe ser un registro operativo y cumplir las condiciones de filtros si 
+procede. Es decir, si en la definición del indicador existe un filtro para la entidad 
+principal, se controla que el registro introducido cumpla las condiciones de este y 
+se usa como búsqueda por defecto. Si no es así, se usa la lista simple de la 
+entidad.

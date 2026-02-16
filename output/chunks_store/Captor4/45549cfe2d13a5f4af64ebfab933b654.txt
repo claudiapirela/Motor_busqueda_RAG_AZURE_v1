@@ -1,0 +1,68 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 117
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 45549cfe2d13a5f4af64ebfab933b654
+
+---
+116 
+ 
+Posteriormente, en el maestro de Roles se ha añadido una nueva pestaña ‘Menú’ que 
+permite definir los menús personalizados para los usuarios del rol, 
+Una vez que un rol tenga un menú personalizado, los usuarios que tengan ese rol no 
+verán ya el menú estándar, sino que verán los menús personalizados asociados a ese rol. 
+ 
+INFORMES PARAMETRIZADOS 
+ 
+ 
+Este maestro para visualizar y eliminar los patrones de informes que han sido guardados 
+desde cada lanzador de informe particular para su posterior lanzamiento automatizado. 
+Consta de los siguientes campos no editables: 
+- 
+Informe 
+parametrizado
+Informe 
+parametrizado
+Informe 
+parametrizado
+Informe 
+parametrizado: : : : 
+Código 
+del 
+patrón 
+de 
+informe 
+generado 
+automáticamente al ser creado desde el lanzador correspondiente. 
+- 
+Denominación del informe parametrizado
+Denominación del informe parametrizado
+Denominación del informe parametrizado
+Denominación del informe parametrizado: : : : Nombre descriptivo que se le ha 
+asignado a este patrón. 
+- 
+Informe
+Informe
+Informe
+Informe: : : : Código que identifica el informe que ha sido parametrizado. 
+- 
+Denominación de informe
+Denominación de informe
+Denominación de informe
+Denominación de informe: : : : Nombre descriptivo del informe en cuestión. 
+ 
+A continuación, una lista de parámetros junto con los valores aplicados al informe con los 
+que se ha grabado el patrón. 
+ 
+CONSULTAS 
+Desde esta opción, el usuario podrá crear las consultas necesarias para obtener la 
+información que le interese. Esta opción se utiliza para ampliar los informes que se 
+obtienen del standard de Captor. 
+Permiten mostrar los datos en tabla o exportarlos a Excel. 
+Al exportarlo a Excel el usuario podrá manipular la información que le interese y definir 
+los gráficos que considere más cómodos a la hora de analizar la información. 
+Para realizar estas consultas se utilizará lenguaje SQL. 
+También Puede crearse un informe a partir de los resultados de la consulta.

@@ -1,0 +1,31 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: dac15c2eead385467770ddcb45ba30fc
+
+---
+3 
+ 
+INTRODUCCION 
+Estos módulos presentan las posibilidades que tiene el terminal, y la información que 
+podemos conseguir mediante el mismo. Es una de las herramientas imprescindibles para 
+la gestión de planta, puesto que es el enlace entre el operario y el motor de cálculo de 
+Captor. A través de su terminal, el trabajador podrá identificarse, dar de alta las órdenes 
+de trabajo que se le asignen, reportar las cantidades fabricadas y dar información sobre 
+los problemas de su puesto, todo ello en tiempo real. Mediante esta rutina de trabajo, el 
+operario proporciona una información que posteriormente podrá ser analizada para la 
+búsqueda de mejoras. 
+En este manual todas las acciones se van a plantear de la misma manera, para que sea 
+fácilmente comprensible por los operarios: se expondrá cada opción y un “paso a paso” 
+de los botones que hay que ir pulsando para llevar a cabo dicha acción. 
+Este es el aspecto que tiene el terminal “vacío”, antes de modelizar la planta: 
+ 
+ 
+- 
+Si las flechas son seleccionables, quiere decir que hay más opciones disponibles al pulsarlo. 
+- 
+Si las flechas no son seleccionables, quiere decir que no hay más opciones disponibles.

@@ -1,0 +1,27 @@
+DOC_ID: abe30f78c48326cec82f
+REL_PATH: Prisma4/P4_EXPLOTACION OT.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6ed1dafc6b2700b962bb9f72a19b3366
+
+---
+9 
+ 
+CONSULTA/MODIFICACION DE ORDENES DE TRABAJO EN CURSO 
+La consulta de OT’s en curso permite comprobar la situación de los trabajos: 
+ 
+ 
+Un filtro en cabecera permite seleccionar órdenes de trabajo por activo, Estado, Clase… 
+o según los filtros asociados al rol del usuario conectado. Por defecto aparecerá el filtro 
+siguiente: 
+ 
+ 
+Si la visualización de órdenes no abarca todas las deseadas se pueden cambiar las 
+‘Opciones Avanzadas’ y/o aumentar los ‘Campos a Visualizar’ seleccionados. Para más 
+información consulten el manual de “Utilidades”. Podemos acceder a cada OT. 
+Podemos modificar los Campos de cabecera de la OT: Denominación de OT, Activo, 
+Fecha/hora Edición, Fecha Prevista, Clase de Trabajo, Prioridad. Podemos cambiar de 
+estado:

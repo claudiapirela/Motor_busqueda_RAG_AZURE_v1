@@ -1,0 +1,18 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 59
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ec40bf27d3c8a257c0db552d5c586888
+
+---
+en la esquina superior derecha de la 
+celda correspondiente. Pasando el ratón por encima de esa celda nos aparecerá un 
+tooltip con el contenido de la nota correspondiente. 
+ 
+ 
+En la parte inferior de la ventana de edición de reporte a la izquierda de los botones de 
+Aceptar y Cancelar cuando haya una norma seleccionada en el grid superior de la 
+pestaña de Mediciones, estará disponible el botón para la visualización de gráficos.

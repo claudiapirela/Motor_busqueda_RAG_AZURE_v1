@@ -1,0 +1,48 @@
+DOC_ID: 9496aa2aa01d961835f7
+REL_PATH: Captor4/C_MLG Mensajería.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MLG Mensajería.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3c470b2d406d4cde8f430f92397b7261
+
+---
+2 
+ 
+INTRODUCCION 
+Este módulo permitirá a los usuarios de Captor mandar mensajes desde la web y el 
+terminal. Dependiendo del tipo de mensaje seleccionado se podrán enviar mensajes a 
+dispositivos, grupo de dispositivos, puestos, grupos de puestos, usuarios, roles y/o 
+agentes externos. 
+ 
+MODELIZACION 
+TIPOS DE MENSAJES 
+El maestro de tipos de mensaje sirve para definir los posibles tipos de mensajes que 
+podrán ser enviados. 
+ 
+ 
+Los datos para tener en cuenta son: 
+- 
+Tipo de mensaje
+Tipo de mensaje
+Tipo de mensaje
+Tipo de mensaje: Código y denominación del tipo de mensaje. 
+- 
+Descripción
+Descripción
+Descripción
+Descripción: Descripción del tipo de mensaje. 
+- 
+Prioridad
+Prioridad
+Prioridad
+Prioridad: Prioridad del mensaje. (Alta, Media, Baja) 
+- 
+Obligatorio firmarlo
+Obligatorio firmarlo
+Obligatorio firmarlo
+Obligatorio firmarlo: El marcar el checó implica que un operario en planta para 
+enviar el mensaje tendrá que autenticarse con un usuario web. Para enviar 
+mensajes de este tipo desde la web no es necesario hacer nada porque la 
+autenticación ya se hace al entrar en la web.

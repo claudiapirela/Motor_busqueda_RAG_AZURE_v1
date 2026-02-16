@@ -1,0 +1,28 @@
+DOC_ID: c56d63db2f7b4320447d
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v15.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v15.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 144da6486c254f71d3dbf50a506af153
+
+---
+Boletín de nuevas funcionalidades de release 15 de Prisma 
+ 
+ 
+13 
+ 
+ 
+ 
+Si se elige si se mantendrá la sesión activa, si no, o se llega al final de la cuenta 
+atrás se expira la sesión. 
+4.2 AVISO PREVIO A LA CADUCIDAD DE CREDENCIALES 
+Se añade un parámetro de empresa para indicar con cuantos días de antelación a la 
+caducidad de credenciales quiere notificarse al usuario de que esto va a suceder. Este 
+parámetro es el 17 – Aviso de caducidad de las credenciales. 
+ 
+Al activar este parámetro, se realiza una comprobación de la caducidad cada vez que se 
+hace el login con credenciales de la aplicación o de un directorio activo. Si las credenciales 
+están en periodo previo a la expiración se mostrará un mensaje al usuario. Si este tiene 
+permisos para cambiar su password se le dará la opción de cambiarlo:

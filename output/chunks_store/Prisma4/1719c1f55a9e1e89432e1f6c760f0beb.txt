@@ -1,0 +1,46 @@
+DOC_ID: bbb723881d42c9cad827
+REL_PATH: Prisma4/P4_GESTION DE STOCKS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE STOCKS.pdf
+PAGE: 17
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1719c1f55a9e1e89432e1f6c760f0beb
+
+---
+16 
+ 
+Materiales reservados por Reserva 
+Artículo: Debe ser Stockable. La búsqueda por defecto ya tiene en cuenta esta 
+condición. 
+Si el artículo tiene una única ubicación se sugiere su almacén por defecto. 
+Solo puede existir una reserva no completada por OT/artículo/almacén o 
+activo/artículo/almacén (a la hora de realizar salidas no habría modo de saber a qué 
+reserva). 
+No es modificable si ya se han realizado salidas que anulan a la reserva o si está 
+completada. 
+Denominación Artículo: Descripción del artículo. 
+Cant. Reservada Inicial: Valor de la cantidad reservada inicialmente. No es modificable si 
+la línea de reserva está completada. 
+Cant. Reservada Actual: No es editable. Al crear la reserva es igual a la inicial y se va 
+actualizando al realizar las salidas del artículo. Al marcar la línea como completada pasa 
+a ser 0. 
+Completada: Es una forma de indicar que la cantidad reservada pendiente (actual) deja 
+de estar reservada. Para reservas con OT, ésta se completa al cerrarla, pero si va 
+directamente contra un activo no hay otra manera de darla por finalizada que 
+marcando el check. Una vez que la reserva se graba como completada no es posible 
+quitar la marca, se debería añadir una nueva línea para el artículo con la nueva cantidad 
+a reservar. 
+Almacén: Si su estado no permite reportar movimientos se da un aviso, pero no es 
+restrictivo. Para reservas contra OT se avisa si el almacén no pertenece a la unidad de 
+negocio de la orden de trabajo. Para reservas directas el control se realiza contra la 
+unidad de negocio del activo. La búsqueda por defecto visualiza las ubicaciones del 
+artículo de dicha unidad de negocio. No es modificable si ya se han realizado salidas que 
+anulan la reserva o si está completada. Se chequea la disponibilidad de material para 
+cubrir la misma. El cálculo de cantidad disponible se define en el parámetro 302. Solo es 
+un aviso: se puede reservar más stock que el existente en almacén (la cantidad 
+disponible puede ser negativa). 
+Denominación Almacén: Mediante la reserva de Artículos es posible tener en cuenta la 
+cantidad disponible (activando el parámetro 305, se indica si se va a gestionar o no la 
+reserva de artículos en almacén) como referente para el lanzamiento de sugerencias de 
+pedido, adelantándonos de este modo a una posible rotura de stock.

@@ -1,0 +1,55 @@
+DOC_ID: 6e9413329bb8a6340659
+REL_PATH: Captor4/C_TMG Gestión de útiles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TMG Gestión de útiles.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b7171f5fa2a08743369ac36ffece80ed
+
+---
+8 
+ 
+Se trata de figuras que al seleccionarlas cambian de estado de selección. Al seleccionarlas 
+cambian su estilo por uno de selección. Cuando se pasa el cursor sobre la figura aparecerá 
+el icono de una mano para indicar que es pulsable. 
+Seleccionado – Sin seleccionar 
+ 
+ 
+Al arrastrar la figura a la lámina aparecerá una ventana para configurarla: 
+ 
+ 
+- 
+Workplace:
+Workplace:
+Workplace:
+Workplace: Selección de puesto. 
+- 
+Tool Position:
+Tool Position:
+Tool Position:
+Tool Position: Selección de la posición del útil. 
+- 
+Edit Selection Fill Style:
+Edit Selection Fill Style:
+Edit Selection Fill Style:
+Edit Selection Fill Style: Permite editar el estilo de relleno de las figuras cuando 
+estén seleccionadas. No se permiten estilos de relleno con imágenes. 
+- 
+Edit Selection Stroke Style:
+Edit Selection Stroke Style:
+Edit Selection Stroke Style:
+Edit Selection Stroke Style: Permite editar el estilo de borde de las figuras 
+seleccionadas. 
+- 
+Edit Selection Text Style:
+Edit Selection Text Style:
+Edit Selection Text Style:
+Edit Selection Text Style: Permite editar el estilo del texto de las figuras 
+seleccionadas. 
+- 
+Edit Selection Shadow Style:
+Edit Selection Shadow Style:
+Edit Selection Shadow Style:
+Edit Selection Shadow Style: Permite editar el estilo de sombras de las figuras 
+seleccionadas.

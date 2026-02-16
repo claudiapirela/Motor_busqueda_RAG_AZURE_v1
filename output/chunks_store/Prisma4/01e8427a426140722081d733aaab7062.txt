@@ -1,0 +1,41 @@
+DOC_ID: c56d63db2f7b4320447d
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v15.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v15.pdf
+PAGE: 53
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 01e8427a426140722081d733aaab7062
+
+---
+Boletín de nuevas funcionalidades de release 15 de Prisma 
+ 
+ 
+53 
+ 
+15.5.10 
+MEJORA EN MANO DE OBRA PREVISTA 
+Incluir fecha/hora desde y hasta y tiempo previsto en la opción de operarios previstos. Al 
+acceder a la opción de mano de obra cuando no está disponible el play and stop si existe 
+mano de obra prevista para el operario se mostrará un mensaje indicando si se desea 
+precargar la información de la mano de obra prevista. A partir de esta versión (11 y 
+reléase 15) los operarios previstos están también disponibles en offline. 
+15.5.11 
+SINCRONIZACIÓN CON PLAY&STOP EN MOBILE 
+En lo sucesivo es posible iniciar trabajos en OTs desde la web y finalizarlos en Mobile y 
+viceversa. 
+15.5.12 
+HERRAMIENTAS EN LAS OTS 
+Se han añadido dos nuevas opciones en el menú de las ordenes de trabajo para añadir y 
+eliminar herramientas previstas y herramientas utilizadas. Desde las herramientas 
+previstas hay una opción para acceder a herramientas utilizadas con los datos 
+precargados para poder crear la herramienta utilizada asociada. Opción solo disponible 
+por el momento en online. 
+15.6 MEJORAS EN PROCESOS DE WAREHOUSE 
+15.6.1 NUEVO PROCESO DE SALIDAS 
+Se ha añadido al menú principal un nuevo proceso de salidas disponible únicamente con 
+licencia de Warehouse que permite realizar salidas contra activo y contra OTs. 
+Se ha unificado el funcionamiento de los tres procesos de salidas (Activo, OT y nuevo 
+proceso) mostrando el selector de operarios que permite el filtrado, mostrando el stock 
+disponible por almacén/estante y organizando los campos en el mismo orden de 
+visualización y reporte.

@@ -1,0 +1,49 @@
+DOC_ID: 8530c5020b9dbaed5f40
+REL_PATH: Captor4/C_AQL Calidad. Muestreo por atributos AQL.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AQL Calidad. Muestreo por atributos AQL.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 80743b572c4a01a79205997af4d1d78c
+
+---
+2 
+ 
+INTRODUCCION 
+Este módulo de Captor opera según la “UNE-66020-1, Procedimientos de muestreo para 
+la inspección por atributos”. Se basan en el NCA (AQL), Nivel Aceptable de Calidad, que 
+es el nivel de calidad que representa la peor media tolerable del proceso cuando una 
+serie de lotes es enviada para muestreo de aceptación. Es un método estadístico de 
+control que, a partir de un número concreto de muestras, permite determinar la calidad 
+total de la producción con una calidad inicialmente definida. Estos planes de muestreo se 
+pueden aplicar, sin que constituya una limitación a la inspección de: 
+- 
+Elementos finales 
+- 
+Componentes / materias primas 
+- 
+Actividades 
+- 
+Materiales en proceso 
+- 
+Existencias en almacén 
+- 
+Operaciones de mantenimiento 
+- 
+Datos o registros 
+- 
+Procedimientos administrativos 
+ 
+Es de especial interés emplearlo en series continuas de lotes, es decir, series lo 
+suficientemente grandes que permitan aplicar las reglas que define esta norma. Estas 
+reglas proporcionan: 
+- 
+Una protección para el cliente cuando se detecte un deterioro en la calidad. 
+- 
+Un estímulo para reducir el coste de inspección cuando se consiga una buena 
+calidad de forma estable. 
+ 
+Estos muestreos se pueden emplear también para la inspección de lotes aislados, pero 
+en este caso, se recomienda al usuario que tome la precaución de consultar las curvas 
+características con el fin de buscar un plan que proporcione la protección adecuada.

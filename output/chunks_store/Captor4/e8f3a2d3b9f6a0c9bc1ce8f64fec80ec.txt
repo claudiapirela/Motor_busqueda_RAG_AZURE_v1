@@ -1,0 +1,23 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e8f3a2d3b9f6a0c9bc1ce8f64fec80ec
+
+---
+7 
+ 
+En la parte inferior de la ventana, podremos consultar la leyenda con la función de cada 
+icono. 
+ 
+ 
+Sí intentamos guardar un registro y tenemos algún dato incorrecto, posicionándonos sobre el 
+icono de “Prohibido” se devolverá un mensaje con el detalle del error. 
+ 
+ 
+Pulsando en la exclamación de la parte inferior derecha, se mostrará una columna indicando 
+donde se encuentra ese error. Y si pinchamos en el error, nos llevará a la pestaña donde se 
+encuentra ese error.

@@ -1,0 +1,36 @@
+DOC_ID: abe30f78c48326cec82f
+REL_PATH: Prisma4/P4_EXPLOTACION OT.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT.pdf
+PAGE: 17
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1b6ee7fb15573198da9a9fada4cf3509
+
+---
+16 
+ 
+INICIO Y FIN DE TRABAJOS (MARCAJES) 
+La principal característica de este método está basada en que el reporte se realiza en 
+tiempo real, es decir, en el momento del inicio y de la finalización del trabajo. Por tanto, 
+se precisa de una determinada infraestructura informática para poder realizar dicho 
+reporte sin necesidad de grandes desplazamientos. 
+Puede ser interesante que cuando se indique a Prisma que se va a comenzar o finalizar 
+un trabajo, el estado de la orden de trabajo cambie. 
+Prisma permite indicar en la pantalla de Estados de Ots el estado por defecto al iniciar 
+un trabajo y el estado por defecto al finalizar un Trabajo. 
+Estos estados no son exclusivos y solamente se aplican a los marcajes NO al reporte de 
+mano de obras desde Órdenes de Trabajo. 
+ 
+El proceso presenta la siguiente estructura: 
+Inicio del trabajo: 
+- 
+En primer lugar, será solicitada la validación de usuario del técnico de 
+Mantenimiento. 
+- 
+Una vez realizada esta validación insertaremos la orden de trabajo en la que se 
+comienza la intervención (en tiempo real, es decir, no a final de jornada/turno). 
+- 
+Finalizaremos el inicio haciendo clic en el botón situado en el extremo derecho 
+de la línea: ‘Iniciar trabajo’. 
+Es posible modificar la denominación de la OT y el activo previo inicio del trabajo.

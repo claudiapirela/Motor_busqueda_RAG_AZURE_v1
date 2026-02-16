@@ -1,0 +1,30 @@
+DOC_ID: d6f4a28eaf2681bc130a
+REL_PATH: Prisma4/P4_PRISMA MOBILE.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_PRISMA MOBILE.pdf
+PAGE: 49
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: cd02a0d725d026d6f76d18d72e0292fe
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+49 
+ 
+ 
+ Fecha y hora requerida: Fecha en la cual se requiere realizar la actividad solicitada 
+ Descripción/Texto: Este campo permite añadir un texto libre adicional a la solicitud 
+ “Crear” o “Crear con Imagen”: Al pulsar estos botones, se crea la nueva solicitud con 
+los datos indicados o se crea y accede a la misma para asociar imágenes (tomadas 
+con la cámara o de la memoria del dispositivo) 
+ 
+Creación de Solicitud de Trabajo 
+5.2.2.1 Detalle de la Solicitud de Trabajo 
+Nueva pantalla disponible desde la versión 11 y reléase 15 (2024) que muestra el detalle 
+de la solicitud y en la que se pueden configurar mediante la configuración mobile igual que 
+en el detalle de la OT los campos que se muestran y las opciones disponibles. Las opciones 
+disponibles son Convertir a OT, Rechazar, Imágenes y posicionar. 
+Esta pantalla es accesible desde Mis Solicitudes, desde Solicitudes Pendientes y también al 
+crear una nueva solicitud.

@@ -1,0 +1,43 @@
+DOC_ID: 765083da9bdf89c6a2f1
+REL_PATH: Captor4/C_QAS Calidad. Pautas de control.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_QAS Calidad. Pautas de control.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 24c8c9574d20c2aa5d531570fee685e5
+
+---
+7 
+ 
+En las normas de tipo medición el operario tendrá que realizar una serie de mediciones 
+sobre la referencia establecida, y esa medición la tendrá que reportar sobre el terminal 
+de planta. Cuando esta medición será introducida en el terminal, dependiendo de las 
+tolerancias que hayamos configurado previamente desde la parte web de la aplicación, 
+veremos que la casilla del terminal cambia de color. Si la medición es la correcta, la casilla 
+de la muestra se mostrará de color Verde. Si nos mantenemos dentro de las tolerancias 
+internas, el color será ámbar. Y si nos vamos de las tolerancias. 
+ 
+ 
+ 
+ 
+- 
+Tamaño de muestra
+Tamaño de muestra
+Tamaño de muestra
+Tamaño de muestra: : : : Indica el número de piezas sobre las que se quiere tomar la 
+medida o comprobar el atributo. Ej.
+Ej.
+Ej.
+Ej. Por cada turno medir las 5 primeras piezas 
+or cada turno medir las 5 primeras piezas 
+or cada turno medir las 5 primeras piezas 
+or cada turno medir las 5 primeras piezas 
+de la producción.
+de la producción.
+de la producción.
+de la producción. 
+ 
+CONFIGURACIÓN DE MEDICIONES 
+Para que podamos visualizar la pestaña de “medición” en pantalla, deberemos 
+seleccionar la opción de “medición” en el desplegable de “tipo de norma”.

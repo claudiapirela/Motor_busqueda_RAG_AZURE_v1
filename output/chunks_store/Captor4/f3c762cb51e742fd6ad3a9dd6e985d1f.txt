@@ -1,0 +1,78 @@
+DOC_ID: 9c4cf28154f99304519c
+REL_PATH: Captor4/C_SDK SDK Sisteplant development kit.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SDK SDK Sisteplant development kit.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f3c762cb51e742fd6ad3a9dd6e985d1f
+
+---
+3 
+ 
+En cualquiera de los casos es necesario comunicar a Sisteplant los cambios realizados, así 
+como los archivos que los incumben. Esto se debe a que en ciertas ocasiones se realizan 
+cambios en la aplicación que pueden necesitar reformar algún archivo a medida para que 
+éste siga funcionando correctamente. 
+En cuanto a nomenclatura, recomendamos renombrar los archivos modificados ya que 
+de modificarlos sobre el estándar a la hora de realizar una actualización estos se perderán 
+siendo sobrescritos por los nuevos archivos estándar. Ejemplos de nomenclatura 
+recomendada: 
+- 
+Para una pantalla
+pantalla
+pantalla
+pantalla, OT Completa
+OT Completa
+OT Completa
+OT Completa (WorkOrder.xui
+WorkOrder.xui
+WorkOrder.xui
+WorkOrder.xui), la nomenclatura recomendada 
+es WorkOrder.Custom.xui
+WorkOrder.Custom.xui
+WorkOrder.Custom.xui
+WorkOrder.Custom.xui 
+- 
+Para la lógica de la misma pantalla el archivo es WorkOrder.js
+WorkOrder.js
+WorkOrder.js
+WorkOrder.js, la nomenclatura es 
+WorkOrder.Custom.js
+WorkOrder.Custom.js
+WorkOrder.Custom.js
+WorkOrder.Custom.js 
+- 
+Para un informe
+informe
+informe
+informe, Impreso de Orden de Trabajo
+Impreso de Orden de Trabajo
+Impreso de Orden de Trabajo
+Impreso de Orden de Trabajo, (WorkOrderForm.rpx
+WorkOrderForm.rpx
+WorkOrderForm.rpx
+WorkOrderForm.rpx), 
+recomendamos utilizar WorkOrderForm.Custom.rpx
+WorkOrderForm.Custom.rpx
+WorkOrderForm.Custom.rpx
+WorkOrderForm.Custom.rpx 
+ 
+TRADUCIR STRING 
+Dentro de la carpeta Prisma/String, se encuentran los ficheros que hacen referencia a los 
+literales de prisma. Cambiando estos podemos cambiar los literales de la aplicación. 
+Esto puede ser útil si se desea tener la aplicación en otro idioma. 
+Para realizar este proceso, abrimos el Help Generator, y se selecciona la pestaña de 
+String. Así directamente seleccionando un campo que se encuentra en la parte izquierda 
+de la pantalla, se encuentran los literales que después aparecen en la aplicación Prisma. 
+Para realizar la traducción, tendremos que indicárselo al programa seleccionando la 
+opción, dentro de la barra de herramientas, modes
+modes
+modes
+modes-translator
+translator
+translator
+translator, y elegir el idioma que se 
+desea. Como ayuda a la hora de traducir, podremos pedirle al programa que nos indique 
+los campos que están vacíos o no tienen traducción. Esta ayuda se puede solicitar con la 
+opción Tool (que se encuentra en la barra de herramientas), Mark Blank Ítems.

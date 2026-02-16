@@ -1,0 +1,26 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 15
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c551ab20c5a3ba5f37f6d25d85c41eff
+
+---
+14 
+ 
+ 
+ 
+REPORTE DE CANTIDADES ASOCIADAS A UN LOTE 
+Existe la posibilidad de reportar cantidades / defectivo asociado a un lote determinado. 
+Esto permitirá asociar el defectivo a cada uno de los lotes producidos. 
+En el maestro de modos de trabajo se incluye la opción que indica que el registro de 
+cantidades de dicho puesto se va a realizar asociando dichas cantidades al lote. Aparece 
+un nuevo modo de registro de cantidades que complementa los dos existentes (asociadas 
+al turno o asociadas a tramo productivo) 
+ 
+ 
+En el terminal, se habilita una nueva opción en los lotes producidos en los puestos que 
+tenga el modo de trabajo configurado de esta manera. Esta opción permitirá el registrar 
+las cantidades / defectivos asociados a cada lote producido.

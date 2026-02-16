@@ -1,0 +1,38 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 24
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: ee5391dd336e16cbff8365e12d05851d
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+24 
+ 
+ 
+La sección de Valoración a su vez solo se divide en 2 columnas. 
+1. Actual  En esta columna se guardarán los datos correspondientes al mes actual. 
+2. Anterior  En esta columna, solo de consulta, se mostrarán los datos 
+correspondientes al mes anterior que tenga registro de objetivos. 
+ 
+Para guardar los cambios se usará el botón de guardar. 
+ 
+ 
+En caso de que se vaya a abandonar la pantalla sin guardar, la aplicación pedirá una 
+confirmación. 
+ 
+ 
+Para validar el objetivo ser usará el botón de validar. 
+ 
+Esto bloqueará todos los campos y mostrará el registro de objetivos en el Visor 
+Multiproyecto (GPI). 
+ 
+Para editar un objetivo validado se usará el botón Desvalidar que aparecerá en lugar 
+del de Validar. 
+ 
+ 
+ 
+También se tendrá la opción de exportar los objetivos registrados en el proyecto a 
+Excel, usando el botón Exportar a Excel, para ver la evolución del proyecto.

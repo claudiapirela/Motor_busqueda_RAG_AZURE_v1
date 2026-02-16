@@ -1,0 +1,42 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 35
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 28030e074f201fa7524016314bd1cb99
+
+---
+álculo anterior. Se 
+suele emplear cuando una determinada tiene infinidad de fases. 
+Opcionalmente, se puede introducir la siguiente información: 
+- 
+Jus
+Jus
+Jus
+Justificación mini parada
+tificación mini parada
+tificación mini parada
+tificación mini parada: Permite indicar el estado con el que se van a justificar 
+las mini-paradas. 
+- 
+Orden por defecto
+Orden por defecto
+Orden por defecto
+Orden por defecto: Permite indicar que, si algún puesto que emplee el modo de 
+trabajo en cuestión se quede sin orden de fabricación, introduzca la aquí indicada 
+automáticamente, de forma que nunca trabaje sin orden. 
+- 
+Fase por defecto
+Fase por defecto
+Fase por defecto
+Fase por defecto: Ídem al campo anterior. 
+- 
+Tener en cuenta la presencia de fases ficticias en lógicas de puesto
+Tener en cuenta la presencia de fases ficticias en lógicas de puesto
+Tener en cuenta la presencia de fases ficticias en lógicas de puesto
+Tener en cuenta la presencia de fases ficticias en lógicas de puesto: indica si las 
+fases ficticias activas en el puesto suman como presencia en el número de 
+órdenes o no. Con el check marcado se tiene en cuenta la presencia de la OF 
+Ficticia y el número correspondiente a las OFs en el puesto será 1.

@@ -1,0 +1,29 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 18
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6d237a69a61b0498e3de69d40689f395
+
+---
+17 
+ 
+INFORME DE ESTADOS DE GRUPOS DE PUESTOS POR OPERARIO 
+Obtiene la presencia de los operarios de mantenimiento para saber el tiempo de 
+intervención en una avería. 
+ 
+ 
+- 
+Se mostrará la siguiente información
+Se mostrará la siguiente información
+Se mostrará la siguiente información
+Se mostrará la siguiente información: Operario: Muestra el operario que estaba 
+en el puesto durante la duración del estado /Puesto: Puesto del estado /Fecha de 
+imputación: Fecha a la que imputamos el estado del puesto /Fecha 
+Entrada/Salida: Momento en el que el operario ha estado presente en el puesto 
+durante un estado /Tiempo: Duración de la presencia del operario /Estado: 
+Nombre del estado /Nota: Notas asociadas a los estados. 
+ 
+INFORME DE PIEZAS PRODUCIDAS POR GRUPOS DE PUESTO

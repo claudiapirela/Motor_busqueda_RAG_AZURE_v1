@@ -1,0 +1,54 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 30
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d6bae65c01b919614724ebca86e7a51e
+
+---
+29 
+ 
+- 
+Sólo turno actual de puesto
+Sólo turno actual de puesto
+Sólo turno actual de puesto
+Sólo turno actual de puesto: Check que permite indicar si únicamente queremos 
+que los dispositivos del grupo muestren información del turno actual. Este check 
+se utiliza en combinación con la ventana de tiempo, tomando el criterio más 
+restrictivo de ambos. Por ejemplo, si la ventana de tiempo tiene un valor de 60 
+minutos y el puesto que se visualiza por el dispositivo en cuestión ha cambiado 
+de turno hace 30 minutos, visualizaremos únicamente los últimos 30 minutos del 
+puesto; en cambio, para el mismo valor en la ventana de tiempo, si el puesto ha 
+cambiado de turno hace 90 minutos, visualizaremos información de los últimos 
+60 minutos. 
+- 
+Tiempo de cortesía (min)
+Tiempo de cortesía (min)
+Tiempo de cortesía (min)
+Tiempo de cortesía (min): Este campo sólo está disponible si activamos el check 
+anterior. Permite indicar el número máximo de minutos del turno anterior que 
+podremos visualizar en los dispositivos del grupo. 
+- 
+Duración T. de cortesía (min)
+Duración T. de cortesía (min)
+Duración T. de cortesía (min)
+Duración T. de cortesía (min): Campo únicamente disponible si activamos el check 
+anterior. Permite indicar el número de minutos del turno actual durante el que se 
+aplicará el tiempo de cortesía. 
+- 
+Margen de tiempo para mostrar turno anterior en gráficos de análisis (min)
+Margen de tiempo para mostrar turno anterior en gráficos de análisis (min)
+Margen de tiempo para mostrar turno anterior en gráficos de análisis (min)
+Margen de tiempo para mostrar turno anterior en gráficos de análisis (min): Es el 
+número de minutos que se tendrán en cuenta a la hora de determinar en el 
+terminal el turno sobre el que se mostrarán los datos en los informes de análisis 
+de turno. Al seleccionar desde el terminal cualquiera de estos informes, de cara a 
+obtener los datos a presentar se busca para cada puesto asociado al dispositivo 
+el turno que se haya cerrado más tarde a partir del intervalo entre los minutos 
+aquí indicados y la fecha actual. 
+ 
+DISPOSITIVOS 
+En este maestro, se puede gestionar toda la información relativa a los dispositivos de la 
+empresa que harán uso de Captor.

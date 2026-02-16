@@ -1,0 +1,56 @@
+DOC_ID: 999fa228c0590e97fa8f
+REL_PATH: Captor4/C_Ratios_Indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Ratios_Indicadores.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 51189a4bc5e5bc86d847a7b0d45c98ed
+
+---
+7 
+ 
+Para el cálculo de piezas tendremos en cuenta el parámetro GW_TIPOPIEZAOEE 
+Dependiendo del valor del parámetro tendremos en cuenta todas las piezas o solo las 
+piezas en marcajes productivos 
+ 
+CALIDAD 
+ 
+Calidad= Tiempo Efectivo de Valor Añadido / Tiempo Efectivo Operación 
+ 
+O lo que es lo mismo 
+ 
+ 
+ 
+ OF (Cantidad Piezas Buenas * Tiempo Unitario Estándar) 
+ Calidad = 
+ 
+_______________________________________________ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OF 
+OF 
+OF 
+OF (Cantidad Piezas Totales * Tiempo Unitario Estándar)
+(Cantidad Piezas Totales * Tiempo Unitario Estándar)
+(Cantidad Piezas Totales * Tiempo Unitario Estándar)
+(Cantidad Piezas Totales * Tiempo Unitario Estándar) 
+ 
+OEE 
+ 
+OEE(%) = 
+OEE(%) = 
+OEE(%) = 
+OEE(%) = [Disponibilidad(%) x Rendimiento(%) x Calidad(%)
+Disponibilidad(%) x Rendimiento(%) x Calidad(%)
+Disponibilidad(%) x Rendimiento(%) x Calidad(%)
+Disponibilidad(%) x Rendimiento(%) x Calidad(%)] / 10.000
+/ 10.000
+/ 10.000
+/ 10.000

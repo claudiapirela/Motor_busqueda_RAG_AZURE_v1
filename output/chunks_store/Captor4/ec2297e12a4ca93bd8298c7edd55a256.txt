@@ -1,0 +1,52 @@
+DOC_ID: 8530c5020b9dbaed5f40
+REL_PATH: Captor4/C_AQL Calidad. Muestreo por atributos AQL.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AQL Calidad. Muestreo por atributos AQL.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ec2297e12a4ca93bd8298c7edd55a256
+
+---
+4 
+ 
+SEVERIDAD DE DEFECTOS EN MUESTREO 
+Este maestro permite crear las severidades de defectos que se asociarán a cada nivel de 
+calidad y a cada NCA, como pueden ser: excluyente, crítico, mayor, menos… 
+ 
+ 
+- 
+Severidad de defecto en muestreo
+Severidad de defecto en muestreo
+Severidad de defecto en muestreo
+Severidad de defecto en muestreo: Se da de alta un código y una breve descripción 
+para la severidad que definamos. 
+- 
+Descripción
+Descripción
+Descripción
+Descripción: Se amplia la descripción si fuera necesario. 
+ 
+Para poder asignar a las severidades creadas sus respectivos niveles de calidad y NCA 
+(AQL), será necesario darle a “Insertar” y rellenar los campos de la tabla. Con esto se 
+consigue que en función de la severidad que se establezca para un producto, se les 
+exigirá, para los diferentes niveles de calidad, una calidad u otra. Por ejemplo, no será la 
+misma exigencia para un producto con severidad crítica que otro con excluyente. 
+- 
+Nivel de ca
+Nivel de ca
+Nivel de ca
+Nivel de calidad
+lidad
+lidad
+lidad: Indicar los niveles de calidad que van a formar parte de esta 
+severidad. 
+- 
+AQL:
+AQL:
+AQL:
+AQL: Nivel Aceptable de Calidad que se le va a exigir al nivel de calidad indicado. Un 
+AQL menor indica una mayor restricción. Este valor tiene ciertas restricciones: 
+o No puede haber dos asociaciones con el mismo nivel de calidad 
+o El valor AQL ha de ser uno de los existentes en las tablas de datos asociadas a 
+esta norma de calidad (UNE 66020-1)

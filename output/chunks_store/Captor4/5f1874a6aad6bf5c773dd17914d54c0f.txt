@@ -1,0 +1,108 @@
+DOC_ID: 9c4cf28154f99304519c
+REL_PATH: Captor4/C_SDK SDK Sisteplant development kit.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SDK SDK Sisteplant development kit.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5f1874a6aad6bf5c773dd17914d54c0f
+
+---
+10 
+ 
+SCREEN DESIGNER 
+Se utiliza para modificar las ventanas que aparecen en Prisma, entre otras cosas sirve 
+para añadir, ocultar y quitar campos. 
+La primera modificación que vamos a realizar el introducir el un logo en la aplicación, para 
+lo que simplemente incluiremos nuestro logo con el nombre de CustomLogo.gif en la 
+carpeta C:
+C:C:
+C:\Inetpub
+Inetpub
+Inetpub
+Inetpub\wwwroot
+wwwroot
+wwwroot
+wwwroot\Captor
+Captor
+Captor
+Captor\Images
+Images
+Images
+Images 
+Tenemos 2 tipos de archivo mediante los que se construyen las diferentes ventanas que 
+aparecen en Prisma. (xui
+xui
+xui
+xui y jsjsjsjs). 
+Estos archivos se guardan en la ruta: 
+C:
+C:C:
+C:\Inetpub
+Inetpub
+Inetpub
+Inetpub\wwwroot
+wwwroot
+wwwroot
+wwwroot\Captor
+Captor
+Captor
+Captor\DynamicPages
+DynamicPages
+DynamicPages
+DynamicPages dentro de cada una de las diferentes 
+carpetas (Equipment, WorkOrder, Resources…) 
+Cada vez que vayamos a modificar una de estas ventanas de Prisma es muy 
+recomendable hacer una copia de seguridad de esta con el fin de evitar futuros 
+problemas. En este caso seguiremos con el ejemplo anterior (con la tabla Asset) 
+ 
+Accederemos a la ruta 
+ C:
+C:C:
+C:\Inetpub
+Inetpub
+Inetpub
+Inetpub\wwwroot
+wwwroot
+wwwroot
+wwwroot\Captor
+Captor
+Captor
+Captor\DynamicPages
+DynamicPages
+DynamicPages
+DynamicPages\Equipment
+Equipment
+Equipment
+Equipment\Master
+Master
+Master
+Master 
+Haremos una copia del fichero Asset.xui 
+Asset.xui 
+Asset.xui 
+Asset.xui y lo llamaremos Asset.Custom.xui
+Asset.Custom.xui
+Asset.Custom.xui
+Asset.Custom.xui. 
+Deberemos indicar a Prisma el cambio realizado de modo que cuando accedamos a la 
+ventana de Equipos el programa lea el archivo Asset
+Asset
+Asset
+Asset.Custom.xui
+.Custom.xui
+.Custom.xui
+.Custom.xui. en vez del Asset.xui.
+Asset.xui.
+Asset.xui.
+Asset.xui. 
+Para ello abriremos Captor e iremos a Parametrizacion
+Parametrizacion
+Parametrizacion
+Parametrizacion\ Control de acceso
+Control de acceso
+Control de acceso
+Control de acceso\ Programas
+Programas
+Programas
+Programas\

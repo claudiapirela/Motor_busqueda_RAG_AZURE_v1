@@ -1,0 +1,53 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 81
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 443457975e04fdfc3953915e493761a7
+
+---
+80 
+ 
+ 
+- 
+Los permisos necesarios
+Los permisos necesarios
+Los permisos necesarios
+Los permisos necesarios para el usuario que suplanta la identidad de ASP.NET 
+son: 
+1. Sobre el sitio web los mismos permisos que tiene la cuenta de ASP.NET 
+2. Sobre la carpeta temporal de ASP.NET dentro del framework utilizado, 
+3. Ejemplo: 
+4. “C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\Temporary 
+ASP.NET 
+Files” es necesario que tenga permisos de lectura. 
+5. Este usuario se debe añadir al grupo de usuarios del equipo. 
+6. Además, debe tener permiso de lectura y ejecución a las carpetas compartidas 
+del “servidor de documentación” 
+ 
+- 
+Existen diferencias a la hora de imprimir y visualizar, siendo necesarios los 
+requisitos del punto anterior para imprimir, pero a la hora de visualizar 
+solamente es necesario que el ordenador cliente tenga acceso a la ruta donde se 
+encuentre el documento pudiendo ser incluso unidades de red. 
+- 
+Debemos tener en cuenta que para poder imprimir debemos elegir la opción de 
+“Enviar a: PDF” para después poder imprimir desde ese documento PDF. 
+- 
+Los ficheros PDF deben estar desprotegidos para que se puedan unir al pdf 
+generado desde Prisma. 
+- 
+De las entidades con documentos asociados se ha implementado la 
+funcionalidad en aquellas que tienen dentro de Prisma impresos propios, hasta 
+ahora son: 
+1. Libro de Normas 
+2. Libro de Gamas 
+3. Impreso de OT 
+4. Resumen Impreso de OT 
+5. Impreso de Pedido 
+ 
+UPLOAD DE DOCUMENTOS 
+Desde distintos procesos se permite subir documentos que irán ligados al registro 
+creado. Es necesario que el usuario tenga permisos de subir ficheros a nivel de rol.

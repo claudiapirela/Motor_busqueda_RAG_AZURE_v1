@@ -1,0 +1,25 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 22
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 97cea790f5b5dd35e341f208a956cfa4
+
+---
+21 
+ 
+GRAFICO COMPARADOR DE INDICADORES 
+Mediante este programa se pueden contrastar los resultados de dos indicadores 
+similares. El principal objeto es el de contrastar o evaluar la influencia de decisiones 
+(que se controlan por un primer indicador, por ejemplo, la inversión en Preventivos) 
+sobre la marcha de otros indicadores (en el ejemplo expuesto, los costes en Correctivo). 
+Los indicadores, como requisito, deben tener la misma entidad principal y secundaria 
+pues de otro modo no sería posible establecer comparativa alguna. 
+ 
+ 
+En el gráfico representado se muestra por una parte el coste mensual por unidad de 
+gestión (activo de un nivel determinado de la estructura) y el coste de preventivos. El 
+valor del primer indicador se representa según la escala de ordenadas y el del segundo 
+indicador se muestra con el diámetro del círculo representado.

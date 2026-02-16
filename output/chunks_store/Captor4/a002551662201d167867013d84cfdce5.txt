@@ -1,0 +1,37 @@
+DOC_ID: e30a6902c010efcd4f16
+REL_PATH: Captor4/C_RDR Lector de dispositivos remotos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_RDR Lector de dispositivos remotos.pdf
+PAGE: 16
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a002551662201d167867013d84cfdce5
+
+---
+15 
+ 
+La cantidad de valores correctivos que figuran en esta pestaña está directamente 
+relacionada con lo introducido en el fichero de configuración DataInterfaces.xml. 
+ 
+CONSOLA DE INFORMACION 
+En la parte inferior de la aplicación se ha habilitado un panel que muestra, a título 
+informativo, todas las acciones que va ejecutando la aplicación. En caso de que el proceso 
+de lectura falle o que el dato leído no presente el formato esperado mostrará (en rojo) el 
+error correspondiente. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Tlf. 946 021 200
+Internacional: +34 946 021 200 
+info@sisteplant.com 
+www.sisteplant.com 
+©SISTEPLANT 2019 Prisma, Captor, Promind e Itracker son marcas registradas de Sisteplant en España y otros países

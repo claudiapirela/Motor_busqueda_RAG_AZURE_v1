@@ -1,0 +1,32 @@
+DOC_ID: b5c8b4f0fe00e5bfc7de
+REL_PATH: Captor4/AN_Manual de Usuario.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\AN_Manual de Usuario.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 04709a436ff4b63e5fb77d3a506bb729
+
+---
+3 
+ 
+También podrán seleccionarse los usuarios de acceso a la aplicación (uno por licencia) y configurar 
+cada uno de ellos. Si usted dispone de más de una licencia, podrá configurar cada uno de ellos. 
+Una de las configuraciones posibles es la Cultura (idioma) del usuario. 
+ 
+ 
+LICENCIAS 
+El cliente también puede cambiar los datos de su licencia para aportar a Sisteplant una 
+información más precisa a la hora de necesitar establecer un contacto con la empresa (personas 
+de contacto, teléfonos, emails…). 
+ 
+ 
+En la pestaña de activo
+activo
+activo
+activo podremos ver las diferentes licencias de las que dispongamos y las 
+diferentes versiones de cada una de ellas. 
+ 
+ 
+Cuando seleccionemos el botón del esquema, veremos la estructura de todas nuestras licencias 
+y podremos seleccionarla para consultarlas en cualquier momento.

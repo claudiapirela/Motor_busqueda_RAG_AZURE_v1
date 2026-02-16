@@ -1,0 +1,95 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a58d6213def9ef6d9c626c79ca5b2883
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+3. 
+Funciones de los iconos principales 
+ 
+ 
+En las diferentes barras de herramientas del sistema aparecen iconos con una funcionalidad 
+determinada. Normalmente, es posible realizar estas mismas funciones pulsando una tecla de 
+funciones determinada del teclado del ordenador, o bien a través de la barra de menú. 
+ 
+Los principales iconos del sistema y su funcionalidad aparecen descritos a continuación: 
+ 
+Icono
+Descripción
+ 
+INTRO 
+ 
+Acepta la información introducida 
+ 
+Salvar/Contabilizar 
+ 
+Graba la información introducida si las validaciones son correctas 
+ 
+ 
+Hacia atrás 
+ 
+Regresa a la pantalla anterior 
+ 
+Salir 
+ 
+Sale de la transacción 
+ 
+Cancelar 
+ 
+ 
+Cancela la operación y regresa a la pantalla anterior 
+ 
+Imprimir 
+ 
+Imprime el listado/pantalla 
+ 
+Buscar 
+ 
+Buscar concepto 
+ 
+Avanzar/retroceder 
+página 
+ 
+ 
+Primera página / Retroceder página / Avanzar página / Última 
+página 
+ 
+Ayuda 
+ 
+Información referente al campo seleccionado 
+ 
+Página a la izquierda / 
+derecha 
+ 
+ 
+Mover la página a la izquierda/derecha 
+ 
+Ejecutar 
+ 
+Ejecución de la operación, programa, etc. 
+ 
+ 
+Copiar
+ 
+Copiar el elemento/campo seleccionado

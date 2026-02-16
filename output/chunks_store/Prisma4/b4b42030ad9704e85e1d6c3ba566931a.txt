@@ -1,0 +1,26 @@
+DOC_ID: 782b470b513b2e5b2b9b
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v14.pdf
+PAGE: 50
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b4b42030ad9704e85e1d6c3ba566931a
+
+---
+50 
+ 
+18.4 MEJORAS DE CONFIGURACIÓN Y EXPERIENCIA DE USUARIO 
+18.4.1 TÍTULOS E ICONOS ASOCIADAS A OPCIONES GENERALES Y DE LA OT 
+Se han añadido los títulos en los botones de la barra inferior. También se ha cambiado el 
+aspecto de los menús que contienen opciones extra en Activos y OTs, para asociarles un 
+icono a cada opción. Además, ahora se puede configurar el orden en el que aparecen los 
+botones en la aplicación mediante la “Configuración Mobile”. 
+ 
+ 
+Versión 9 
+ 
+ 
+ 
+ 
+ Versión 10

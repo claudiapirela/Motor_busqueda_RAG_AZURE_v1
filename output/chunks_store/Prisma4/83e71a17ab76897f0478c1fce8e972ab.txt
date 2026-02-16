@@ -1,0 +1,19 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 83e71a17ab76897f0478c1fce8e972ab
+
+---
+4 
+ 
+ESTRUCTURA DE FICHEROS 
+ESTRUCTURA DE CARPETAS 
+Prisma es una aplicación web, de tal forma que podemos conectarnos a la aplicación 
+desde cualquier equipo con conexión a Internet. 
+Al crear un sitio web en la aplicación de PRISMA, se crean una serie de carpetas; que 
+analizamos a continuación: 
+Este es el aspecto que presenta el sitio web creado:

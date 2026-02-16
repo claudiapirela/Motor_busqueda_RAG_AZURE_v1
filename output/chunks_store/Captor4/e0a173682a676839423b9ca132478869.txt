@@ -1,0 +1,57 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 50
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e0a173682a676839423b9ca132478869
+
+---
+08/10/2021 
+ 
+ 
+ 
+49 
+ 
+OTRAS LIBRERIAS 
+En este apartado, se van a comentar brevemente el resto de las librerías de las que se 
+puede hacer uso a la hora de realizar diseños de láminas. 
+La única funcionalidad de estas librerías es la de proporcionar elementos gráficos a las 
+láminas que ayuden a una mayor comprensión de estas. 
+Las librerías adicionales que encontramos en el diseñador de láminas son las siguientes: 
+- 
+Basic Shapes: Proporciona un conjunto de figuras geométricas. 
+- 
+Brainstorming Shapes: Proporciona una variedad de objetos de carácter 
+informativo, como son interrogaciones y exclamaciones, alertas, relojes y figuras 
+de calendario. 
+- 
+Connector Shapes: Proporciona una variedad de elementos de conexión que se 
+pueden utilizar entre dos objetos. 
+- 
+Flow Charting Shapes: Incorpora figuras normalmente utilizadas en diagramas de 
+flujo de información, como las utilizadas para representar procesos, momentos 
+de decisión y almacenes de datos. 
+- 
+Symbol Shapes: Al igual que la librería Brainstorming Shapes, incorpora una 
+variedad de figuras de carácter informativo, como símbolos de peligrosidad y 
+radioactividad. 
+- 
+Electrical Symbol Shapes: Proporciona un conjunto de figuras representativas de 
+elementos eléctricos, como son la conexión a tierra, los diodos o las resistencias. 
+- 
+Flags Shapes: Incorpora un conjunto de banderas representativas de varios 
+países. 
+- 
+Floor Plan Shapes: Proporciona una variedad de figuras normalmente utilizadas 
+en el diseño de planos. 
+- 
+Network Shapes: Incorpora un conjunto de figuras representativas de elementos 
+informáticos y de conexión a redes, como son impresoras, móviles y módems. 
+- 
+Simple Network Shapes: Librería similar a la anterior que proporciona figuras algo 
+más simples que la anterior. 
+- 
+Traffic Signs Shapes: Incorpora una variedad de figuras representativas de señales 
+de tráfico.

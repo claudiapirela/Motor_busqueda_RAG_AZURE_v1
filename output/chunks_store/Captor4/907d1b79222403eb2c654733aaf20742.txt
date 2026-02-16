@@ -1,0 +1,46 @@
+DOC_ID: 648e47883afd52b11154
+REL_PATH: Captor4/C_TKG Tracking de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TKG Tracking de planta.pdf
+PAGE: 28
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 907d1b79222403eb2c654733aaf20742
+
+---
+27 
+ 
+Las pestañas de esta ventana son análogas a las que se muestran y detallan en los 
+trackings anteriores. 
+No tenemos más que pinchar sobre los operarios que queramos, sin necesidad de hacer 
+uso de la tecla Control, y pulsar el botón Selección Registros… en el momento en que 
+hayamos seleccionado los operarios deseados. Tras esto, volveremos a la pantalla de la 
+aplicación en la que nos encontrábamos antes de acceder a esta ventana. 
+- 
+Todos
+Todos
+Todos
+Todos: Al activar esta opción, el sistema seleccionará automáticamente todos los 
+operarios que estén almacenados en base de datos para su monitorización. 
+Por último, el botón Lanzar es el encargado de ejecutar el lanzamiento del tracking. Si se 
+ha especificado alguno de los datos anteriores con un formato incorrecto, se mostrará 
+un aviso en la parte inferior de la aplicación al pulsar este botón para la corrección de la 
+información correspondiente y, no se lanzará ningún tracking, por el momento. Además, 
+si el número de operarios a mostrar es superior a 80, se mostrará un mensaje de alerta 
+indicando que se deben acotar más filtros y permitiendo, de manera opcional, truncar los 
+operarios a mostrar a los primeros 80. 
+En la parte superior izquierda podemos ver dos campos selectores, Desde fecha y Hasta 
+fecha, en el que se muestra el rango de fechas y horas del cual se muestra información, 
+al igual que en los trackings anteriores. La diferencia máxima entre ambas fechas sólo 
+puede ser de un mes y la mínima de una hora. Además, el sistema editará en todo 
+momento la fecha que no esté siendo editada para que se ajuste a los límites. 
+Junto a dichos campos, disponemos de los mismos botones que en los trackings 
+anteriores. 
+El funcionamiento del área de visualización también es similar al de los trackings previos: 
+mostrará una línea despegable por cada operario especificado. 
+En la parte izquierda, al igual que antes, se visualizan dos columnas: la primera 
+incorporará, cuando corresponda, un combo desplegable (símbolo +) con información 
+relativa al operario, además del código de operario que se podrá visualizar en primera 
+instancia; y la segunda únicamente proporcionará la denominación de dicho operario. A 
+la derecha de esta descripción se podrá visualizar la sucesión de presencias en las que ha 
+incurrido el operario durante el rango de fechas establecido.

@@ -1,0 +1,67 @@
+DOC_ID: bd3ec6015b380f181160
+REL_PATH: Prisma4/P4_INTRODUCCION.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_INTRODUCCION.pdf
+PAGE: 24
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1db6a57a202cc01d945451792d880463
+
+---
+23 
+ 
+El universo de operadores disponibles para especificar en un filtro y su significado serán: 
+- 
+=  El campo especificado deberá ser idéntico al valor indicado por el usuario. 
+- 
+! =  El campo del registro deberá ser diferente al valor indicado por el usuario. 
+- 
+<  El campo deberá ser menor que el valor. 
+- 
+>  El campo deberá ser mayor que el valor. 
+- 
+<=  El campo deberá ser menor o igual que el valor. 
+- 
+>=  El campo deberá ser mayor o igual que el valor. 
+- 
+Fecha>=<: El campo (de tipo Fecha) será mayor, igual o menor que el valor. 
+- 
+(No) Contiene: El campo contendrá (o no) el valor introducido. 
+- 
+Comienza por/Acaba por
+Comienza por/Acaba por
+Comienza por/Acaba por
+Comienza por/Acaba por 
+- 
+No Comienza por / No Acaba en
+No Comienza por / No Acaba en
+No Comienza por / No Acaba en
+No Comienza por / No Acaba en 
+- 
+(No) Es Nulo
+(No) Es Nulo
+(No) Es Nulo
+(No) Es Nulo: El campo (no) se encontrará vacío. 
+- 
+! =
+! =
+! =
+! =<> Columna
+<> Columna
+<> Columna
+<> Columna: Permitirá la comparación con otro campo de la misma tabla. Ej. 
+En la entidad de artículos (o materiales) y sobre la tabla principal de dicha 
+entidad, se podría definir la búsqueda: Stock disponible <Punto de Pedido> 
+- 
+Operadores lógicos 
+Operadores lógicos 
+Operadores lógicos 
+Operadores lógicos Y/O
+Y/O
+Y/O
+Y/O  Las condiciones podrán ligarse a través de los 
+operadores Y/O, donde el operador Y supondrá el cumplimiento de todas y cada 
+una de las condiciones, mientras que el operador O implicará el cumplimiento 
+de alguna de las condiciones. Para priorizar unas condiciones sobre otras se 
+podrán utilizar los paréntesis, ya que la operación Y será prioritaria sobre la O si 
+no se introdujesen dichos paréntesis.

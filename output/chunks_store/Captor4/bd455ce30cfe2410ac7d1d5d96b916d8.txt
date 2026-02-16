@@ -1,0 +1,25 @@
+DOC_ID: e30a6902c010efcd4f16
+REL_PATH: Captor4/C_RDR Lector de dispositivos remotos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_RDR Lector de dispositivos remotos.pdf
+PAGE: 15
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: bd455ce30cfe2410ac7d1d5d96b916d8
+
+---
+14 
+ 
+Una vez que la tabla esté completa se pulsa el botón Exportar al Terminal y se rellenará 
+el autocontrol en el terminal CAPTOR. Ahora los datos de la tabla están presentes en el 
+terminal, como se muestra en la siguiente figura. 
+ 
+ 
+PESTAÑA INTERFACES 
+Esta pestaña está relacionada con los factores correctivos configurados en el fichero 
+DataInterfaces.xml. En esta pestaña aparecerá una entrada por cada uno de los interfaces 
+de este fichero. En cada entrada se publica la descripción del interfaz y en caso de que 
+presente factores correctivos aparecerá una tabla para facilitar su edición. A 
+continuación, se muestra el panel de interfaz para las interfaces “EspesorB” y 
+“CALCESPMED”, que corresponden a una interfaz física y a una calculada 
+respectivamente.

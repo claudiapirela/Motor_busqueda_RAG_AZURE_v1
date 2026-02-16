@@ -1,0 +1,21 @@
+DOC_ID: a498954bd82345d31064
+REL_PATH: Captor4/C_Extracción de datos Captor para la explotación.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Extracción de datos Captor para la explotación.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: af06853ca07c7d9021e7f2e4a7eb5218
+
+---
+10 
+ 
+TAREAS A REALIZAR EN EL SERVIDOR DE CAPTOR 
+1- En el servidor, hay que crear la carpeta sobre la que se ha configurado que se van 
+a exportar los archivos 
+ 
+ 
+ 
+2- En caso de que se quiera que los archivos exportados puedan ir de una carpeta a 
+otra de Captor hay que realizar una tarea programa en el servidor con el 
+programa Programador de tareas de Windows:

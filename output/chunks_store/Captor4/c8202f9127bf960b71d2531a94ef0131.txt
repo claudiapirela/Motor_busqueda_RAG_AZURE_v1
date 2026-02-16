@@ -1,0 +1,34 @@
+DOC_ID: 648e47883afd52b11154
+REL_PATH: Captor4/C_TKG Tracking de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TKG Tracking de planta.pdf
+PAGE: 45
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c8202f9127bf960b71d2531a94ef0131
+
+---
+44 
+ 
+- 
+Denom. Subconjunto
+Denom. Subconjunto
+Denom. Subconjunto
+Denom. Subconjunto: La denominación del subconjunto. Este campo sólo será 
+visible para puestos con subconjuntos. 
+ 
+ 
+EDICION OFFLINE DE ESTADOS DE GOLPES 
+Para acceder a la edición de estados habrá que seleccionar un puesto y acceder a través 
+del menú de la parte superior de acciones. O si no a través del menú contextual de 
+acciones que se despliega en la parte del grid al hacer clic con el botón derecho sobre 
+una fila de puesto. 
+ 
+ 
+ 
+El editor permite la edición de golpes en un puesto por turno de puesto. En la cabecera 
+indicará qué puesto se está editando y se mostrará también cual es el turno actual siendo 
+editado. Los botones y el combo de la cabecera permitirán la navegación sólo entre los 
+turnos que son visibles (aunque sean parcialmente visibles) entre las fechas del Gantt. 
+Una vez seleccionado el rango de tiempo a editar, se mostrará una pantalla de edición 
+con las siguientes opciones:

@@ -1,0 +1,31 @@
+DOC_ID: 765083da9bdf89c6a2f1
+REL_PATH: Captor4/C_QAS Calidad. Pautas de control.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_QAS Calidad. Pautas de control.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 770fae23bfdf44a291ff2b32ad722988
+
+---
+5 
+ 
+Antes de comenzar con la explicación de cada campo de los autocontroles en captor, 
+veremos de que campos se compone un autocontrol: 
+- 
+En primer lugar, crearemos el autocontrol. 
+- 
+En segundo lugar, un autocontrol se compone de diferentes versiones. Pero de 
+todas esas versiones solamente podrá estar activa 1. 
+- 
+Dentro de la versión operativa tendremos diferentes niveles. Los niveles nos 
+servirán para poder dividir los diferentes procesos de la pauta de control. 
+- 
+Por último, dentro del nivel introduciremos las diferentes normas. Las normas son 
+cada una de las acciones que tendremos que realizar dentro del autocontrol. 
+ 
+ 
+INSTRUMENTOS DE MEDICION 
+En este campo daremos de alta los diferentes instrumentos con los que vamos a realizar 
+las mediciones en las pautas de control. Este dato irá adjunto posteriormente al 
+autocontrol.

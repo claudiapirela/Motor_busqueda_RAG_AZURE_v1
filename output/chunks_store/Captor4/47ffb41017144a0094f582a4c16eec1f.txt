@@ -1,0 +1,52 @@
+DOC_ID: b0fa4e96925a98811976
+REL_PATH: Captor4/C_Instalación Pre-requisitos y Terminal CaptoR4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Instalación Pre-requisitos y Terminal CaptoR4.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 47ffb41017144a0094f582a4c16eec1f
+
+---
+4 
+ 
+o Haga clic en Aceptar. 
+o Si se le solicita que reinicie el equipo, haga clic en Aceptar para completar la 
+instalación. 
+ 
+Windows Server
+Windows Server
+Windows Server
+Windows Server 2008 R2
+2008 R2
+2008 R2
+2008 R2 
+Para instalar Message Queue Server en Windows Server 2008 R2 
+- 
+Haga clic en Inicio, seleccione Programas y Herramientas administrativas, y, 
+después, haga clic en Administrador de servidores para ver el Administrador de 
+servidores. 
+- 
+Haga clic en Agregar características para iniciar el Asistente para agregar 
+características. 
+- 
+Expanda MSMQ, Servicios de MSMQ y, a continuación, active las casillas de las 
+características de Message Queue Server que desea instalar. 
+- 
+Haga clic en Siguiente y, después, en Instalar. 
+- 
+Si se solicita que reinicio el equipo, haga clic en Aceptar para completar la 
+instalación. 
+ 
+CONFIGURACIÓN DEL MSDTC (WINDOWS 2000 / XP) 
+Ejecutar el archivo MSDTC_SETTINGS.VBS ó bien manualmente desde: 
+Para Windows 2000/2003 Server/XP:
+Para Windows 2000/2003 Server/XP:
+Para Windows 2000/2003 Server/XP:
+Para Windows 2000/2003 Server/XP: 
+- 
+Panel de control/Herramientas administrativas/Servicios de componentes 
+- 
+Expanda Servicios de componentes, expanda equipos, expanda Mi PC, expanda el 
+Administrador de transacciones distribuidas, haga clic con el botón secundario del 
+mouse en Local DTC y, a continuación, haga clic en Propiedades.

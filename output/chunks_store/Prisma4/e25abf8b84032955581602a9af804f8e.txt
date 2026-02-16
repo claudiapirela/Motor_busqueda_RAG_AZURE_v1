@@ -1,0 +1,40 @@
+DOC_ID: 784015bb87ae161c22f3
+REL_PATH: Prisma4/P4_SISTEPLANT IMPORT.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SISTEPLANT IMPORT.pdf
+PAGE: 16
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e25abf8b84032955581602a9af804f8e
+
+---
+15 
+ 
+Debemos tener en cuenta a la hora de modificar registros que el campo que dejemos 
+en blanco se sobrescribirá al dato anterior, es decir, si tenemos ya grabado el registro 
+“ACT009” en nuestra base de datos con denominación “Activo 009” y ubicación “Piso 
+1º” y volvemos a cargar la hoja de activos, introducimos el código “ACT009” y 
+modificamos la denominación a “Activo código 009” y dejamos la ubicación en blanco, 
+esta última se borrará, no respectando el dato anterior. Sin embargo, si modificamos la 
+ubicación y dejamos en blanco la denominación nos devolverá un error porque este 
+campo es obligatorio y no se puede dejar en blanco. 
+La recomendación en estos casos es dejar única y exclusivamente los campos a 
+modificar, eliminando por completo las columnas a dejar intactas. 
+Ej. Para cambiar la Denominación del Activo la hoja debería quedar así: 
+ 
+ 
+De esta manera, solo se modificarán las columnas de la hoja Excel 
+ 
+RECOMENDACIONES 
+- 
+Observar la pantalla de Prisma antes de rellenar la hoja Excel para saber los 
+datos que se deben introducir. 
+- 
+Prisma posibilita incorporar mucha información a todos los elementos con los 
+que se va a trabajar. Es recomendable conocer e introducir solamente 
+información que aporte valor. 
+- 
+Prisma es una herramienta dinámica y flexible que permite aumentar la 
+información y el detalle de los elementos de análisis, por lo que se recomienda 
+que se vaya modelizando a lo largo del tiempo de acuerdo con las necesidades 
+que surjan en cada momento.

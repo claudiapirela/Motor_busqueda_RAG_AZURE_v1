@@ -1,0 +1,19 @@
+DOC_ID: 1b8b6b149819633aad8f
+REL_PATH: Prisma4/P4_ANALISIS DE RESULTADOS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ANALISIS DE RESULTADOS.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2b5b8c8aa8e30fd4d73d545cfabad113
+
+---
+4 
+ 
+EVOLUCIÓN DE PRECIOS POR FAMILIA .......................................................................... 59 
+LANZAMIENTO INFORME PARAMETRIZADOS PRISMA.................................................. 59 
+GENERAR INFORMES ....................................................................................................... 59 
+INFORMES RESUMEN ...................................................................................................... 62 
+INFORMES PARAMETRIZADOS ........................................................................................ 63 
+EVENTOS, INDICADORES Y OBJETIVOS ............................................................................... 63 
+ANALISIS EVENT TRACK ................................................................................................... 63

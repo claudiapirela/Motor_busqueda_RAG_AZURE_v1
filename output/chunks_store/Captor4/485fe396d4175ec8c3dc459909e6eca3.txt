@@ -1,0 +1,39 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 485fe396d4175ec8c3dc459909e6eca3
+
+---
+08/10/2021 
+ 
+ 
+ 
+10 
+ 
+En el momento en que introduzcamos un carácter en el campo Name de la ventana New 
+sheet…, se habilitará el botón Ok. Cuando hayamos rellenado el nombre, pulsamos sobre 
+dicho botón y aparecerá una lámina para que podamos comenzar el diseño. 
+ 
+ 
+Además, en la parte inferior izquierda, aparece una pantalla que proporciona una vista 
+más general de la plantilla y que permite también acercar o alejar la lámina, cosa que 
+haremos a lo largo del diseño en función de nuestras necesidades. 
+Como se ha comentado, en la parte izquierda, disponemos de una serie de librerías con 
+elementos e iconos que se pueden utilizar a lo largo del diseño. Aunque pueda parecer 
+que únicamente disponemos de las librerías de objetos Captor, objetos de Posición de 
+Útiles y objetos básicos, podemos hacer uso de la línea de botones que encontramos 
+entre el botón correspondiente a esta última librería y la pantalla general de la lámina 
+para acceder al resto de librerías. 
+De todas las librerías disponibles, existen dos que pertenecen al modelo Captor: 
+- 
+Captor Shapes: Proporciona objetos para la obtención y representación de 
+información del modelo Captor. 
+- 
+Workplace Tool Position Selection Shapes: Proporciona un conjunto de figuras 
+que permiten la selección de posiciones de útiles. 
+Para poder hacer uso de un objeto, tenemos que seleccionar el objeto deseado de la 
+librería correspondiente y arrastrarlo hacia la lámina.

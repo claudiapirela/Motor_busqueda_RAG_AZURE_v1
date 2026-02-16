@@ -1,0 +1,29 @@
+DOC_ID: 782b470b513b2e5b2b9b
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v14.pdf
+PAGE: 61
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d807f66b93b2d86ca8efc07e203a9472
+
+---
+61 
+ 
+ 
+18.6.9 EDICIÓN DEL ESTADO, TIPO DE HORA Y OBSERVACIONES DESDE EL INICIO DE 
+OTRA OT 
+Esta mejora aplica a los clientes que tengan parametrizado el reporte del inicio y fin en 
+tiempo real (disponible a través de Prismanet o Captura). 
+Hasta ahora, aquellos que tienen en su configuración Mobile el requerimiento de alguna 
+de estas informaciones al término de la intervención (Estado, Tipo de Hora u 
+Observación), tenían que finalizar la OT desde la misma OT o desde la consulta de trabajos 
+en ejecución. 
+A partir de esta versión es posible iniciar un trabajo estando otro iniciado. Desde la OT a 
+iniciar, y pulsando en el botón ‘play’ se notificará que existe otro trabajo a finalizar (si no 
+fuera requerida la información según la configuración Mobile, el comportamiento será el 
+mismo que en versiones anteriores, es decir, se detendrá el trabajo en curso y se iniciará 
+el nuevo trabajo). En caso de confirmar su finalización, aparecerá una tarjeta o formulario 
+requiriendo la información necesaria según la configuración aplicada al usuario. 
+De este modo se reducen el número de operaciones a realizar para pasar de una OT a 
+otra.

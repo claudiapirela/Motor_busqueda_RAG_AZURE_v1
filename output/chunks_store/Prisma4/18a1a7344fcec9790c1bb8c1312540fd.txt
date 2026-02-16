@@ -1,0 +1,28 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 96
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 18a1a7344fcec9790c1bb8c1312540fd
+
+---
+95 
+ 
+Ej. 
+Cantidad registrada en PRISMA para Artículo A01 = 20 uds 
+Cantidad real por inventario para Artículo A01 = 25 uds 
+Cantidad en PRISMA una vez descargada la pistola = 25uds, además se ha creado un 
+ajuste positivo de +5 uds 
+ 
+ 
+INSTALACION IMPRESORA ETIQUETAS 
+La instalación se realizará como cualquier otra impresora (CD de instalación o paquete 
+descargado a través de la web). 
+El único requisito es que una vez instalada se configure el papel de salida según 
+dimensiones de etiqueta: 5x10cm, 5x2,5cm... 
+ 
+INSTALACION IMPORTADOR PRISMA 
+La instalación se llevará a cabo por Sisteplant al adquirir el módulo de importación de 
+datos desde pistola de código de barras.

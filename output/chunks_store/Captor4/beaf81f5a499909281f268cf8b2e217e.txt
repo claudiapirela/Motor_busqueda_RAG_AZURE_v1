@@ -1,0 +1,38 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 39
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: beaf81f5a499909281f268cf8b2e217e
+
+---
+08/10/2021 
+ 
+ 
+ 
+38 
+ 
+WORKPLACE AREA HIGHLIGHTER 
+Se puede configurar en ella el tipo de búsqueda al que hace referencia, al arrastrar la 
+figura a la lámina carga lo siguiente: 
+ 
+ 
+Al desplegar Highlight actions se selecciona el tipo de búsqueda al que hará referencia la 
+figura: 
+- 
+Production: Cuando se clique este botón se seleccionarán los puestos que tengan 
+en ese momento su estado de tipo productivo- 
+- 
+Stop: Cuando se clique este botón se seleccionarán los puestos que tengan en ese 
+momento su estado de tipo NO productivo. 
+- 
+States / References / Workers: Cuando se clique en cualquera de los botones se 
+abrirá una ventana emergente en la que aparecerán todos los estados / 
+referencias / operarios (dependiendo de la acción que se haya seleccionado) que 
+estén actualmente en la lámina se podrá seleccionar uno o varios de estos 
+registros: 
+ 
+Al darle al ok seleccionaría los puestos que cumplan esas condiciones (en el ejemplo del 
+panatallazo que tengan esas referencias)

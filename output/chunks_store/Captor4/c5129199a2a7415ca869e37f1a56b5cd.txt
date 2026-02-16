@@ -1,0 +1,34 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 22
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c5129199a2a7415ca869e37f1a56b5cd
+
+---
+21 
+ 
+El grid de Grupos de OF/Fases además de mostrar todas los Grupos OFs que no se estén 
+produciendo en el puesto, mostrará también las OFs que se estén produciendo en el 
+puesto pero en cabezales distintos de los seleccionados, es decir, en el pantallazo 
+superior si el Grupo de OF ‘G06-2’ está actualmente produciéndose en el cabezal ‘2’, será 
+candidata a entrar también en el cabezal ‘4’ del mismo puesto por lo que seguirá 
+mostrándose en el grid. Si lo añadimos también al cabezal ‘4’ el Grupo dejará de 
+visualizarse. 
+Al pulsar el botón ‘Añadir el Grupo de OF/Fases al puesto’ se mostrará un mensaje con la 
+OF/Fases pertenecientes al Grupo de OFs (descartando la completadas que no se 
+añadirán al puesto) que van a entrar en los puestos a los que van dirigidas. 
+En el pantallazo introducimos el Grupo ‘G06-2’ en los cabezales ‘2’, ‘3’ y ‘4’ del puesto 
+‘1.4’. En caso de haber otras OF/Fases que vayan a otros puestos (de los que 
+desconocemos si tienen cabezales o no) se descartarán ya que no podemos saber a qué 
+cabezales dirigir las OF/Fases. Las OF/Fases de los Grupos de OF/Fases irán dirigidas al 
+mismo puesto desde el que añadimos el Grupo de OF/Fases. 
+La salida de grupos de OF/Fases en puestos con cabezales es similar a la salida de 
+OF/Fases de puestos con cabezales. 
+ 
+Al seleccionar un Grupo de OF/Fases y darle al botón ‘Quitar de puesto y cambiar de 
+estado’ o ‘Quitar de puesto’ al igual que a la entrada nos mostrará un mensaje indicando 
+qué OF/Fases van a salir de qué puestos y cabezales. En el ejemplo superior sacaríamos 
+el grupo ‘G-06’ del puesto ‘1.4’, de los cabezales ‘2’ y ‘3’.

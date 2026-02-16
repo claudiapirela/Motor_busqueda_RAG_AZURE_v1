@@ -1,0 +1,30 @@
+DOC_ID: e30a6902c010efcd4f16
+REL_PATH: Captor4/C_RDR Lector de dispositivos remotos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_RDR Lector de dispositivos remotos.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7694a6fc714d9cc9dd6cc497e6b494a0
+
+---
+4 
+ 
+Mediante este fichero se le indica a Captor el nombre del ejecutable que debe lanzar al 
+pulsar el botón (readerExecutable) y el directorio de trabajo donde se encuentran los 
+ficheros que necesita la aplicación (readerWorkingDirectory). El ejecutable se encuentra 
+en el mismo directorio donde esté la aplicación “Terminal Captor”. En este ejemplo el 
+atributo readerWorkingDirectory apunta a un directorio local, aunque en explotación 
+debería apuntar a una carpeta pública en red donde se encuentren los ficheros de 
+configuración DataInterfaces.xml y “NombrePC”.xml. 
+ 
+APP.CONFIG 
+Este fichero da detalles generales de la configuración de la aplicación. Indica la url del 
+servidor (WebServerUrl), la compañía (Company) y el modo de lectura (Device Reader 
+Moder). 
+ 
+ 
+DATAINTERFACES.XML 
+Para explicar con mayor claridad la configuración de los dos siguientes ficheros vamos a 
+basarnos en un autocontrol concreto. Pongámonos en el caso de un autocontrol llamado 
+PRUEBAESPESORBOR.

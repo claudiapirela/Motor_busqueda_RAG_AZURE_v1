@@ -1,0 +1,77 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 78
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: eda131b1e67c924545f2dc2f3c4e9770
+
+---
+77 
+ 
+- 
+Hora inicio
+Hora inicio
+Hora inicio
+Hora inicio: Campo asociado al check anterior y deshabilitado por defecto; en caso 
+de activar el check anterior, se habilitará. 
+- 
+Desplazamiento sobre fase maestra
+Desplazamiento sobre fase maestra
+Desplazamiento sobre fase maestra
+Desplazamiento sobre fase maestra: Campo habilitado por defecto y que se 
+deshabilita en caso de activar el check Es fase maestra. Si la fase en curso no es 
+maestra, habrá que indicar el desplazamiento en horas de dicha fase respecto a 
+la fase maestra. 
+- 
+Desplazamiento negativo
+Desplazamiento negativo
+Desplazamiento negativo
+Desplazamiento negativo: Check que se utiliza para indicar que se tomará el 
+desplazamiento sobre la fase maestra antes de la misma. Por ejemplo, si la hora 
+de inicio de la fase maestra es las 15:00 y el desplazamiento es de 5:00, si se activa 
+este check, se estará indicando al sistema que la fase en curso comenzará a las 
+10:00 en lugar de a las 20:00. 
+ 
+La pestaña Documentos es análoga a la que encontramos en otros maestros, con la única 
+diferencia de permitir el copiado de documentos de la referencia a las OF/Fases con la 
+creación de las OF/Fases. 
+ 
+ 
+- 
+Camino de navegación
+Camino de navegación
+Camino de navegación
+Camino de navegación: : : : Texto libre con ‘ruta’ dentro del árbol, donde el carácter 
+separador será ‘\’ y si el campo está vacío, significará que es la ‘raíz del árbol’. 
+- 
+Nombre
+Nombre
+Nombre
+Nombre: Nombre del documento. 
+- 
+Descripción
+Descripción
+Descripción
+Descripción: Descripción del documento. 
+- 
+Documento
+Documento
+Documento
+Documento: Ruta física del documento. 
+- 
+Vincular a nuevas 
+Vincular a nuevas 
+Vincular a nuevas 
+Vincular a nuevas OF
+OF
+OF
+OF/Fases
+/Fases
+/Fases
+/Fases: Permite que las OF/Fases creadas a posteriori 
+“hereden” vínculos al documento de la Referencia/Fase. Estos vínculos sólo se 
+copian cuando se crean nuevas OF/Fases. Si una vez creada la OF/Fase se 
+modifican los vínculos a documentos de la referencia/fase, estas modificaciones 
+no se trasladan a las OF/Fases que ya estuviesen creadas.

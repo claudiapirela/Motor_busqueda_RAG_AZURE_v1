@@ -1,0 +1,67 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 57
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f30288428bf2fedf563daad995405e8d
+
+---
+56 
+ 
+ 
+3- Pestaña de Ordenes Fab: Botón Modificar cantidades de OF 
+(ManufacturingOrderQuantityReportMonitor): Los campos estándar a visualizar 
+son: 
+ 
+ 
+ 
+ORDEN 
+TOTALES 
+N.º DE COLOR 
+FASE 
+FECHA IMPUTACION 
+TURNO 
+TURNO 
+DESCRIPCION TURNO 
+F_MANUFACTURING 
+BUENAS 
+ESTADO DE ORDEN 
+OPERACION 
+MALAS 
+DENOMINACION DEL ESTADO 
+NOMBRE OPERACION 
+FECHA INICIO 
+FASE DE CAIDA 
+CANTIDAD TOTAL 
+FECHA FIN 
+NOMBRE OPERACIÓN 
+VERSION 
+FECHA INICIO REAL 
+DESCRIPCION ORDEN 
+CANTIDAD PLANIFICADA 
+FECHA FIN REAL 
+REFERENCIA 
+FECHA REQUERIDA 
+ 
+ 
+4- Pestaña de Trazabilidad: Botón Editar consumos 
+(ManufacturingPhaseConsumptionMonitor): Los campos estándar a visualizar son: 
+ 
+ 
+ 
+CANTIDAD PLANIFICADA 
+NOMBRE ALMACEN 
+PARTICION LOTES 
+CANTIDAD REAL 
+UBICACIÓN 
+GESTION ALMACENES 
+REFERENCIA 
+NOMBRE REFERENCIA 
+GESTION LOTES 
+CODIGO LOTE 
+DESCRIPCION REFERENCIA 
+GESTION CANTIDADES 
+ALMACEN 
+MATERIA PRIMA

@@ -1,0 +1,20 @@
+DOC_ID: cbbc7f439bced006b6a1
+REL_PATH: Captor4/C_SFP Programación de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SFP Programación de planta.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5052510b274418f3e0d9ee9e4af6818c
+
+---
+guno de los campos de las tablas involucradas en la búsqueda y asociar esas 
+condiciones mediante “y/o”. Es posible también incluir condiciones 
+parametrizadas mediante el símbolo @; al incluir un valor en la condición con este 
+símbolo, se fuerza al sistema a que nos pida que introduzcamos ese valor en una 
+ventana nueva. 
+Una vez hecha la búsqueda, dentro de la primera pestaña, el programa permite filtrar los 
+resultados mediante el botón Filtrar…; el filtrado se puede realizar por letras y/o palabras, 
+y es posible hacer uso de un conjunto de operadores que se comentan más adelante. 
+Además, pulsando en una determinada columna, los registros se ordenan 
+alfanuméricamente.

@@ -1,0 +1,32 @@
+DOC_ID: eebce8f96fd76b1a3c12
+REL_PATH: Captor4/C_WFE Work Flow editor.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_WFE Work Flow editor.pdf
+PAGE: 17
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b3b1a3bf5a438c4fcc35a9ec5867b61e
+
+---
+16 
+ 
+ 
+ 
+Todas las actividades pueden leer y escribir en el GlobalDataStore. 
+Además del GlobalDataStore, las actividades también pueden tener sus propios 
+almacenes de datos. Las actividades que tienen un InputDataStore son aquellas que 
+reciben como entrada un almacén de datos, y las que tienen un OutputDataStore son las 
+que proporcionan como salida un almacén de datos. 
+Sisteplant proporciona actividades de customización que permiten “extraer” los datos de 
+un DataStore, de forma que puedan ser utilizados en actividades que reciben un 
+parámetro simple. Ej. 
+ 
+ 
+Si quisiésemos trazar el identificador de la OF que se almacena en el GlobalDataStore, 
+haríamos lo siguiente: 
+- 
+Con una actividad StringDataStoreExtractor, sacaríamos del GlobalDataStore el 
+valor almacenado bajo la clave ManufacturingOrder. 
+- 
+Con una actividad de traceo, trazaríamos el valor de la propiedad Output del 
+StringDataStoreExtractor.

@@ -1,0 +1,43 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 41
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 283255e53ce282e2cab6f3a583cceb86
+
+---
+08/10/2021 
+ 
+ 
+ 
+40 
+ 
+Como se ha comentado anteriormente, el campo Workplace seleccionará por defecto el 
+puesto asociado al objeto WorkplaceArea (o se podrá seleccionar manualmente). El 
+campo Category incorpora un combo de selección que, por defecto, sólo dispone de la 
+opción General Properties. 
+El campo Property es el que se utiliza para indicar la imagen que queremos visualizar. Se 
+disponen de las opciones “Imagen de operario presente en puesto” y “Imagen de 
+referencia presente en el puesto”. Además, es el encargado de habilitar el botón Ok, de 
+forma que, hasta que no se elija una propiedad en este campo, no podremos hacer uso 
+de él. 
+La combinación de Parameters que disponemos en este campo: 
+- 
+Date: Permite indicar una fecha de la que se mostrará la información indicada en 
+el campo Property (ver Anexo: Fechas). 
+- 
+From date/To date: Permiten establecer un rango de fechas del que se mostrará 
+el ratio indicado en el campo Property (ver Anexo: Fechas). 
+- 
+Worker/Phase Index: El número de operario/referencia dentro de la lista en 
+puesto de las imágenes que se quiere mostrar. Si hay 2 operarios, 0 será el 
+primero y 1 será el segundo. 
+- 
+Image Name: Nombre del documento (en la tabla de documentos del maestro) 
+asociado a la entidad 
+ 
+EMBEDDED ANALYSIS CHART VIEWER 
+Este objeto permite la inserción de gráficos embebidos en las láminas. La propiedad 
+mostrará tres gráficos, uno en la parte superior y dos en la parte inferior de la figura.

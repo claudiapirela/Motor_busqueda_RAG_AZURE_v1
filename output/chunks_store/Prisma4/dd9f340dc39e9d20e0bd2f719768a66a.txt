@@ -1,0 +1,28 @@
+DOC_ID: c56d63db2f7b4320447d
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v15.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v15.pdf
+PAGE: 32
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: dd9f340dc39e9d20e0bd2f719768a66a
+
+---
+Boletín de nuevas funcionalidades de release 15 de Prisma 
+ 
+ 
+32 
+ 
+ 
+12 CAPTURA Y DISPATCHING 
+12.1 REDENOMINACIÓN DE PROCESOS 
+Se ha cambiado el nombre en el menú, denominándose en adelante ‘Tiempo Real’ y 
+corresponderá con un módulo nuevo para alinear con el licenciamiento de Prisma. Este 
+módulo no está incluido por defecto salvo que se haya contratado la función Prismanet 
+(P_SRP) o en el caso de clientes que hayan actualizado desde Prisma 3 y contaran con el 
+módulo de Captura & Dispatching. 
+ 
+ 
+12.1.1 RECOGIDA / FIN DE SOLICITUDES 
+Se ha cambio el nombre del programa. Ahora pasará a llamarse Entrada-Cierre 
+Incidencias/Solicitudes

@@ -1,0 +1,64 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 52
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e2d7484486b02eb4fde4ad56fb9c6c12
+
+---
+51 
+ 
+Así como columnas no calculadas; Nombre estado, Fecha inicio, Fecha fin, Fecha 
+imputación, Turno, Modo especial de producción y Subconjunto causante. 
+ 
+El grid de la parte inferior izquierda detalla todos los operarios que han intervenido en el 
+marcaje seleccionado del grid superior. Las filas que representen una incidencia de 
+operario tendrán como color de fondo el asignado a dicho tipo de incidencia en el 
+maestro. Este grid cuenta con la siguiente columna calculada: 
+- 
+Duración:
+Duración:
+Duración:
+Duración: tiempo que el operario ha estado dentro del puesto durante el marcaje 
+seleccionado. Si el operario permanece en el puesto y el marcaje está abierto, no 
+se mostrará información para ese campo. 
+ 
+El grid de la parte inferior derecha detalla todas las fases que han estado asignadas 
+durante el marcaje seleccionado en el grid superior. Este grid incluye las siguientes 
+columnas calculadas: 
+- 
+Duración
+Duración
+Duración
+Duración: tiempo transcurrido dentro del marcaje en el que la fase ha estado 
+asignada al puesto. Si la fase permanece asignada al puesto y el marcaje está 
+abierto, no se mostrará ningún valor en el campo. 
+- 
+Cantidad en el marcaje
+Cantidad en el marcaje
+Cantidad en el marcaje
+Cantidad en el marcaje: estimación de lo total producido para esa fase dentro del 
+intervalo de tiempo del marcaje. 
+- 
+Cantidades buenas en marcaje
+Cantidades buenas en marcaje
+Cantidades buenas en marcaje
+Cantidades buenas en marcaje: estimación de lo producido dentro de las calidades 
+buenas para esa fase dentro del intervalo de tiempo del marcaje. 
+- 
+Cantidades malas en
+Cantidades malas en
+Cantidades malas en
+Cantidades malas en marcaje
+marcaje
+marcaje
+marcaje: estimación de lo producido dentro de las calidades 
+malas para esa fase dentro del intervalo de tiempo del marcaje. Así como columnas 
+no calculadas; Nombre orden y Nombre fase. 
+ 
+Al seleccionar un marcaje en el grid superior, automáticamente se actualizan los dos grids 
+inferiores reflejando los operarios y fases implicadas dentro de ese marcaje. Si el marcaje 
+en cuestión tiene definida una nota, esta aparecerá en la parte superior derecha de la 
+ventana, justo debajo de los botones de filtros.

@@ -1,0 +1,45 @@
+DOC_ID: eebce8f96fd76b1a3c12
+REL_PATH: Captor4/C_WFE Work Flow editor.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_WFE Work Flow editor.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 4e39ff152a41a6990e0356b247dea14d
+
+---
+13 
+ 
+- 
+Por suerte, hay forma de evitar los ciclos: la primera y más evidente es utilizar la 
+opción “Reevaluación”, que permite indicar para cada regla si debe ser reevaluada 
+o no. De esta forma, las reglas que tengan la opción de “Reevaluación” a “Nunca”, 
+sólo se evaluarán una vez, según indique su orden de prioridad. 
+- 
+Otra forma de evitar los ciclos es utilizar el encadenamiento secuencial. El 
+encadenamiento secuencial hará que el motor evalúe las reglas de una manera 
+estrictamente lineal. Cada regla se evalúa una vez y sólo una vez y en el orden de 
+prioridad. Las reglas con una prioridad más alta podrían afectar las reglas con 
+menor prioridad, pero no a la inversa. 
+- 
+El último modo de encadenamiento es el de “sólo actualización explícita”. En este 
+modo, sólo se vuelven a ejecutar las reglas que dependan de las propiedades 
+actualizadas explícitamente. ¿En qué consiste esto de actualizar explícitamente? 
+Pues simplemente se trata de emplear la palabra reservada “Update” para indicar 
+que todas las reglas que dependen de esa propiedad deben ser reevaluadas. Por 
+ejemplo Update("this/DateTime/") reevaluará las reglas que dependen de la 
+propiedad DateTime (no hay que preocuparse por la sintaxis: se puede escribir 
+Update(this.DateTime) 
+y 
+el 
+editor 
+traducirá 
+automáticamente 
+a 
+Update("this/DateTime/") . En el ejemplo de la imagen, pondríamos: 
+ 
+ 
+SEQUENCEACTIVITY 
+ 
+ 
+Esta actividad permite agrupar a varias actividades, que se ejecutarán secuencialmente.

@@ -1,0 +1,64 @@
+DOC_ID: cbbc7f439bced006b6a1
+REL_PATH: Captor4/C_SFP Programación de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SFP Programación de planta.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1b4b0a7a97e8babfb0bd666cd3326df6
+
+---
+26/02/2019 
+ 
+ 
+ 
+6 
+ 
+Por último, el botón Lanzar es el encargado de ejecutar el lanzamiento del tracking. Si se 
+ha especificado alguno de los datos anteriores con un formato incorrecto, se mostrará 
+un aviso en la parte inferior de la aplicación al pulsar este botón para la corrección de la 
+información correspondiente y, no se lanzará ningún tracking, por el momento. Además, 
+si el número de puestos a mostrar es superior a 80, se mostrará un mensaje de alerta 
+indicando que se deben acotar más filtros y permitiendo, de manera opcional, truncar los 
+puestos a mostrar a los primeros 80. 
+Tras pulsar este botón, y si toda la información especificada es correcta, aparecerá el 
+tracking en una ventana como la siguiente: 
+ 
+ 
+FUNCIONAMIENTO 
+En la parte superior izquierda podemos ver dos campos selectores, Desde fecha y Hasta 
+fecha, en el que se muestra el rango de fechas y horas del cual se muestra información. 
+La diferencia máxima entre ambas fechas podrá ser de tres meses y la mínima de una 
+hora. Además, el sistema editará en todo momento la fecha que no esté siendo editada 
+para que se ajuste a los límites. 
+Junto a ambas fechas, disponemos de los siguientes botones en la parte superior: 
+- 
+Refresco
+Refresco
+Refresco
+Refresco: Permite recargar el Gantt con los parámetros establecidos en el 
+momento. Si se desea modificar el rango de fechas, hay que modificar 
+primeramente las fechas y después actualizar el Gantt. El refresco no se realiza 
+automáticamente. 
+- 
+Zoom in
+Zoom in
+Zoom in
+Zoom in: Acerca la visualización del documento. 
+- 
+Zoom out
+Zoom out
+Zoom out
+Zoom out: Aleja la visualización del documento. 
+- 
+Lupa
+Lupa
+Lupa
+Lupa: Permite activar o desactivar la lupa zonal, es decir, tras pulsar este botón, 
+aparecerá una zona del Gantt con el fondo de color azul. Todos los elementos del 
+Gantt que se encuentren en dicha zona se verán ampliados. La zona de lupa se 
+puede agrandar o acortar haciendo uso de la combinación de la tecla Alt con el 
+botón izquierdo del ratón sobre la zona de las fechas del Gantt y desplazándose 
+horizontalmente sin soltar el botón izquierdo del ratón; también se puede 
+desplazar horizontalmente mediante la combinación de la tecla Shift con el botón 
+izquierdo del ratón de la misma forma que antes.

@@ -1,0 +1,41 @@
+DOC_ID: 660e900baa4e976e6953
+REL_PATH: Prisma4/P4_CREACION TILES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_CREACION TILES.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7b16503dae1e62911b080b93809db845
+
+---
+13 
+ 
+- Tiempo Refresco (seg): Tiempo con el que se actualizarán lo datos que muestra 
+la Tile. 
+Ilustración 14: Personalización del Tile de Valor de Indicador 
+7. PROGRAMA 
+Descripción:
+Descripción:
+Descripción:
+Descripción: Acceso directo a un programa. Permite indicar argumentos (campos que se 
+rellenarán con unos valores concretos al acceder a la pantalla) 
+Campos:
+Campos:
+Campos:
+Campos: 
+- 
+Programa: Programa del maestro de programas. 
+- 
+Argumentos: Parámetros para pasar al programa (campos a rellenar de forma 
+automática al abrir la pantalla). Lenguaje para el paso de argumentos al acceder 
+a una pantalla de Prisma: 
+o Si lo que se quiere es pasar información a ciertos campos de la página, 
+los argumentos hay que definirlos “Field_” + Nombre campo en el xui = 
+valor. Por ejemplo, si se quiere arrancar el programa de OTs pasándole el 
+activo seria “Field_TBAsset=xx”, donde xx es un valor fijo (normalmente 
+el código de un registro) o [KEY]/[VALUE]. 
+o Se pueden pasar más de un argumento separándolos por ‘&’. Por 
+ejemplo: Field_TBAsset=[KEY]&Field_TBPriority=[VALUE] 
+o Si se desea simular el clic de un botón se puede hacer mediante el 
+argumento “ClickButton=BOk”. En esta función el “BOk” es el nombre del 
+botón, para encontrar este nombre se tiene que hacer clic derecho sobre

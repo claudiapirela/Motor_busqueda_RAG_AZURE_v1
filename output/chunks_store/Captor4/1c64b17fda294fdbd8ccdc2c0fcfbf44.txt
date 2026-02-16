@@ -1,0 +1,43 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 22
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1c64b17fda294fdbd8ccdc2c0fcfbf44
+
+---
+en la tabla de metadatos “HasClosingDate”. Se valida que el valor sea una fecha. 
+- 
+Crear búsquedas globales
+Crear búsquedas globales
+Crear búsquedas globales
+Crear búsquedas globales: : : : Activando este parámetro todas las búsquedas creadas 
+por los usuarios, desde la propia búsqueda, se definirán como globales, es decir 
+accesibles al resto de usuarios/roles. Se valida que el valor sea 1 o 0. 
+- 
+Path por defecto para los documentos
+Path por defecto para los documentos
+Path por defecto para los documentos
+Path por defecto para los documentos: : : : Se indica el path en el que, por defecto, 
+se encuentran los documentos que se asocian a las diversas entidades de la 
+aplicación. 
+- 
+Comportamiento para botones contador
+Comportamiento para botones contador
+Comportamiento para botones contador
+Comportamiento para botones contador: Acción que se realizará al pulsar un 
+botón contador: 
+o No limpiar los datos en pantalla (copiar registro). 
+o Limpia los datos en pantalla (nuevo registro). 
+o Preguntar si se quieren limpiar los datos al pulsar sobre un contador. 
+- 
+Visualizar registros 
+Visualizar registros 
+Visualizar registros 
+Visualizar registros sugeridos
+sugeridos
+sugeridos
+sugeridos: Indica si se van a visualizar la lista de datos 
+sugeridos mientras se escribe en los campos y columnas.

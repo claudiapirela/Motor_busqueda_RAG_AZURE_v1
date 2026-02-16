@@ -1,0 +1,112 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 69d904e698b08bcc16fbd36e73140a3d
+
+---
+6 
+ 
+ENTRADAS DESDE PROVEEDOR 
+Desde esta pantalla se dará “Entrada” a las referencias que nos suministra los 
+proveedores en los distintos almacenes. 
+ 
+ 
+- 
+Entrada de stock de proveedor
+Entrada de stock de proveedor
+Entrada de stock de proveedor
+Entrada de stock de proveedor: campo numérico, lo puede introducir el usuario 
+de forma manual o utilizando el contador. 
+- 
+Rec
+Rec
+Rec
+Recepción planificada
+epción planificada
+epción planificada
+epción planificada: campo opcional, que permite asociar a la “Entrada” la 
+recepción planificada. 
+- 
+Proveedor
+Proveedor
+Proveedor
+Proveedor: código del proveedor que nos suministra las referencias. 
+- 
+Fecha Movimiento
+Fecha Movimiento
+Fecha Movimiento
+Fecha Movimiento: fecha que se realiza la entrada. 
+- 
+Fecha albarán
+Fecha albarán
+Fecha albarán
+Fecha albarán: fecha del albarán que nos entrega el proveedor. 
+- 
+Ref
+Ref
+Ref
+Ref.: código interno de la referencia que nos suministra el proveedor. 
+- 
+Identificador de lote
+Identificador de lote
+Identificador de lote
+Identificador de lote: código del lote interno. 
+- 
+Referencia proveedor
+Referencia proveedor
+Referencia proveedor
+Referencia proveedor: código de la referencia del proveedor. Puede coincidir con 
+el código interno. 
+- 
+Lote de Pro
+Lote de Pro
+Lote de Pro
+Lote de Proveedor
+veedor
+veedor
+veedor: código del lote de proveedor. 
+- 
+Albarán
+Albarán
+Albarán
+Albarán: código albarán que nos entrega el proveedor. 
+- 
+Línea de Albarán
+Línea de Albarán
+Línea de Albarán
+Línea de Albarán: línea del albarán referida a la entrada que se realiza. 
+- 
+Número Bultos
+Número Bultos
+Número Bultos
+Número Bultos: número de bultos que suministra el proveedor. 
+- 
+Cantidad real/bulto
+Cantidad real/bulto
+Cantidad real/bulto
+Cantidad real/bulto: cantidad real por bulto. 
+- 
+Cantidad
+Cantidad
+Cantidad
+Cantidad: cantidad total. 
+- 
+Almacén
+Almacén
+Almacén
+Almacén: código almacén donde se ubicará la referencia de Entrada. 
+- 
+Descripción Almacén
+Descripción Almacén
+Descripción Almacén
+Descripción Almacén: descripción almacén donde se ubicará la referencia de 
+Entrada. 
+- 
+Denominación Ubicación
+Denominación Ubicación
+Denominación Ubicación
+Denominación Ubicación

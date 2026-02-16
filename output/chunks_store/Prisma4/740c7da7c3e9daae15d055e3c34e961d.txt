@@ -1,0 +1,32 @@
+DOC_ID: 782b470b513b2e5b2b9b
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v14.pdf
+PAGE: 43
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 740c7da7c3e9daae15d055e3c34e961d
+
+---
+43 
+ 
+• Si alguno de los datos es campo de Prisma se controlará que los registros 
+existan, sean accesibles (restricciones de unidades de 
+negocio/proveedor/cliente) y estén operativos. 
+• Salvo para los campos libres, la búsqueda estará habilitada con la entidad 
+correspondiente. 
+• Si la tabla de datos del tipo de solicitud no interviene en la grabación (porque no 
+están en pantalla o porque la solicitud se genera desde otro proceso) se cargan 
+los datos desde el tipo de la solicitud 
+• Si se reabre la solicitud se cargan los datos del tipo de solicitud que no estén 
+definidos para esta, ya que cuando se cambian datos en el tipo solo se extiende 
+a las solicitudes abiertas. 
+13 PRISMANET 
+13.1 NUEVA INCIDENCIA/SOLICITUD 
+El solicitante será modificable si el parámetro 114 (Usuario conectado actúa como 
+solicitante) así lo indica. Se han añadido nuevos campos de email/teléfono que se 
+cargan por defecto desde los datos del solicitante, pero son modificables para la 
+solicitud en concreto. 
+Así mismo, se ha añadido un combo con los Grupos de Tipos de solicitudes. Por defecto 
+no viene ninguno seleccionado. Al seleccionar uno en el combo de tipos se cargan los 
+del grupo aplicando el filtro de rol, si tiene definido:

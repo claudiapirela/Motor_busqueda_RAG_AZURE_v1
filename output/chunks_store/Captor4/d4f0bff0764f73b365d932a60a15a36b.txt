@@ -1,0 +1,30 @@
+DOC_ID: b5c8b4f0fe00e5bfc7de
+REL_PATH: Captor4/AN_Manual de Usuario.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\AN_Manual de Usuario.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d4f0bff0764f73b365d932a60a15a36b
+
+---
+7 
+ 
+En la pestaña de Ultimas Solicitudes
+Ultimas Solicitudes
+Ultimas Solicitudes
+Ultimas Solicitudes podremos consultar las solicitudes que hemos generado con 
+el usuario con el que estamos conectados. 
+ 
+ 
+CONSULTA DE PETICIONES 
+El cliente puede consultar el estado de todas las solicitudes realizadas a través de CLM Portal. 
+ 
+ 
+Debemos indicar el rango de fechas que queremos analizar y podríamos aplicar un filtro por activo 
+(licencia). Una vez hayamos completado estos datos, haremos clic en el botón de cargar y 
+visualizaremos toda la información en l tabla inferior de la pantalla. 
+ 
+ 
+Al final de cada línea podrá verse si ha sido convertida a OT y qué número de OT es la 
+correspondiente a dicha solicitud. Estas son las columnas de la tabla que vamos a visualizar:

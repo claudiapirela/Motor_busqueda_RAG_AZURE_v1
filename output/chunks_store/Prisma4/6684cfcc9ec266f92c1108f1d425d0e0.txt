@@ -1,0 +1,17 @@
+DOC_ID: d4227abe54f6d0d6a098
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v12.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v12.pdf
+PAGE: 1
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6684cfcc9ec266f92c1108f1d425d0e0
+
+---
+BOLETÍN 
+PRISMA 4 
+ 
+ SISTEPLANT, S.L. 
+Realizado por: Equipo de consultores de Sisteplant 
+Todos los derechos reservados. Queda prohibida cualquier reproducción total o parcial de este manual, sin 
+permiso escrito del autor, por cualquier medio.

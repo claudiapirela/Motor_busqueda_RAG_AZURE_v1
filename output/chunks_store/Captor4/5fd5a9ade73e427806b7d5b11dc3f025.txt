@@ -1,0 +1,48 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 122
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5fd5a9ade73e427806b7d5b11dc3f025
+
+---
+121 
+ 
+o Para fechas muestra dd/mm/yyyy hh:mm por defecto. Si solo se quiere 
+que muestre la fecha, en la columna “Formato”, se escribirá: dd/mm/yyyy. 
+- 
+Entidad (opcional):
+Entidad (opcional):
+Entidad (opcional):
+Entidad (opcional): Permite que cuando se lance a pantalla se pueda realizar un 
+“doble Clic” sobre el resultado y acceder al maestro correspondiente 
+- 
+Agrupamiento
+Agrupamiento
+Agrupamiento
+Agrupamiento: : : : Sólo afecta a la salida por informe. Permite 4 posibilidades: 
+o No agrupar: Comportamiento por defecto. 
+o Agrupar (sin ruptura): En este caso subtotalizará las columnas marcadas a 
+subtotalizar por este criterio. 
+o Agrupar (con ruptura): En este caso subtotalizará las columnas marcadas 
+a subtotalizar por este criterio y además cada vez que esta columna 
+cambie de valor provocará un salto de página. 
+o Totalizar: Indica que la columna se subtotalizará cada vez que una 
+columna de agrupamiento cambie su valor. 
+o Ocultar repetidos: Sólo afecta a la salida informe. Indica que, si un valor de 
+columna se repite en diferentes filas, se oculte su valor. 
+ 
+ 
+En este caso el campo Código de Operario se le ha dado la posición 1 y a la descripción 
+del operario se le ha dado la posición 2. 
+ 
+Roles Consulta: 
+Desde esta pestaña se podrán asociar las consultas a Roles de usuario, de tal manera que 
+ciertas consultas solo puedan lanzarlas ciertos usuarios. 
+ 
+ 
+Una vez hecha la consulta, se le puede dar formato de informe utilizando el “Report 
+Designer”, una de las herramientas avanzadas SDK de Captor. Estas se adquieren 
+adicionalmente a Captor estánda

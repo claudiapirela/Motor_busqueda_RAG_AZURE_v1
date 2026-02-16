@@ -1,0 +1,143 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 27
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 839e1b7ca925120a78c84698fcec813d
+
+---
+26 
+ 
+Tabla ImportManufacturingPhase
+ImportManufacturingPhase
+ImportManufacturingPhase
+ImportManufacturingPhase: 
+standardProdDuratio
+n 
+preparationDuration 
+workplaceGroup 
+workplace 
+operationDescription 
+operationName 
+operation 
+manufacturingPhase
+Description 
+manufacturingPhase
+Name 
+manufacturingPhase 
+manufacturingOrder 
+Campo 
+Duración 
+estándar 
+(hh:mm) 
+Duración 
+preparación 
+(hh:mm) 
+Grupo 
+de 
+puestos 
+Puesto 
+Descripción 
+de operación 
+Denominación 
+de operación 
+Operación 
+Descripción 
+de fase 
+Denominación 
+de fase 
+Phase 
+Orden 
+FieldName 
+int 
+int 
+String 
+String 
+String 
+String 
+String 
+String 
+String 
+int 
+String 
+TD 
+10 
+10 
+15 
+15 
+2000 
+40 
+15 
+2000 
+40 
+10 
+30 
+Length 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Precision 
+1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1 
+1 
+1 
+Required 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1 
+1 
+PK 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingOrder, 
+ManufacturingPhase 
+Tabla destino 
+Obligatorio; si viene vacío, 
+introducir 3600 segundoss 
+(prod estándar; tendrán que 
+pasar piezas hora) 
+Puede venir vacío 
+Puede venir vacío 
+Puede venir vacío 
+Puede venir vacío 
+Puede venir vacío 
+Puede venir vacío 
+Puede venir vacío 
+Puede venir vacío 
+Campo Fase de la OF que 
+viene en el fichero 
+Campo OF que viene en el 
+fichero 
+Forma de carga

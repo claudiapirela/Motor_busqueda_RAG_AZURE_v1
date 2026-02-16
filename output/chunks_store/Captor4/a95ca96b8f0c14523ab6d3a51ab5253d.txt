@@ -1,0 +1,43 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a95ca96b8f0c14523ab6d3a51ab5253d
+
+---
+4 
+ 
+Y este el que tendría un terminal con una planta modelizada y en funcionamiento: 
+ 
+ 
+- 
+En la columna izquierda visualizaremos información de los puestos adjuntos a 
+nuestro dispositivo de Captor. 
+- 
+En la barra inferior de la pantalla visualizaremos todos los avisos pendientes de 
+realizar (justificar una parada, realizar un autocontrol…) 
+ 
+ 
+- 
+Parte superior izquierda: Color del estado en el que se encuentra el puesto. 
+- 
+Parte intermedia izquierda: Numero de operarios que hay dados de alta en el 
+puesto. 
+- 
+Parte inferior izquierda: Numero de ordenes de fabricación que hay cargadas en el 
+puesto. 
+- 
+Parte superior derecha: Codigo del puesto. 
+- 
+Parte Intermedia derecha: Denominación del puesto. 
+ 
+*Nota
+*Nota
+*Nota
+*Nota: : : : Las pestañas de la parte superior: “Calidad”, “Trazabilidad” y “Utilidades” no están 
+explicadas en este manual, puesto que son parte de otras ampliaciones de Captor, y se 
+tratan en los módulos/manuales de “Aseguramiento de calidad”, “Trazabilidad” y 
+“Gestión documental” respectivamente.

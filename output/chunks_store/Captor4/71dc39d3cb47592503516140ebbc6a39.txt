@@ -1,0 +1,61 @@
+DOC_ID: 4b4d6733bc8e4fce799c
+REL_PATH: Captor4/C_SAA Certificados y autorizaciones.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SAA Certificados y autorizaciones.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 71dc39d3cb47592503516140ebbc6a39
+
+---
+7 
+ 
+Las acciones en las cuales es posible definir la fase afectada son las relacionadas con 
+órdenes de fabricación (añadir of/fase a puesto, sacar of/fase de puesto y cerrar of/fase); 
+para el resto de ellas el campo aparecerá vacío y deshabilitado. 
+- 
+Puestos a los que aplica esta regla
+Puestos a los que aplica esta regla
+Puestos a los que aplica esta regla
+Puestos a los que aplica esta regla: Listado de puestos en los que se tendrá en 
+cuenta esta regla, si no se indica ninguno la regla no será aplicada nunca. 
+- 
+Referencias/Fases requieren autorización
+Referencias/Fases requieren autorización
+Referencias/Fases requieren autorización
+Referencias/Fases requieren autorización: : : : Existe la posibilidad de introducir un 
+listado de referencias/fases (grid) en los que se tendrá en cuenta esta regla, si no 
+se indica ninguna, la regla será aplicada a todas. 
+ 
+ 
+Esta solapa solo estará habilitada si la acción elegida implica una of/fase, es decir, para 
+las acciones: entrada de fase en puesto, salida de fase de puesto y cerrar fase. 
+ 
+Esta asociación puede hacerse de dos formas exclusivas, bien para una determinada fase 
+o bien mediante un grid en el que se define una lista de referencias/fases; el grid solo 
+será accesible si no se define una fase en el campo correspondiente y si se define una 
+fase el grid se vaciará y deshabilitará. 
+ 
+- 
+Operarios c
+Operarios c
+Operarios c
+Operarios con autorización
+on autorización
+on autorización
+on autorización: Daremos de alta los operarios que tengan la 
+autorización necesaria para realizar la acción. 
+Se indica un periodo de validez para su autorización. 
+El campo “fecha de inicio” del periodo de validez indica el inicio del periodo. 
+El campo “fecha de fin” de periodo validez indica el fin y podrá estar vacío cuando la 
+autorización del operario no caduque. 
+Si no se indica ningún operario, se autorizarán todos los operarios a realizar la acción. 
+ 
+ 
+- 
+Certificados requeridos
+Certificados requeridos
+Certificados requeridos
+Certificados requeridos: : : : Un operario, además de estar autorizado, puede 
+necesitar tener una serie de certificados vigentes. 
+Si la lista se deja vacía, no se requerirá ninguna certificación.

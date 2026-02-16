@@ -1,0 +1,28 @@
+DOC_ID: c56d63db2f7b4320447d
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v15.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v15.pdf
+PAGE: 45
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2636f35e564670b25a6971ddd6de12a7
+
+---
+Boletín de nuevas funcionalidades de release 15 de Prisma 
+ 
+ 
+45 
+ 
+15.3.6 REPUESTOS DEL ACTIVO 
+Se añade la opción de visualizar los repuestos del activo y mediante un botón acceder a 
+la localización del artículo. 
+ 
+15.3.7 EDICIÓN DE CARACTERÍSTICAS DE UN EQUIPO VINCULADO A UN ACTIVO 
+Se permite la edición de las características técnicas de activos vinculados a equipo. El 
+cambio se hará sobre el equipo propagándose al activo. 
+15.4 MEJORAS RELACIONADAS CON LAS SOLICITUDES DE TRABAJO 
+15.4.1 VISUALIZACIÓN EN DETALLE Y LISTAS DE LAS SOLICITUDES 
+Si así se ha configurado en la configuración Mobile de Prisma ahora se muestran los 
+campos Teléfono y E-mail en las listas y en el detalle de las solicitudes. Además, se ha 
+incluido funcionalidad para refrescar la pantalla de detalle y las listas si cambia algún valor 
+por ejemplo al iniciar/finalizar trabajos.

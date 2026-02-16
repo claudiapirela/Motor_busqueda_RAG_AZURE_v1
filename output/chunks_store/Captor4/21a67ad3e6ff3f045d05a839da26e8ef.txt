@@ -1,0 +1,68 @@
+DOC_ID: 9c4cf28154f99304519c
+REL_PATH: Captor4/C_SDK SDK Sisteplant development kit.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SDK SDK Sisteplant development kit.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 21a67ad3e6ff3f045d05a839da26e8ef
+
+---
+12 
+ 
+ 
+ 
+Será necesario que relacionemos el textbox
+textbox
+textbox
+textbox que acabamos crear con la tabla Asset
+Asset
+Asset
+Asset y con 
+el campo/columna CustomPhone
+CustomPhone
+CustomPhone
+CustomPhone que hemos creado mediante el programa 
+MetadataEditor
+MetadataEditor
+MetadataEditor
+MetadataEditor, como en la captura adjunta a continuación: 
+ 
+ 
+Database
+Database
+Database
+Database: Asset
+: Asset
+: Asset
+: Asset 
+Field
+Field
+Field
+Field: CustomPhone
+: CustomPhone
+: CustomPhone
+: CustomPhone 
+Datafield
+Datafield
+Datafield
+Datafield: Asset.CustomPhone
+: Asset.CustomPhone
+: Asset.CustomPhone
+: Asset.CustomPhone 
+Una vez hecho esto solo nos quedaría guardar y reiniciar Prisma. Si accedemos a 
+Parametrización
+Parametrización
+Parametrización
+Parametrización\Equipos
+Equipos
+Equipos
+Equipos\Activos
+Activos
+Activos
+Activos veremos como un nuevo campo Teléfono aparecerá en 
+la parte inferior de la pantalla tal y como definimos en el Screen Designer y los datos 
+quedaran guardados en las tablas tal y como definimos en el Metadata Editor
+Metadata Editor
+Metadata Editor
+Metadata Editor.

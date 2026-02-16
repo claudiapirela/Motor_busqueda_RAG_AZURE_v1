@@ -1,0 +1,47 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 26
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 41b848d8e6258c1db77ebbab2f6974f1
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+ 
+ 
+ 
+ 
+Antes de crear una nueva variante se recomienda comprobar si existe una variante previa asociada a 
+ese mismo programa que se pueda emplear como modelo. 
+Para visualizar las variantes ya creadas se pulsa el botón 
+. 
+ 
+Si se decide copiar una variante ya existente para modificarla posteriormente se pulsa el icono 
+, o 
+la tecla de funciones F8 y se introduce el nombre de la variante existente y el de la nueva variante: 
+ 
+ 
+ 
+ 
+ 
+Si no se posee modelo alguno y se desea crear una variante, se introduce el nombre (compuesto por 
+un máximo de 14 caracteres, sin emplear “&”, “%”, ni comenzar el nombre con “SAP_”) y se pulsa 
+.

@@ -1,0 +1,31 @@
+DOC_ID: 862a268df869dd90babb
+REL_PATH: Captor4/C_KPI Editor KPIs.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_KPI Editor KPIs.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3e97d1fe6b4f78765b2d9d71e54d9a50
+
+---
+parámetros. 
+- 
+KNOCKSBYSTATE (Estado_1, Estado_2):
+KNOCKSBYSTATE (Estado_1, Estado_2):
+KNOCKSBYSTATE (Estado_1, Estado_2):
+KNOCKSBYSTATE (Estado_1, Estado_2): permite conocer el número de golpes 
+registrados en determinados estados productivos y/o no productivos. 
+- 
+WKRTHEOTIME
+WKRTHEOTIME
+WKRTHEOTIME
+WKRTHEOTIME: Obtiene las horas hombre (teóricas) en segundos necesarias para 
+la producción de las piezas de las calidades indicadas (buenas, malas o las dos). 
+- 
+WKRREALTIME
+WKRREALTIME
+WKRREALTIME
+WKRREALTIME: Obtiene las horas hombre reales equivalentes, es decir el tiempo 
+dedicado a más de una fase en planta será dividido por el número de fases 
+atendidas para conseguir que la suma total de las horas hombre en planta sean 
+las horas reales de todos los operarios.

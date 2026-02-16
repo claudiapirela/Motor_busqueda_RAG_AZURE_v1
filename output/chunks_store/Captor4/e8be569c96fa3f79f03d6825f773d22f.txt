@@ -1,0 +1,74 @@
+DOC_ID: afea38be0972cc9475a2
+REL_PATH: Captor4/C_TAT Gestión personal y accesos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TAT Gestión personal y accesos.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e8be569c96fa3f79f03d6825f773d22f
+
+---
+26/02/2019 
+ 
+ 
+ 
+5 
+ 
+Se podrán indicar los datos que se desean que los usuarios del rol puedan visualizar. Esto 
+es útil si se quiere que no vea ciertos tipos de datos, teniendo en cuenta lo siguiente: 
+- 
+Si no se indica un grupo
+Si no se indica un grupo
+Si no se indica un grupo
+Si no se indica un grupo, No se tendrá acceso a los programas de este. 
+- 
+Puede consultar registros:
+Puede consultar registros:
+Puede consultar registros:
+Puede consultar registros: Hace referencia a cargar en la pantalla registros ya 
+existentes. 
+- 
+Puede crear registros:
+Puede crear registros:
+Puede crear registros:
+Puede crear registros: Afecta tanto a la creación de registros como a insertar 
+líneas en tablas. 
+- 
+Puede modificar registros:
+Puede modificar registros:
+Puede modificar registros:
+Puede modificar registros: Implica que se pueda, o no, modificar registros y 
+líneas. 
+- 
+Puede bo
+Puede bo
+Puede bo
+Puede borrar registros:
+rrar registros:
+rrar registros:
+rrar registros: Implica que se pueda, o no, eliminar registros y líneas. 
+ 
+En la pestaña “Menú” podremos asignar un menú personalizado a un rol. Previamente a 
+este paso habrá que crear dichos menús en el maestro “Menús de usuario”, como 
+veremos más adelante. 
+ 
+ 
+En la pestaña “Consultas” se podrá consultar los roles que hayamos generado. 
+ 
+ 
+USUARIOS 
+Desde esta pantalla se definen los diferentes usuarios que se conectarán a la aplicación. 
+ 
+ 
+ 
+- 
+Usuario:
+Usuario:
+Usuario:
+Usuario: Código y Descripción que se le quiere dar al usuario. 
+- 
+Cultura:
+Cultura:
+Cultura:
+Cultura: Idioma en el que se mostrará Captor cuando sea ese usuario el que se 
+autentique.

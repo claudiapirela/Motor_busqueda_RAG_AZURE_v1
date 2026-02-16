@@ -1,0 +1,25 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 27
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d270f4a3f39814e34a3e6f5958ece3d7
+
+---
+26 
+ 
+INCIDENCIAS DE OPERARIO 
+Este maestro es similar al de Operarios, ya que se deben introducir el mismo tipo de 
+información (código, denominación y descripción). Adicionalmente, se puede seleccionar 
+un color para asignárselo a la incidencia o al motivo en cuestión, de forma que, al hacer 
+uso de la aplicación en los terminales, se logre una mayor comprensión del estado actual 
+de la planta; y disponemos también del check Cuenta en las lógicas como presencia en 
+puesto, que se utiliza para indicar o asumir que el operario sigue en el puesto, aunque se 
+dé esa incidencia. 
+ 
+ 
+DISPOSITIVOS 
+Mediante este menú, podemos gestionar la información relativa a los dispositivos desde 
+los que se va a hacer uso de Captor.

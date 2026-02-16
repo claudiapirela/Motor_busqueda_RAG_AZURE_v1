@@ -1,0 +1,27 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 75
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d5156f6a5bbf6309c60a03ced7d37159
+
+---
+empleado para indicar el 
+número de operarios que estaban trabajando con la OF/Fase en el puesto en el 
+momento del cálculo de la estimación, siempre que la estimación sea por tiempo 
+de operario restante. 
+- 
+Tiempo total de operarios restante
+Tiempo total de operarios restante
+Tiempo total de operarios restante
+Tiempo total de operarios restante: : : : Campo no editable que permite indicar el 
+tiempo productivo total de los operarios que resta para que finalice la fase. 
+- 
+Tiempo total restante
+Tiempo total restante
+Tiempo total restante
+Tiempo total restante: : : : La suma de los dos campos anteriores será el tiempo que 
+falta para que finalice la fase en. Al igual que los anteriores, es un campo no 
+editable.

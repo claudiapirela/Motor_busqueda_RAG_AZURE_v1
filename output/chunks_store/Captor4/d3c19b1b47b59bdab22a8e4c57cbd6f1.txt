@@ -1,0 +1,34 @@
+DOC_ID: eebce8f96fd76b1a3c12
+REL_PATH: Captor4/C_WFE Work Flow editor.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_WFE Work Flow editor.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d3c19b1b47b59bdab22a8e4c57cbd6f1
+
+---
+2 
+ 
+INTRODUCCION 
+Este proceso es una aplicación que se despliega por Clic-Once y permite añadir, borrar o 
+editar los workflows de usuario que se hospedan en Captor-Server. Los Workflows de 
+usuario se utilizan desde el maestro de modos de trabajo, al utilizar reglas personalizadas 
+de puesto. Son un mecanismo de extensión, y se pueden lanzar como acciones asociadas 
+a reglas de puesto 
+Ej. Queremos que el encargado de mantenimiento (que no usa Captor) reciba un email 
+cada vez que se saca una OF/Fase de un puesto. Para completar este escenario, 
+crearíamos una regla de puesto del tipo “Al sacar OF/Fase de puesto, ejecutar el 
+Workflow de usuario Enviar Email Al Sacar OF”. Con el editor de Workflows, crearíamos, 
+editaríamos o borraríamos el WorkFlow encargado de enviar un email con los datos del 
+puesto, OF y fase al encargado de mantenimiento. 
+¿En qué difieren los workflows de usuario del resto de Workflows de Captor? 
+Captor procesa todos los mensajes a través de Workflows. Los Workflows, mientras no 
+se encuentren customizados, tienen una única actividad que realiza el trabajo asociado 
+al mensaje. Hay, por lo tanto, una asociación de 1 a 1 entre mensajes y Workflows, y esta 
+asociación está definida en el archivo de configuración “MessageToWorkflowMappings”. 
+ 
+ 
+Los workflows de usuario, al contrario que los workflows estándar se Captor, se activan 
+siempre a través de un mismo tipo de mensaje, que indica por medio de un argumento 
+cual es el Workflow que se debe ejecutar.

@@ -1,0 +1,74 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 300aeb8b7e0891741db09e46f49b3e9e
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003 
+ 
+Status:
+ 
+ 
+ 
+ 
+ 
+ 
+Botón del menú 
+ Campo de 
+ 
+Barra de 
+Barra de 
+Minimizar pantalla 
+ 
+ 
+ 
+ 
+ de sistema comandos 
+ 
+ título 
+herramientas 
+ 
+ 
+Maximizar pantalla 
+ 
+ 
+ 
+Barra de menú 
+ 
+ 
+Barra de herramientas de la transacción 
+ 
+ 
+Ventana principal 
+ 
+ 
+Ventana de diálogo 
+ 
+ 
+Campo de entrada 
+ 
+ 
+Botón 
+ 
+ 
+Icono 
+ 
+ 
+Barra de estado

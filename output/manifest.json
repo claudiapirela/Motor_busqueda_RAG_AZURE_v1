@@ -1,0 +1,599 @@
+{
+  "documents": {
+    "5c06b9b3ffab26223ef6": {
+      "filename": "Actualización ETPs de proyectos con hoja de carga LoadP3.pdf",
+      "rel_path": "Administración CieP3/Actualización ETPs de proyectos con hoja de carga LoadP3.pdf",
+      "area": "Administración CieP3",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Administración CieP3\\Actualización ETPs de proyectos con hoja de carga LoadP3.pdf",
+      "sha256": "ce9c77eb736c32c7944544b3c11c0294239867b919e9e8bd246403e48d601a1c"
+    },
+    "73483810f4b531d335f6": {
+      "filename": "CIE P3 Manual de Usuario - Proceso Comercial.pdf",
+      "rel_path": "Administración CieP3/CIE P3 Manual de Usuario - Proceso Comercial.pdf",
+      "area": "Administración CieP3",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Administración CieP3\\CIE P3 Manual de Usuario - Proceso Comercial.pdf",
+      "sha256": "820feabbc0515df44433e6defc7eb338f4761515bf37aed529fb8f60e65e3525"
+    },
+    "becaf7cca0357ae766e5": {
+      "filename": "CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf",
+      "rel_path": "Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf",
+      "area": "Administración CieP3",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Administración CieP3\\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf",
+      "sha256": "dcc8c67bfedea7674e498ace9aea31c387621580641c5f243d9cd6901dee2aca"
+    },
+    "2b7b1814273b538288c9": {
+      "filename": "CIE P3 Manual de Usuario - Proceso Usuario.pdf",
+      "rel_path": "Administración CieP3/CIE P3 Manual de Usuario - Proceso Usuario.pdf",
+      "area": "Administración CieP3",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Administración CieP3\\CIE P3 Manual de Usuario - Proceso Usuario.pdf",
+      "sha256": "57e98348ac235f69b49af8cff0b7fa6db9338f8fde5ef48c45a248502f85f0af"
+    },
+    "a5defb3b306c6f4a4563": {
+      "filename": "Mapeo unidad de red acceso documentación CieP3.pdf",
+      "rel_path": "Administración CieP3/Mapeo unidad de red acceso documentación CieP3.pdf",
+      "area": "Administración CieP3",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Administración CieP3\\Mapeo unidad de red acceso documentación CieP3.pdf",
+      "sha256": "c56cde8201324c31ccda21d6c727fe3e7ded1cba4d7d6cacfbf589bf550beb88"
+    },
+    "b5c8b4f0fe00e5bfc7de": {
+      "filename": "AN_Manual de Usuario.pdf",
+      "rel_path": "Captor4/AN_Manual de Usuario.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\AN_Manual de Usuario.pdf",
+      "sha256": "04cfcc23409536bb355c53d9f5fbfbbcdb7e63bc7c24bb2385d15086e8984ced"
+    },
+    "fdd7708d991b8e5c2e46": {
+      "filename": "C_Análisis de ratios.pdf",
+      "rel_path": "Captor4/C_Análisis de ratios.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_Análisis de ratios.pdf",
+      "sha256": "ac4e5cff1682f829ed8a08dc550a505c95583c5dbff4615b029b4bc9c88639a7"
+    },
+    "8530c5020b9dbaed5f40": {
+      "filename": "C_AQL Calidad. Muestreo por atributos AQL.pdf",
+      "rel_path": "Captor4/C_AQL Calidad. Muestreo por atributos AQL.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_AQL Calidad. Muestreo por atributos AQL.pdf",
+      "sha256": "3ea3526fad81b6a1d10a4b773ca4a86cdaaea5b65104c9e91d829acaf30fc0c2"
+    },
+    "5968d7dfba905215a34d": {
+      "filename": "C_AUT Autocontroles.pdf",
+      "rel_path": "Captor4/C_AUT Autocontroles.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_AUT Autocontroles.pdf",
+      "sha256": "53323506584b970a772923a35a370d20f89784b14a7ad89f215e689605b06969"
+    },
+    "a7a409a4accfaad04356": {
+      "filename": "C_Carga Masiva desde Excel.pdf",
+      "rel_path": "Captor4/C_Carga Masiva desde Excel.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_Carga Masiva desde Excel.pdf",
+      "sha256": "52fe51004aec26499d5918e0fd8fe05baba55d7717b271abc0f515c60a92bb9e"
+    },
+    "2155d20c8e4479ae553d": {
+      "filename": "C_Colas de Trabajo.pdf",
+      "rel_path": "Captor4/C_Colas de Trabajo.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_Colas de Trabajo.pdf",
+      "sha256": "04859a707ece163c9f80ddaa4cf08a5009d8b9e91546b9a0e2cab69223995df6"
+    },
+    "cb544706b05869c4dd71": {
+      "filename": "C_DAS Señales digitales y analógicas.pdf",
+      "rel_path": "Captor4/C_DAS Señales digitales y analógicas.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_DAS Señales digitales y analógicas.pdf",
+      "sha256": "743d6766bff27784b59adc0f1edcb7f311eb2749b5dc9cfd910bbed277fca2ef"
+    },
+    "e665271bc7bf487a6385": {
+      "filename": "C_DMG Gestión Documental.pdf",
+      "rel_path": "Captor4/C_DMG Gestión Documental.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_DMG Gestión Documental.pdf",
+      "sha256": "d162a17d69c4bbf666aea6cd705312d10060ca879c61c2af8a7032937e707d0b"
+    },
+    "781f15657fcdc232e6b3": {
+      "filename": "C_EIN Kit integración ERP.pdf",
+      "rel_path": "Captor4/C_EIN Kit integración ERP.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_EIN Kit integración ERP.pdf",
+      "sha256": "03a306ed7541aa18c537000ba702b018a76b1c2a7cca303542024f0d5bdc02e5"
+    },
+    "c8f077e064a560b51bde": {
+      "filename": "C_EIS Sistema de información en planta.pdf",
+      "rel_path": "Captor4/C_EIS Sistema de información en planta.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_EIS Sistema de información en planta.pdf",
+      "sha256": "e204f5cd90ecc69d6eac844eb0795ed1c1b6dd68e53ea65287c024599711a7cb"
+    },
+    "a498954bd82345d31064": {
+      "filename": "C_Extracción de datos Captor para la explotación.pdf",
+      "rel_path": "Captor4/C_Extracción de datos Captor para la explotación.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_Extracción de datos Captor para la explotación.pdf",
+      "sha256": "3eb9d4a38c53e3dd0aa8a9193799c69754ae02e8d07b5647251073770dcaea6b"
+    },
+    "6e8c02f26ef780d8d7e2": {
+      "filename": "C_FGP Identificación por huella digital.pdf",
+      "rel_path": "Captor4/C_FGP Identificación por huella digital.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_FGP Identificación por huella digital.pdf",
+      "sha256": "2b862cc9caa7da94ff3384a1129fdf00ecf41be358e69c606100adeb3cca2e00"
+    },
+    "b21ea704d0d2b0b79b3a": {
+      "filename": "C_GDP Gestión de precedencias.pdf",
+      "rel_path": "Captor4/C_GDP Gestión de precedencias.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_GDP Gestión de precedencias.pdf",
+      "sha256": "e0ba925fea0755b903b311b6af0513acf10b7e347f19121790e0898d93372f66"
+    },
+    "15b479cdb1c3b830a5bb": {
+      "filename": "C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf",
+      "rel_path": "Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf",
+      "sha256": "0ab329e2afe275e8bcc209ef7b432ae39074edd4d56f2684cdad6b780cd21da8"
+    },
+    "d6de8915cc6e6a3f4d20": {
+      "filename": "C_ICP Integracion_C4 P4.pdf",
+      "rel_path": "Captor4/C_ICP Integracion_C4 P4.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_ICP Integracion_C4 P4.pdf",
+      "sha256": "9673abbdb84d89628636f52582e0f14ddc4dfccfe973b2f3ca3416e7b5dbdd47"
+    },
+    "b0fa4e96925a98811976": {
+      "filename": "C_Instalación Pre-requisitos y Terminal CaptoR4.pdf",
+      "rel_path": "Captor4/C_Instalación Pre-requisitos y Terminal CaptoR4.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_Instalación Pre-requisitos y Terminal CaptoR4.pdf",
+      "sha256": "3329f6d900cd802a2acd109ac58ad978da68c1733f533002ea5ad1b618cda00e"
+    },
+    "862a268df869dd90babb": {
+      "filename": "C_KPI Editor KPIs.pdf",
+      "rel_path": "Captor4/C_KPI Editor KPIs.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_KPI Editor KPIs.pdf",
+      "sha256": "0fed644e598f94c3337af36787ff872bf9244cca0051282b92789c0b6d57d667"
+    },
+    "b29988e08c3e5bb47a70": {
+      "filename": "C_Manual Webservices.pdf",
+      "rel_path": "Captor4/C_Manual Webservices.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_Manual Webservices.pdf",
+      "sha256": "a9caaf7f7be32a966026272748297ff64bc6bf2a7428653ec80aba17027ab2ed"
+    },
+    "02243c9f57c3c2b6fe4e": {
+      "filename": "C_MGR Manager.pdf",
+      "rel_path": "Captor4/C_MGR Manager.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_MGR Manager.pdf",
+      "sha256": "53a6d6a03907f98fe1aafdb2dcea80c3b17a11e4ded1b4192d93778575a25ab3"
+    },
+    "9496aa2aa01d961835f7": {
+      "filename": "C_MLG Mensajería.pdf",
+      "rel_path": "Captor4/C_MLG Mensajería.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_MLG Mensajería.pdf",
+      "sha256": "fbe59694ab3890b35b04446750d5938d153122b4c6ebc9dd87d413b7aaa4098c"
+    },
+    "765083da9bdf89c6a2f1": {
+      "filename": "C_QAS Calidad. Pautas de control.pdf",
+      "rel_path": "Captor4/C_QAS Calidad. Pautas de control.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_QAS Calidad. Pautas de control.pdf",
+      "sha256": "e01b456df76ce1902d7da1ae2082ecc06a0fd48822dab0d81471d07f92f68944"
+    },
+    "999fa228c0590e97fa8f": {
+      "filename": "C_Ratios_Indicadores.pdf",
+      "rel_path": "Captor4/C_Ratios_Indicadores.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_Ratios_Indicadores.pdf",
+      "sha256": "f2f420a25efa2ae738846128e9ef5b5c3f8393a4787d74e36b02c53e3d14fe22"
+    },
+    "e30a6902c010efcd4f16": {
+      "filename": "C_RDR Lector de dispositivos remotos.pdf",
+      "rel_path": "Captor4/C_RDR Lector de dispositivos remotos.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_RDR Lector de dispositivos remotos.pdf",
+      "sha256": "e19de742ba12ab4093c547ad4d45b9232bea7b5351095f65940869da0a896328"
+    },
+    "c7d5a3ab1370dba87443": {
+      "filename": "C_Resumen_Características_Autocontroles.pdf",
+      "rel_path": "Captor4/C_Resumen_Características_Autocontroles.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_Resumen_Características_Autocontroles.pdf",
+      "sha256": "527e61bc21f4529cdc5324f2dd67b723e55837aef4e0e471de0c791d279bb7bd"
+    },
+    "4b4d6733bc8e4fce799c": {
+      "filename": "C_SAA Certificados y autorizaciones.pdf",
+      "rel_path": "Captor4/C_SAA Certificados y autorizaciones.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_SAA Certificados y autorizaciones.pdf",
+      "sha256": "476f0fa0349a35a121cc441f396a29965e6048674164d21d2b0ba46df9143682"
+    },
+    "9c4cf28154f99304519c": {
+      "filename": "C_SDK SDK Sisteplant development kit.pdf",
+      "rel_path": "Captor4/C_SDK SDK Sisteplant development kit.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_SDK SDK Sisteplant development kit.pdf",
+      "sha256": "510ad93b4f9888a01bf977e31d16300e7df0fdd708f9331e7f6ba471b6e224b1"
+    },
+    "cbbc7f439bced006b6a1": {
+      "filename": "C_SFP Programación de planta.pdf",
+      "rel_path": "Captor4/C_SFP Programación de planta.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_SFP Programación de planta.pdf",
+      "sha256": "bbe349450237002effb3b91695e50dda6fa910fe4ab48ef6c98e33877caef718"
+    },
+    "afea38be0972cc9475a2": {
+      "filename": "C_TAT Gestión personal y accesos.pdf",
+      "rel_path": "Captor4/C_TAT Gestión personal y accesos.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_TAT Gestión personal y accesos.pdf",
+      "sha256": "4bedf053577ea7c4a8c8d980df1362a1e6390e3267016501d68757e14975c681"
+    },
+    "648e47883afd52b11154": {
+      "filename": "C_TKG Tracking de planta.pdf",
+      "rel_path": "Captor4/C_TKG Tracking de planta.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_TKG Tracking de planta.pdf",
+      "sha256": "015ab1506048955be7f9e0bfc830fe01599d7483e9d67d81354b0c6dbdc36240"
+    },
+    "6e9413329bb8a6340659": {
+      "filename": "C_TMG Gestión de útiles.pdf",
+      "rel_path": "Captor4/C_TMG Gestión de útiles.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_TMG Gestión de útiles.pdf",
+      "sha256": "6eade6b7ec76c7b83911cb8b34a945f3e6a5589c9aef0024238321beed8757ec"
+    },
+    "c64caeba8c55df8db59f": {
+      "filename": "C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf",
+      "rel_path": "Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf",
+      "sha256": "65b5ef21dd89095d4b3b7168670bc062bb8b0a110451aba9a29168a98aa811b1"
+    },
+    "cce830af3923b1d3c4ed": {
+      "filename": "C_VFR Monitorización y cuadros de indicadores.pdf",
+      "rel_path": "Captor4/C_VFR Monitorización y cuadros de indicadores.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_VFR Monitorización y cuadros de indicadores.pdf",
+      "sha256": "2876e86e72d9e5aa087732283570c5874b6036c1c494925f3160d84753ee7c3d"
+    },
+    "eebce8f96fd76b1a3c12": {
+      "filename": "C_WFE Work Flow editor.pdf",
+      "rel_path": "Captor4/C_WFE Work Flow editor.pdf",
+      "area": "Captor4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Captor4\\C_WFE Work Flow editor.pdf",
+      "sha256": "5c72506253b772018f8f1aa9b7130369b6b771ec27b6692c683866fbce77e611"
+    },
+    "1a1a0fd954f4f227cce3": {
+      "filename": "Manual_Configurar_y_usar_OneDrive.pdf",
+      "rel_path": "OneDrive/Manual_Configurar_y_usar_OneDrive.pdf",
+      "area": "OneDrive",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\OneDrive\\Manual_Configurar_y_usar_OneDrive.pdf",
+      "sha256": "e75fd41bb48995507489ed585505a615f8eb92d876f93c318d8baaecfe55bcd6"
+    },
+    "2b83a552cb3380cb88cb": {
+      "filename": "2024_03_18 Manual Riesgo Accidentes_ver1.pdf",
+      "rel_path": "Portal del empleado/2024_03_18 Manual Riesgo Accidentes_ver1.pdf",
+      "area": "Portal del empleado",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Portal del empleado\\2024_03_18 Manual Riesgo Accidentes_ver1.pdf",
+      "sha256": "596c359ea83e5229e0d2ae0fd88c79aa547c232c9a54547f2207e697bb80555d"
+    },
+    "50de0bf0df69f4365787": {
+      "filename": "2024_03_18 Manual Sugerencias_ver1.pdf",
+      "rel_path": "Portal del empleado/2024_03_18 Manual Sugerencias_ver1.pdf",
+      "area": "Portal del empleado",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Portal del empleado\\2024_03_18 Manual Sugerencias_ver1.pdf",
+      "sha256": "ea57cc35ed825a6982e98b1b927ae4c0d1f0411bf2dd2f997ffadcbeb35bd61a"
+    },
+    "8ce81c0cea14da2c3864": {
+      "filename": "2024_03_18 Manual Vacaciones_ver1.pdf",
+      "rel_path": "Portal del empleado/2024_03_18 Manual Vacaciones_ver1.pdf",
+      "area": "Portal del empleado",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Portal del empleado\\2024_03_18 Manual Vacaciones_ver1.pdf",
+      "sha256": "6ba58438d490b63fddba747f0d12ffdf7092a0b69c88b6c6647b8325abcb7745"
+    },
+    "6172fbec3d88797941b9": {
+      "filename": "2024_07_11 Manual de Solicitud de Ausencias por Días_ver1.pdf",
+      "rel_path": "Portal del empleado/2024_07_11 Manual de Solicitud de Ausencias por Días_ver1.pdf",
+      "area": "Portal del empleado",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Portal del empleado\\2024_07_11 Manual de Solicitud de Ausencias por Días_ver1.pdf",
+      "sha256": "9d195a6555784682ce81e499c3308f7554182b67ab40dbd7022e73d53446aaea"
+    },
+    "f53364870b0e7fa3e1dd": {
+      "filename": "2024_07_16 Manual Solicitudes de EPIs_ver2.pdf",
+      "rel_path": "Portal del empleado/2024_07_16 Manual Solicitudes de EPIs_ver2.pdf",
+      "area": "Portal del empleado",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Portal del empleado\\2024_07_16 Manual Solicitudes de EPIs_ver2.pdf",
+      "sha256": "90340996dbbd8808382c660f9c66a678b7e3d245ef427d27d21ec41d05811433"
+    },
+    "6f3522dc3414e490bb8c": {
+      "filename": "AN - MANUAL DE USUARIO.pdf",
+      "rel_path": "Prisma4/AN - MANUAL DE USUARIO.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\AN - MANUAL DE USUARIO.pdf",
+      "sha256": "90e9ac90cd2f915d3b0a4a132afeb184142c833b5f31de0a3a2abe466e70184d"
+    },
+    "d4227abe54f6d0d6a098": {
+      "filename": "Boletín Nuevas Funcionalidades P4 v12.pdf",
+      "rel_path": "Prisma4/Boletín Nuevas Funcionalidades P4 v12.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\Boletín Nuevas Funcionalidades P4 v12.pdf",
+      "sha256": "0c00784386f51465548ab84058d5371cc12f352b26042bf6ebbe3a2060d1f46a"
+    },
+    "782b470b513b2e5b2b9b": {
+      "filename": "Boletín Nuevas Funcionalidades P4 v14.pdf",
+      "rel_path": "Prisma4/Boletín Nuevas Funcionalidades P4 v14.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\Boletín Nuevas Funcionalidades P4 v14.pdf",
+      "sha256": "9b2f483f0650b6a1e5c56856f2b680b0f2602ae58de50a8a13b84cd552450293"
+    },
+    "c56d63db2f7b4320447d": {
+      "filename": "Boletín Nuevas Funcionalidades P4 v15.pdf",
+      "rel_path": "Prisma4/Boletín Nuevas Funcionalidades P4 v15.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\Boletín Nuevas Funcionalidades P4 v15.pdf",
+      "sha256": "6760b895c628d9ed81706cc58a35ad793d9b444f19b145780bac30cced1345c4"
+    },
+    "7e182bc1cfe2541160db": {
+      "filename": "P4_ACTIVOS LINEALES.pdf",
+      "rel_path": "Prisma4/P4_ACTIVOS LINEALES.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_ACTIVOS LINEALES.pdf",
+      "sha256": "46008f563c3445847b67b1c1973d17509469704bbc9eb00569b31fd7016bd7bd"
+    },
+    "1b8b6b149819633aad8f": {
+      "filename": "P4_ANALISIS DE RESULTADOS.pdf",
+      "rel_path": "Prisma4/P4_ANALISIS DE RESULTADOS.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_ANALISIS DE RESULTADOS.pdf",
+      "sha256": "9472a6477e46d3a5f861283352ae9d85ce8e9ce46102c74d14b59c29ca068c74"
+    },
+    "3663c9dc7f5d0372b174": {
+      "filename": "P4_BI OPERACIONAL.pdf",
+      "rel_path": "Prisma4/P4_BI OPERACIONAL.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_BI OPERACIONAL.pdf",
+      "sha256": "86e15e291119966c91724851cb04a6bd1952fec7917ba559297d11471512b050"
+    },
+    "4299c42233ce27a8bf2d": {
+      "filename": "P4_CENTROS DE COSTE.pdf",
+      "rel_path": "Prisma4/P4_CENTROS DE COSTE.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_CENTROS DE COSTE.pdf",
+      "sha256": "facb00353b429e49b968e2dc112c73a756d6843446eb531c5532aa05e83d80e0"
+    },
+    "73cadcf2fffdee1a26d5": {
+      "filename": "P4_CONSULTAS.pdf",
+      "rel_path": "Prisma4/P4_CONSULTAS.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_CONSULTAS.pdf",
+      "sha256": "e5b147586079e5a90fb5dd061bffa18429a0d5f3e53961fc3274a66cac650e18"
+    },
+    "4a3076eec47e1a910936": {
+      "filename": "P4_CONTRATOS DE SERVICIOS.pdf",
+      "rel_path": "Prisma4/P4_CONTRATOS DE SERVICIOS.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_CONTRATOS DE SERVICIOS.pdf",
+      "sha256": "54b4b7981d889bc24e2add69dd975c48a84a0c23621498d020f6e63b5617bed4"
+    },
+    "660e900baa4e976e6953": {
+      "filename": "P4_CREACION TILES.pdf",
+      "rel_path": "Prisma4/P4_CREACION TILES.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_CREACION TILES.pdf",
+      "sha256": "a7085985913e50203cfeaedc98fe2eb9b75538614b016b708b55a2fd4f1975fd"
+    },
+    "329a2db0474adc752507": {
+      "filename": "P4_CREACIÓN DE FORMULARIOS.pdf",
+      "rel_path": "Prisma4/P4_CREACIÓN DE FORMULARIOS.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_CREACIÓN DE FORMULARIOS.pdf",
+      "sha256": "d3a3fd8e6752ff233861f97aa4290c7b274d9090472280c6ba3f088963d7ad61"
+    },
+    "cb2ce56c2424cb9daaa7": {
+      "filename": "P4_CUADROS DE MANDO BIDIMENSIONALES.pdf",
+      "rel_path": "Prisma4/P4_CUADROS DE MANDO BIDIMENSIONALES.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_CUADROS DE MANDO BIDIMENSIONALES.pdf",
+      "sha256": "4b7753e25a4d5fe515c561fbb31ba8390269e52921845ad93793eb5eab441892"
+    },
+    "d3057337fd6e66a1a57a": {
+      "filename": "P4_DIAGNOSTICO.pdf",
+      "rel_path": "Prisma4/P4_DIAGNOSTICO.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_DIAGNOSTICO.pdf",
+      "sha256": "29aa5049b97066c357195c6a4f70896a619043dd0a1dcfb5623d49c47987fc61"
+    },
+    "4be98899f2987716245c": {
+      "filename": "P4_EXPLOTACION OT & PRISMET.pdf",
+      "rel_path": "Prisma4/P4_EXPLOTACION OT & PRISMET.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_EXPLOTACION OT & PRISMET.pdf",
+      "sha256": "6d5062eec6438aaf6e0032865aa645d73cfe2967ce35fb5aec39f3187228e4a5"
+    },
+    "abe30f78c48326cec82f": {
+      "filename": "P4_EXPLOTACION OT.pdf",
+      "rel_path": "Prisma4/P4_EXPLOTACION OT.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_EXPLOTACION OT.pdf",
+      "sha256": "aa4c58b144e9b9e325ea1f379aa08acac8729c097558a11a5aa5039400148e15"
+    },
+    "8d7ba0537913c8f604c2": {
+      "filename": "P4_GESTION DE COMPRAS.pdf",
+      "rel_path": "Prisma4/P4_GESTION DE COMPRAS.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_GESTION DE COMPRAS.pdf",
+      "sha256": "345e62ecf5318b71137549bac7d6112cc0b37dda5d9c76ab26329d9bed13c977"
+    },
+    "b845e226badc0767ab4a": {
+      "filename": "P4_GESTION DE PROYECTOS.pdf",
+      "rel_path": "Prisma4/P4_GESTION DE PROYECTOS.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_GESTION DE PROYECTOS.pdf",
+      "sha256": "158598c78c89da94f5241a20b8bf10fb9af6df625e3d74a79fb1832d9aa0e9f5"
+    },
+    "bbb723881d42c9cad827": {
+      "filename": "P4_GESTION DE STOCKS.pdf",
+      "rel_path": "Prisma4/P4_GESTION DE STOCKS.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_GESTION DE STOCKS.pdf",
+      "sha256": "c9f4c030984dbd4fe59ca2a7972b23e17519d77822748c58ef154aafea80d27b"
+    },
+    "c3462bba8e700b9da722": {
+      "filename": "P4_GESTION DEL CONOCIMIENTO.pdf",
+      "rel_path": "Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_GESTION DEL CONOCIMIENTO.pdf",
+      "sha256": "9b1fbab3e46519ebf5efb56a7b4dddb950969d15debf2504759c01bd0796bc07"
+    },
+    "2f86c58138ad8ce5a6e0": {
+      "filename": "P4_GESTION ENERGETICA.pdf",
+      "rel_path": "Prisma4/P4_GESTION ENERGETICA.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_GESTION ENERGETICA.pdf",
+      "sha256": "2cc36d5254d9b32dae0ce66c443aa45de2162df8a23b161769ba66a0517cf267"
+    },
+    "ea21fcc7c242fc866e7c": {
+      "filename": "P4_INTEGRACION DIRECTORIO ACTIVO.pdf",
+      "rel_path": "Prisma4/P4_INTEGRACION DIRECTORIO ACTIVO.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_INTEGRACION DIRECTORIO ACTIVO.pdf",
+      "sha256": "fa2275dd9bc81bed6b72c206db7972ee8139066c9f990dd842bd23f37bad8613"
+    },
+    "8496124a6bf371fbcbc9": {
+      "filename": "P4_INTEGRACION PRISMA-CAPTOR.pdf",
+      "rel_path": "Prisma4/P4_INTEGRACION PRISMA-CAPTOR.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_INTEGRACION PRISMA-CAPTOR.pdf",
+      "sha256": "1adc592a2313d929200351c8219af1bea65bc14346b507442c204eec350c5a90"
+    },
+    "bd3ec6015b380f181160": {
+      "filename": "P4_INTRODUCCION.pdf",
+      "rel_path": "Prisma4/P4_INTRODUCCION.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_INTRODUCCION.pdf",
+      "sha256": "d43187100205b7fd924162173f1b90c01327c7e53847dc415a01c8ac3f981109"
+    },
+    "d9ddddc448517910b43f": {
+      "filename": "P4_ISO 14000.pdf",
+      "rel_path": "Prisma4/P4_ISO 14000.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_ISO 14000.pdf",
+      "sha256": "dc2ae863aa35a40ba312a3aa267ac619859e99ef01df36c5d4a9d8f4d27c8a2b"
+    },
+    "91480480b0baffad80ce": {
+      "filename": "P4_Manual Prisma Mobile para V14.pdf",
+      "rel_path": "Prisma4/P4_Manual Prisma Mobile para V14.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_Manual Prisma Mobile para V14.pdf",
+      "sha256": "152a18bfba9e1982a2a6119beae894dd3d357a70f93bf0782f28d80834c3f97f"
+    },
+    "0d70bd306a05eafb13af": {
+      "filename": "P4_MODELIZACION.pdf",
+      "rel_path": "Prisma4/P4_MODELIZACION.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_MODELIZACION.pdf",
+      "sha256": "18fdd1456aaab81c505d63eb053a205a5a56e1e58868a3f0fe8d0aaeeb1a07ac"
+    },
+    "b16ec447302f53381b42": {
+      "filename": "P4_MTTO PREVENTIVO.pdf",
+      "rel_path": "Prisma4/P4_MTTO PREVENTIVO.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_MTTO PREVENTIVO.pdf",
+      "sha256": "9bb6238f32c799218b347825fd1f036402416e7a7b596aef4bb1690d3826bc2c"
+    },
+    "d6f4a28eaf2681bc130a": {
+      "filename": "P4_PRISMA MOBILE.pdf",
+      "rel_path": "Prisma4/P4_PRISMA MOBILE.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_PRISMA MOBILE.pdf",
+      "sha256": "2501cce62711664d8078dae99e75a4a087bce7c2693f8308ced8bb1958399596"
+    },
+    "1ceee9cddff218d0fa84": {
+      "filename": "P4_RCM.pdf",
+      "rel_path": "Prisma4/P4_RCM.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_RCM.pdf",
+      "sha256": "f15daa1c9be1096168eab54a3b0438edb3e72eb191f7eed85dfbaef2379e11ed"
+    },
+    "6b1d38e10dcfbdd9c409": {
+      "filename": "P4_ROLES DE USUARIO.pdf",
+      "rel_path": "Prisma4/P4_ROLES DE USUARIO.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_ROLES DE USUARIO.pdf",
+      "sha256": "55313767a1d38aba78b8a0c952307f48051a43b6d32f5f0294091a819e2ceea8"
+    },
+    "2e45d744567ddb2d0969": {
+      "filename": "P4_SCADA-PRISMET.pdf",
+      "rel_path": "Prisma4/P4_SCADA-PRISMET.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_SCADA-PRISMET.pdf",
+      "sha256": "86f832d5a649729010160ba2c3ff916dd702d2f43fbb95b24f4d1fdc84213432"
+    },
+    "3f4d18f25971b4bea2ec": {
+      "filename": "P4_SEGURIDAD LABORAL.pdf",
+      "rel_path": "Prisma4/P4_SEGURIDAD LABORAL.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_SEGURIDAD LABORAL.pdf",
+      "sha256": "d0f1e60fb95ce2edc8d91e6d60b1d8ce14a5fd276d39e5adf4828ca339555c85"
+    },
+    "2180f79ee850edb6ef96": {
+      "filename": "P4_SERIALIZABLES.pdf",
+      "rel_path": "Prisma4/P4_SERIALIZABLES.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_SERIALIZABLES.pdf",
+      "sha256": "f2a14a05dc8af6477062ebafdf88dc8a5d9375e79f6c6c2023af718a72095f6b"
+    },
+    "784015bb87ae161c22f3": {
+      "filename": "P4_SISTEPLANT IMPORT.pdf",
+      "rel_path": "Prisma4/P4_SISTEPLANT IMPORT.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_SISTEPLANT IMPORT.pdf",
+      "sha256": "2c3599cf09619541033b5422c59f0de5f696fcd024ce311b4f0b1c8ee550721a"
+    },
+    "04f366e3d9a48bfd593c": {
+      "filename": "P4_SOFTWARE DEVELOPMENT KIT (SDK).pdf",
+      "rel_path": "Prisma4/P4_SOFTWARE DEVELOPMENT KIT (SDK).pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_SOFTWARE DEVELOPMENT KIT (SDK).pdf",
+      "sha256": "b8ba0010297c00a0aa181811208d88df12a743b63cfa328dffb726c5c0066854"
+    },
+    "79eb20fc7ff120a6988b": {
+      "filename": "P4_SUPERVISION CORPORATIVA.pdf",
+      "rel_path": "Prisma4/P4_SUPERVISION CORPORATIVA.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_SUPERVISION CORPORATIVA.pdf",
+      "sha256": "cafe7a63bdc2680088709cb80a872bb92dce8bf14ebfe97aa7a8b42a18a3ca45"
+    },
+    "567858988b2d3e7dae70": {
+      "filename": "P4_UTILIDADES.pdf",
+      "rel_path": "Prisma4/P4_UTILIDADES.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_UTILIDADES.pdf",
+      "sha256": "aca61062a3916c5631d555b5cd5e3bef62f76baa23e4beec6d20e643622b5e60"
+    },
+    "cac37102d75d4daee42d": {
+      "filename": "P4_VENTAS.pdf",
+      "rel_path": "Prisma4/P4_VENTAS.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\P4_VENTAS.pdf",
+      "sha256": "0bd0871c57254807b7f498ee857d5086df36fd553ded31c47772138c53a34b27"
+    },
+    "8961ee915e38154f6342": {
+      "filename": "Presentación_Prisma_Operarios_1.pdf",
+      "rel_path": "Prisma4/Presentación_Prisma_Operarios_1.pdf",
+      "area": "Prisma4",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Prisma4\\Presentación_Prisma_Operarios_1.pdf",
+      "sha256": "2e22b26942b0dcae6694b734d722ed3e9a20852a81fc14cf1c0529d6c2391b68"
+    },
+    "394233b28b56dec4442e": {
+      "filename": "Introduccion a Sap usuarios.pdf",
+      "rel_path": "Sap/Introduccion a Sap usuarios.pdf",
+      "area": "Sap",
+      "path": "C:\\Users\\CPIRELA\\Documents\\CLAUDIA\\CIE - PROYECTO\\Proyecto_FASE1\\etl_graphrag_mvp\\input_pdfs\\Sap\\Introduccion a Sap usuarios.pdf",
+      "sha256": "ba85270ffb1357f51b225864484779a6f702659cf4efcfbf7d43eacbd78300c7"
+    }
+  }
+}

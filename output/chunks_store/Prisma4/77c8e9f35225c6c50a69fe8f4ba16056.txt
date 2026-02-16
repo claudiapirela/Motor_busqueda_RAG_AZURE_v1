@@ -1,0 +1,30 @@
+DOC_ID: 8d7ba0537913c8f604c2
+REL_PATH: Prisma4/P4_GESTION DE COMPRAS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE COMPRAS.pdf
+PAGE: 40
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 77c8e9f35225c6c50a69fe8f4ba16056
+
+---
+39 
+ 
+ABONOS 
+Este proceso nos permitirá anular las líneas de factura que deseemos, si queremos un 
+abono con devolución se debe generar una línea de albarán con cantidad negativa y 
+facturarla desde el proceso de facturas. 
+Como con cualquier pantalla de Prisma introduciremos un código y cargará 
+automáticamente la fecha del sistema. 
+A continuación, indicamos la factura de la cual queremos realizar el abono. Pulsando en 
+la lupa para buscarla, aparecen aquellas facturas que son abonables (Facturas no 
+contabilizadas). Seleccionamos la deseada y automáticamente se carga el siguiente 
+campo obligatorio, Proveedor. 
+El estado del abono se carga por defecto, además, hereda de la factura los campos 
+“forma de pago” y “cambio diviso”. 
+En la segunda pestaña “otros datos” podremos añadir observaciones. 
+ 
+ 
+En la pestaña “Líneas de Abonos”, al pulsar en Cargar, aparecerán en pantalla las líneas 
+de la factura cargada previamente, lo cual permite realizar un abono completo o parcial 
+de la factura.

@@ -1,0 +1,76 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 20
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a13ec3c8bf68f6f16751be55b80fb043
+
+---
+19 
+ 
+INFORMACION PARA OBTENER EN EL INFORME 
+- 
+Desde / Hasta
+Desde / Hasta
+Desde / Hasta
+Desde / Hasta: Periodo de tiempo a mostrar. 
+- 
+Grupo de puestos
+Grupo de puestos
+Grupo de puestos
+Grupo de puestos: Grupo de puestos cuyas piezas va a mostrar el gráfico. 
+- 
+Gráfico
+Gráfico
+Gráfico
+Gráfico: En este ejemplo hemos seleccionado mostrar piezas buenas, malas y el 
+porcentaje de malas. 
+En la parte superior encontramos el gráfico, las cantidades agrupadas por la calidad de 
+las piezas. 
+En la parte inferior una tabla indicando la cantidad de piezas agrupadas por el periodo de 
+agrupación definido anteriormente. Y el porcentaje de malas. 
+ 
+INFORME DE CANTIDADES POR GRUPOS DE PUESTO 
+ 
+ 
+ 
+- 
+Desde / Hasta
+Desde / Hasta
+Desde / Hasta
+Desde / Hasta: Periodo de tiempo a mostrar. 
+- 
+Grupos de Puestos
+Grupos de Puestos
+Grupos de Puestos
+Grupos de Puestos: : : : Filtro de grupos de puestos a mostrar, se puede seleccionar 
+uno, varios o todos. 
+- 
+Tipos de Calidades
+Tipos de Calidades
+Tipos de Calidades
+Tipos de Calidades: : : : Filtro de tipos de calidades a mostrar, se puede seleccionar 
+una, varias o todas. 
+- 
+Check 
+Check 
+Check 
+Check “Mostrar porcentaje
+Mostrar porcentaje
+Mostrar porcentaje
+Mostrar porcentaje”: Si se selecciona este check en el grafico se muestra 
+también el porcentaje del tipo de pieza seleccionada sobre las totales. 
+- 
+Referencias
+Referencias
+Referencias
+Referencias: : : : Filtro de referencias a mostrar, se puede seleccionar una, varias o 
+todas. 
+- 
+Fases
+Fases
+Fases
+Fases: : : : Selección de fases, se puede introducir una o las que se quiera separadas 
+por ;

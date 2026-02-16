@@ -1,0 +1,44 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 55
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3f9775146c2084a3afc6a9eb99a6460d
+
+---
+54 
+ 
+Cada una de las pantallas de Captor se denominan Grid y nos deferimos a ellas con un 
+identificador id, como por ejemplo id=”WorkplaceStatusMonitor”. En este caso nos 
+estamos refiriendo a la pantalla de descanso en la que visualizamos el estado del puesto. 
+ 
+FrozenColumn=”x”, siendo x el número de columnas que queremos dejar fijas en pantalla 
+siguiendo el orden que hayamos definido, es decir, FrozenColumn=”1” me fijaria en este 
+ejemplo la columna de fecha de inicio. Este campo hay que rellenarlo obligatoriamente. 
+ 
+ 
+DefaultOrderColumn
+DefaultOrderColumn
+DefaultOrderColumn
+DefaultOrderColumn, asigno cual es la columna que quiero que ordene la pantalla por 
+defecto. En el ejemplo me ordenaria por la columna “Turno”. Este campo no hay que 
+rellenarlo obligatoriamente. 
+DefaultOrderAscending
+DefaultOrderAscending
+DefaultOrderAscending
+DefaultOrderAscending, acepto o no que el orden de las columnas sea ascendente. 
+Este campo hay que rellenarlo obligatoriamente con True o False. 
+ColorColumn
+ColorColumn
+ColorColumn
+ColorColumn, es el color de las columnas y se relaciona con el campo colornumber. No 
+es un campo obligatorio y se recomienda no modificarlo. 
+MaxRowNumber
+MaxRowNumber
+MaxRowNumber
+MaxRowNumber, máximo número de filas que permitimos ver en la pantalla del terminal 
+sin paginar. En el ejemplo 8 filas. 
+Los campos por defecto que podremos visualizar en el las diferentes pantallas se pasan a 
+detallar a continuación.

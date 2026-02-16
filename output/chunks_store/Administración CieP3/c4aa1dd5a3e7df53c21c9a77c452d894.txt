@@ -1,0 +1,38 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 29
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: c4aa1dd5a3e7df53c21c9a77c452d894
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+29 
+ 
+ 
+c. Anular lanzamiento 
+ 
+Esta pantalla servirá para anular el lanzamiento de la actividad. Solo es 
+posible anular el lanzamiento de las actividades que no hayan 
+entregado resultados todavía. 
+ 
+ 
+ 
+Para lanzar actividades además del método descrito anteriormente de entrar a cada 
+actividad y lanzar la actividad se dispone de la opción lanzar actividades. 
+ 
+ 
+Esto lanzará todas las actividades que no tengan la casilla de verificación Lanzar 
+Manualmente seleccionada. 
+ 
+ 
+Es importante destacar que si solo hay un usuario por función la aplicación le 
+asignará directamente la actividad. En caso de que hubiese más de una persona hay 
+que seleccionarla manualmente. Si una actividad no tiene persona seleccionada no se 
+lanzará. 
+ 
+También podemos exportar el plan de proyecto a Excel usando el botón Exportar a 
+Excel. Se exportará el plan que estemos visualizando (Resumido, Detallado o 
+Completo).

@@ -1,0 +1,127 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 30
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d657fc6fab22e0d1a8ceff062ab7c484
+
+---
+29 
+ 
+En las siguientes páginas, se muestra el formato las tablas de las que se obtendrá la 
+información para Captor.Tablas ImportManufacturingReference
+ImportManufacturingReference
+ImportManufacturingReference
+ImportManufacturingReference: 
+data 
+manufacturingRefere
+nceDescrip 
+manufacturingRefere
+nceName 
+manufacturingRefere
+nce 
+recordState 
+manufacturingFamily
+Description 
+manufacturingFamily
+Name 
+manufacturingFamily 
+Campo 
+Fecha 
+de 
+última 
+importación 
+Descripción 
+de referencia 
+Denominación 
+de referencia 
+Referencia 
+Estado 
+de 
+registro 
+Descripción 
+de familia 
+Denominación 
+de 
+familia 
+productiva 
+Familia 
+productiva 
+FieldName 
+ 
+String 
+String 
+String 
+String 
+String 
+String 
+String 
+TD 
+ 
+2000 
+40 
+20 
+10 
+2000 
+40 
+20 
+Length 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Precision 
+ 
+ 
+1 
+1 
+1 
+ 
+1 
+1 
+Required 
+ 
+ 
+ 
+1 
+ 
+ 
+ 
+1 
+PK 
+ManufacturingReference 
+ManufacturingReference 
+ManufacturingReference 
+ManufacturingReference, 
+ManufacturingPhase 
+ManufacturingFamily 
+ManufacturingFamily 
+ManufacturingFamily 
+ManufacturingFamily, 
+ManufacturingReference 
+Tabla destino 
+Semáforo Captor para 
+saber lo que se debe 
+importar 
+Puede venir vacío 
+Lo rellena CaptoR con el 
+campo Referencia que 
+baja en el interface; si no 
+baja nada, lo rellena con 
+el campo Referencia 
+Lo rellena CaptoR con el 
+campo Referencia que 
+baja en el interface 
+La importación lo crea 
+con OP por defecto; 
+puede venir vacío 
+Puede venir vacío 
+Puede venir vacío 
+Puede venir vacío 
+Forma de carga

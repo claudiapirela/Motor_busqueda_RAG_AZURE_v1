@@ -1,0 +1,39 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 63
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3da737c39fc7571612b38d4d0d9e4eba
+
+---
+62 
+ 
+- Mantener entre todos los estados de puesto asociados:
+Mantener entre todos los estados de puesto asociados:
+Mantener entre todos los estados de puesto asociados:
+Mantener entre todos los estados de puesto asociados: El subestado establecido 
+se mantendrá entre todos los estados de puesto hasta que sea quitado de forma 
+manual o hasta que el puesto pase a un estado que no tenga asociado dicho 
+subestado. 
+ 
+TIPOS DE CALIDADES 
+Mediante este menú, podremos gestionar la información referente a las calidades que se 
+manejarán en la planta. 
+ 
+GRUPOS DE CALIDADES 
+Mediante este maestro, se podrán crear las distintas agrupaciones de los tipos de 
+calidades de las piezas a fabricar. 
+ 
+ 
+Para ello, debemos introducir un código y una denominación de manera obligatoria, y 
+una descripción de manera opcional. 
+En la pestaña contigua, podemos asociar tipos de calidades al grupo de calidad en 
+cuestión. 
+ 
+ 
+TIPOS DE CALIDADES 
+Este maestro permite crear los distintos tipos de calidades de las piezas a fabricar, de 
+forma que el operario de producción pueda reportar los distintos tipos de defecto de las 
+piezas realizadas en su puesto de trabajo.

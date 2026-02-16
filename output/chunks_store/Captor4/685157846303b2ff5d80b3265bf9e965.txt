@@ -1,0 +1,107 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 101
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 685157846303b2ff5d80b3265bf9e965
+
+---
+100 
+ 
+Si se intenta grabar sin indicar el cabezal se mostrará un error informativo. 
+ 
+- 
+Editar cantidades en 
+Editar cantidades en 
+Editar cantidades en 
+Editar cantidades en puesto
+puesto
+puesto
+puesto: Aquí se permite reportar tanto cantidades 
+reportadas en el turno como por lote. Cuando el reporte se haga por lotes, en el 
+grid de la izquierda, en lugar de salir las fases que han estado presentes en el 
+puesto aparecerán los lotes. Por cada lote, se permitirá reportar los 
+correspondientes tipos de calidad: 
+ 
+ 
+El Grid de la izquierda mostrará los lotes, no es editable y permitirá la ordenación por 
+todos los campos. Consta de los siguientes campos: 
+- 
+Referencia
+Referencia
+Referencia
+Referencia: Identificador de la referencia seleccionada. 
+- 
+Nombre de referencia
+Nombre de referencia
+Nombre de referencia
+Nombre de referencia: : : : Nombre de la referencia seleccionada. 
+- 
+Cod.
+Cod.
+Cod.
+Cod. Lote
+Lote
+Lote
+Lote: : : : Código identificativo del lote asociado. 
+- 
+Fecha de movimiento
+Fecha de movimiento
+Fecha de movimiento
+Fecha de movimiento: : : : Fecha de creación del lote. 
+- 
+Cantidad inicial
+Cantidad inicial
+Cantidad inicial
+Cantidad inicial: : : : Cantidad con la que se creó el lote. 
+- 
+Cantidad
+Cantidad
+Cantidad
+Cantidad: Cantidad actual del lote. 
+- 
+Orden
+Orden
+Orden
+Orden: Identificador de la orden seleccionada. 
+- 
+Nombre de orden
+Nombre de orden
+Nombre de orden
+Nombre de orden: : : : Nombre de la orden seleccionada. 
+- 
+Fase
+Fase
+Fase
+Fase: : : : Identificador de la fase seleccionada para la edición de cantidades. 
+- 
+Nombre de fase
+Nombre de fase
+Nombre de fase
+Nombre de fase: : : : Nombre de la fase seleccionada para la edición de cantidades. 
+- 
+Almacén
+Almacén
+Almacén
+Almacén. 
+- 
+Ubicación
+Ubicación
+Ubicación
+Ubicación. 
+- 
+Id. Creación del lote
+Id. Creación del lote
+Id. Creación del lote
+Id. Creación del lote: : : : Identificador interno de creación del lote. 
+ 
+El Grid de cantidades es el mismo que para el reporte por turno e incremental. 
+- 
+Los campos que se permiten modificar al editar golpes de puesto son
+Los campos que se permiten modificar al editar golpes de puesto son
+Los campos que se permiten modificar al editar golpes de puesto son
+Los campos que se permiten modificar al editar golpes de puesto son: Golpes. 
+- 
+Los campos que se permiten modificar al editar presencias de operario en

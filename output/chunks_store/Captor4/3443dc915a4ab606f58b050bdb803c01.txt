@@ -1,0 +1,56 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 20
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3443dc915a4ab606f58b050bdb803c01
+
+---
+08/10/2021 
+ 
+ 
+ 
+19 
+ 
+Average of, Last Value of, Maximum of y Minimum of para cada una de las variables 
+modelizadas. Estos valores se actualizarán periódicamente. 
+El campo Format es análogo al campo Label del objeto anterior. 
+La combinación de opciones que incorpora el campo Parameters varía en función de la 
+opción seleccionada en el campo Property. Podemos disponer de hasta 7 opciones en 
+este campo: 
+- 
+Date: Permite indicar una fecha de la que se mostrará la información indicada en 
+el campo Property. 
+- 
+From date/To date: Permiten establecer un rango de fechas del que se mostrará 
+el ratio indicado en el campo Property. 
+- 
+Quality Type: Esta opción únicamente aparece tras seleccionar Knock number in 
+period; permite indicar el tipo de calidad de piezas que se tendrán en cuenta para 
+obtener el valor de dicho ratio. 
+- 
+Headstock: Permite filtrar el cabezal seleccionado. Esta opción aparece 
+únicamente para las propiedades de golpes. 
+Hay que tener presente que la introducción de valores para las opciones del campo 
+Parameters son opcionales y en ningún caso se exigirá la introducción de algún valor para 
+alguno de ellos. 
+De esta forma, tras haber seleccionado General Properties en el campo Category, 
+dispondremos de las siguientes combinaciones en la sección Parameters: 
+Se habilitará únicamente el campo Date siempre que elijamos la opción Actual cicle time, 
+Manufacturing phase number, Max. production percentage by phase, State code o 
+Worker number en el campo Property. 
+Dispondremos de la combinación de opciones From date, To date, Quality Type y 
+headstock siempre que elijamos Knock number in period como propiedad; así, podremos 
+establecer un rango de fechas para el cual se mostrará el número de golpes dados en el 
+puesto para la calidad indicada. 
+Se habilitarán los campos From date y To date cuando elijamos como propiedad la opción 
+Knock number in the shift, Knock/hour in the shift, Production time, Shift Acc. Bad 
+Quantity, Shift Acc. Good Quantity o Shift Acc. Total Quantity, además de cuando elijamos 
+cualquier variable analógica o KPI modelizado; de esta forma, el ratio indicado se 
+calculará para el rango de fechas establecido. 
+Las opciones Company, Workplace name y Workplace del campo Property no habilitan 
+ninguna combinación ni ninguna otra opción en el campo Parameters. 
+Siempre que se deje algún parámetro vacío, el ratio indicado se calculará para el turno 
+actual.

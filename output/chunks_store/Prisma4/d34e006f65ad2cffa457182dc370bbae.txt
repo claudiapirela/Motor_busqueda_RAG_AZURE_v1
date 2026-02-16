@@ -1,0 +1,44 @@
+DOC_ID: b16ec447302f53381b42
+REL_PATH: Prisma4/P4_MTTO PREVENTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MTTO PREVENTIVO.pdf
+PAGE: 31
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d34e006f65ad2cffa457182dc370bbae
+
+---
+30 
+ 
+Min Numero días: mínimo día que tienen que pasar para de lance el plan de preventivo. 
+En el ejemplo de 15.000km, si el mínimo de número de días es 5, hasta que no pasen 
+estos 5 días no se lanzará el plan de preventivo, aunque se haya superado el intervalo 
+medidor. 
+Max. Número días: máximo días permitidos sin que se lance el plan de preventivo. 
+En el ejemplo de 15.000km, si el máximo de número de días es 10, si pasan 10 días y no 
+se han llegado a los 15.000km, se lanza el plan de preventivo. 
+Días excluidos: Días de la semana que no tienen en cuenta para el lanzamiento de la 
+planificación. 
+Calendario: posibilidad de asociar un calendario de empresa, para tener en cuenta los 
+días festivos a la hora del lanzamiento de la planificación. 
+Fecha última modificación: Fecha en la cual se modificó el plan de preventivo por última 
+vez. 
+Ultima OT: última OT realizada para el plan de Preventivo definido 
+Última medición en intervención: valor de la última medición reportada en la OT para el 
+activo asociado. 
+Próxima medición en intervención: valor del medidor en la próxima intervención. 
+Fecha última intervención: Fecha para la cual se ha realizado la última OT. 
+Fecha de próxima intervención: Fecha prevista para la próxima OT a realizar del plan de 
+preventivo. 
+Pantalla para asociar los activos-gamas al plan de preventivo con medidores. 
+ 
+ 
+Notas importantes del módulo: 
+- 
+Visualiza el intervalo de fechas en el maestro (campo no editable). 
+- 
+Mismo control para minimo/maximo numero de dias que en los activos/gamas. 
+- 
+Los datos de ultima OT y ultima/proxima fecha/medicion no se graban en la 
+tabla de planes de preventivo sino que se visualizan en pantalla desde el 
+activo/gama padre del plan.

@@ -1,0 +1,68 @@
+DOC_ID: 648e47883afd52b11154
+REL_PATH: Captor4/C_TKG Tracking de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TKG Tracking de planta.pdf
+PAGE: 44
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: aa1192a74a6c68bdd8609a6ffab31625
+
+---
+43 
+ 
+ 
+ 
+ 
+El editor permite la edición de estados de un puesto por turno de puesto. En la cabecera 
+indicará qué puesto se está editando y se mostrará también cual es el turno actual siendo 
+editado. Los botones y el combo de la cabecera permitirán la navegación sólo entre los 
+turnos que son visibles (aunque sean parcialmente visibles) entre las fechas del Gantt. 
+Al seleccionar o cargar algún turno en el editor, éste resaltará los marcajes siendo 
+editados (atenuará el resto de los marcajes y mostrará un marcador en la parte superior 
+de los marcajes). 
+ 
+ 
+El editor mostrará en el grid una línea por cada estado de la línea de tiempos mostrando 
+las siguientes columnas y no siendo ordenable por ninguna de ellas: 
+- 
+Fecha inicio
+Fecha inicio
+Fecha inicio
+Fecha inicio: Fecha inicio del estado (editable salvo para el primer marcaje que 
+será igual al inicio del turno). 
+- 
+Fecha fin
+Fecha fin
+Fecha fin
+Fecha fin: Fecha fin del estado (no editable auto calculada en base al inicio del 
+siguiente estado o fin del turno) 
+- 
+Colo
+Colo
+Colo
+Color de estado
+r de estado
+r de estado
+r de estado: Muestra el color del estado seleccionado. 
+- 
+Código del estado
+Código del estado
+Código del estado
+Código del estado: Permite seleccionar el estado. 
+- 
+Denom. Estado
+Denom. Estado
+Denom. Estado
+Denom. Estado: La denominación del estado seleccionado (No editable, auto 
+calculado en base al código del estado) 
+- 
+Notas
+Notas
+Notas
+Notas: Las notas asociadas al estado, campo libre, editable. 
+- 
+Subconjunto
+Subconjunto
+Subconjunto
+Subconjunto: El código del subconjunto origen del estado. Este campo sólo será 
+visible para puestos con subconjuntos.

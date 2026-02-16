@@ -1,0 +1,348 @@
+:root {
+  /* Fondo (aprox. color del fondo del logo CIE) */
+  --bg: #1f2a2e;
+  --panel: rgba(255, 255, 255, 0.06);
+  --panel-2: rgba(255, 255, 255, 0.04);
+  --border: rgba(255, 255, 255, 0.10);
+  --text: rgba(255, 255, 255, 0.92);
+  --muted: rgba(255, 255, 255, 0.65);
+
+  /* Naranjas (logo) */
+  --cie-orange: #f39a00;
+  --cie-orange-2: #ffb13b;
+
+  --radius: 16px;
+  --shadow: 0 10px 30px rgba(0,0,0,0.25);
+  --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Layout principal */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 18px;               /* ⬅️ un poco más compacto */
+  border-bottom: 1px solid var(--border);
+  background: rgba(0,0,0,0.10);
+}
+
+.header__brand{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Logo: más grande y visible */
+.header__logo {
+  width: 120px;        /* ⬅️ más ancho */
+  height: 40px;        /* ⬅️ altura suficiente */
+  object-fit: contain; /* mantiene proporción */
+  display: block;
+  filter: drop-shadow(0 2px 8px rgba(0,0,0,0.35)); /* mejora contraste */
+}
+
+
+.header__title {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+.header__title h1 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+.header__title p {
+  margin: 3px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+
+/* Grid */
+.main {
+  flex: 1;
+  padding: 14px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 14px;
+}
+
+.leftCol, .rightCol {
+  display: grid;
+  gap: 14px;
+  align-content: start; /* evita que estire raro */
+}
+
+/* Columna derecha: referencias arriba (fijo), visor abajo (más alto) */
+.rightCol {
+  grid-template-rows: 180px 1fr;  /* ⬅️ Referencias fijo, visor se expande */
+  min-height: 0;                 /* ⬅️ clave para que scroll funcione */
+}
+
+/* Columna izquierda: panel de búsqueda más bajo, respuesta más alta */
+.leftCol {
+  grid-template-rows: 310px 1fr;  /* ⬅️ --260--reduce Búsqueda y agranda Respuesta */
+  min-height: 0;                 /* ⬅️ clave para scroll */
+}
+
+
+/* Panel base */
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  min-height: 0; /* ⬅️ importantísimo para scroll dentro de grids */
+}
+
+.card__header {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  background: var(--panel-2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.card__header h2 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: rgba(255,255,255,0.9);
+}
+
+/* el cuerpo del card puede scrollear sin que crezca el card */
+.card__body {
+  padding: 16px 18px;
+  min-height: 0; /* ⬅️ permite overflow interno */
+  overflow: visible; /* ✅ evita recortes raros de los botones */
+}
+
+/* Inputs */
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 0.7fr 0.9fr;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.field label {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+  margin: 0 0 6px;
+}
+
+.select, .input, .textarea {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: rgba(0,0,0,0.18);
+  color: var(--text);
+  padding: 10px 10px;
+  outline: none;
+}
+/* TEXTAREA */
+.textarea {
+  min-height: 72px;  /* ⬅️ antes 92px */
+  resize: vertical;
+}
+
+
+.hint {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+/* Botones */
+.actions {
+  display: flex;
+  gap: 10px;        /*  12 px⬅️ más separación del textarea */
+  margin-top: 10px;     /*  14 px⬅️ más separación del textarea */
+  padding-top: 0;     /* 6px⬅️ aire adicional */
+}
+
+.btn {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 10px 14px;        /* ⬅️ más grande */
+  min-width: 110px;          /* ⬅️ consistente */
+  cursor: pointer;
+  color: var(--text);
+  background: rgba(255,255,255,0.06);
+  transition: transform 0.05s ease, opacity 0.2s ease;
+  font-weight: 700;  /* --800-- ✅ menos “pesado” */
+  min-width: auto; /* ✅ evita que se deformen */
+}
+
+
+.btn:active { transform: scale(0.98); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn--primary {
+  border: 0;
+  background: linear-gradient(135deg, var(--cie-orange), var(--cie-orange-2));
+  color: #1b1b1b;
+}
+
+.btn--ghost {
+  background: rgba(255,255,255,0.05);
+}
+
+/* Respuesta */
+.responseBox {
+  /* ⬇️ tamaño fijo dentro del panel */
+  height: 100%;
+  max-height: 100%;
+  overflow-y: auto;
+
+  white-space: pre-wrap;
+  line-height: 1.35;
+  font-size: 13px;
+  color: rgba(255,255,255,0.92);
+  padding-right: 6px; /* espacio para scrollbar */
+}
+
+/* Referencias */
+.refsList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  /* ⬇️ SCROLL: fijo alto dentro del panel de Referencias */
+  max-height: 150px;           /* ⬅️ ajusta si quieres más/menos */
+  overflow-y: auto;
+  padding-right: 6px;          /* espacio para scrollbar */
+}
+
+.refItem {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 10px 10px;
+  background: rgba(0,0,0,0.16);
+  display: grid;
+  gap: 6px;
+}
+
+.refTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.refTitle {
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.refMeta {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.refOpen {
+  font-size: 12px;
+  color: var(--cie-orange-2);
+  text-decoration: none;
+  font-weight: 800;
+}
+.refOpen:hover { text-decoration: underline; }
+
+/* PDF Viewer  (ANTES del 12/02/2026)
+/*.pdfFrame {
+  width: 100%;
+  height: 100%;      /* ⬅️ toma todo el alto del panel visor */
+  /*min-height: 480px; /* ⬅️ mínimo razonable */
+  /*border: 0;
+  background: rgba(0,0,0,0.18);
+} */
+
+/* ===== Forzar tamaño estable del visor PDF (12/02/2026) ===== */
+
+/* ===== Visor PDF (fix gap + ajuste al panel) ===== */
+
+/* El panel que crea PdfViewer() usa: class="panel pdfPanel" */
+.pdfPanel{
+  display: flex;
+  flex-direction: column;
+}
+
+/* El iframe debe ser block para eliminar el "gap" inferior (baseline) */
+.pdfPanel .pdf-frame{
+  display: block;        /* <- elimina el borde/espacio inferior */
+  width: 100%;
+  flex: 1 1 auto;        /* <- ocupa el alto disponible del panel */
+  min-height: 520px;     /* <- mantiene tu tamaño base */
+  height: 520px;         /* <- si quieres fijo; si quieres que estire, quita esta línea */
+  border: 0;
+  background: rgba(0,0,0,0.18);
+  margin-bottom: 8px; /* <================= agregado AHORA 12/02 11:18 */
+}
+
+
+/* Responsive */
+@media (max-width: 980px) {
+  .main { grid-template-columns: 1fr; }
+  .row { grid-template-columns: 1fr 1fr; }
+}
+
+/* Hace que el body del panel de referencias use alto disponible y scrollee */
+.refsBody {
+  height: 100%;
+  overflow: hidden; /* el scroll lo hace el listado */
+  min-height: 0;
+}
+
+.refsBody .refsList {
+  max-height: none;    /* anulamos la regla del paso 1.4 */
+  height: 100%;
+  overflow-y: auto;
+}
+
+/* ===================== PDF Viewer - FIX layout (ocupa todo el panel - 12/02) ===================== */
+/* El panel del visor se comporta como columna: título arriba + iframe ocupando el resto */
+.pdfPanel{
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* evita “huecos” visuales y scroll raro del contenedor */
+}
+
+/* Asegura que el título no se “coma” el alto del iframe */
+.pdfPanel .panelTitle{
+  flex: 0 0 auto;
+}
+
+/* El iframe ocupa TODO el alto restante del panel (elimina el “gap” inferior) */
+.pdfPanel #pdfFrame{
+  display: block;        /* evita baseline-gap típico de elementos inline */
+  flex: 1 1 auto;        /* clave: llenar el resto del panel */
+  width: 100%;
+  height: auto;          /* que lo gobierne flex */
+  min-height: 520px;     /* mantiene el tamaño base como tu versión anterior */
+  border: 0;
+  margin: 0;
+  padding: 0;
+  background: rgba(0,0,0,0.18);
+}

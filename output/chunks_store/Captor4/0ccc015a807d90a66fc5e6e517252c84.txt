@@ -1,0 +1,25 @@
+DOC_ID: e665271bc7bf487a6385
+REL_PATH: Captor4/C_DMG Gestión Documental.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_DMG Gestión Documental.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0ccc015a807d90a66fc5e6e517252c84
+
+---
+4 
+ 
+Al pulsar este botón, aparecerá la siguiente ventana, la cual permite especificar 
+documentos de manera más fácil para el usuario: 
+ 
+ 
+Los tipos de documentos y archivos que se pueden visualizar directamente a través del 
+visor de Captor son imágenes (cualquier extensión) y PDF. Los archivos de tipo Word, 
+Excel, AutoCAD… se podrán visualizar, pero es requisito para ello que los programas 
+correspondientes estén instalados en el propio terminal desde el que se vayan a 
+visualizar. 
+ 
+DEFINICION DE PROGRAMAS DE VISUALIZACION 
+En el maestro de Grupo de Dispositivos, es posible especificar los programas con los que 
+se van a abrir los documentos que hemos asociado a los terminales.

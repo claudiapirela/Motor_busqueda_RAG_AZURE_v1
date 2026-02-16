@@ -1,0 +1,32 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 85
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1dcd67fb4bc25180d4f854f1f75f93c7
+
+---
+84 
+ 
+registros (en la columna Código antiguo) y los valores introducidos por Excel (en 
+la columna Código nuevo). Sólo se cargan los valores que tengan código nuevo. 
+ 
+4. Al proceder al cambio de códigos, este se realiza, y se borra el valor de la 
+columna donde hemos introducido el código nuevo. Con esto se evita que para 
+la siguiente vez no se proponga el valor. 
+ 
+COPIA DE LAMINAS ENTRE UNIDADES DE NEGOCIO 
+Una práctica común consiste en definir un modelo para una unidad de negocio y 
+extender dicho modelo a otras unidades de negocio. Entre los elementos de ese 
+modelo nos encontramos con las láminas. 
+Mediante esta utilidad se copiar las láminas definidas para una unidad de negocio sobre 
+otra. A la hora de copiar se realizan los cambios necesarios en las láminas, los 
+indicadores y filtros (búsquedas) para adaptar las láminas a la unidad de negocio 
+destino. 
+Se introduce la unidad de negocio origen y la destino, así como las láminas que se 
+desean copiar. Para seleccionar las láminas se puede utilizar el botón “Filtro de 
+Láminas”. Si esa lámina no se ha copiado nunca a esa unidad de negocio, habrá que 
+darle un nombre (y opcionalmente modificar su descripción). Si se ha copiado 
+previamente, el sistema propondrá el nombre y la lámina se sobrescribirá.

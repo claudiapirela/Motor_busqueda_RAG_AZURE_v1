@@ -1,0 +1,52 @@
+DOC_ID: 6e9413329bb8a6340659
+REL_PATH: Captor4/C_TMG Gestión de útiles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TMG Gestión de útiles.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7f8f83865184687870179797d9a93843
+
+---
+3 
+ 
+La pestaña de “Revisiones previstas del útil” la veremos más adelante junto con el 
+maestro “Revisiones de útil” ... 
+ 
+TIPOS DE UTIL 
+Para crear los útiles hace falta dar de alta primero los tipos de útiles, es decir, si se trata 
+de una broca (de manera genérica), una plaquita... 
+ 
+ 
+- 
+Tipo de útil:
+Tipo de útil:
+Tipo de útil:
+Tipo de útil: Código del tipo de útil y su denominación. 
+- 
+Descripción del tipo de útil.
+Descripción del tipo de útil.
+Descripción del tipo de útil.
+Descripción del tipo de útil. 
+ 
+ESTADOS DE UTIL 
+Aquí es donde se indicarán los estados en los que se pueden encontrar los útiles, como, 
+por ejemplo: “Útil disponible”, “Útil en revisión”, “Útil desgastado” ... 
+ 
+ 
+- 
+Estado de útil
+Estado de útil
+Estado de útil
+Estado de útil: Código y denominación del estado. 
+- 
+Descripción del estado de útil:
+Descripción del estado de útil:
+Descripción del estado de útil:
+Descripción del estado de útil: Breve descripción que explique el estado del útil. 
+- 
+Disponible:
+Disponible:
+Disponible:
+Disponible: determina si puede utilizarse o no en un puesto, es decir, si aparecerá 
+o no en el terminal de planta para su utilización.

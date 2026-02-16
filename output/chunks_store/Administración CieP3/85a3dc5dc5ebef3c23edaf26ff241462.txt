@@ -1,0 +1,38 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 28
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 85a3dc5dc5ebef3c23edaf26ff241462
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+28 
+ 
+ 
+c. No aplica 
+ 
+Esta pantalla servirá para indicar que esa actividad no aplica, (no se 
+lanzará). Las actividades que no aplican solo se verán en la pestaña 
+Completo. 
+ 
+ 
+ 
+2. La actividad está lanzada 
+ 
+Se mostrará la siguiente pantalla, accediendo por defecto al panel de Modificar 
+actividad. 
+ 
+ 
+ 
+a. Modificar actividad 
+ 
+Esta pantalla servirá para modificar los datos de lanzamiento de la 
+actividad. 
+ 
+b. Ejecución 
+ 
+Esta pantalla servirá para modificar el avance de la actividad. Es 
+exactamente la misma pantalla que se usa en Actividades.

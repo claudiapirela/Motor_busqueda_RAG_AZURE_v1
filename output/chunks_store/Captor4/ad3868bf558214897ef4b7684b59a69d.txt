@@ -1,0 +1,55 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 68
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ad3868bf558214897ef4b7684b59a69d
+
+---
+67 
+ 
+La pestaña Comportamientos en Puestos permite “sobrescribir” algunas de las opciones 
+de trazabilidad de la referencia para puestos concretos. 
+ 
+ 
+Cada línea representa el comportamiento que tendrá la referencia en un puesto en 
+cuestión y las opciones que se dan funcionan tal y como se han descrito anteriormente. 
+Se añade la opción Por defecto para poder indicar que el parámetro en cuestión se regirá 
+según la configuración equivalente de la referencia. En caso de dejar el campo Fórmula 
+código lote vacío, prevalecerá el valor equivalente de la referencia. 
+La pestaña Lote de muestreo únicamente es accesible, como se ha comentado, si se ha 
+activa el check Asociar lotes de muestreo en la pestaña Opciones de Trazabilidad; permite 
+definir cómo van a ser los lotes de muestreo para esta referencia. 
+Disponemos de 3 campos en esta pestaña: 
+ 
+ 
+- 
+N.º lotes por lote de muestreo
+º lotes por lote de muestreo
+º lotes por lote de muestreo
+º lotes por lote de muestreo: : : : Campo obligatorio que permite indicar el número 
+de lotes de fabricación que serán englobados dentro de un solo lote de muestreo. 
+Su valor por defecto es 0. 
+- 
+Tamaño total lote de muestreo
+Tamaño total lote de muestreo
+Tamaño total lote de muestreo
+Tamaño total lote de muestreo: Campo obligatorio y deshabilitado por defecto. 
+Para referencias que se fabriquen con lotes de tamaño fijo, este valor lo calculará 
+automáticamente el sistema (N.º lotes por lote de muestreo * tamaño del lote). 
+Si los lotes son de tamaño variable, este dato habrá que indicárselo al sistema. 
+Visualmente, este campo se habilita en el momento en que se le asigna el valor 
+Calculado al campo Cálculo tamaño lotes en la pestaña Opciones de Trazabilidad. 
+- 
+Pro
+Pro
+Pro
+Prod. Control por Muestreo
+. Control por Muestreo
+. Control por Muestreo
+. Control por Muestreo: Campo opcional que permite definir cuál es el 
+procedimiento de control por muestreo asociado a la referencia. Está ligado al 
+maestro correspondiente donde se definirán los parámetros necesarios del 
+procedimiento.

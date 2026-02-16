@@ -1,0 +1,85 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 21
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 59d378e116cbe8c099cb0b7ba3271dc9
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+Campo
+Descripción
+Nueva orden SPOOL 
+Este campo determina si se procurará añadir la orden spool actual a 
+una orden existente con las mismas propiedades, o bien si se creará 
+una nueva orden spool. 
+ 
+Permanencia en 
+SPOOL 
+Este campo determina cuántos días debe permanecer una orden 
+spool en el sistema spool antes de borrarse. 
+ 
+Portada SAP 
+Este campo determina si en la salida de la orden spool debe 
+emitirse una portada con distintos datos, como nombre del 
+destinatario, nombre del departamento, edición utilizada y otros. Los 
+valores de campo permitidos tienen la siguiente significación: 
+' ': No emitir portada. 
+'X': Emitir portada 
+'D': La emisión de portada depende de la parametrización del 
+respectivo dispositivo de salida (impresora). 
+ 
+Portada de selección 
+Este campo determina si al principio de la lista debe emitirse una 
+portada con las selecciones del report. 
+ 
+Destinatario 
+Este campo contiene el nombre del destinatario de la orden SPOOL. 
+Este nombre se emite al imprimir sobre la portada. El valor estándar 
+para el nombre del destinatario es el nombre de usuario actual. 
+ 
+Departamento 
+Este campo contiene el nombre del departamento para la orden 
+SPOOL. Este nombre se emite al imprimir sobre la portada. 
+ 
+Líneas 
+Cantidad de líneas por página de una lista. Si este campo contiene 
+un cero o está vacío, la longitud de la lista se determina sólo por su 
+contenido. 
+Al imprimir, la cantidad máxima de líneas por página depende de la 
+edición seleccionada. Si desea modificar la cantidad de líneas 
+deberá seleccionar otra edición. 
+ 
+Pie de página 
+Salida de línea al pie de la página. 
+ 
+Columnas 
+Este campo contiene la longitud de línea actual de la lista. 
+ 
+Edición 
+Este campo determina la edición de la tarea spool en la salida. A 
+través de la edición se define en lo esencial el formato de página, es 
+decir, la cantidad máxima de líneas y columnas en una página 
+impresa. 
+ 
+ 
+Si se desea visualizar el SPOOL de impresiones creadas se puede acceder a través del menú: 
+Sistemas  Servicios  Control de salida

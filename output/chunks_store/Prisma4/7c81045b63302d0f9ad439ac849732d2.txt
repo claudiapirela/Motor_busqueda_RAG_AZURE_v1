@@ -1,0 +1,76 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7c81045b63302d0f9ad439ac849732d2
+
+---
+2 
+ 
+INTRODUCCION 
+Este manual tiene como finalidad explicar los posibles usos de los distintos programas 
+englobados en el módulo de Gestión del Conocimiento de Prisma, así como las pautas 
+para su puesta en marcha. Las principales funcionalidades de este módulo son las 
+siguientes: Indicadores, Eventos, Láminas de monitorización, Generador de informes. 
+ 
+INDICADORES 
+UTILIDADES DE INDICADORES 
+Los indicadores o KPI’s (Key Performance Indicators) permiten realizar seguimientos 
+periódicos de la marcha del Mantenimiento a un primer nivel a través de la evaluación 
+de los principales parámetros: Económicos, Tipos de trabajos (Correctivos, Preventivo, 
+Mejora…), Recursos Humanos, Tecnológicos. 
+Estos indicadores pueden ser confeccionados para su utilización posterior en cuadros 
+de mando…etc. Ej. Indicadores: 
+- Económicos
+Económicos
+Económicos
+Económicos: Evolución del cos
+Evolución del cos
+Evolución del cos
+Evolución del coste:
+te:
+te:
+te: Coste mensual de mano de obra, artículos 
+consumidos, cargos… Ratio de coste entre producción/actividad productiva. 
+Valoración de almacenes de artículos. 
+- Técnicos: 
+Técnicos: 
+Técnicos: 
+Técnicos: N.
+N.
+N.
+N.º de paradas y
+º de paradas y
+º de paradas y
+º de paradas y órdenes
+órdenes
+órdenes
+órdenes: : : : N.º de Paradas, N.º de trabajos totales 
+editados en el período, N.º de trabajos totales cerrados en el período, N.º de 
+trabajos procedentes de solicitudes, N.º de trabajos abiertos. 
+- Técnicos:
+Técnicos:
+Técnicos:
+Técnicos: clases de trabajo
+clases de trabajo
+clases de trabajo
+clases de trabajo: Dedicación de Correctivo frente a Preventivo. 
+- Cumplimentación de Preventivos
+Cumplimentación de Preventivos
+Cumplimentación de Preventivos
+Cumplimentación de Preventivos: OT's lanzadas, realizadas, retrasadas, no 
+ejecutadas… 
+- MTBF Global
+MTBF Global
+MTBF Global
+MTBF Global: Tiempo medio entre fallos. 
+- Gestión del almacén
+Gestión del almacén
+Gestión del almacén
+Gestión del almacén: : : : Índice de roturas de stock: Artículos por debajo del Punto de 
+Pedido frente a Artículos totales. 
+- Recursos humanos
+c

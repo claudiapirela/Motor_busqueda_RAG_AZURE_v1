@@ -1,0 +1,37 @@
+DOC_ID: d6f4a28eaf2681bc130a
+REL_PATH: Prisma4/P4_PRISMA MOBILE.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_PRISMA MOBILE.pdf
+PAGE: 57
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 756805b9c20168120afdd0e049951834
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+57 
+ 
+ 
+consultas de órdenes pendientes e históricos de la app. Se excluyen de la lista aquellos 
+estados con el check de OT finalizada (isFinishedState) activo. 
+ 
+Multi selección de estados en la consulta de órdenes pendientes 
+Una vez establecidas las condiciones se presentarán los resultados en una lista que 
+contendrá las órdenes abiertas y todos los campos que se hayan establecido en su 
+configuración para las listas de órdenes. 
+Se podrá, a partir de aquí, realizar varias operaciones: 
+1. Marcado como favorita 
+2. Cierre de la OT (requerirá que el usuario tenga un rol con dicha competencia según 
+el workflow de trabajos definido con los estados de OT) 
+3. Acceso a la OT 
+5.2.3.3 Mis Ordenes de Trabajo 
+Este proceso de consulta de órdenes, disponible desde versión 7 para la reléase 12 en 
+adelante, permite la autogestión de las órdenes de trabajo por cada técnico de 
+Mantenimiento. A partir de una selección previa utilizando el proceso de Ordenes 
+Pendientes, o de la búsqueda de una OT específica, se podrán marcar como favoritas las 
+órdenes para evitar realizar nuevamente una búsqueda. 
+El proceso suele ser utilizado para una segunda selección de órdenes a realizar en la jornada 
+por cada técnico que agiliza la consulta, acceso y reporte de cada orden, así como su 
+descarga automática para el trabajo en modo offline, a partir de la reléase 14 (2024).

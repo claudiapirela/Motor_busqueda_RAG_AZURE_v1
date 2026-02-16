@@ -1,0 +1,46 @@
+DOC_ID: 2155d20c8e4479ae553d
+REL_PATH: Captor4/C_Colas de Trabajo.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Colas de Trabajo.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 99ef434dc091db6065e90b11f6bc8721
+
+---
+10 
+ 
+ 
+- 
+Fases siguientes simultaneas: En el caso que la ruta de fabricación tenga fases que 
+se puedan hacer simultáneamente en varias colas. 
+ 
+ 
+Fase 1: Fases siguientes 2 y 3 simultáneas 
+ 
+Desde la pestaña Ruta del maestro de Fases se muestran los siguientes campos: 
+- 
+Puesto: Indica que la fase estará planificada para el puesto. Esto hará que sea 
+seleccionable desde el terminal para dicho puesto (si está abierta) y que aparezca 
+en el tracking de planificación para dicho puesto, y también que el mecanismo de 
+estimación de inicio y fin de fase sea capaz de estimarla. 
+- 
+Grupo de puestos: Indica que la fase estará planificada para algunos de los 
+subpuestos del grupo de puestos indicado. Esto hará que aparezca en el terminal 
+asignable para todos los subpuestos del grupo (si está abierta). 
+- 
+Cola de trabajo: Indica que la fase estará planificada para la cola. Esto hará que sea 
+seleccionable desde el terminal para un puesto que forme parte de la cola (si está 
+abierta) y también que el mecanismo de estimación de fecha fin siguiente fase sea 
+capaz de estimarla. 
+- 
+Fecha de asignación a ruta: cuando se le establezca una ruta a la OF/Fase, es decir, 
+cuando se rellenen los campos puesto, grupo de puestos o cola de trabajo o se 
+enrute de manera automática la siguiente fase, también se registrará la fecha de 
+dicha asignación. 
+- 
+Fecha fin siguiente fase (operación cliente): indica cuando se prevé que termine la 
+fase inmediatamente posterior. Se calcula mediante un proceso periódico. 
+- 
+Ratio crítico: Es una representación numérica de la viabilidad de acabar la fase en 
+tiempos adecuados respecto de la fecha requerida de entrega de la OF.

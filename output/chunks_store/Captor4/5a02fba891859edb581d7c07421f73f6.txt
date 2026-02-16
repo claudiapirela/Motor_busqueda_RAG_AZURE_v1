@@ -1,0 +1,68 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5a02fba891859edb581d7c07421f73f6
+
+---
+11 
+ 
+FORMATO 
+Los valores de fecha y hora deben indicarse mediante el formato DD/MM/AA, donde: 
+- 
+DD
+DD
+DD
+DD: número del día dentro del mes. 
+- 
+MM
+MM
+MM
+MM: número del mes, dentro del rango 01 a 12. 
+- 
+AA
+AA
+AA
+AA: dos últimos dígitos del año en cuestión. 
+ 
+Al introducir manualmente una fecha, no es necesario especificar el carácter separador, 
+ya que es la aplicación la que se encarga de esto. Para seleccionar fácilmente una fecha, 
+existe un botón junto a todos los campos que vayan o puedan contener fechas sobre el 
+que únicamente hay que hacer Clic para que nos aparezca la siguiente pantalla. Sobre 
+esta pantalla, seleccionamos la fecha deseada, tras lo cual se cerrará la ventana de 
+Calendario y aparecerá dicha fecha en el campo correspondiente. 
+ 
+BUSQUEDAS SIMPLES 
+Captor permite al usuario buscar cualquier registro que se encuentre en base de datos 
+mediante los botones que se encuentran junto a los campos claves que conforman el 
+registro. Sus principales funcionalidades son seleccionar un registro y visualizar registros 
+en listados, gráficos, procesos… Una vez pulsado el botón de búsqueda, aparece una 
+ventana como la siguiente: 
+ 
+ 
+Las pestañas de esta ventana son las siguientes. 
+- 
+Resultado de la Búsqueda
+Resultado de la Búsqueda
+Resultado de la Búsqueda
+Resultado de la Búsqueda: Muestra los registros asociados a la búsqueda en 
+grupos de 18, con lo que, si en base de datos existe un mayor número de registros, 
+se podrá visualizar el resto haciendo uso de los botones que aparecen en la parte 
+inferior izquierda. Permite, además, filtrar registros de manera sencilla; mostrar 
+todos los registros que haya en base de datos, y elegir si se quieren ver los 
+operativos o no operativos mediante el check “Solo registros Operativos”. 
+Pulsando 
+en 
+una 
+determinada 
+columna, 
+los 
+registros 
+se 
+ordenan 
+alfanuméricamente. Veamos un ejemplo de filtrado simple: Se escribirá lo que se 
+quiere que contenga el registro y, una vez realizado esto, se pulsará sobre el botón 
+Filtrar... En caso de que se quiera buscar un registro que tenga un 6, se escribirá

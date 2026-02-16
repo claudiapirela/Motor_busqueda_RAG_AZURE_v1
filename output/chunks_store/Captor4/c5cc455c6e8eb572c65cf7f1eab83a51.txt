@@ -1,0 +1,16 @@
+DOC_ID: cbbc7f439bced006b6a1
+REL_PATH: Captor4/C_SFP Programación de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SFP Programación de planta.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c5cc455c6e8eb572c65cf7f1eab83a51
+
+---
+á imprescindible que la fase tenga establecida la 
+fecha de inicio, si bien la fecha fin es opcional. En caso de no estar establecida la fecha 
+fin, será imprescindible que la fase tenga debidamente cumplimentados los campos 
+correspondientes a duración estándar, producción estándar y cantidad planificada para 
+que pueda calcularse una duración planificada estimada de la fase preliminar. Si 
+cualquiera de los tres campos es nulo o igual a cero, el elemento no se mostrará.

@@ -1,0 +1,39 @@
+DOC_ID: b5c8b4f0fe00e5bfc7de
+REL_PATH: Captor4/AN_Manual de Usuario.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\AN_Manual de Usuario.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7b9073035fe200d6283cab25c1f43793
+
+---
+6 
+ 
+El cliente también podrá aportar más información adjuntando documentos (Ej. capturas de 
+pantalla, informes sobre el problema…). Este proceso se puede realizar en el botón de 
+“Documentos”. 
+ 
+ 
+ 
+ 
+En la pestaña de datos del solicitante
+datos del solicitante
+datos del solicitante
+datos del solicitante el cliente especifica el nombre de la persona que realiza la 
+solicitud (solicitante) y los datos de contacto. 
+ 
+ 
+Solicitante: Persona/Empresa que abrirá la solicitud. Si existen números de teléfono y e-mails 
+adjuntos a este dato, se cargarán por defecto en pantalla. 
+Teléfono 1-2: Debemos introducir nombres y/o teléfonos, para que posteriormente el técnico de 
+CLM pueda contactar con el solicitante de una forma más ágil. 
+E-Mail: Dirección de correo a la que posteriormente llegarán mensajes para notificar acciones 
+sobre el ticket que hemos generado. Ej.
+Ej.
+Ej.
+Ej. En la creación de la solicitud, en la conversión de esta a 
+OT, al realizar modificaciones sobre la OT, al solicitar información adicional o cuando se cierre la 
+OT. 
+Si seleccionamos la opción de modificar datos del solicitante podremos modificar los datos 
+asociados previamente al solicitante adjunto al ticket.

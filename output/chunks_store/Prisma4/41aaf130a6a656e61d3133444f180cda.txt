@@ -1,0 +1,40 @@
+DOC_ID: 7e182bc1cfe2541160db
+REL_PATH: Prisma4/P4_ACTIVOS LINEALES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ACTIVOS LINEALES.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 41aaf130a6a656e61d3133444f180cda
+
+---
+6 
+ 
+ACTIVOS 
+Los datos relacionados con activos lineales (y sus hijos) se definen en una nueva solapa 
+llamada datos de activos lineales que estará oculta si el módulo de activos lineales no 
+está activo. 
+ 
+ACTIVOS LINEALES 
+MARCA DE ACTIVO LINEAL 
+• Se indicará si un activo es lineal mediante un check. 
+• No será posible modificar la marca de activo lineal si el activo ya tiene hijos, 
+preventivo definido y/o solicitudes/OTs ya creadas. 
+ 
+CLASE DE ACTIVO LINEAL 
+• Dato obligatorio. Determina la unidad de medida que se visualiza como campo 
+relacionado y la selección de sentidos para los activos hijos, definición de 
+preventivo y solicitudes/OTs del activo lineal. 
+• Si se modifica la clase hay que comprobar que su activo lineal padre y sus activos 
+lineales hijos, si existen, tengan asociada una clase con la misma unidad de 
+medida. Se verifica en todo el árbol. 
+• Igualmente, hay que chequear que el sentido asociado a los activos hijos, en el 
+posible preventivo ya existente y en las solicitudes/OTs del activo lineal esté 
+definido en la nueva clase. Podría pensarse en no controlar solicitudes/OTs y 
+que se queden grabadas con el sentido que se crearon, pero, al visualizarse en 
+un combo, no se visualizaría al cargar la solicitud/OT. 
+POSICIÓN INICIO-FIN (DESDE KM X A KM Y) 
+• Datos obligatorios. Control de intervalo correcto. Se definen como decimales 
+para dejarlo más abierto. 
+• Si se reduce el tramo Inicio/Fin hay que controlar que todos sus activos hijos, 
+tramos de preventivo, solicitudes y OTs no se ‘salgan’ de la nueva definición.

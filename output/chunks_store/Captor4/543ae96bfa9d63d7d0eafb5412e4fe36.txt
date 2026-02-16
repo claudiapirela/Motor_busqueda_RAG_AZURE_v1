@@ -1,0 +1,45 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 28
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 543ae96bfa9d63d7d0eafb5412e4fe36
+
+---
+27 
+ 
+EDICIÓN DE REPORTE DE AUTOCONTROL 
+Se permite definir la manera de ver la edición de reporte de autocontrol: bien desglosado 
+por norma (como hasta ahora) o bien agrupado por norma (nueva funcionalidad). 
+El área de edición de reporte de autocontrol del terminal podrá ser mostrado de dos 
+formas diferentes dependiendo del parámetro de compañía “Disposición del reporte de 
+autocontrol”: Existirán dos modos de edición, “Edición desglosada por norma” y “Edición 
+agrupada por norma” que serán determinados por el valor del parámetro de compañía 
+anteriormente citado: 
+- 
+0: Selección automática
+0: Selección automática
+0: Selección automática
+0: Selección automática. mirará si el autocontrol seleccionado tiene todas las 
+normas con una única muestra y si es así seleccionará la edición agrupada por 
+norma, si no pondrá la edición desglosada por norma. 
+- 
+1: Agrupado por norma
+1: Agrupado por norma
+1: Agrupado por norma
+1: Agrupado por norma. Fuerza a que siempre se muestre la edición agrupada por 
+norma. 
+- 
+2: Sin agrupar
+2: Sin agrupar
+2: Sin agrupar
+2: Sin agrupar. Fuerza a que siempre se muestre la edición desglosada por norma. 
+ 
+ 
+Edición desglosada por norma 
+Esta es la forma tradicional de edición. Se muestra un selector de normas y al ir 
+seleccionando las normas se va cargando otro selector con valores que irán siendo 
+editados. Esta forma de edición es la más cómoda y lógica para autocontroles con normas 
+con múltiples muestras.

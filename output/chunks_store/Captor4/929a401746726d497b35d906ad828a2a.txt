@@ -1,0 +1,33 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 92
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 929a401746726d497b35d906ad828a2a
+
+---
+. 
+- 
+Nueva 
+Nueva 
+Nueva 
+Nueva OF
+OF
+OF
+OF Fase
+Fase
+Fase
+Fase: Combo que permite seleccionar la nueva OF Fase a la que 
+asignaremos el reporte para que no permanezca perdido. El combo muestra las 
+OF/fases presentes actualmente en turno del reporte. Si existe sólo una, se 
+sugiere automáticamente, de lo contrario se cargan en el combo todas las 
+presentes para su selección manual. 
+- 
+Fecha inicio
+Fecha inicio
+Fecha inicio
+Fecha inicio: Combo que permite seleccionar a qué marcaje de la nueva OF Fase 
+seleccionada anteriormente se reasignará, para ello seleccionaremos la fecha de 
+inicio del marcaje.

@@ -1,0 +1,31 @@
+DOC_ID: 4b4d6733bc8e4fce799c
+REL_PATH: Captor4/C_SAA Certificados y autorizaciones.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SAA Certificados y autorizaciones.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 72ab646b71a3f1d77e772af9f63fffe5
+
+---
+4 
+ 
+Un operario puede estar en posesión de un certificado, pero este puede haber expirado. 
+Para que un certificado tenga validez no puede haber expirado. En caso de que esto 
+suceda se produce un error de certificación indicando que dicho certificado no está 
+vigente. 
+ 
+ 
+ 
+El funcionamiento es igual que en Entrada de operario en puesto. La diferencia reside en 
+que al modificar el operario de un marcaje de operario por otro operario se comprobarán 
+las certificaciones en el rango de este marcaje. 
+El resto de las comprobaciones coinciden completamente con la Entrada de operario en 
+puesto. 
+ 
+ 
+Si añadimos una OF/Fase a un puesto y esta requiere certificación se comprueba que los 
+operarios presentes en el puesto tengan un certificado válido (que el certificado esté 
+actualmente vigente). Si no hay operarios en el puesto y añadimos una OF/Fase que 
+requiere certificación esta se añadirá correctamente al puesto y con la entrada del 
+operario, si no tiene la certificación necesaria, se dará un error de certificación.

@@ -1,0 +1,65 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 27
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 50d6d96a1d2240eddcea94322fbf34ab
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+Se introduce los valores que se desea mostrar por defecto y se pulsa 
+. 
+ 
+Aparece una pantalla para la especificación de los atributos de variante. 
+ 
+ 
+ 
+ 
+ 
+Campo
+Descripción
+Significado 
+Breve descripción de la variante. 
+ 
+Sólo fondo 
+Active este indicador si únicamente se desea emplear la variante en 
+sesiones de fondo. 
+ 
+Proteger variante 
+Marque este indicador si desea impedir que otros usuarios 
+modifiquen esta variante. 
+ 
+No visualizar variante Señale este indicador si no quiere que la variante aparezca en la 
+lista de posible valores. 
+ 
+Atributos Campo
+ 
+Protegido 
+Active este indicador si desea que este campo se muestre a otros 
+usuarios, pero impidiendo su modificación. 
+ 
+No visible 
+Si activa este indicador, el sistema no mostrará el campo de 
+selección cuando se vaya a ejecutar el programa. 
+ 
+Variable 
+Este campo se activa cuando se desea emplear valores en función 
+de variables para el campo.

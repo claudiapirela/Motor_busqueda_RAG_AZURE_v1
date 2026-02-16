@@ -1,0 +1,22 @@
+DOC_ID: 782b470b513b2e5b2b9b
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v14.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a8d2451d4999543081b170f3966bb8af
+
+---
+10 
+ 
+ 
+Tras pulsar el botón extender se mostrará una pantalla para seleccionar las empresas a 
+las que se desea extender la propiedad o modulo y pulsando el botón “Extender se 
+realizará el proceso.” 
+ 
+4.2 USUARIOS LIGEROS 
+En el maestro de usuarios se ha añadido un check para definir un usuario como ligero. 
+Este tipo de usuarios únicamente tiene acceso a una serie de procesos predefinidos 
+(solicitudes de trabajo y estado de las mismas) y se licencian de forma independiente a 
+los usuarios estándar.

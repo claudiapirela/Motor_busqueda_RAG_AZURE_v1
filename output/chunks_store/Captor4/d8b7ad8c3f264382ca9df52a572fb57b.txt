@@ -1,0 +1,42 @@
+DOC_ID: afea38be0972cc9475a2
+REL_PATH: Captor4/C_TAT Gestión personal y accesos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TAT Gestión personal y accesos.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d8b7ad8c3f264382ca9df52a572fb57b
+
+---
+26/02/2019 
+ 
+ 
+ 
+2 
+ 
+INTRODUCCION 
+En este manual se expondrá cómo gestionar a los usuarios de Captor por roles, pudiendo 
+darles permisos de acceso, restringiendo funcionalidades y personalizando los menús. 
+ 
+CONTADORES POR EMPRESA 
+Desde esta pantalla el usuario podrá cambiar los contadores internos de la aplicación, 
+con la enumeración que le interese. 
+Ej.
+Ej.
+Ej.
+Ej. Para diferenciar los contadores de las Órdenes de fabricación reales (Valor contador 
+1) frente a las de Órdenes de fabricación ficticias (Valor contador 500.000). Esto indicaría 
+que las órdenes reales empezarían a contar desde el 1 y las ficticias desde 500.000. 
+ 
+ 
+Posicionándonos en la columna de Valor Contador, el sistema permite cambiar el valor 
+existe. 
+ 
+CONTROL DE ACCESO 
+GRUPOS DE PROGRAMAS 
+En la base de datos inicial, los grupos de programas se agrupan por módulos, es decir, el 
+grupo de programas Maestros Generales, contiene programas como, por ejemplo: 
+Categorías, Operarios, Puestos... Pero dicha distribución es modificable por el usuario. Un 
+Grupo De Programas contiene varios programas, es decir, se definen las diferentes 
+agrupaciones de programas de la aplicación. Los permisos de acceso, grabación, 
+borrado... se definen sobre los Grupos de programas, no sobre los programas uno a uno.

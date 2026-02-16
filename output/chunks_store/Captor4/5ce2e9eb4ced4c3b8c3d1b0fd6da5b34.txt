@@ -1,0 +1,28 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 29
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5ce2e9eb4ced4c3b8c3d1b0fd6da5b34
+
+---
+28 
+ 
+ 
+ 
+Normas: se han añadido nuevos iconos para representar el estado de la norma: 
+- 
+Si no tiene ninguna medida introducida: no mostrará ningún icono. 
+ 
+- 
+Si tiene alguna medida, pero no está totalmente completado: mostrará el icono 
+del lápiz. 
+ 
+- 
+Si se ha establecido que la norma no aplica: mostrará el icono de un candado. 
+ 
+- 
+Si se ha rellenado completamente y todos los valores están bien: mostrará un tic 
+verde.

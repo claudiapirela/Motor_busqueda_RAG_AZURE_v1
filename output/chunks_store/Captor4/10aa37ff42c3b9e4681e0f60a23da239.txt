@@ -1,0 +1,43 @@
+DOC_ID: afea38be0972cc9475a2
+REL_PATH: Captor4/C_TAT Gestión personal y accesos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TAT Gestión personal y accesos.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 10aa37ff42c3b9e4681e0f60a23da239
+
+---
+26/02/2019 
+ 
+ 
+ 
+6 
+ 
+Se deberá tener en cuenta lo siguiente: 
+- 
+El usuario actualmente conectado no puede anularse, ni pasar a un estado no 
+operativo. 
+- 
+Si se modifica el estado a uno no operativo se dará un mensaje de aviso de que 
+dicho usuario no podrá volver a conectarse a la aplicación. 
+ 
+Si se intenta grabar un usuario, sin indicar a que rol pertenece, no podrá conectarse a la 
+aplicación. 
+- 
+Tipo Autenticación:
+Tipo Autenticación:
+Tipo Autenticación:
+Tipo Autenticación: se indica la manera con la que el usuario se identificará. Se 
+explica más extensamente en el anexo adjunto. 
+ 
+ANEXO: TIPOS DE AUTENTICACION 
+AUTENTICACIÓN NORMAL (CONTRA BASE DE DATOS CAPTOR) 
+En este caso las contraseñas son gestionadas por la base de datos de Captor. 
+Si para el usuario creado se quiere establecer una contraseña, antes de entrar en la 
+aplicación, pulsaremos en el botón “Establecer Contraseña”. 
+ 
+La pantalla que se muestra es la siguiente: 
+ 
+ 
+En esta pantalla crearemos la contraseña para el usuario creado.

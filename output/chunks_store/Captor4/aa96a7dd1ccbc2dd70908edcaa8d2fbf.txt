@@ -1,0 +1,107 @@
+DOC_ID: 648e47883afd52b11154
+REL_PATH: Captor4/C_TKG Tracking de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TKG Tracking de planta.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: aa96a7dd1ccbc2dd70908edcaa8d2fbf
+
+---
+11 
+ 
+PUESTOS 
+Al hacer clic sobre cualquier línea correspondiente a una estimación o a resultados ya 
+obtenidos sobre un puesto, se mostrará otro “bocadillo” que incluirá la siguiente 
+información: 
+- 
+Puesto
+Puesto
+Puesto
+Puesto: Código y denominación del puesto asociado. 
+- 
+Estado
+Estado
+Estado
+Estado: Código y denominación del estado en el que ha incurrido el puesto 
+asociado en ese momento de tiempo. 
+- 
+Descrip
+Descrip
+Descrip
+Descripción
+ción
+ción
+ción esta
+esta
+esta
+estado
+do
+do
+do: Descripción del estado en el que ha incurrido el puesto 
+asociado en ese momento de tiempo. 
+- 
+Inicio
+Inicio
+Inicio
+Inicio: Fecha y hora en las que ha comenzado a tratarse la OF de la referencia 
+asociada en el puesto asociado. 
+- 
+Fin
+Fin
+Fin
+Fin: Fecha y hora en las que ha finalizado de tratarse la OF de la referencia 
+asociada en el puesto asociado. 
+- 
+Turno
+Turno
+Turno
+Turno: Código y denominación del turno correspondiente al momento en el que 
+se ha iniciado la OF en el puesto asociado. 
+- 
+Desc. turno
+Desc. turno
+Desc. turno
+Desc. turno: Descripción del turno indicado en el campo anterior. 
+- 
+Fecha Imp.
+Fecha Imp.
+Fecha Imp.
+Fecha Imp.: Fecha a la que se debe imputar la gestión de la OF asociada. 
+- 
+Inicio Fase
+Inicio Fase
+Inicio Fase
+Inicio Fase: Fecha y hora en las que ha comenzado a tratarse la fase de la orden 
+de la referencia asociada en el puesto asociado. 
+- 
+Fin Fase
+Fin Fase
+Fin Fase
+Fin Fase: Fecha y hora en las que ha finalizado de tratarse la fase de la orden de 
+la referencia asociada en el puesto asociado. 
+- 
+Inicio Estado
+Inicio Estado
+Inicio Estado
+Inicio Estado: Fecha y hora en las que la OF asociada ha pasado al estado 
+especificado en el campo correspondiente. 
+- 
+Fin Estado
+Fin Estado
+Fin Estado
+Fin Estado: Fecha y hora en las que la OF asociada ha dejado de estar en el estado 
+especificado en el campo correspondiente. 
+ 
+SUBCONJUNTOS 
+Al desplegar la pestaña correspondiente a Subconjuntos, se mostrará una línea por cada 
+subconjunto con su código y denominación; a su derecha, se visualizarán los estados en 
+los que han incurrido los subconjuntos. Al hacer clic sobre cualquier línea de estado, se 
+mostrará otro “bocadillo” que incluirá la siguiente información: 
+- 
+Puesto
+Puesto
+Puesto
+Puesto: Código y descripción del puesto asociado. 
+- 
+Estado

@@ -1,0 +1,17 @@
+DOC_ID: 6e8c02f26ef780d8d7e2
+REL_PATH: Captor4/C_FGP Identificación por huella digital.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_FGP Identificación por huella digital.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f6918c9907f780370c2aa16ab5654726
+
+---
+9 
+ 
+ 
+ 
+Hay que tener presente que tanto la compañía sobre la que se ha lanzado el terminal 
+para dicha comprobación como el puesto de trabajo comprobado deben ser aquellos 
+especificados en el servicio web.

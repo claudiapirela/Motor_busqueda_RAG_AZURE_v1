@@ -1,0 +1,79 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 32
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 614b5adfc2db9080b0d52cd0c7a75d90
+
+---
+31 
+ 
+SE DIFERENCIA EL TIEMPO NECESARIO POR OFICIO/CONTRATA 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (205
+205
+205
+205): Se indica si se van a tener en cuenta solamente las OTs abiertas como 
+motivo de exclusión en la Generación de Tareas de Activos/Gamas de Medidores. 
+Pa
+Pa
+Pa
+Parámetro
+rámetro
+rámetro
+rámetro (206
+206
+206
+206): Parámetro para cargar los datos de la gama. Si está activado se cargan 
+los datos y si se cambia de gama se limpian las normas que no estén realizadas. 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (207
+207
+207
+207): Se permite indicar las tareas excluidas que se quieren tener en cuenta 
+en los informes de Cumplimiento de Preventivo (las tareas excluidas disminuyen el % de 
+cumplimiento). Cada posición del parámetro identifica un tipo de tarea excluida a tener 
+o no en cuenta: 
+- 
+Tarea excluida por el usuario en el plan del Activo/Gama. 
+- 
+Tarea excluida por el usuario una vez generadas las tareas de una planificación. 
+- 
+Tarea excluida por fecha errónea (días excluidos, calendario). 
+- 
+Tarea excluida por mano de obra no disponible. 
+ 
+PARAMETROS DE STOCKS 
+ 
+ 
+Pa
+Pa
+Pa
+Parámetro
+rámetro
+rámetro
+rámetro (300
+300
+300
+300): Se indica si, al crear un número de serie desde el maestro 
+correspondiente, se genera o no de manera automática un equipo con el mismo código. 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (301
+301
+301
+301): Se indica el precio que se toma al realizar Ajustes +/-, Salidas o 
+Entradas de un material en almacén. Es uno de los siguientes valores: 
+- 
+Coste Standard. 
+- 
+Último precio de compra UPC. 
+- 
+Precio Medio PMP.

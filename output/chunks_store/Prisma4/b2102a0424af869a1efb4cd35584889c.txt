@@ -1,0 +1,48 @@
+DOC_ID: d6f4a28eaf2681bc130a
+REL_PATH: Prisma4/P4_PRISMA MOBILE.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_PRISMA MOBILE.pdf
+PAGE: 34
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b2102a0424af869a1efb4cd35584889c
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+34 
+ 
+ 
+5.1.1.1 Marcado de Activo Favorito 
+Se explica con más detalle en el punto Elementos Favoritos. Es una opción que básicamente 
+simplifica las operaciones de filtrado a realizar por un usuario que trabaja habitualmente en 
+un inmueble asociado a un activo, pero no debe tener restricciones de visualización del resto 
+de inmuebles o activos similares. 
+5.1.1.2 Reporte de Mediciones 
+5.1.1.3 El reporte de mediciones, bien se trate de valores de actividad de instalaciones como 
+de variables de proceso, puede ser generado por distintas vías, con o sin órdenes de 
+trabajo. En este caso se puede generar desde el árbol de activos, y el detalle sobre 
+el registro de mediciones se explicita en el punto Generar nuevo activo 
+Se añade la opción de añadir un activo hijo al activo seleccionado en el árbol de activos, 
+siendo una opción para hacer inventario de activos en campo. El estado asignado será el 
+definido por defecto como el inicial para los estados de equipos. 
+Al clicar en la opción se abre una nueva pantalla donde se podrá añadir la información del 
+nuevo activo: 
+ 
+Proceso de creación de nuevo Activo 
+ 
+Identificador (código) 
+ 
+Descripción 
+ 
+Unidad de negocio 
+ 
+Clase de equipo 
+ 
+Prioridad 
+ 
+Datos de nivel de empresa (definidos en la web) 
+5.1.1.4 Edición de activo 
+Permite la edición de datos del activo como son: la denominación, la unidad de negocio, la 
+clase de equipo y la prioridad de los activos.

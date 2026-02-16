@@ -1,0 +1,31 @@
+DOC_ID: 782b470b513b2e5b2b9b
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v14.pdf
+PAGE: 21
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 78a6445984d45c9a17720723a76151d6
+
+---
+21 
+ 
+5.7 ESCRITURA DE TEXTO POR DICTADO DE VOZ 
+En determinados controles se ha añadido la posibilidad de dictar el contenido en vez de 
+tener que escribirlo por teclado. En estos controles se muestra un botón con forma de 
+micrófono 
+que al pulsarlo se iniciará la grabación. 
+Mientras se esté editando, este botón cambiará a un botón de “stop” 
+ para permitir 
+detener la grabación. 
+ 
+Esta escritura por dictado está habilitada tanto en campos de esta tipología visibles en las 
+pantallas (maestros o procesos de explotación) como en los widgets de textos. 
+5.8 FECHA Y USUARIO DE IMPRESIÓN EN INFORMES 
+Se visualiza en el pie de los informes la fecha y/o el usuario de impresión si así se indica 
+en los parámetros correspondientes. 
+El parámetro 24 indica si se visualiza la fecha y el 25 es para el usuario. Por defecto 
+estos parámetros van a 1, es decir, se visualizará la fecha y el usuario. 
+Esto es sólo para los informes que incluyen la cabecera estándar. Además, si el informe 
+tiene pie propio, los datos fecha y usuario de impresión aparecerán por encima del pie 
+propio tal y como se presenta en la siguiente imagen.

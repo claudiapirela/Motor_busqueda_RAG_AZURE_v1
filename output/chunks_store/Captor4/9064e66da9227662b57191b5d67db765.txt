@@ -1,0 +1,44 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 62
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9064e66da9227662b57191b5d67db765
+
+---
+61 
+ 
+GRUPOS DE SUBESTADOS DE PUESTO 
+Esta funcionalidad puede ser útil para identificar, por ejemplo, las causas u orígenes de 
+un determinado estado de puesto. A la hora de identificar un estado de un puesto, a 
+veces, y para ciertos estados, puede interesar especificar un nivel más dentro de dicho 
+estado. 
+Los diferentes subestados de puestos se pueden agrupar en grupos de subestados para 
+facilitar su búsqueda. En esta pantalla se realizará la asociación de los diferentes grupos 
+de subestados a puestos y /o grupos de puestos donde queremos que se visualicen. 
+En esta misma pantalla se modelizarán los estados de puestos donde se desea que se 
+exija la introducción del subestado. 
+ 
+ 
+SUBESTADOS DE PUESTO 
+Este maestro permite crear los subestados, que después se podrán asociar a los 
+diferentes grupos de subestados de puesto. 
+Para que estos subestados aparezcan en el terminal es necesario que se asocien a grupos 
+de subestados. 
+ 
+ 
+El maestro tiene el combo “Mantener Subestado”, que determina como se propaga o 
+mantiene un subestado una vez que se asocia a un estado de puesto. 
+- No mantener: 
+No mantener: 
+No mantener: 
+No mantener: El subestado no se mantiene, solo estará presente en el registro 
+asociado. 
+- Mantener dentro del mismo estado de puesto:
+Mantener dentro del mismo estado de puesto:
+Mantener dentro del mismo estado de puesto:
+Mantener dentro del mismo estado de puesto: el subestado solo se mantiene 
+dentro del mismo estado de puesto, es decir, a todos sus posibles cortes 
+(interrupciones de estado, cambios de turno…).

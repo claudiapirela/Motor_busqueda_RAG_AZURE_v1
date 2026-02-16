@@ -1,0 +1,18 @@
+DOC_ID: 8ce81c0cea14da2c3864
+REL_PATH: Portal del empleado/2024_03_18 Manual Vacaciones_ver1.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_03_18 Manual Vacaciones_ver1.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 12ee851ccea6fd34d0b2c8dac1c894a6
+
+---
+2 
+ 
+ 
+ 
+Pinchando en el día que queremos solicitar las vacaciones, este se marca con el color amarillo 
+de planificación. Si se pincha en el botón de Grabar borrador, estos días no le llegara al 
+supervisor para su validación. Solamente estará visible para nosotros y nos permite hacernos 
+una composición de las vacaciones que queremos solicitar.

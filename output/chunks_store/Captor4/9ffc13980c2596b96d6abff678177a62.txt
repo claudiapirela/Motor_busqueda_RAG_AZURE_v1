@@ -1,0 +1,81 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 114
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9ffc13980c2596b96d6abff678177a62
+
+---
+113 
+ 
+Entre otras opciones se presentan las siguientes posibilidades: 
+- 
+Restricción o Vinculación de Búsquedas a Roles. 
+- 
+Selección de Búsqueda ‘Por Defecto’ para todos los Roles. 
+- 
+Selección de Búsqueda ‘Por Defecto’ o ‘Principal’ para una selección de Roles. 
+- 
+Inclusión de múltiples tablas. 
+- 
+Indicar si se debe ejecutar de manera automática o permitir antes modificar 
+condiciones. 
+ 
+Pestaña principal “Búsquedas”: 
+ 
+ 
+- 
+Entidad
+Entidad
+Entidad
+Entidad: : : : conjunto de tablas a las que se vinculará la búsqueda. 
+- 
+Búsqueda / Denominación
+Búsqueda / Denominación
+Búsqueda / Denominación
+Búsqueda / Denominación: : : : Código y Denominación que identificará la 
+búsqueda. 
+ 
+Posibles opciones para la búsqueda creada: 
+- 
+Incluir no operativos
+Incluir no operativos
+Incluir no operativos
+Incluir no operativos: : : : si se marca incluye también los registros no operativos en 
+la búsqueda. 
+- 
+Ejecución automática
+Ejecución automática
+Ejecución automática
+Ejecución automática: permite definir si, al ejecutar la búsqueda, se accede 
+directamente a la solapa de visualización de resultados o a la de condiciones. Es 
+decir, marcando la “Ejecución automática”, no aparece el cuadro de diálogo con 
+la condición de búsqueda. 
+- 
+Por defecto
+Por defecto
+Por defecto
+Por defecto: : : : Indica si la búsqueda actual es la búsqueda por defecto para la 
+entidad. Si existe búsqueda por defecto para el rol del usuario prevalece la del rol. 
+En caso contrario se considera como búsqueda por defecto la que tenga esta 
+marca. No se puede ‘desmarcar’ la búsqueda por defecto: si se desea cambiarlo 
+se debe definir otra búsqueda como por defecto. En otras palabras, si se define 
+una búsqueda por defecto, cuando en el maestro en el que hemos establecido la 
+búsqueda por defecto le demos a la lupa 
+, en vez de aparecer lo que 
+normalmente sale, saldrá la búsqueda que hemos definido. 
+- 
+Todos 
+Todos 
+Todos 
+Todos los
+los
+los
+los roles
+roles
+roles
+roles: : : : Indica si todos los roles tienen acceso a la búsqueda. No se puede 
+marcar el check box si se han insertado roles en la tabla, será necesario eliminar 
+previamente las líneas de esta.

@@ -1,0 +1,24 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 62
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1d7815527002c353dc55dca88cdda57b
+
+---
+xd: Fecha -/+ x días. 
+- 
+-/+xD: Fecha -/+ x días, pero desde el inicio del día (00:00:00). 
+- 
+-/+xw: Fecha -/+ x semanas. 
+- 
+-/+xW: Fecha -/+ x semanas, pero desde el inicio de la semana(dependiente de la 
+cultura del servidor). 
+- 
+-/+xm: Fecha -/+ x meses. 
+- 
+-/+xM: Fecha -/+ x meses, pero desde el inicio del mes (día 1 a las 00:00:00). 
+- 
+-/+xY: Fecha -/+ x años, pero desde el inicio del año (día 1 de Enero a las 00:00:00).

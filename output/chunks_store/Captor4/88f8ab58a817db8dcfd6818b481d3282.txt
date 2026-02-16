@@ -1,0 +1,37 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 37
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 88f8ab58a817db8dcfd6818b481d3282
+
+---
+36 
+ 
+- 
+Datos que muestra el informe:
+Datos que muestra el informe:
+Datos que muestra el informe:
+Datos que muestra el informe: Operario, Puesto, Fecha Imputación, Fecha y hora 
+de entrada del operario en el puesto, Fecha y hora de salida del puesto, Tiempo, 
+Estado, Modo especial, Nota asociada. 
+ 
+INFORME DE TIPOS DE CALIDADES DE PUESTOS 
+En esta pantalla introduciremos los parámetros de entrada para poder visualizar el 
+Informe de Tipos de Calidad de Puestos. 
+ 
+ 
+Podemos ver el informe de Acumulados o el Detalle: 
+ 
+ 
+ 
+- 
+Datos que muestra el informe de Acumulados:
+Datos que muestra el informe de Acumulados:
+Datos que muestra el informe de Acumulados:
+Datos que muestra el informe de Acumulados: Puesto, Denominación del puesto, 
+Referencia, Denominación de la Referencia, Código de Calidad, Denominación de 
+Calidad, Cantidad producida, Tiempo que ha estado el tipo de Calidad por 
+referencia/puesto.

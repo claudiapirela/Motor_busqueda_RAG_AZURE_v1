@@ -1,0 +1,35 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 38
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2f90bbc5f34cfcca419bcc69be07900d
+
+---
+37 
+ 
+Ej. C:\InetPub\wwwroot\PRISMA\Utils\InstallActiveXSisteplant.msi 
+ 
+Hay dos formas para realizar la distribución que detallo a continuación, por GPO o por 
+Share de Red. 
+ 
+INSTALACION A TRAVES DE GPO 
+Para la distribución a través de GPO en un dominio de Red con usuarios en Directorio 
+Activo: 
+http://support.microsoft.com/default.aspx?scid=kb;es-es;324750&Product=winsvr2003 
+Si la distribución ha ido de forma correcta, se puede validar la instalación en las 
+máquinas clientes mirando en “Agregar o quitar Programas” del Panel de Control si esta 
+nuestra instalación. 
+ 
+ 
+INSTALACIÓN A TRAVES DE SHARE DE RED 
+Si la empresa donde se da este problema no tiene Directorio Activo o no sabe hacer 
+distribuciones a través de GPO, la operativa es la siguiente: 
+- 
+Dejar en un share de Red el MSI que distribuimos. 
+- 
+Ir a las máquinas clientes y ejecutarlo con un usuario con privilegios de 
+Administración sobre la máquina. 
+Los pasos del instalador se detallan continuación:

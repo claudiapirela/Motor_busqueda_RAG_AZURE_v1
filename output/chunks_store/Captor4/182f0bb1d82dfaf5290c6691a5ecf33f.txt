@@ -1,0 +1,73 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 63
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 182f0bb1d82dfaf5290c6691a5ecf33f
+
+---
+08/10/2021 
+ 
+ 
+ 
+62 
+ 
+KNOCK/HOUR IN THE SHIFT 
+Representa los golpes por hora de los turnos abarcados en el rango. 
+ 
+Refresco: Cíclico 
+Parámetros: 
+From date: Desde que fecha (desde que turno que incluya esta fecha). Se introduce a 
+modo de fórmula relativa a la fecha actual. Se valida que sea una fórmula válida. 
+Gramática: Es una fórmula que debe empezar por el token @Now más cualquiera de los 
+siguientes tokens válidos: 
+- 
+-/+xI: Fecha -/+ x días de imputación, pero desde el inicio del primer turno. 
+ 
+- 
+-/+xN: Fecha -/+ x minutos, pero la fecha resultante se tomará desde el inicio del 
+minuto (01:01:00) 
+- 
+-/+xn: Fecha -/+ x minutos. 
+- 
+-/+xh: Fecha -/+ x horas. 
+- 
+-/+xH: Fecha -/+ x horas, pero desde el inicio de la hora (01:00:00) 
+- 
+-/+xS: Fecha de inicio de x turnos antes/después. 
+- 
+-/+xd: Fecha -/+ x días. 
+- 
+-/+xD: Fecha -/+ x días, pero desde el inicio del día (00:00:00). 
+- 
+-/+xw: Fecha -/+ x semanas. 
+- 
+-/+xW: Fecha -/+ x semanas, pero desde el inicio de la semana(dependiente de la 
+cultura del servidor). 
+- 
+-/+xm: Fecha -/+ x meses. 
+- 
+-/+xM: Fecha -/+ x meses, pero desde el inicio del mes (día 1 a las 00:00:00). 
+- 
+-/+xY: Fecha -/+ x años, pero desde el inicio del año (día 1 de Enero a las 00:00:00). 
+ 
+To date: Hasta que fecha (hasta que turno que incluya esta fecha). Se introduce a modo 
+de fórmula relativa a la fecha actual. Se valida que sea una fórmula válida. 
+Gramática: Es una fórmula que debe empezar por el token @Now más cualquiera de los 
+siguientes tokens válidos: 
+- 
+-/+xI: Fecha -/+ x días de imputación, pero desde el inicio del primer turno. 
+ 
+- 
+-/+xN: Fecha -/+ x minutos, pero la fecha resultante se tomará desde el inicio del 
+minuto (01:01:00) 
+- 
+-/+xn: Fecha -/+ x minutos. 
+- 
+-/+xh: Fecha -/+ x horas. 
+- 
+-/+xH: Fecha -/+ x horas, pero desde el inicio de la hora (01:00:00) 
+- 
+-/+xS: Fecha de inicio de x turnos antes/d

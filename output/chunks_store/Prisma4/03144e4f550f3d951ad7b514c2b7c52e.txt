@@ -1,0 +1,30 @@
+DOC_ID: c56d63db2f7b4320447d
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v15.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v15.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 03144e4f550f3d951ad7b514c2b7c52e
+
+---
+Boletín de nuevas funcionalidades de release 15 de Prisma 
+ 
+ 
+8 
+ 
+ 
+ 
+2.4 COLOR EN HORARIOS DEL CALENDARIO 
+Se ha añadido un campo color en el maestro de horarios y en los calendarios se muestra 
+cada celda con el color del horario asignado. 
+ 
+2.5 AMPLIACIÓN DE CAPACIDAD DE CAMPOS DE TIPO TEXTO 
+En adelante los campos de tipo texto utilizados en los paneles de textos han sido 
+ampliados de los 2.000 caracteres hasta la reléase 14 a los 20.000 en la 15, 
+multiplicándose por 10 su capacidad. Esta ampliación sigue siendo compatible con otros 
+recursos como son las búsquedas. 
+2.6 INTEGRACIÓN DE FOTOGRAFÍAS PANORÁMICAS EN VISOR DE ACTIVOS 
+A partir de esta versión, aparte de las integraciones con modelos BIM o fotografías 
+esféricas, será posible asociar estructuras de activos a fotografías panorámicas. La 
+fotografía panorámica es una fotografía más accesible que la esférica y permitirá dotar

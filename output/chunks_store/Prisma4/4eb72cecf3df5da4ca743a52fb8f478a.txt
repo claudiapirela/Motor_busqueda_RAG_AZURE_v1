@@ -1,0 +1,100 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 30
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 4eb72cecf3df5da4ca743a52fb8f478a
+
+---
+29 
+ 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (120
+120
+120
+120): Se indica el criterio para determinar la fecha/hora de cierre cuando se 
+cierra una ot de manera automática (por ejemplo, en acciones de eventos). Es uno de 
+los siguientes valores: 
+- 
+La fecha/hora del momento. 
+- 
+La fecha/hora del fin del último reporte de mano de obra. 
+ 
+LA FECHA/HORA DEL ULTIMO CAMBIO DE ESTADO DE LA OT 
+ 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (121
+121
+121
+121): Se indica si se rellena automáticamente (en el caso de que el usuario 
+sea operario) el campo operario en las LOTs: 
+- 
+No se rellena. 
+- 
+Se rellena. 
+Paráme
+Paráme
+Paráme
+Parámetro
+tro
+tro
+tro (122
+122
+122
+122): Indica si las paradas generadas en el cierre independiente de 
+solicitudes son o no modificables por el usuario. Si no se activa el parámetro 
+únicamente se podrán cambiar las observaciones de la parada. 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (123
+123
+123
+123): Indica si es posible o no definir paradas concurrentes para un activo. 
+Este parametro se tiene en cuenta: 
+- 
+Al reportar paradas independientes 
+- 
+Al reportar paros contra ordenes de trabajo 
+- 
+Al generar paradas en el cierre de OTs (feedback automático y paradas de 
+solicitud) 
+- 
+Al crear/modificar solicitudes de trabajo que generan parada en el cierre 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (124
+124
+124
+124): Indica si el coste de parada (que se determina en función del tiempo 
+de paro y del coste de parada del activo) se calcula en todos los casos o únicamente 
+para paradas operacionales. Si este parámetro está activo el coste de las paradas no 
+operacionales será 0. 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (125
+125
+125
+125): Indica si es posible o no reportar mano de obra concurrente para un 
+operario. Este parametro se tiene en cuenta: 
+- 
+Al reportar mano de obra en los procesos de OTs 
+- 
+En el feedback por operario 
+- 
+Al generar mano de obra en el cierre de OTs (feedback automático) 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (126
+126
+126
+126): Indica si la Clase de Trabajo es obligatoria en la OT.

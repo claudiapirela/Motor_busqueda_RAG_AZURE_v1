@@ -1,0 +1,70 @@
+DOC_ID: cbbc7f439bced006b6a1
+REL_PATH: Captor4/C_SFP Programación de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SFP Programación de planta.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1ba5561a56e9e9d4a9beb06d0f420210
+
+---
+26/02/2019 
+ 
+ 
+ 
+4 
+ 
+Primeramente, deberemos introducir un rango de fechas sobre el que deseamos obtener 
+la planificación de la planta; para ello, utilizaremos los campos obligatorios Desde fecha 
+y Hasta fecha. 
+Seguidamente, debemos indicar lo(s) puesto(s) sobre cuya gestión y funcionamiento 
+queremos obtener una hoja de planificación. Para ello, disponemos de tres opciones: 
+- 
+Un 
+Un 
+Un 
+Un registro
+registro
+registro
+registro: Indicada por defecto, mediante esta opción, debemos seleccionar y/o 
+indicar obligatoriamente un puesto de entre todos los que tenemos modelizados. 
+- 
+Selección…
+Selección…
+Selección…
+Selección…: Esta opción nos permite indicar varios puestos sobre los que 
+queramos obtener una planificación. Para ello, tras activar esta opción, se 
+habilitará el botón Selección Registros…, el cual pulsaremos para acceder a una 
+ventana que mostrará todos los puestos modelizados: 
+ 
+Las pestañas de esta ventana son las siguientes. 
+- 
+Resultado de la Búsqueda
+Resultado de la Búsqueda
+Resultado de la Búsqueda
+Resultado de la Búsqueda: Muestra los registros asociados a la búsqueda en 
+grupos de 18, con lo que, si en base de datos existe un mayor número de registros, 
+se podrá visualizar el resto haciendo uso de los botones que aparecen en la parte 
+inferior izquierda. Permite, además, filtrar registros de manera sencilla; mostrar 
+todo el registro que haya en base de datos, independientemente de que sean 
+operativos o no, mediante la desactivación del check activado por defecto Solo 
+registros Operativos; y realizar Búsquedas complejas, seleccionando esta opción 
+en el combo que aparece a la derecha del check anterior. 
+- 
+Campos para visualizar
+Campos para visualizar
+Campos para visualizar
+Campos para visualizar: Permite modificar las columnas a visualizar, tanto añadir 
+nuevas como suprimir las que se muestras por defecto; permite también alterar 
+su orden y la posibilidad de Incluir campos avanzados que, por defecto, no se 
+muestran como opción al usuario. 
+- 
+Opciones avanzadas
+Opciones avanzadas
+Opciones avanzadas
+Opciones avanzadas: Esta pestaña es a la que se accede al seleccionar la opción 
+de Búsquedas complejas en la primera pestaña. Permite incluir condiciones sobre 
+alguno de los campos de las tablas involucradas en la búsqueda y asociar esas 
+condiciones mediante “y/o”. Es posible también incluir condiciones 
+parametrizadas mediante el símbolo @; al incluir un valor en la condición con este 
+símbolo, se fuerza al sistema a que nos pida que introduzcamos ese valor

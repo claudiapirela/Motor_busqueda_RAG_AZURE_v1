@@ -1,0 +1,41 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 23
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 7ee946cba4719623738ab19aadac5d87
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+23 
+ 
+ 
+Cuando se selecciona una fecha en el campo Mes el nombre de la pestaña cambiará. 
+ 
+ 
+ 
+A medida que se vayan creando revisiones de objetivos veremos múltiples pestañas 
+ordenadas por fecha: 
+ 
+ 
+ 
+Si se intenta seleccionar el mismo mes más de una vez aparecerá el siguiente error: 
+ 
+ 
+ 
+En cada pestaña se muestra información general del proyecto así como información 
+acerca de fechas, datos económicos y una sección de valoración QDP. 
+ 
+La sección de Información será de solo consulta cargándose estos datos a partir de 
+los datos de información. Esto permite almacenar una foto de cómo estaban esos 
+datos en el momento del registro de objetivos. 
+ 
+Las secciones Fechas Clave y Datos Económicos se dividen en 3 columnas. 
+ 
+1. Actual  En esta columna se guardarán los datos correspondientes al mes actual. 
+2. Anterior  En esta columna, solo de consulta, se mostrarán los datos 
+correspondientes al mes anterior al actual que se haya metido en objetivos. 
+3. Oferta  En esta columna solo de consulta se mostrarán los datos que se hayan 
+guardado en el apartado de información.

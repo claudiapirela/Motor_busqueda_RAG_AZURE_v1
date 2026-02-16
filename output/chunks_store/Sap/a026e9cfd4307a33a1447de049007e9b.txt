@@ -1,0 +1,63 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 24
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a026e9cfd4307a33a1447de049007e9b
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+ 
+Puede resultar interesante trasladar un informe a un documento con formato texto, o a una hoja de 
+cálculo para realizar operaciones con el mismo. 
+ 
+El acceso a este menú se realiza mediante el menú: Sistema  Lista  Grabar  Fichero local. 
+ 
+ 
+ 
+ 
+Se selecciona el formato deseado y se pulsa el icono de continuar 
+ o INTRO. 
+ 
+ 
+ 
+ 
+ 
+Se introduce la ruta de acceso y el nombre con el que se desea grabar el documento y se pulsa el 
+botón 
+. El documento se transferirá a la ruta especificada con el formato seleccionado. 
+La selección de la ruta a la que dirigir el documento se ve facilitada si se pulsa el icono 
+ o la tecla 
+de funciones F4 y se menciona el nombre de archivo (documento) y el directorio en el que se desea 
+guardar. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+5.4 
+Creación de variantes

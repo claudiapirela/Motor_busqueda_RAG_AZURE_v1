@@ -1,0 +1,37 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 113
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9bd58e204751eaba9fab67756c511229
+
+---
+112 
+ 
+maestro “Creación de Empresa”. En esta pantalla se puede crear una compañía de las 
+mismas características que la “empresa maestra”, pero con el nombre que se desee. 
+Elegimos código y denominación de la compañía y pinchamos e el botón de “Crear 
+empresa”. Esta acción puede llevar unos segundos. Para poder acceder a la empresa 
+creada, se debe salir de Captor y volver a identificarse, desplegando las compañías 
+disponibles y seleccionando la compañía que se haya creado. 
+ 
+ 
+ELIMINACION DE EMPRESA 
+Desde este maestro se podrán eliminar compañías creadas y por consiguiente todos los 
+datos asociadas a ellas. 
+ 
+ 
+Para ello, tan sólo hay que acceder a la ruta, seleccionar la compañía que se quiere borrar 
+y pulsar el botón “Eliminar empresa”. Aparecerá una ventana de confirmación. 
+Desde esta ventana no se puede eliminar la empresa en la que se está autenticado. 
+ 
+PERSONALIZACION 
+Captor permite hacer consultas o búsquedas de diferentes maneras, desde búsquedas 
+sencillas, búsquedas avanzadas, hasta consultas SQL a base de datos. 
+ 
+DEFINICION DE BUSQUEDAS 
+Mediante esta opción de Captor, podemos definir búsquedas que posteriormente se 
+podrán usar por defecto en las diferentes entidades de Captor. Entidad Captor se refiere 
+a los maestros principales de Captor:

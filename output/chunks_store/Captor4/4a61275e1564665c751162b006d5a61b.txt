@@ -1,0 +1,62 @@
+DOC_ID: 765083da9bdf89c6a2f1
+REL_PATH: Captor4/C_QAS Calidad. Pautas de control.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_QAS Calidad. Pautas de control.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 4a61275e1564665c751162b006d5a61b
+
+---
+4 
+ 
+decir, si se quiere medir una pieza de 15 cm, pero el aparato de medida solo mide 
+hasta 10 cm, se pondría un zócalo de 5 cm y en el campo “fondo de medida” 
+introduciríamos 5 cm. 
+- 
+Tolerancia mínima / máxima:
+Tolerancia mínima / máxima:
+Tolerancia mínima / máxima:
+Tolerancia mínima / máxima: Es la tolerancia interna de la empresa. Es menor que 
+la tolerancia impuesta por el cliente, para tener un margen de seguridad. 
+- 
+Tolerancia mínima / máxima cliente:
+Tolerancia mínima / máxima cliente:
+Tolerancia mínima / máxima cliente:
+Tolerancia mínima / máxima cliente: es la tolerancia mínima y máxima impuesta 
+por el cliente. 
+- 
+Recorrido:
+Recorrido:
+Recorrido:
+Recorrido: Es la distancia entre el valor mínimo y el máximo. 
+- 
+Valor Máx. Gráfico de 
+Valor Máx. Gráfico de 
+Valor Máx. Gráfico de 
+Valor Máx. Gráfico de Recorrido:
+Recorrido:
+Recorrido:
+Recorrido: es el valor máximo que el recorrido puede tomar 
+en el gráfico. 
+ 
+TIPOS DE AUTOCONTROL 
+Aquí definiremos qué tipo de aviso se quiere que muestre el autocontrol que creado. 
+ 
+ 
+- 
+Tipo de autocontrol:
+Tipo de autocontrol:
+Tipo de autocontrol:
+Tipo de autocontrol: se da de alta el código y denominación del tipo de 
+autocontrol. Es recomendable que en la denominación pongamos un texto corto 
+e intuitivo, puesto que es lo que se verá en la barra inferior del terminal, lo 
+primero que verá el operario. 
+ 
+AUTOCONTROLES 
+A continuación, veremos cómo modelizar los autocontroles en Captor4. Los 
+autocontroles son una serie de pautas de control que configuraremos en la aplicación 
+para que se lancen en el terminal de planta y uno de nuestros operarios realice dicha 
+comprobación durante el proceso. 
+Posteriormente nosotros mediante el módulo de análisis, podremos trazar mediante 
+informes lo sucedido sobre las pautas de control realizadas sobre el producto.

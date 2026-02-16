@@ -1,0 +1,47 @@
+DOC_ID: 999fa228c0590e97fa8f
+REL_PATH: Captor4/C_Ratios_Indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Ratios_Indicadores.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 09b5bf9bde092a90a01b59589bebd7b7
+
+---
+6 
+ 
+ 
+O lo que es lo mismo: 
+ 
+Pue Tiempo Marcajes Productivos 
+Disponibilidad = __________________________________________________ 
+Tiempo Total Disponible – Pue Tiempo Paros Planificados 
+ 
+RENDIMIENTO 
+ 
+Rendimiento= Tiempo Efectivo Operación /Tiempo Operación 
+ 
+O lo que es lo mismo 
+ 
+ 
+ 
+ [OF (Cantidad Piezas Totales * Tiempo Unitario Estándar) ] 
+* F 
+Rendimiento = _________________________________________________ 
+ 
+ 
+ Pue Tiempo Marcajes Productivos 
+ 
+Siendo F = Pue Tiempos Marcajes Productivos / OF Tiempos Marcajes Productivos 
+ 
+ 
+O lo que es lo mismo: 
+ 
+ 
+ 
+ [OF (Cantidad Piezas Totales * Tiempo Unitario Estándar) ] 
+Rendimiento = _________________________________________________ 
+ 
+ 
+ 
+ OF Tiempos Marcajes Productivos

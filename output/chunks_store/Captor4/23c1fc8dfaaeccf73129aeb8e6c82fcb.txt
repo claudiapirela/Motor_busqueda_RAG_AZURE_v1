@@ -1,0 +1,46 @@
+DOC_ID: eebce8f96fd76b1a3c12
+REL_PATH: Captor4/C_WFE Work Flow editor.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_WFE Work Flow editor.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 23c1fc8dfaaeccf73129aeb8e6c82fcb
+
+---
+4 
+ 
+BORRAR WORKFLOW EN SERVIDOR 
+Mediante este MenuItem podremos borrar los workflows almacenados en el servidor. El 
+formulario de borrado de workflows mostrará un grid con todos los existentes. 
+Seleccionaremos el workflow a borrar y al pulsar el botón de borrado se nos pedirá que 
+confirmemos el borrado del workflow seleccionado. 
+ 
+EXPORTAR WORKFLOW A ARCHIVO 
+Los workflows se pueden exportar a archivo. En caso de seleccionar esta opción, se 
+mostrará un diálogo del tipo “guardar como”, en el que se podrá indicar la ruta a un 
+archivo de workflow con extensión “.xoml”. Cuando se complete la opción de “guardar”, 
+en el directorio de destino se generarán un archivo con extensión “.xoml”, y 
+opcionalmente, un archivo con extensión “.rules”: 
+- 
+Archivo XOML
+Archivo XOML
+Archivo XOML
+Archivo XOML: Es un archivo XOML que contiene la estructura del WorkFlow 
+(equivale a lo que se ve en el área de trabajo). 
+- 
+Archivo RULES
+Archivo RULES
+Archivo RULES
+Archivo RULES: Algunas actividades permiten ser configuradas utilizando reglas; 
+por ejemplo, cuando arrastramos una actividad de tipo “IF”, la condición que se 
+evalúa como verdadera o falsa se define por medio de una regla. Estas reglas se 
+guardan dentro del archivo RULES. En caso de que haya un archivo RULES, este 
+debe mantenerse siempre junto con el archivo XOML principal: el archivo xoml y 
+el rules forman una asociación indivisible, y ninguno de los dos tiene sentido sin 
+el otro. 
+ 
+IMPORTAR WORKFLOW DESDE ARCHIVO 
+Permite abrir un archivo XOML que hubiese sido generado con la opción de exportar a 
+archivo. Si el archivo XOML tiene un archivo RULES asociado en el mismo directorio, se 
+carga de forma automática.

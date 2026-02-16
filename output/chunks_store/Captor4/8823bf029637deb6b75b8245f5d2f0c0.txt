@@ -1,0 +1,42 @@
+DOC_ID: e665271bc7bf487a6385
+REL_PATH: Captor4/C_DMG Gestión Documental.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_DMG Gestión Documental.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8823bf029637deb6b75b8245f5d2f0c0
+
+---
+11 
+ 
+POSIBLES ERRORES 
+A la hora de hacer uso de documentación desde el terminal, se pueden dar los siguientes 
+errores e incidencias: 
+- 
+Si una entidad no tiene documentos asociados y se intenta acceder al selector de 
+documentos, se mostrará un diálogo de error indicando que la entidad asociada 
+no tiene documentos. 
+- 
+Si se trata de abrir un documento adjunto que no está disponible en el servidor, 
+se mostrará un error con el mensaje Archivo no disponible. 
+- 
+Cualquier otra circunstancia de error al abrir un documento da origen a un error 
+genérico en el terminal, y la circunstancia de error subyacente queda registrada 
+en el log del Captor Server. 
+- 
+Si se abre con el visor PDFImageViewer un archivo no soportado, simplemente no 
+se visualizará nada en el visor. 
+- 
+En caso de visualizar documentos que no sean PDF o imágenes, se tiene que 
+disponer de un visor en cada uno de los terminales o bien realizar un desarrollo a 
+medida para incluir el visor dentro del terminal. 
+- 
+Si se instala un programa visualizador en los PCs de planta y con el programa se 
+permite modificar el documento visualizado, hay que tener en cuenta que el 
+archivo no se guarda en la carpeta de red sino en local, por lo que, si se abre el 
+documento desde otro terminal, no se visualizarán los cambios realizados sino el 
+documento original. 
+ 
+Además, todo lo anterior, es necesario que el usuario tenga privilegios de lectura sobre 
+la ubicación archivos.

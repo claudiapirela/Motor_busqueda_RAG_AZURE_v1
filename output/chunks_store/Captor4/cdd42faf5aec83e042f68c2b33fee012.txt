@@ -1,0 +1,36 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 38
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: cdd42faf5aec83e042f68c2b33fee012
+
+---
+37 
+ 
+En caso contrario se cerrará el diálogo y se volverá a la muestra que estamos rellenando 
+y no hemos confirmado. El valor de la muestra será el que tenía previamente a intentar 
+marcarla como incorrecta. Una vez que una muestra de este tipo haya sido confirmada, 
+aunque nos situemos de nuevo sobre ella no será necesario confirmarla de nuevo a no 
+ser que la marquemos de nuevo como incorrecta. 
+- 
+Muestras asociadas a una norma por medición
+Muestras asociadas a una norma por medición
+Muestras asociadas a una norma por medición
+Muestras asociadas a una norma por medición: la confirmación de este tipo de 
+muestras se solicitará al usuario cuando transitemos a la siguiente (tanto si 
+transitamos con el teclado (entre) o desde la interfaz) y hayamos introducido un 
+valor erróneo. 
+ 
+Si confirmamos se transitará a la siguiente muestra (como ocurre normalmente) pero si 
+no lo hacemos nos mantendremos en la muestra que queríamos confirmar hasta que 
+corrijamos el valor erróneo o validemos. 
+Para este tipo de muestras cuando no haya muestra a la que transitar, se cambie o se 
+pase a otra norma, intentemos guardar, etc. Siempre se solicitará la confirmación de 
+muestra errónea y no se podrá continuar con el resto acciones hasta que se confirme. 
+Esta aplicará tanto a la edición con normas agrupadas o sin agrupar. 
+Cuando la confirmación debe incluir una nota de forma obligatoria será necesario escribir 
+una nota para la muestra errónea o de lo contrario no podremos confirmar. En caso de 
+no introducirla se nos indicará mediante un ‘balloondialog’:

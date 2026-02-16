@@ -1,0 +1,40 @@
+DOC_ID: 4b4d6733bc8e4fce799c
+REL_PATH: Captor4/C_SAA Certificados y autorizaciones.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SAA Certificados y autorizaciones.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9b1bf60c38d0aea5cd0f207fe65bb8f4
+
+---
+5 
+ 
+Puede que al añadir una OF/Fase haya otras que entren en el puesto o en otros puestos, 
+por lo que aparte de comprobarse si los operarios tienen el certificado para añadir la 
+OF/Fase que añadimos directamente, se comprueba que los operarios presentes en los 
+puestos a los que vayan dirigidas el resto tengan certificados para esas OFs. Si hay alguna 
+certificación necesaria y el o los operarios presentes en el puesto principal o en los otros 
+puestos no están en posesión de un certificado vigente se mostrará un error de 
+certificación y se cancelará la operación de añadir OF/Fase. 
+Para puestos con gestión individual de operarios se comprueba que el operario tenga 
+certificados para la OF/Fase que quiere asociarse a él. Se comprobará que si todas los 
+OF/Fases que tiene asociadas y la nueva requieren certificados el operario esté en 
+posesión de un certificado válido. 
+ 
+ 
+Al intentar sustituir una OF/Fase por otra o por un grupo, un grupo de OF/Fases por otro 
+o por una única OF/Fase, se comprobará que los operarios presentes en el puesto 
+cuenten con el certificado y esté vigente para operar con la OF/Fase o grupo de OF/Fases 
+sustitutas. 
+Si alguna OF/Fase sustituta requiere certificación o está en rutada a otro puesto que 
+requiere certificación, se comprueba que los operarios presentes en el puesto cumplan 
+las certificaciones necesarias, sino se mostrará un error de certificación y no se producirá 
+la sustitución. 
+ 
+ 
+Si alguna OF/Fase del grupo requiere certificación, los operarios presentes en el puesto 
+necesitarán un certificado válido para poder añadir el grupo al puesto. 
+Las OF/Fases pueden ir dirigidas a puestos diferentes según sus rutas por lo que si esos 
+puestos requieren certificación los operarios presentes en ellos (no el que está realizando 
+la acción) deberán tener certificación de la OF/Fase entrante si esta lo requiere.

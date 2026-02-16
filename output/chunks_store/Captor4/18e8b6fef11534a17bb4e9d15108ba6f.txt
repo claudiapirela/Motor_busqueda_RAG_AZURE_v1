@@ -1,0 +1,36 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 81
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 18e8b6fef11534a17bb4e9d15108ba6f
+
+---
+80 
+ 
+INDICADORES DE RENDIMIENTO 
+Mediante este conjunto de maestros, se podrá realizar la gestión de los indicadores de 
+rendimiento utilizados tanto desde los informes de OEE como desde la monitorización. 
+ 
+GRUPOS DE OEE 
+Este maestro permite la definición de los grupos de OEE que posteriormente se van a 
+utilizar. 
+ 
+ 
+Habrá que introducir, obligatoriamente, un código único que identifique a cada grupo y 
+una denominación de manera opcional. Disponemos también del check No considerar 
+como tiempo disponible, que nos da la opción de asignar esta característica al grupo. En 
+caso de activar este check para un grupo de OEE determinado, cada vez que un puesto 
+pase a un estado asociado a este grupo de OEE, no se tendrá en cuenta el tiempo que 
+ese puesto transcurra en ese estado para el cálculo del OEE. 
+ 
+INDICADORES DE RENDIMIENTO 
+Este maestro permite introducir la información correspondiente a los KPIs que se van a 
+utilizar para el cálculo del OEE de la planta. 
+ 
+ 
+Debemos introducir, obligatoriamente, un código de KPI único que identifique al 
+indicador y la Fórmula del mismo que se utilizará para calcular ese indicador. Estas 
+fórmulas podrán definirse utilizando variables que deberán ir entre corchetes.

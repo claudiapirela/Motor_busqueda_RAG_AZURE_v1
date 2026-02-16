@@ -1,0 +1,81 @@
+DOC_ID: 765083da9bdf89c6a2f1
+REL_PATH: Captor4/C_QAS Calidad. Pautas de control.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_QAS Calidad. Pautas de control.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2ec87c6f368755ea0399021b27cd433a
+
+---
+3 
+ 
+- 
+Norma:
+Norma:
+Norma:
+Norma: Se da de alta el código y denominación de la norma, por ejemplo: 
+“Comprobación de diámetros de 10mm” o “Muestreo de referencias en puesto XXX”. 
+- 
+Tipo de norma:
+Tipo de norma:
+Tipo de norma:
+Tipo de norma: 
+o Atributo: Se trata de un check (correcto o incorrecto) sobre un atributo de la 
+referencia. Este tipo de norma se utiliza para hacer muestreos estadísticos 
+de piezas y simplemente se marca si es correcto o incorrecto. O se puede 
+usar también para darle avisos al operario del tipo “Verifique que tiene 
+todos los equipos de seguridad puestos”. 
+o Medición: Se trata de realizar una medida de una propiedad de la referencia 
+(un diámetro, una longitud, su peso, su acabado). 
+- 
+Descripción de la norma
+Descripción de la norma
+Descripción de la norma
+Descripción de la norma: Es un campo que permite introducir un texto adicional que 
+se visualizara en el terminal, por ejemplo, una explicación más detallada de la toma 
+de la medida o una explicación del atributo que se va a comprobar. 
+- 
+Tamaño de
+Tamaño de
+Tamaño de
+Tamaño de la muestra
+la muestra
+la muestra
+la muestra: Indica el número de piezas sobre las que se va a tomar la 
+medida o comprobar el atributo. 
+- 
+Número de reportes a agrupar en gráficos
+Número de reportes a agrupar en gráficos
+Número de reportes a agrupar en gráficos
+Número de reportes a agrupar en gráficos: Indica el número de reportes cuyas 
+muestras se agruparán en los informes cuando se indique la agrupación “según 
+Norma”. 
+ 
+En el caso en el que hayamos seleccionado el tipo de norma “medición” se habilitará una 
+nueva pestaña en donde se introducirán los parámetros de la medida: 
+ 
+ 
+- 
+Instrumento de medida
+Instrumento de medida
+Instrumento de medida
+Instrumento de medida: Permite seleccionar el instrumento con el que se va a 
+realizar la medida. 
+- 
+Unidad de medida
+Unidad de medida
+Unidad de medida
+Unidad de medida: Permite seleccionar la unidad en la que se va a realizar la 
+medida (milímetros, gramos...). 
+- 
+Precisión: 
+Precisión: 
+Precisión: 
+Precisión: Indica los decimales que debe tener la medida tomada. En el terminal 
+no se permite introducir datos con una precisión diferente a la indicada. 
+- 
+Valor nominal: 
+Valor nominal: 
+Valor nominal: 
+Valor nominal: Es el valor

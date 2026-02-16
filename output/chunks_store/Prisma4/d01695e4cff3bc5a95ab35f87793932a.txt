@@ -1,0 +1,51 @@
+DOC_ID: b16ec447302f53381b42
+REL_PATH: Prisma4/P4_MTTO PREVENTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MTTO PREVENTIVO.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d01695e4cff3bc5a95ab35f87793932a
+
+---
+13 
+ 
+Al reabrir o cerrar OTs que sean del activo / gama, pero no del equipo actual no habrá 
+que realizar ningún cálculo. 
+ 
+CONSULTAS 
+- 
+Se han modificado la consulta de Activos a los que está asociado una gama. Se 
+añade la columna de equipo y la marca de preventivo por equipo. 
+- 
+Las consultas de calendario y de cumplimiento se dejan todas como están, a 
+nivel de activo/gama y no de activo/equipo/gama. Lo único que se ha añadido es 
+el equipo y un comentario de que es preventivo por equipo en el Tooltip. Afecta: 
+- 
+Consulta del preventivo previsto de un activo/gama + Cumplimiento de un 
+activo/gama. Equipo y la marca de preventivo a equipo no aparecen en el 
+Tooltip sino en cabecera. 
+- 
+Consulta del preventivo previsto de un activo + Cumplimiento de un activo + 
+Tareas de una planificación + Cumplimiento de una planificación. Equipo y la 
+marca de preventivo a equipo aparecen en el Tooltip. 
+- 
+Consulta del preventivo previsto de un plan de preventivo + Cumplimiento de un 
+plan. Si el activo tiene equipo se visualiza en el Tooltip (los activos/gamas de un 
+plan nunca son de preventivo por equipo). 
+ 
+ALMACEN POR DEFECTO EN LA FICHA DE ACTIVOS 
+El almacén es obligatorio en los activos/gamas si está activo el parámetro de uso de 
+reservas. Es necesario definir el almacén por defecto en algún sitio para que se permita 
+la generación automática de preventivo de equipo al asociar un equipo a un activo. Se 
+añade en el activo, como el taller. 
+ 
+Activos: Se carga por defecto desde su activo padre cuando no existe información en el 
+campo. No es obligatorio, si el parámetro de uso de reservas está activo dará error al 
+generar el preventivo, pero no al grabar el activo. Al igual que el taller, la búsqueda por 
+defecto visualiza los almacenes de la unidad de negocio del activo, pero no es una 
+restricción. 
+Activos/Gamas y Plan Preventivo: Sugerir el almacén de activo y cliente y cargarlo en la 
+unidad de negocio si no interviene en la grabación. 
+OTs: Sugerir el almacén en cliente y cargarlo en servidor. 
+Almacenes: Nueva consulta de activos con el almacén por defecto (QStoreAsset).

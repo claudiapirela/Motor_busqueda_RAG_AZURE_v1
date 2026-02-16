@@ -1,0 +1,34 @@
+DOC_ID: 2155d20c8e4479ae553d
+REL_PATH: Captor4/C_Colas de Trabajo.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Colas de Trabajo.pdf
+PAGE: 15
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7a9d5b641ddf16a415c063ffe7aece6b
+
+---
+14 
+ 
+AÑADIR OF/FASE 
+En el grid de selección de OF/Fase, el operario es quién toma la decisión de que OF/Fase 
+añadir al puesto. Para facilitar esta tarea, el grid de selección de la OF/Fase muestra 
+características como el ratio crítico y la afinidad de cada fase. Además, también se podrán 
+hacer visibles columnas relativas a colas de trabajo modificando el archivo 
+UIConfiguration.config. Las columnas disponibles son: 
+- 
+Fecha fin siguiente fase: fecha fin estimada de la fase inmediatamente posterior a 
+la actual en base a su tiempo teórico en ruta. 
+- 
+Tiene prioridad en la cola: indica si la fase es prioritaria por su fase precedente. 
+- 
+Fase siguiente con todas sus colas saturadas: estas fases no serán asignables al 
+puesto, dado que se sabe que no pueden progresar. 
+- 
+Cola de trabajo: código de la cola de trabajo a la que está asignada. 
+- 
+Nombre de la cola. 
+- 
+Nivel de saturación de la cola. 
+- 
+Nombre de nivel de saturación de la cola.

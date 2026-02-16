@@ -1,0 +1,28 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 57
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7ff1194488741479cde31827e80ff1cf
+
+---
+56 
+ 
+Si el usuario se encuentra en la edición de reportes de autocontrol, al pasar por encima 
+de algún elemento de la línea de tiempos de cualquiera de los autocontroles listados 
+aparecerá la imagen de un bolígrafo. Esto indica que si se hace doble clic sobre ese 
+reporte de autocontrol el grid de la parte inferior se colocará en su registro 
+correspondiente, cargando los datos del turno y puesto correspondiente y seleccionando 
+la línea correspondiente. Si hubiera modificaciones en los datos actualmente mostrados 
+se lanzaría el diálogo de confirmación permitiendo cancelar la navegación. 
+ 
+ 
+Además, al mostrar la información en el tooltip se mostrará un botón extra en la parte 
+superior derecha (botón representado por el icono de un lápiz) que dará acceso a la 
+edición de estos como con el doble clic. 
+El editor mostrará en el grid una línea por cada reporte lanzado dentro del rango de 
+turno. Los botones de la derecha del grid permiten realizar operaciones con los reportes. 
+Los botones son los siguientes: añadir nuevo reporte, borrar reporte(s), búsqueda o 
+filtrado, editar reporte, copiar y editar reporte y expirar autocontrol.

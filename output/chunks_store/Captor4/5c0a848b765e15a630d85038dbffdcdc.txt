@@ -1,0 +1,34 @@
+DOC_ID: e665271bc7bf487a6385
+REL_PATH: Captor4/C_DMG Gestión Documental.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_DMG Gestión Documental.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5c0a848b765e15a630d85038dbffdcdc
+
+---
+7 
+ 
+Aparecerá una ventana como la que se muestra abajo, en la cual podremos cancelar el 
+filtro actual, volver al filtro por defecto o establecer un filtro deseado. 
+ 
+ 
+Los campos de texto se filtran según el criterio “contiene”, es decir, el filtro “03” mostrará 
+las OF/Fases 03, 003, OF00300, etc.; el resto de los campos se filtran según el criterio 
+“es”. 
+- 
+Terminal
+Terminal
+Terminal
+Terminal: No es necesario proporcionar más información. Tras esta selección, si 
+hubiera documentos asociados, se habilitará el botón Mostrar Documentos. 
+- 
+Compañía
+Compañía
+Compañía
+Compañía: No es necesario proporcionar más información. Tras esta selección, si 
+hay documentos asociados se activará el botón Mostrar Documentos. 
+ 
+Seleccionando uno de los niveles y pulsando Mostrar Documentos, se visualizará una 
+nueva ventana donde se verán las carpetas con la documentación asociada previamente.

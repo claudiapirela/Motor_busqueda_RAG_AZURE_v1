@@ -1,0 +1,18 @@
+DOC_ID: b0fa4e96925a98811976
+REL_PATH: Captor4/C_Instalación Pre-requisitos y Terminal CaptoR4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Instalación Pre-requisitos y Terminal CaptoR4.pdf
+PAGE: 23
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3c61ca14d96559bacbfe0c97752f11a4
+
+---
+22 
+ 
+Establecer el “SisteplatnLogLevel” a 1, para que no nos genere un log de errores lleno de 
+detalles, y ponerlo a mayor nivel cuando se detecte un error que se quiera analizar. 
+<add name="SisteplantLogLevel" value="1" /> 
+ 
+INSTALAR SERVICIO CAPTOR SCHEDULER 
+De la carpeta de instalación \Scheduler ejecutamos SetupCaptorScheduler.msi

@@ -1,0 +1,70 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 59
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 67baaa4fbc50bf3c50975cf7f9775ef5
+
+---
+58 
+ 
+ 
+ 
+- 
+Modo especial
+Modo especial
+Modo especial
+Modo especial: Código y denominación del modo especial. 
+- 
+Descripción
+Descripción
+Descripción
+Descripción: Descripción del modo especial. 
+- 
+Estado productivo por defecto
+Estado productivo por defecto
+Estado productivo por defecto
+Estado productivo por defecto: Estado productivo que sobrescribe al del modo de 
+trabajo que se utilizará por defecto. 
+- 
+Estado no productivo por defecto
+Estado no productivo por defecto
+Estado no productivo por defecto
+Estado no productivo por defecto: Estado no productivo que sobrescribe al del 
+modo de trabajo que se utilizará por defecto. 
+- 
+Saca las órdenes del puesto al inicio del modo especial
+Saca las órdenes del puesto al inicio del modo especial
+Saca las órdenes del puesto al inicio del modo especial
+Saca las órdenes del puesto al inicio del modo especial: : : : Al seleccionar el check 
+con el comienzo del modo especial se sacarán las órdenes del puesto. 
+- 
+Saca las órdenes del puesto al terminar el modo especial
+Saca las órdenes del puesto al terminar el modo especial
+Saca las órdenes del puesto al terminar el modo especial
+Saca las órdenes del puesto al terminar el modo especial: : : : Al seleccionar el check 
+al finalizar el modo especial sacará las órdenes del puesto. 
+- 
+Empezar modo especial sól
+Empezar modo especial sól
+Empezar modo especial sól
+Empezar modo especial sólo en estados de paro
+o en estados de paro
+o en estados de paro
+o en estados de paro: : : : Al marcar el check, el modo 
+definido sólo podrá ser iniciado desde un estado de paro de puesto. 
+- 
+Obliga a seleccionar al menos una nueva orden/fase al inicio del modo especial
+Obliga a seleccionar al menos una nueva orden/fase al inicio del modo especial
+Obliga a seleccionar al menos una nueva orden/fase al inicio del modo especial
+Obliga a seleccionar al menos una nueva orden/fase al inicio del modo especial: 
+Permite incluir una regla que obligue a introducir una OF/Fase o un grupo de 
+OF/Fases en el puesto, al iniciar un modo especial en el terminal. Para que esta 
+opción se active, tenemos que seleccionar primeramente “Saca las órdenes del 
+puesto al inicio del modo especial”. 
+ 
+En la pestaña “Acciones automáticas” se podrá parametrizar para que los modos 
+especiales finalicen de forma automática en base a dos criterios (pudiendo utilizar 
+ninguno, uno o ambos): Tiempo desde que se inició el modo,

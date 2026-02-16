@@ -1,0 +1,27 @@
+DOC_ID: c56d63db2f7b4320447d
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v15.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v15.pdf
+PAGE: 41
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5e61cfccd94f3f1d4f6a5dc56b0c087f
+
+---
+Boletín de nuevas funcionalidades de release 15 de Prisma 
+ 
+ 
+41 
+ 
+15.2.7 BORRADO DE OTS DESCARGADAS 
+En las listas el botón de descarga funcionará en ambos sentidos, es decir si se pulsa el 
+botón de descarga en una OT descargada se borrará la OT descargada y el botón volverá 
+al estado de OT sin descargar. Se añade también el botón de descarga en la lista de “Mis 
+ordenes de trabajo”. 
+ 
+ 
+15.3 MEJORAS RELACIONADAS A LOS ACTIVOS 
+En lo relativo a los activos se han incluido nuevas opciones que se presentan en el menú 
+desplegable (tres puntos) desde el activo (árbol de activos) que se visualizarán en función 
+de la configuración asociada al usuario. Estas mejoras sobre procesos existentes o nuevas 
+opciones se detallan en los siguientes puntos.

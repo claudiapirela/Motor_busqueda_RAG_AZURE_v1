@@ -1,0 +1,31 @@
+DOC_ID: eebce8f96fd76b1a3c12
+REL_PATH: Captor4/C_WFE Work Flow editor.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_WFE Work Flow editor.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ac931e937c31bd4a354eb04f2a3d6622
+
+---
+9 
+ 
+ 
+ 
+Los controladores de error no permiten que el workflow se recupere del error: es decir, 
+si en el workflow se da un error, nunca se vuelve al flujo principal: lo único que se puede 
+hacer es ejecutar el conjunto de actividades asociado al manejador de errores para la 
+excepción que se haya producido. Después de ejecutarse este conjunto de acciones, el 
+workflow finaliza. Normalmente no se utiliza. 
+ 
+GRABACION 
+Antes de guardar un workflow en el servidor se realizarán una serie de validaciones 
+internas. En cualquier momento se puede verificar mediante el menú Ítem 
+Workflow\Verify Workflow. 
+ 
+ANULACION 
+No hay lógicas especiales de anulación 
+OBSERVACIONES 
+Además de las acciones descritas en este documento, el editor permite realizar otro tipo 
+de acciones estándar que no se describen en este documento por resultar triviales 
+(copiar, pegar, imprimir WorkFlow...)

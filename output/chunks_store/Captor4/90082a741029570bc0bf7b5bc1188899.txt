@@ -1,0 +1,49 @@
+DOC_ID: cb544706b05869c4dd71
+REL_PATH: Captor4/C_DAS Señales digitales y analógicas.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_DAS Señales digitales y analógicas.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 90082a741029570bc0bf7b5bc1188899
+
+---
+26/02/2019 
+ 
+ 
+ 
+4 
+ 
+- 
+Periodo de muestreo fuera de límites (seg)
+Periodo de muestreo fuera de límites (seg)
+Periodo de muestreo fuera de límites (seg)
+Periodo de muestreo fuera de límites (seg): Indica cada cuantos segundos 
+almacenar una muestra de una lectura si está fuera de los límites (inferior y 
+superior indicados anteriormente). 
+- 
+Periodo de muestreo dentro de límites (seg)
+Periodo de muestreo dentro de límites (seg)
+Periodo de muestreo dentro de límites (seg)
+Periodo de muestreo dentro de límites (seg): Indica cada cuantos segundos 
+almacenar una muestra de una lectura si está dentro de los límites (inferior y 
+superior indicados anteriormente). 
+- 
+Capturar sólo en máquina arrancada
+Capturar sólo en máquina arrancada
+Capturar sólo en máquina arrancada
+Capturar sólo en máquina arrancada: Al seleccionar este check sólo se obtendrán 
+datos con la máquina arrancada. 
+Debajo del grid hay un cuadro con la descripción de los campos. 
+ 
+GRAFICO DE VARIABLES ANALOGICAS 
+Se ha añadido una nueva funcionalidad en el Tracking de fabricación por puesto, 
+“Variables Analógicas” que mostrará una línea de tiempo con el gráfico de los valores de 
+las variables analógicas. 
+ 
+MODELIZACION 
+ 
+ 
+ 
+El maestro del tracking no varía, habría que indicar el periodo de fechas, el/los puestos 
+seleccionados y darle al botón Lanzar.

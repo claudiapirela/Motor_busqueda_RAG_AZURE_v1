@@ -1,0 +1,36 @@
+DOC_ID: eebce8f96fd76b1a3c12
+REL_PATH: Captor4/C_WFE Work Flow editor.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_WFE Work Flow editor.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c310f3651cac15db8c8cb70a9bc65d5d
+
+---
+6 
+ 
+Las propiedades de control de flujo suelen tener una condición asociada, que indica 
+cuando se entra por la rama verdadera de un “IF”, cuando se da por terminado un bucle... 
+Estas reglas declarativas se indican por medio del diálogo de definición de reglas: 
+ 
+ 
+- 
+Condiciones de código
+Condiciones de código
+Condiciones de código
+Condiciones de código: Serían similares a las condiciones declarativas, pero 
+escritas dentro de una función en C#. No están soportadas por Captor, así que, si 
+se selecciona esta opción, no se permite realizar ninguna entrada 
+- 
+Propiedades de enlace (bindings)
+Propiedades de enlace (bindings)
+Propiedades de enlace (bindings)
+Propiedades de enlace (bindings): Un binding permite relacionar propiedades de 
+actividades entre sí, de forma que la salida de una actividad se puede asociar a la 
+entrada de otra. Las propiedades del propio workflow también se pueden 
+“bindear”. Las propiedades “bindeables” muestran una marca en forma de 
+cilindro amarillo: 
+ 
+ 
+Al hacer doble clic en el cilindro amarillo, se muestra un diálogo tal y como el que sigue:

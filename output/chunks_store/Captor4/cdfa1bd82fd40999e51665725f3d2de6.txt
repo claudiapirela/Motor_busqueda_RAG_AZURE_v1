@@ -1,0 +1,26 @@
+DOC_ID: 8530c5020b9dbaed5f40
+REL_PATH: Captor4/C_AQL Calidad. Muestreo por atributos AQL.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AQL Calidad. Muestreo por atributos AQL.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: cdfa1bd82fd40999e51665725f3d2de6
+
+---
+8 
+ 
+- 
+La pestaña “Datos” es sólo informativa sobre el puesto, orden, fase… sobre la que se 
+ha hecho el procedimiento. 
+ 
+ 
+ 
+AÑADIR LOTE DE MUESTREO EN EL MAESTRO DE REFERENCIAS 
+Es importante no olvidar este paso, puesto que es el que permite que se pueda aplicar 
+los procedimientos de muestreo a una referencia. Para ello se accede al maestro de 
+referencias. 
+Una vez seleccionada la referencia a la que le se queire aplicar los procedimientos de 
+control por muestreo, en la pestaña “Opciones de trazabilidad” se debe marcar los checks 
+de “Gestión por Lotes” y “Asociar lote de muestreo”, lo que activa la pestaña “Lote de 
+muestreo”.

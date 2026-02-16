@@ -1,0 +1,55 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 30
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: edb0dbfc9bf7fe7e06f18f0e8be0ddaa
+
+---
+29 
+ 
+Modificando un marcaje existente por otro cualquiera: 
+- 
+Control de puesto. 
+- 
+Seleccionar el puesto al que se le quiere modificar un marcaje. 
+- 
+Modificar marcajes. 
+- 
+Seleccionar el/los marcaje/s que se quiere modificar. Si se seleccionan varios, todos 
+se modificarán con el mismo marcaje. 
+- 
+Seleccionar el grupo de estados al que corresponda la parada. Puede ser necesario 
+usar las flechas a derecha e izquierda para encontrar el deseado. 
+- 
+Seleccionar el estado con el que se quiera justificar la parada. 
+- 
+(Opcional) Si la parada es debida a un subconjunto, habrá que seleccionar el 
+subconjunto causante de la misma. Esta acción puede ser obligatoria si el estado 
+así lo indica. 
+- 
+(Opcional) Aquí se pueden añadir notas aclarativas. 
+- 
+Aceptar 
+ 
+En este modo, inicialmente aparecen los grupos de estados, pero no estando limitado a 
+una única fila, sino distribuidos en más de una fila. Al seleccionar este grupo, desaparecen 
+los grupos de estados y aparecen los estados asociados a ese grupo. 
+ 
+El primer bottón de la lista, permite volver a la selección de grupos de estados. Esta 
+opción es útil cuando el número de grupos de estados y/o estados es muy alto. 
+La 
+configuración 
+de 
+un 
+modo 
+u 
+otro 
+se 
+realiza 
+en 
+el 
+fichero 
+uiConfiguration.custom.config.xml de la publicación del terminal correspondiente.

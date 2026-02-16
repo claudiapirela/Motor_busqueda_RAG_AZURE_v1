@@ -1,0 +1,29 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 753abbfd2815d4cfa88e1d68f451b3fb
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+6 
+ 
+ 
+2.1.2 Menú lateral 
+ 
+El menú lateral aparece cuando tenemos un proyecto abierto, y nos permitirá 
+acceder a las diferentes opciones. 
+ 
+ 
+Menú de proyecto 
+Al acceder a la herramienta, mientras no accedamos a ningún proyecto, el menú 
+lateral permanece oculto. Al acceder a un proyecto se mostrará el menú, para poder 
+acceder a las distintas opciones del proyecto. 
+ 
+2.1.3 Contenido 
+ 
+En este área se muestra el contenido de cada herramienta seleccionada por el 
+usuario, bien mediante el menú lateral, bien mediante los botones de la cabecera.

@@ -1,0 +1,38 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 84
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b858235879ac16fc0e0968f124d42af9
+
+---
+83 
+ 
+VARIABLES ANALOGICAS 
+Mediante este maestro, se podrá gestionar la información relativa a las variables 
+analógicas. 
+Una variable analógica es una variable en la que sus valores varían constantemente (a 
+diferencia de las digitales, que son 1 y 0), que se recoge de un PLC o del OPCServer a 
+intervalos regulares (configurable). 
+EjEjEjEj. La temperatura, la presión, la rugosidad, recibida por los aparatos de medida 
+correspondientes. 
+ 
+GESTION DE CALENDARIOS 
+El primer paso de la modelización en Captor consiste en definir los calendarios con los 
+que vamos a trabajar en el futuro. 
+Un calendario es un conjunto de días, a cada cual se le asigna un horario. Los horarios, a 
+su vez, se definen por medio del maestro de Horarios e indican, dentro de las 24 horas 
+del día, el rango de horas que corresponderá a un turno vigente. Los Calendarios, junto 
+con los horarios, definen, por lo tanto, una secuencia de cambios de turno que se irá 
+dando a lo largo del tiempo. 
+ 
+TURNOS 
+En este maestro se definen los turnos que compondrán los horarios de los días del 
+calendario. Habrá que introducir, obligatoriamente, un código único de Turno y una 
+denominación, y una descripción detallada de manera opcional. 
+ 
+ 
+Disponemos también del check Turno festivo, que permite indicar si el turno que se está 
+modelando va a ser festivo o no.

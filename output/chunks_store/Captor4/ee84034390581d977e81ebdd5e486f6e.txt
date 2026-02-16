@@ -1,0 +1,74 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 52
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ee84034390581d977e81ebdd5e486f6e
+
+---
+51 
+ 
+Para más información, consultar el manual de Gestión documental. Mediante la pestaña 
+Subconjuntos, podremos insertar los subconjuntos a identificar con el puesto en cuestión. 
+Para generar un subconjunto, tendremos que marcar el check Subconjunto ubicado en la 
+pestaña general de Puestos. En caso de realizar lo anterior, se deshabilitará esta pestaña. 
+ 
+ 
+Disponemos de una última pestaña en este maestro, Posición útiles en puesto, que 
+aparecerá deshabilitada siempre que en la pestaña Reglas de puesto del maestro de 
+Modos de trabajo no se active el check Gestionar útiles de puesto para el modo en el que 
+el puesto en cuestión trabaje. 
+En caso de disponer de un puesto de las características comentadas, dispondremos, 
+además de la posibilidad de elegir una de las láminas de monitorización que hayamos 
+creado, de los siguientes campos para rellenar en esta pestaña: 
+ 
+ 
+- 
+Posición del útil
+Posición del útil
+Posición del útil
+Posición del útil: : : : Texto libre para indicar la posición que la herramienta tendrá en 
+el puesto. 
+- 
+Nombre de la posición
+Nombre de la posición
+Nombre de la posición
+Nombre de la posición: : : : Nombre que se le da a la posición anterior. 
+- 
+Tipo de útil: 
+Tipo de útil: 
+Tipo de útil: 
+Tipo de útil: Permite seleccionar el tipo de útiles que estamos gestionando. 
+- 
+Denominación del tipo de útil
+Denominación del tipo de útil
+Denominación del tipo de útil
+Denominación del tipo de útil: : : : Información relativa al tipo de útil seleccionado. 
+- 
+Trazable
+Trazable
+Trazable
+Trazable: Check que hace referencia a la trazabilidad. 
+- 
+Principal
+Principal
+Principal
+Principal: Check que permite indicar si la posición indicada es la principal. 
+- 
+Calidad PLC
+Calidad PLC
+Calidad PLC
+Calidad PLC: : : : Texto libre para indicar el tipo de calidad que se asociará a la posición 
+indicada. 
+- 
+Cabezal
+Cabezal
+Cabezal
+Cabezal: Cabezal asociado a la calidad indicada previamente. 
+- 
+Nombre del cabezal
+Nombre del cabezal
+Nombre del cabezal
+Nombre del cabezal: : : : nombre del cabezal asociado anteriormente.

@@ -1,0 +1,72 @@
+DOC_ID: 6e9413329bb8a6340659
+REL_PATH: Captor4/C_TMG Gestión de útiles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TMG Gestión de útiles.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a5464f4863466d4823ba699f6359c888
+
+---
+7 
+ 
+- 
+Workplace:
+Workplace:
+Workplace:
+Workplace: Puesto a monitorizar. 
+- 
+Tool Position:
+Tool Position:
+Tool Position:
+Tool Position: Código de la posición del útil. 
+- 
+Category
+Category
+Category
+Category: Categoria en la que se agrupan las propiedades, de momento sólo hay 
+una, ‘General Properties’. 
+- 
+Property
+Property
+Property
+Property: Propiedades a monitorizar, pueden ser: 
+o Current Tool: Código de útil actual en la posición. 
+o Current Tool Change Date: Fecha de cambio del útil actual en la posición. 
+o Current Tool Description: Descripción del útil actual en el puesto. 
+o Current Tool Knocks For Review: Número de golpes pendientes para la 
+revision del útil actual. 
+o Current Tool Knocks From Last Review: Número de golpes desde la última 
+revisión del útil actual. 
+o Current Tool Last Review Date: Fecha de la última revisión del útil actual. 
+o Current Tool Name: Nombre del útil actual en el puesto. 
+o Current Tool Type: Código del tipo de útil actual en la posición. 
+o Current Tool Type Name: Nombre del tipo de útil del útil actual en la posición. 
+o Current Tool Use Percentage: Porcentaje de uso hasta la siguiente revisión del 
+útil actual. 
+- 
+Tool Position:
+Tool Position:
+Tool Position:
+Tool Position: Código de la posición del útil. 
+- 
+Tool Position Name:
+Tool Position Name:
+Tool Position Name:
+Tool Position Name: Nombre de la posición del útil. 
+- 
+Format:
+Format:
+Format:
+Format: Permite definir el formato que tendrá el texto. Para ver las opciones 
+disponibles pulsar dentro del cuadro de texto. 
+- 
+Parameters:
+Parameters:
+Parameters:
+Parameters: Parámetros de fecha que permiten indicar desde cuando se quiere 
+mostrar los útiles. Pulsando en el cuadro de texto se indica cómo introducir los 
+datos. 
+ 
+Para seleccionar las diferentes posiciones de útiles desde el terminal, se les puede dar 
+diferentes formas. Para ello existe la figura “WorkplaceToolPositionSelector”:

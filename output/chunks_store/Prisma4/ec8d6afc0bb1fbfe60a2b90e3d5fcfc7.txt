@@ -1,0 +1,26 @@
+DOC_ID: 782b470b513b2e5b2b9b
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v14.pdf
+PAGE: 18
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ec8d6afc0bb1fbfe60a2b90e3d5fcfc7
+
+---
+18 
+ 
+5.3.3 DESCRIPCIÓN DEL DOCUMENTO 
+En el widget de documentos se ha añadido un nuevo campo para poder añadir una 
+descripción al documento: 
+ 
+ 
+5.4 CHECK EN CABECERA DE COLUMNAS BOOLEANAS 
+Se ha añadido en la cabecera de las columnas de tipo booleano de los grids un check para 
+poder marcar y desmarcar las celdas de una columna de forma masiva. Si alguna celda de 
+la columna esta deshabilitada su valor no variara al marcar o desmarcar el check de 
+cabecera. El check de cabecera se marcará siempre que todas las celdas habilitadas estén 
+marcadas. 
+De este modo será posible, por ejemplo, en el proceso de Roles de Usuario (solapa de 
+permisos por rol) invertir el valor de las columnas Poner Estado, Quitar Estado, 
+Modificar Reg. y Borrar Reg. Al seleccionar una fila aparecerá la opción:

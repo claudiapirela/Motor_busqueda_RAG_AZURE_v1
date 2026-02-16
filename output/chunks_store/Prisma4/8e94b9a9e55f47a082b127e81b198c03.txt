@@ -1,0 +1,33 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 102
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8e94b9a9e55f47a082b127e81b198c03
+
+---
+101 
+ 
+ 
+ 
+Se recomienda generar un nuevo Rol para la pistola de código de barras de cara a la 
+identificación de los movimientos generados a partir de la importación de datos desde 
+la pistola. Recomendable para identificación de movimientos y auditorías. 
+- 
+Rol con acceso a grupo de programas de Stocks y permisos de ‘poder generar 
+movimientos’ 
+ 
+DESCARGA DE DATOS DE PISTOLA 
+La descarga de la pistola no es automática en el sentido que una vez puesta en la cuna 
+ya se actualiza Prisma. 
+El procedimiento sería: 
+Utilizo la pistola durante el día (los datos quedan almacenados en la pistola). 
+Posteriormente, me conecto a Prisma y ejecuto un programa de descarga que me 
+permitirá ver si hay algún error. Si no hay errores se graban automáticamente en 
+Prisma, si hay algún error me permite modificar y ejecutar de nuevo. 
+NOTA 1: Hay que tener en cuenta que si no se descargan los datos a PRISMA no está 
+actualizado con la información de la pistola. 
+NOTA 2: Debemos procurar que la pistola descanse sobre la cuna para cargar la batería. 
+Los datos se perderían si la batería se acabase.

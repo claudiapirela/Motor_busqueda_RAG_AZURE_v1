@@ -1,0 +1,70 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 54
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 43fcdc0260410f64046955c31f08a0e8
+
+---
+53 
+ 
+Obligatoriamente, deberemos introducir, además de un código y una denominación por 
+cada Estado de puesto, la siguiente información en la primera pestaña de este maestro: 
+- 
+Estado de producción
+Estado de producción
+Estado de producción
+Estado de producción: : : : Permite indicar si el estado en cuestión va a ser productivo 
+o no; en otras palabras, permite contabilizar como tiempo de producción o de 
+parada el tiempo que transcurra durante ese estado. 
+- 
+Estado productivo para ratios
+Estado productivo para ratios
+Estado productivo para ratios
+Estado productivo para ratios: : : : Permite indicar si el estado se corresponde con un 
+estado productivo o no a la hora de calcular las ratios de fabricación. 
+- 
+Bloquea cambio de estado
+Bloquea cambio de estado
+Bloquea cambio de estado
+Bloquea cambio de estado: : : : Permite establecer que se acepten mensajes de 
+cambio de estado o no durante el estado en cuestión. Si se bloquean los cambios 
+de estado, las señales automáticas quedan inhibidas, por lo que el estado deberá 
+ser cambiado desde el terminal de planta mediante el botón Interrumpir estado. 
+- 
+Bloquea piezas
+Bloquea piezas
+Bloquea piezas
+Bloquea piezas: : : : Permite establecer que se acepten mensajes de contaje de piezas 
+o no durante el estado en cuestión. Si se bloquean las cantidades, el estado en 
+cuestión no será capaz de registrarlas. 
+- 
+Permitir identificación de subconjuntos
+Permitir identificación de subconjuntos
+Permitir identificación de subconjuntos
+Permitir identificación de subconjuntos: : : : Se emplea para indicar que el estado en 
+cuestión admita subconjuntos. Este campo puede tomar uno de los siguientes 
+valores: No, Obligatoria y Opcionalmente. 
+- 
+Preparación
+Preparación
+Preparación
+Preparación: Permite indicar que el estado en cuestión va a consistir en un 
+proceso de preparación; en caso de activar este check, es de suponer que 
+dispondremos de algún puesto que deberá pasar por este estado antes de pasar 
+a uno productivo. Este campo afecta al cálculo dinámico del fin de fase. 
+Opcionalmente, además de poder introducir una descripción más detallada del estado, 
+disponemos de los siguientes campos: 
+- 
+Color
+Color
+Color
+Color: Permite seleccionar un color de fondo con el que se representará el estado 
+de puesto en cuestión tanto en el terminal como en la monitorización. 
+- 
+Grupo de OEE
+Grupo de OEE
+Grupo de OEE
+Grupo de OEE: : : : Permite indicar el grupo de OEE en el

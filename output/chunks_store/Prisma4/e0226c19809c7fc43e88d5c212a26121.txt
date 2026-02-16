@@ -1,0 +1,38 @@
+DOC_ID: 7e182bc1cfe2541160db
+REL_PATH: Prisma4/P4_ACTIVOS LINEALES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ACTIVOS LINEALES.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e0226c19809c7fc43e88d5c212a26121
+
+---
+4 
+ 
+UNIDAD DE MEDIDA 
+Registro operativo. No es modificable en alguno de los casos siguientes: 
+• Si existe algún activo lineal con esa clase que tenga a su vez hijos lineales con 
+una clase diferente (aunque la clase sea distinta la unidad de medida debe ser la 
+misma). 
+• Si existe algún activo lineal con esa clase que tenga a su vez un padre lineal con 
+una clase diferente. 
+• Este control se realiza en toda la rama del árbol. 
+ 
+PRECISION POSICIONES INICIO/FIN 
+Se definen los decimales de los tramos de inicio/fin de los activos de la clase de activo 
+lineal. En base de datos los campos posición inicio/fin siempre serán decimal (17,6), la 
+precisión se usará únicamente al visualizar los valores en pantalla, en posibles mensajes 
+de error. Para formatear los campos de los tramos se seguirá el siguiente criterio: 
+• Para activos lineales, independientemente de que sean o no a su vez 
+descendientes de activos lineales, se toma la precisión de su clase de activo 
+lineal. 
+• Para activos descendientes de activos lineales se toma la precisión de la clase de 
+activo de su ascendente lineal más próximo. El nº de decimales de estos campos 
+se asigna al editarlos, pero no se formatean al nº de decimales exactos al 
+cargarlos. 
+ 
+Ej. El N.º de decimales es 2 y el valor es 10 no se visualiza 10.00 sino 10 pero si se edita 
+10.328 al tabular toma 10.33. Se aplica tanto a tablas como a columnas. En grids en que 
+la precisión puede ser diferente por filas (si hay activos lineales diferentes) cada fila 
+visualiza los decimales que le corresponden.

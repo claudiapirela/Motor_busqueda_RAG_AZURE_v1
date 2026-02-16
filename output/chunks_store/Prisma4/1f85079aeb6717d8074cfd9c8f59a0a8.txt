@@ -1,0 +1,27 @@
+DOC_ID: 0d70bd306a05eafb13af
+REL_PATH: Prisma4/P4_MODELIZACION.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MODELIZACION.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1f85079aeb6717d8074cfd9c8f59a0a8
+
+---
+11 
+ 
+OFICIOS 
+Representarán las diferentes especialidades a las que pertenecerán los operarios de 
+Mantenimiento: Mecánico, Electricista, Electromecánico, Fontanero... 
+ 
+ 
+CATEGORIAS 
+Su utilidad será definir las categorías laborales a las que pertenecerá el personal que 
+intervendrá en las tareas de mantenimiento. Por ejemplo: jefe de taller, Encargado, 
+Ayudante, Oficial de Primera... 
+ 
+ 
+OPERARIOS 
+Operarios que intervendrán en las operaciones de mantenimiento de la empresa. En 
+esta pantalla se podrán visualizar una serie de campos que harán referencia a códigos 
+introducidos en los maestros anteriormente comentados: Oficio, categoría...

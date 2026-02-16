@@ -1,0 +1,46 @@
+DOC_ID: 862a268df869dd90babb
+REL_PATH: Captor4/C_KPI Editor KPIs.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_KPI Editor KPIs.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b6f9a823573126d031dd66ef728d838c
+
+---
+2 
+ 
+INTRODUCCION 
+Desde este módulo podremos crear los Grupos de OEE que asociaremos a cada estado 
+de puesto y que se emplearán posteriormente para crear los indicadores de rendimiento 
+(KPIs) que se utilizarán en planta; de esta forma, cada marcaje que se efectúe tanto desde 
+el terminal de Captor como desde su aplicación registrará el tiempo correspondiente a 
+cada marcaje en cada grupo de OEE. (Se podrían definir como “bolsas de tiempo”, y 
+dependiendo del tipo que sea cada estado, se meterá en una u otra bolsa). 
+Este manual tiene como objetivo que el usuario sea capaz de definir los KPI que su planta 
+pueda necesitar para sacar valores útiles para el análisis. 
+ 
+GRUPOS DE OEE 
+Antes de definir cómo se crean los grupos, se quiere dar una rápida visión de cuáles son 
+los grandes grupos del OEE, a partir de los que se calcula. Con este gráfico nos podemos 
+hacer una idea: 
+ 
+Disponibilidad = Tiempo Bruto / Tiempo Carga 
+Rendimiento = Tiempo Neto / Tiempo Bruto 
+Calidad = Tiempo Útil / Tiempo Neto 
+OEE = Disponibilidad * Rendimiento * Calidad
+OEE = Disponibilidad * Rendimiento * Calidad
+OEE = Disponibilidad * Rendimiento * Calidad
+OEE = Disponibilidad * Rendimiento * Calidad 
+T. TOTAL DISPONIBLE
+T. CARGA
+T. BRUTO
+NO OEE
+T. NETO
+T. ÚTIL
+PP
+PNP
+P. VELOCIDAD 
++ MP
+NO CALIDAD
+T. TOTAL

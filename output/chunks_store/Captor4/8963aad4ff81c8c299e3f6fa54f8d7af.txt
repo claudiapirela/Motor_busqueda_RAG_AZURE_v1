@@ -1,0 +1,44 @@
+DOC_ID: e30a6902c010efcd4f16
+REL_PATH: Captor4/C_RDR Lector de dispositivos remotos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_RDR Lector de dispositivos remotos.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8963aad4ff81c8c299e3f6fa54f8d7af
+
+---
+7 
+ 
+- 
+ExpressionDataInterface
+ExpressionDataInterface
+ExpressionDataInterface
+ExpressionDataInterface: Ejecuta el cálculo de una norma calculada, en cuya 
+expresión pueden participar varias normas base (pueden ser físicas o a su vez 
+calculadas). En este caso no se aplican valores correctivos, ya que si es necesario 
+ya se han aplicado en sus normas base. Como hemos dicho anteriormente el 
+nombre del interfaz es el mismo que el instrumento de medida de Captor, y las 
+normas base tienen el mismo nombre que en Captor. 
+ 
+ 
+La expresión matemática puede contener las siguientes operaciones aritméticas: Suma:+, 
+Resta: -, Multiplicación: *, División: /, Módulo: %. 
+ 
+- 
+MultiNormExpressionDataInterface
+MultiNormExpressionDataInterface
+MultiNormExpressionDataInterface
+MultiNormExpressionDataInterface: También ejecuta el cálculo de una expresión 
+aritmética, solo que ahora la misma operación es heredada por varios grupos de 
+normas. Se ha definido este tipo de interfaz porque Captor fuerza a crear normas 
+diferentes cuando se quieren tener tolerancias diferentes en cada clase de 
+artículo. El instrumento de medida que se introduce en Captor para cada norma 
+calculada es el mismo, pues la expresión aritmética es la misma. Así se evita tener 
+que crear un instrumento para cada una de ellas. En el ejemplo se calcula la 
+capacidad para un vaso largo (CapVL) y para un vaso corto (CapVC). Las normas 
+base del primero serán PesoLlVL y PesoVaVL y las normas base del segundo serán 
+PesoLlVC y PesoVaVC. La expresión para ambos será la primera norma base 
+menos la segunda, dividido entre 10. Tanto el nombre de la norma calculada 
+como los nombres de las normas base, deben coincidir con los nombres que 
+tienen en Captor.

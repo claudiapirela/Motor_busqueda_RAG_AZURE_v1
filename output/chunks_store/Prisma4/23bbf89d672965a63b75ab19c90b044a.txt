@@ -1,0 +1,44 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 23bbf89d672965a63b75ab19c90b044a
+
+---
+2 
+ 
+NIVEL 3 (INTEGRACIÓN COMPLETA + ACTUALIZACIÓN AUTOMÁTICA DESDE ACTIVE 
+DIRECTORY ....................................................................................................................... 49 
+MENUS PERSONALIZADOS POR ROL DE USUARIO ........................................................ 53 
+PARAMETROS DEL PROGRAMA DEL MENU PERSONALIZADO ...................................... 54 
+CONFIGURACION DE LAS PESTAÑAS VISIBLES POR USUARIO ....................................... 55 
+NUEVA GESTION DE CONTRASEÑAS DE USUARIO......................................................... 57 
+TEXTOS EN FORMATO DE CHAT ..................................................................................... 59 
+CADUCIDAD DE SESIONES ............................................................................................... 60 
+UTILIDADES .......................................................................................................................... 61 
+BUSQUEDAS ..................................................................................................................... 61 
+DEFINICION DE BUSQUEDAS GLOBALES ........................................................................ 61 
+BORRADOS DE ORDENES DE TRABAJO ........................................................................... 76 
+MODIFICACIÓN DE CONTADORES INTERNOS ................................................................ 77 
+CAMBIO DE CODIGOS ...................................................................................................... 78 
+VINCULACION DE DOCUMENTOS A REGISTROS ............................................................ 78 
+UPLOAD DE DOCUMENTOS ............................................................................................ 80 
+RECALCULO DE IMPORTES DE MANO DE OBRA ............................................................ 82 
+COMPROBACION DE LA CONFIGURACION REGIONAL .................................................. 82 
+CAMBIO DE CODIGOS MASIVOS ..................................................................................... 83 
+COPIA DE LAMINAS ENTRE UNIDADES DE NEGOCIO .................................................... 84 
+COPIA DE CUADROS DE MANDO ENTRE UNIDADES DE NEGOCIO ............................... 85 
+CODIGO DE BARRAS ............................................................................................................ 86 
+INSTALACION DEL SOFTWARE DE LA PISTOLA ............................................................... 86 
+CONFIGURACION PARÁMETROS COMUNICACIÓN PISTOLA ......................................... 88 
+UTILIZACIÓN DE PISTOLA TIPO ....................................................................................... 92 
+OPCIONES DE LA PISTOLA TIPO ...................................................................................... 93 
+INSTALACION IMPRESORA ETIQUETAS .......................................................................... 95 
+INSTALACION IMPORTADOR PRISMA ............................................................................. 95 
+FICHERO DE CONFIGURACION IMPORTADOR ............................................................... 96 
+ARRANCAR SERVICIOS IMPORTADOR PRISMA............................................................... 99 
+IMPRESIÓN DE ETIQUETAS EN EL ARRANQUE ............................................................. 100 
+DESCARGA DE DATOS DE PISTOLA ............................................................................... 101

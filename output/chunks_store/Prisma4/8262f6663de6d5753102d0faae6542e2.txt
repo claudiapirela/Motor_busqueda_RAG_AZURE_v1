@@ -1,0 +1,37 @@
+DOC_ID: 79eb20fc7ff120a6988b
+REL_PATH: Prisma4/P4_SUPERVISION CORPORATIVA.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SUPERVISION CORPORATIVA.pdf
+PAGE: 19
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8262f6663de6d5753102d0faae6542e2
+
+---
+18 
+ 
+Por lo tanto, la Entidad Principal será Empresas. A diferencia de trabajar con activos, 
+para el caso de Empresa, tenemos ya aglutinados los datos referentes a Órdenes de 
+Trabajo, Movimientos de Almacén, Planificaciones, etc. Es decir, se encuentran 
+reflejados todos los gastos, horas de intervención, horas de paro, etc, a un único nivel, 
+la Empresa. Por el contrario, no permite hacer filtros para determinados activos en lo 
+que se refiere a la Entidad Principal. 
+Tanto la Entidad de Cálculo, como la Tabla Relación con Principal y Tabla Cálculo 
+Operación harán referencia a las Órdenes de Trabajo (recordemos que la Entidad 
+Empresa aglutina toda la información). Eso sí, será necesario filtrar las Órdenes por 
+aquellas que impliquen avería. En nuestro caso, se diferencian del resto por la Clase de 
+Trabajo 01M: AVERÍA 
+Para obtener el sumatorio de Tiempo de Intervención utilizaremos como Fecha Entidad 
+de Cálculo la Fecha/Hora Edición de la OT y el campo que sumaremos será aquel en el 
+que viene reflejado el tiempo que transcurre desde que se produce la primera LOT 
+hasta la última (campo que viene informado en todas las Órdenes de Trabajo y que 
+calcula automáticamente el sistema) llamado An. Resp. Primera/Ultima LOT. Finalmente 
+cambiaremos, como hemos hecho en casos anteriores, las unidades de medida de 
+tiempo de segundos a horas. 
+ 
+- 
+NOTP: N.º de Órdenes de Trabajo cuya clase de trabajo nos indique que se trata 
+de una Avería 
+Para obtener este indicador trabajaremos de la misma forma que en el caso anterior, la 
+única diferencia es que en este caso lo que haremos será Contar Órdenes de Trabajo en 
+lugar de Sumar Tiempos.

@@ -1,0 +1,18 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 38
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f243d33312b13c272b38cdf66bc35bb2
+
+---
+muestra un diálogo en el terminal 
+permitiendo cambiar el estado de la fase antes de sacarla del puesto o 
+simplemente sacarla del puesto. 
+o Forzar cierre: Al sacar la fase anterior muestra un diálogo en el terminal 
+obligando a seleccionar un estado antes de sacar la fase anterior del puesto. 
+o No cerrar la fase: Saca la fase anterior y no permite cambiar el estado y no 
+muestra ningún diálogo (Opción por defecto para dejar comportamiento 
+tradicional).

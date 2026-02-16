@@ -1,0 +1,44 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 112
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 84b127ff90b1bb24e46b586ac31414dc
+
+---
+111 
+ 
+Contiene un área de visualización de los parámetros del informe y el informe resumido 
+(el estado inicial del primer cambio contra el estado final del último cambio). 
+ 
+- 
+Informe
+Informe
+Informe
+Informe Detalle
+Detalle
+Detalle
+Detalle 
+ 
+ 
+Contiene un área de visualización de los parámetros del informe y el informe detallado 
+(el estado anterior de cada cambio contra el estado posterior hasta llegar al último 
+cambio). 
+ 
+UTILIDADES 
+En este maestro se podrá: dar de alta una nueva compañía, eliminar una compañía ya 
+existente, personalizar búsquedas de datos, e incluso, búsquedas avanzadas, además de 
+obtener la información básica de la herramienta Captor (versión, nombre servidor, 
+nombre base de datos...). 
+ 
+CREACION DE EMPRESA 
+ 
+ 
+Por defecto Captor trae una compañía creada: “empresa maestra”. Esta viene definida 
+con todas las tablas de Captor vacías; se corresponde con una base de datos limpia. 
+La idea es tener creada y vacía la compañía “empresa maestra”, con el fin de utilizarla 
+como plantilla “vacía” cada vez que se necesite crear una compañía nueva. 
+Para crear una compañía nueva en Captor, se accede con el usuario Captor/CAPTOR, para 
+acceder a la “empresa maestra”, de manera que una vez identificados, se accederá al

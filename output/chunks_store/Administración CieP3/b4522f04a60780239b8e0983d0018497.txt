@@ -1,0 +1,29 @@
+DOC_ID: 73483810f4b531d335f6
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Comercial.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Comercial.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: b4522f04a60780239b8e0983d0018497
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+12 
+ 
+ 
+ 
+ 
+Una vez subidos, los documentos aparecen en el panel del resultado. Si es la primera 
+vez que se entrega ese resultado, la herramienta únicamente nos permtirá eliminar 
+el documento. Sin embargo, si el resultado se había entregado anteriormente, para 
+aquellos documentos ya entregados la herramienta no permitirá su eliminación, pero 
+sí permitirá entregar una nueva versión o marcarlos como obsoletos. 
+ 
+ 
+ 
+2.4 
+Mis Proyectos 
+ 
+Para poder acceder a la información de cada proyecto, o bien para proceder a 
+transferir un proyecto, utilizaremos la funcionalidad de Mis proyectos

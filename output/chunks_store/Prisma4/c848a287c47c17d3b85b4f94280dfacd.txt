@@ -1,0 +1,59 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 28
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c848a287c47c17d3b85b4f94280dfacd
+
+---
+27 
+ 
+IMPORTANTE
+IMPORTANTE
+IMPORTANTE
+IMPORTANTE: No se realiza ningún control de parámetro correcto: ni que sean los 
+adecuados a la acción, ni que se hayan rellenado los obligatorios, ni que el valor sea 
+correcto (Ej. Cuando son un nombre tabla/campo). Si existe alguna incoherencia o dato 
+erróneo el error saltara al lanzar el evento. 
+Las diferentes acciones existentes y los parámetros de cada una se detallan en el 
+apartado Acciones de este documento 
+IM
+IM
+IM
+IMPORTANTE
+PORTANTE
+PORTANTE
+PORTANTE: Si se modifica la entidad principal cuando ya existen datos en las 
+entidades relacionadas… los datos de estas serán erróneos. En cliente no se realiza 
+ningún control, los posibles errores saltarán al grabar el patrón de eventos. 
+Lo mismo es aplicable a si se modifica la tabla de verificación o las entidades 
+relacionadas (de las que dependen los datos a grabar) y así el resto de los casos. 
+ 
+EjEjEjEj. 1: Envío de Pedidos por 
+: Envío de Pedidos por 
+: Envío de Pedidos por 
+: Envío de Pedidos por correo 
+correo 
+correo 
+correo electrónico
+electrónico
+electrónico
+electrónico 
+Para la emisión de modo automático del pedido a la dirección mail del proveedor (con 
+formato del impreso de pedido adjunto). 
+ 
+Pa
+Pa
+Pa
+Paso 1
+so 1
+so 1
+so 1: Datos generales del patrón de eventos 
+ 
+ 
+Paso 2
+Paso 2
+Paso 2
+Paso 2: Condiciones de verificación del patrón de evento

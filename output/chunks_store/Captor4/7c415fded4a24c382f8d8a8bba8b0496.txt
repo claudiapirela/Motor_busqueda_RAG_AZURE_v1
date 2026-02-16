@@ -1,0 +1,42 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 116
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7c415fded4a24c382f8d8a8bba8b0496
+
+---
+115 
+ 
+ 
+Se indicará un código de menú y descripción, y a continuación si el menú consta de 
+submenús los daremos de alta en el grid correspondiente. 
+- 
+Los submenús son menús grabados previamente. 
+- 
+La descripción del submenú es un texto libre que se presentará al usuario en el 
+menú, aunque por defecto cargará el de la definición del menú. 
+- 
+En el grid de submenús debe poderse modificar la posición de estos. Este será el 
+orden en el que aparezcan al pintarse 
+ 
+Programas Captor: 
+- 
+Se indicarán los programas a visualizar y el texto a visualizar en el menú (el texto 
+a visualizar será la Denominación programa) 
+- 
+Se podrán indicar parámetros para cada entrada de menú. Podrá haber tantos 
+parámetros como se necesiten separados por &. Para que en la pantalla a medida 
+se informe un campo automáticamente se podrá indicar con PrimaryKey1=valor 
+y/o PrimaryKey2=valor y/o FIELD_nombreCampo=valor. 
+- 
+Sólo se podrán añadir programas que previamente se hayan dado de alta en el 
+maestro de programas. 
+- 
+En el grid de programas debe poderse modificar la posición de estos. Este será el 
+orden en el que aparezcan al pintarse. 
+ 
+Al grabar un menú se comprobará que no existan referencias circulares en la jerarquía 
+del menú definido.

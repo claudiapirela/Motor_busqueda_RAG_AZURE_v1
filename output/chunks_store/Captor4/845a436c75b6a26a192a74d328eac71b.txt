@@ -1,0 +1,43 @@
+DOC_ID: 8530c5020b9dbaed5f40
+REL_PATH: Captor4/C_AQL Calidad. Muestreo por atributos AQL.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AQL Calidad. Muestreo por atributos AQL.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 845a436c75b6a26a192a74d328eac71b
+
+---
+9 
+ 
+ 
+ 
+Aquí es donde se van a definir cómo van a ser los lotes de muestreo para esta referencia. 
+ 
+ 
+- 
+N.º lotes por lote de muestreo:
+º lotes por lote de muestreo:
+º lotes por lote de muestreo:
+º lotes por lote de muestreo: Indica el número de lotes de fabricación que serán 
+englobados dentro de un solo lote de muestreo 
+- 
+Tamaño total lote de muestre:
+Tamaño total lote de muestre:
+Tamaño total lote de muestre:
+Tamaño total lote de muestre: Contiene el tamaño total del lote de muestreo. Para 
+referencias que se fabriquen con lotes de tamaño fijo, este valor aparecerá 
+deshabilitado, y lo calculará automáticamente el sistema (N.º lotes por lote de 
+muestreo * tamaño del lote). Si los lotes son de tamaño variable, este es un dato 
+obligatorio que habrá que indicar al sistema 
+- 
+Proc. Control por Muestreo:
+Proc. Control por Muestreo:
+Proc. Control por Muestreo:
+Proc. Control por Muestreo: Define cuál es el procedimiento de control por muestreo 
+asociado a esta referencia. Está ligado al maestro de procedimientos de control 
+donde se definirán los parámetros necesarios 
+El recuadro en el que se muestra la “Cadencia Estándar” y “Tiempo Lote Control”, no será 
+necesario rellenarlo siempre, tal y como indica la aclaración: “NOTA: Si al importar 
+referencias se deja en blanco o a 0 el N.º de lotes por lote de muestreo, se calculará 
+automáticamente en función de la cadencia, el tiempo y el tamaño de lote”.

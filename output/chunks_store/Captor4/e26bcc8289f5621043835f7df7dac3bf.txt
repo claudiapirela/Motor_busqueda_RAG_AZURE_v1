@@ -1,0 +1,40 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e26bcc8289f5621043835f7df7dac3bf
+
+---
+08/10/2021 
+ 
+ 
+ 
+12 
+ 
+Haciendo uso del botón contiguo al señalado en la imagen anterior (
+), es posible 
+modificar el instante de la monitorización, al igual que con la opción Change 
+monitorization instant… del menú Sheet. Tras pulsar dicho botón, aparecerá la siguiente 
+ventana: 
+ 
+ 
+Por defecto, se monitoriza respecto a la fecha, y cuando nos encontramos en este modo 
+(Real Time), la vista refrescará cíclicamente la información. 
+Si pulsamos sobre el círculo incorporado junto al campo Fixed Date, habilitaremos los 
+campos Date y Time para introducir una fecha de fin de turno respecto a la que se 
+monitorizará. En este caso, las propiedades refrescadas cíclicamente no serán 
+refrescadas. 
+Al editar el campo Time, es posible que aparezca un campo de texto en el que se puede 
+leer una advertencia del sistema. Dicho texto avisará de que existen puestos asociados a 
+objetos de la lámina cuyo turno no finaliza a la hora señalada, con lo que la información 
+visualizada puede no ser precisa. 
+Al cambiar la fecha de monitorización, se actualizará la cabecera de la ventana general 
+indicando el nuevo instante y modo de monitorización, que será a tiempo real o a fin de 
+turno. Además, se actualizarán los objetos CurrentInstant (ver apartado más adelante) 
+encargadas de mostrar la fecha de monitorización. 
+Al pulsar en la opción Open sheet… o en el botón 
+ de la barra de herramientas, 
+accederemos a una ventana para la selección de alguna de las láminas ya diseñadas.

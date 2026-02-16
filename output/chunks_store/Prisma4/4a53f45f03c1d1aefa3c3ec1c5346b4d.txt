@@ -1,0 +1,32 @@
+DOC_ID: 4be98899f2987716245c
+REL_PATH: Prisma4/P4_EXPLOTACION OT & PRISMET.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT & PRISMET.pdf
+PAGE: 27
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 4a53f45f03c1d1aefa3c3ec1c5346b4d
+
+---
+26 
+ 
+ 
+ORDEN DE TRABAJO 
+Esta pantalla se encuentra entre medias entre la OT completa y la OT Rápida. Permite 
+reportar normas, salida de material, mano de obra, defectos y cerrar OTs. Los datos que 
+introduzcamos serán siempre datos reales. Nos permite reportar una sola parada. En 
+caso de que la OT tenga ya paradas introducidas, el campo estará deshabilitado. 
+ 
+ 
+Funciones que se pueden realizar en la Orden de Trabajo: 
+Reporte de parada. Si la OT es nueva, y se rellenan los campos, permite generar una 
+línea de parada (al activo de la OT y con el tipo por defecto). Si la OT ya existe se pueden 
+dar los siguientes casos: 
+- 
+La OT no tiene paradas: permite generar una parada al activo del OT con el tipo 
+por defecto. 
+- 
+La OT tiene una línea de parada, se cargan los datos de esta y se permiten 
+modificar (fechas y tiempo). Si se dejan los datos en blanco se anula la parada. 
+- 
+Si la OT a cargar tiene más de una línea de parada se deshabilitan los campos.

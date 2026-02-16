@@ -1,0 +1,41 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 47
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 966bf545ede06900ebf28fb21d648838
+
+---
+46 
+ 
+En caso de marcar el check Automático, que indica que el puesto en cuestión será 
+automático, se habilitará el campo de tiempo de microparada para que podamos 
+introducir un valor distinto a 0. Si no se activa el check Automático, se asume que el 
+puesto es manual. 
+El tiempo de microparada se modeliza en segundos y su valor por defecto es 0. Mediante 
+este tiempo, se parametriza que los paros inferiores a este tiempo desaparecen de la 
+línea temporal de seguimiento de puestos y son contabilizados como microparos. 
+Disponemos también del check Subconjunto, mediante el que podemos asociar al puesto 
+en cuestión los subconjuntos que lo formen. Si el puesto tiene algún puesto padre, este 
+check no podrá desactivarse; si el puesto en sí es un subconjunto, este check aparecerá 
+deshabilitado. Si se activa este check, se deshabilitará la pestaña Subconjuntos que se 
+comenta más adelante. 
+Opcionalmente, disponemos del campo Rendimiento para el cálculo de tiempo restante, 
+en el cual podemos introducir un valor que indique el porcentaje que se va a utilizar para 
+calcular el tiempo que el puesto va a estar trabajando realmente. 
+En la pestaña Cabezal, tenemos la posibilidad de introducir diferentes contajes de piezas 
+por OFs en un mismo puesto. Cada cabezal recibirá señales de contaje automáticas que 
+irán relacionadas con las OF/Fases en el terminal. 
+ 
+La definición de cabezales se realiza en dos pestañas: la de Cabezal y la de Tipos de 
+Calidades – Calidades PLC – Puestos. 
+Comportamiento de la fase ficticia: permite introducir la OF/Fase Ficticia en puestos con 
+cabezales en los que haya algún cabezal cargado o sólo cuando estén todos los cabezales 
+sin carga. Hay dos opciones: 
+- Meter la OF/Fase ficticia automáticamente en todos los cabezales vacíos. 
+- Meter la OF/Fase ficticia sólo cuando todos los cabezales estén vacíos. 
+Si el puesto tiene el comportamiento de la fase ficticia a “Meter la OF/Fase ficticia sólo 
+cuando todos los cabezales estén vacíos” se mostrará un texto informativo debajo del 
+selector de cabezales indicando el número de cabezales vacíos.

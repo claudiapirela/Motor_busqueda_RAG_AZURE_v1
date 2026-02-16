@@ -1,0 +1,33 @@
+DOC_ID: afea38be0972cc9475a2
+REL_PATH: Captor4/C_TAT Gestión personal y accesos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TAT Gestión personal y accesos.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 957c6aae009ce370f0b59bf8aa7f465d
+
+---
+26/02/2019 
+ 
+ 
+ 
+3 
+ 
+Cada grupo de programa es modificable; es decir, es posible insertar programas, 
+borrarlos o traspasarlos a otro grupo. 
+ 
+ 
+PROGRAMAS 
+Mediante la pantalla de Programas podemos visualizar, crear o editar los distintos 
+componentes de la aplicación, así como su ruta física. 
+ 
+ 
+Los ficheros xui, los cuales contienen el diseño de la página, estarán alojados en la carpeta 
+dynamicpages de nuestro servidor web. 
+Si el programa ha sido creado o modificado por el usuario, se debe marcar el check 
+“Creado por el usuario”, para que en posteriores actualizaciones se mantengan estos 
+datos. Igualmente sucede si ha sido modificado por el usuario se deberá marcar 
+“Modificado por el usuario”. 
+En caso de que el programa tenga uno o más informes asociados, se deberá rellenar la 
+tabla con los datos correspondientes.

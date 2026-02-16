@@ -1,0 +1,75 @@
+DOC_ID: 862a268df869dd90babb
+REL_PATH: Captor4/C_KPI Editor KPIs.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_KPI Editor KPIs.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a18f378cebc646c8e20b0bf3503bb544
+
+---
+9 
+ 
+Las siguientes funciones también están soportadas en las fórmulas (Nota: aunque las 
+fórmulas aquí expuestas llevan consigo espacios entre los componentes de estas, no 
+deben incorporar ninguno al realizar la modelización): 
+- 
+CONVERT
+CONVERT
+CONVERT
+CONVERT: convierte una expresión dada a un tipo del Framework de .NET 
+especificado. Es útil para truncamientos. La sintaxis es la siguiente: CONVERT 
+(expression, type). Los argumentos de la sintaxis son: 
+o Expression
+xpression
+xpression
+xpression: expresión a convertir 
+o Type
+ype
+ype
+ype: tipo de .NET al que será convertido el valor resultado 
+ 
+- 
+IIF
+IIF
+IIF
+IIF: Obtiene uno de los dos valores pasados dependiendo del resultado de una 
+expresión lógica. Es especialmente práctico para evitar divisiones por cero o 
+resultados infinitos en divisiones. La sintaxis es la siguiente: IIF (expr, truepart, 
+falsepart). Los argumentos de la sintaxis son: 
+o Expr
+xpr
+xpr
+xpr: expresión a evaluar 
+o Truepart
+ruepart
+ruepart
+ruepart: valor a devolver si el valor de la expresión es verdadero 
+o Falsepart
+alsepart
+alsepart
+alsepart: valor a devolver si el valor de la expresión es falso 
+ 
+- 
+ISNULL
+ISNULL
+ISNULL
+ISNULL: Comprueba una expresión; devuelve su resultado si no es nulo o el valor 
+de reemplazo en caso de serlo. La sintaxis es la siguiente: ISNULL (expression, 
+replacementvalue). Los argumentos de la sintaxis son: 
+o Expression
+xpression
+xpression
+xpression: Expresión a comprobar 
+o Replacementvalue
+eplacementvalue
+eplacementvalue
+eplacementvalue: valor de reemplazo a devolver si el resultado de la 
+expresión es un valor nulo. 
+ 
+ 
+Tlf. 946 021 200
+Internacional: +34 946 021 200 
+info@sisteplant.com 
+www.sisteplant.com 
+©SISTEPLANT 2019 Prisma, Captor, Promind e Itracker son marcas registradas de Sisteplant en España y otros países

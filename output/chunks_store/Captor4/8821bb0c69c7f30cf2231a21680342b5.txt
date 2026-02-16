@@ -1,0 +1,95 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 98
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8821bb0c69c7f30cf2231a21680342b5
+
+---
+97 
+ 
+ 
+ 
+El grid de operarios contará con las siguientes columnas, será ordenable por todas ellas 
+y ninguna de ellas serán editables: 
+- 
+Fecha de inicio
+Fecha de inicio
+Fecha de inicio
+Fecha de inicio: Fecha de inicio de la presencia de operario. 
+- 
+Fecha fin
+Fecha fin
+Fecha fin
+Fecha fin: : : : Fecha de fin de la presencia de operario. 
+- 
+Operario
+Operario
+Operario
+Operario: : : : Identificador del operario. 
+- 
+Nombre de operario
+Nombre de operario
+Nombre de operario
+Nombre de operario: : : : Nombre del operario. 
+- 
+Incidencia de operario
+Incidencia de operario
+Incidencia de operario
+Incidencia de operario: : : : Identificador de la incidencia (si tuviera alguna) 
+- 
+Nombre de incidencia
+Nombre de incidencia
+Nombre de incidencia
+Nombre de incidencia: : : : Nombre de la incidencia (si tuviera alguna) 
+ 
+ 
+ 
+El Grid contará con las siguientes columnas, será ordenable por todas ellas y algunas de 
+ellas no serán editables (las dependientes de otras, que aparecen en gris): 
+- 
+Fecha de inicio
+Fecha de inicio
+Fecha de inicio
+Fecha de inicio: : : : Fecha de inicio de la presencia de fase. 
+- 
+Fecha fin
+Fecha fin
+Fecha fin
+Fecha fin: : : : Fecha de fin de la presencia de fase. 
+- 
+Orden
+Orden
+Orden
+Orden: : : : Identificador de la orden de fabricación. 
+- 
+Nombre de orden
+Nombre de orden
+Nombre de orden
+Nombre de orden: : : : Nombre de la orden (no editable). 
+- 
+Fase
+Fase
+Fase
+Fase: : : : Identificador de la fase de la orden de fabricación. 
+- 
+Nombre de fase
+Nombre de fase
+Nombre de fase
+Nombre de fase: : : : Nombre de la fase (no editable). 
+- 
+Referencia
+Referencia
+Referencia
+Referencia: : : : Referencia asociada a la orden de fabricación (no editable). 
+- 
+Nombre de la referencia
+Nombre de la referencia
+Nombre de la referencia
+Nombre de la referencia: : : : Nombre de la referencia (no editable). 
+ 
+En puestos con gestión individual de operarios no se permite añadir y sustituir grupos de 
+OF/Fases. Estos botones no aparecerán en el editor. Y no hay ni gestión de cabezales ni 
+cavidades.

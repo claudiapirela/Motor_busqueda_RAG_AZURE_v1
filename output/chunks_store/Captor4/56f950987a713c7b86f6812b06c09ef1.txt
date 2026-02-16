@@ -1,0 +1,45 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 19
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 56f950987a713c7b86f6812b06c09ef1
+
+---
+18 
+ 
+Las OF/Fases que se muestran son las que comienzan por el texto introducido en el 
+cuadro de edición de OF y en el cuadro de Fase. Si el cuadro de edición de OF está vacío, 
+se muestran todas las OF cuyas Fases comiencen por el texto introducido en la Fase. Si el 
+cuadro de edición de Fase está vacío se muestran todas las OF/Fases cuyas OFs 
+comiencen por el texto introducido en la OF. El diálogo de búsquedas tiene dos modos: 
+- 
+Búsqueda normal: Busca las OF/Fases que están planificadas para ser fabricadas en 
+el puesto seleccionado, y que no estén cerradas. 
+- 
+Búsqueda fuera de ruta: Busca entre todas las OF/Fases que no estén cerradas. 
+ 
+Sustituir. 
+Si se selecciona la OF/Fase mediante búsqueda, saldrá un nuevo cuadro de diálogo donde 
+elegir las OF/Fases, incluso pudiendo elegir OF/Fases “fuera de ruta”. 
+ 
+AÑADIR GRUPOS DE OF/FASES 
+Esta opción se usa cuando las OF/Fases no vienen por integración. Permite a un operario 
+dar de alta una lista de OF/Fase (Grupos de OF/Fases) al mismo tiempo, para comenzar 
+la producción simultánea de estas. 
+- 
+Órdenes Fabricación. 
+- 
+Añadir grupos de OF/Fases (será necesario pulsar la flecha hacia la derecha para 
+ver esta opción). 
+- 
+Seleccionar un puesto perteneciente al grupo de OF/Fases que se quiere cargar. 
+- 
+Seleccionar el grupo de OF/Fases que se quiere cargar (buscar fuera de ruta si es 
+necesario). 
+- 
+Añadir grupo a puesto. 
+- 
+Aparecerá una pantalla de confirmación.

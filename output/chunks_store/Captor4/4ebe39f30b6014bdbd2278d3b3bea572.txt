@@ -1,0 +1,34 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 88
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 4ebe39f30b6014bdbd2278d3b3bea572
+
+---
+87 
+ 
+Deberemos introducir un intervalo de tiempo mediante los campos Hora inicio y Hora fin 
+y seleccionar uno de los modos para asignárselo a ese intervalo. 
+ 
+CALENDARIOS 
+Mediante este maestro, se crearán los calendarios mediante un código único que 
+introduciremos en el campo obligatorio Calendario y una descripción en el campo 
+adyacente. Este proceso se realiza después de haber introducido la información referente 
+a Turnos y Horarios. 
+ 
+ 
+Para finalizar, mediante la pestaña de Definición de Calendario, se asignarán a los días de 
+cada mes el horario que le corresponda. Aquí es donde se hará uso de los Horarios 
+modelizados previamente. 
+ 
+ 
+EDICION DE HISTORICOS 
+A partir de este menú, podremos modificar, a posteriori, cierta información relacionada 
+con operarios, puestos y órdenes que se irá detallando en los apartados 
+correspondientes. 
+ 
+HISTORICO DE ESTADOS DE PUESTOS 
+Este submenú permite modificar información correspondiente a estados de puestos.

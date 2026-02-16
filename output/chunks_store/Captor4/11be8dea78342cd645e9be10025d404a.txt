@@ -1,0 +1,29 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 103
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 11be8dea78342cd645e9be10025d404a
+
+---
+102 
+ 
+En cualquiera del tracking, al editar las fases de un puesto en un periodo de tiempo existe 
+la nueva opción 
+, que permite realizar dos acciones diferentes: 
+Sustituir una fase individual por un grupo de OFs fases. Para ello nos muestra la fase 
+seleccionada y permite indicar el grupo por el que se sustituye. El sistema incluirá las 
+fases de dicho grupo en el periodo productivo donde se encontraba la fase sustituida 
+ 
+ 
+Sustituir las fases incluidas en un grupo de fases por fases de otro grupo de fases 
+diferente. El sistema propone el grupo de fases de la fase seleccionada y permite incluir 
+un grupo de fases por el que se sustituyan. Se eliminarán todas las fases del grupo de 
+fases sustituidas y se incluirán las fases del grupo sustituyente que no estén previamente 
+incluidas. 
+ 
+ 
+En cualquiera de los editores de históricos, las funciones de “Cortar”, “Copiar” y “Pegar” 
+están disponibles.

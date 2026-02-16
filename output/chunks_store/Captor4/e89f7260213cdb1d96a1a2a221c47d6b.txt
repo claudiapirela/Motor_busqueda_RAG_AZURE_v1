@@ -1,0 +1,75 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e89f7260213cdb1d96a1a2a221c47d6b
+
+---
+11 
+ 
+- 
+Heredera código de lote
+Heredera código de lote
+Heredera código de lote
+Heredera código de lote: 
+o Defecto: lo definido en la pestaña de “Opciones de Trazabilidad” 
+o Sí (la explicación dada en la pestaña de “Opciones de Trazabilidad”, pero 
+para el puesto asociado) 
+o No 
+- 
+Lega código de lote
+Lega código de lote
+Lega código de lote
+Lega código de lote: 
+o Defecto: lo definido en la pestaña de “Opciones de Trazabilidad” 
+o Sí (la explicación dada en la pestaña de “Opciones de Trazabilidad”, pero 
+para el puesto asociado) 
+o No 
+- 
+Tipo codifi
+Tipo codifi
+Tipo codifi
+Tipo codificación lote
+cación lote
+cación lote
+cación lote: 
+o Identificado: (la explicación dada en la pestaña de “Opciones de 
+Trazabilidad”, pero para el puesto asociado). 
+o Por defecto: lo definido en la pestaña de “Opciones de Trazabilidad”. 
+o Transportado: (la explicación dada en la pestaña de “Opciones de 
+Trazabilidad”, pero para el puesto asociado). 
+- 
+Calculo tamaño lote
+Calculo tamaño lote
+Calculo tamaño lote
+Calculo tamaño lote: 
+o Calculado: (la explicación dada en la pestaña de “Opciones de 
+Trazabilidad”, pero para el puesto asociado). 
+o Por defecto: (la explicación dada en la pestaña de “Opciones de 
+Trazabilidad”). 
+o Tamaño fijo: (la explicación dada en la pestaña de “Opciones de 
+Trazabilidad”, pero para el puesto asociado). 
+- 
+Tamaño lote
+Tamaño lote
+Tamaño lote
+Tamaño lote: (la explicación dada en la pestaña de “Opciones de Trazabilidad”, 
+pero para el puesto asociado). 
+- 
+Tamaño lote 
+Tamaño lote 
+Tamaño lote 
+Tamaño lote editable
+editable
+editable
+editable 
+o No: (la explicación dada en la pestaña de “Opciones de Trazabilidad”, pero 
+para el puesto asociado). 
+o Por defecto: lo definido en la pestaña de “Opciones de Trazabilidad” 
+o Editable: (la explicación dada en la pestaña de “Opciones de Trazabilidad”, 
+pero para el puesto asociado). 
+o Fórmula código lote: (la explicación dada en la pestaña de “Opciones de 
+Trazabilidad”, pero para el puesto asociado).

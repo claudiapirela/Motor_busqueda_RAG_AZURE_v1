@@ -1,0 +1,23 @@
+DOC_ID: 6e8c02f26ef780d8d7e2
+REL_PATH: Captor4/C_FGP Identificación por huella digital.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_FGP Identificación por huella digital.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2cf2761a8ba75bd4ecf9d530016075f4
+
+---
+5 
+ 
+CONDICIONES DE ACEPTACIÓN 
+Es posible comprobar si se ha realizado el alta de operario correctamente. 
+Para ello, primeramente, hay que lanzar el terminal para después acceder al puesto de 
+trabajo en el que se acaba de dar de alta el operario. 
+ 
+ 
+A continuación, en el mismo menú de Presencia, pulsamos en la opción Salida de operario 
+para realizar dicha comprobación; en este submenú, únicamente hay que introducir el 
+código de operario que se acaba de dar de alta, tras lo cual se mostrarán todos los puestos 
+en los que ese mismo operario está registrado, entre los cuales debería estar el puesto 
+en el que el operario se ha dado de alta recientemente.

@@ -1,0 +1,39 @@
+DOC_ID: 8496124a6bf371fbcbc9
+REL_PATH: Prisma4/P4_INTEGRACION PRISMA-CAPTOR.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_INTEGRACION PRISMA-CAPTOR.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 94c68dbabb5f443503c993505f4b810d
+
+---
+9 
+ 
+Las descripciones transferidas de Captor a Prisma son las siguientes: 
+• La parada permite adjuntar una nota, la cual aportará información de la parda a 
+Captor. 
+• La nota adjunta a la solicitud será la que pase como denominación de la solicitud 
+generada. 
+ 
+Las solicitudes visualizadas son: 
+• Solicitudes de Trabajo abiertas con estado distinto a Convertida a OT y 
+Rechazada 
+• Solicitudes de Trabajo convertidas a OT con OT no cerrada, no rechazada, ni 
+finalizada. 
+ 
+• Se selecciona la solicitud a la cual se le va a asociar la incidencia. 
+• La solicitud seleccionada aparece en gris 
+• Se clic en el botón “Aceptar”. 
+ 
+TRASPASO DE MARCAJES DE CAPTOR A MEDIDORES DE PRISMA 
+La integración Prisma/Captor permite el traspaso de tiempos de marcaje de los 
+“estados de puesto” de Captor justificados desde el terminal, a medidores asociados a 
+activos en Prisma. 
+Desde la aplicación de Captor tendremos que hacer una serie de registros en cuanto a 
+modelización, para poder relacionarlo con los activos de la aplicación de Prisma. 
+Relacionaremos los KPI´s (Indicadores de rendimiento de Captor) por cada puesto, 
+registrando estos valores en medidores asociados a activos de Prisma; de manera que, 
+al generar la solicitud desde Captor, apuntando al activo relacionado en PRISMA, este 
+activo llevará asociado ese medidor donde vayamos registrando los valores del KPI de 
+Captor.

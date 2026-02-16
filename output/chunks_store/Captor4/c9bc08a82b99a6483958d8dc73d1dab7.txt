@@ -1,0 +1,26 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 16
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c9bc08a82b99a6483958d8dc73d1dab7
+
+---
+15 
+ 
+ 
+ 
+ 
+Al 
+reportar 
+cantidades/defectivos 
+asociadas 
+a 
+lote, 
+se 
+alimentan 
+las 
+cantidades/defectivos asociados a la orden de fabricación, por lo que no hay que 
+reportarlos desde la pantalla de reporte de cantidades de la fase de fabricación.

@@ -1,0 +1,27 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 106
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e2a71091d96bd6f2ed32757d0d3b174f
+
+---
+105 
+ 
+GENERACION DE INFORMES DESDE CONSULTAS DE PRISMA 
+Una vez generadas las consultas en Prisma, estas podrán lanzarse desde el programa de 
+ejecución de consultas en la ruta: 
+ 
+ 
+Al cargar la consulta en pantalla, vemos que aparece un botón en la parte inferior 
+derecha, que pone Grabar. Al pulsar este botón, estaremos grabando esta conulta en el 
+maestro de Patrón de informes resumen. Una vez gusrdado el patrón de informes, 
+accederemso a la ruta: 
+ 
+Deberemos definir un código y una denominación para el patrón de infomres, así como 
+un título del informe, un mail destino a enviar, así como el periodo de fechas de 
+muestreo. 
+Aquí podremos añadir, tanto consultas previamente grabadas en el patrón, así como 
+informes estándares de Prisma previamente grabados también.

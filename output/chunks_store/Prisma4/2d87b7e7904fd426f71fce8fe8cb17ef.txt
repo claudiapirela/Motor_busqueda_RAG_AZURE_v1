@@ -1,0 +1,46 @@
+DOC_ID: abe30f78c48326cec82f
+REL_PATH: Prisma4/P4_EXPLOTACION OT.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT.pdf
+PAGE: 28
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2d87b7e7904fd426f71fce8fe8cb17ef
+
+---
+27 
+ 
+Defecto, causa, acción: Deben ser genéricos o asociados a la clase de equipo del activo 
+de la línea. La búsqueda por defecto de los diferentes conceptos ya contempla estas 
+condiciones. 
+Reporte de normas: Solo se pueden reportar normas si la OT está abierta. 
+Al indicar la gama de la OT se cargan sus normas en esta tabla (si se cambia de gama se 
+añaden a las existentes). Además, existe un botón que realiza la misma acción. Se 
+pueden añadir normas a las que viene de la gama y/o anularlas. 
+Posibilidad o no de normas repetidas según lo que marque el parámetro 200 “Normas 
+repetidas en las Gamas”. 
+Para normas con tipo de feedback = 2 (medidas) el funcionamiento difiere bastante si el 
+medidor debe estar o no asociado al activo (según parámetro 111” Medidor asociado al 
+activo para introducir mediciones”): 
+Si el medidor debe estar asociado al activo: 
+No se visualiza el medidor. La medición va contra el medidor no heredado asociado al 
+activo que sea del tipo de medidor definido para la norma. Si el activo no tiene ningún 
+medidor de este tipo, o el existente es heredado, no se puede indicar medición. 
+Si el medidor no debe estar asociado al activo: La columna de medidor está visible y 
+editable. El medidor debe ser del mismo tipo que el tipo de medidor de la norma 
+(búsqueda por defecto) y no puede ser heredado. 
+En este caso si se pueden indicar dos normas del mismo tipo de medidor, siempre y 
+cuando el medidor sea diferente. 
+Fecha de feedback: Control de tolerancias y fecha de cierre. 
+Se permite indicar la fecha del feedback en cabecera en lugar de línea a línea. Se oculta 
+la columna de fecha y todos los controles irán contra la fecha de cabecera. 
+Normas de estados: al indicar fecha se sugiere el estado por defecto. 
+Estado de la norma: Solo se introduce para normas con tipo de feedback = 1 (Estados). 
+El estado debe ser un estado genérico o asociado al tipo de norma. La búsqueda por 
+defecto ya tiene en cuenta estas condiciones. Como valor por defecto se toma el estado 
+principal de tipo de norma. Si el tipo no tiene estados asociados, se coge el estado 
+genérico por defecto. 
+Medición: Solo se introduce para normas con tipo de feedback = 2 (Medidas). 
+Realizado. No es una columna editable. Su valor depende del tipo de feedback de la 
+Norma: Normas sin Feedback. Realizada a 1 siempre. 
+Normas de estado: Realizada o no dependiendo de lo que ind

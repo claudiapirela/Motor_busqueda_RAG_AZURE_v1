@@ -1,0 +1,31 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 40
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7ca6ae3e17c8ecd1499dfda1fcbe3466
+
+---
+08/10/2021 
+ 
+ 
+ 
+39 
+ 
+Se puede editar el relleno, el borde, el estilo del texto y la sombra de los puestos que 
+resaltarán al pulsar los botones. 
+ 
+ 
+El modo por defecto dejaría los puestos con la siguiente selección: 
+ 
+ 
+WORKPLACE AREA HIGHLIGHT CLEANER 
+ Al clicar encima se limpian los formatos y deja todos los botones desmarcados y los 
+puestos con su aspecto original. 
+ 
+WORKPLACE IMAGE PROPERTY 
+Este objeto da la opción de visualizar una imagen relacionada con el puesto asociado. 
+Tras arrastrar el objeto hacia la lámina y soltarlo sobre cualquier zona, aparecerá la 
+siguiente ventana:

@@ -1,0 +1,43 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e1348f5dda9ce9668712c871b7e061df
+
+---
+7 
+ 
+MODIFICAR OPERARIOS DEL PUESTO 
+Puede darse el caso que un operario se equivoque al introducir su código de operario. 
+Para modificarlo tendrá que: 
+ 
+ 
+- 
+Seleccionamos el botón de presencia
+presencia
+presencia
+presencia. 
+- 
+Seleccionamos el botón de modificar operarios del puesto.
+modificar operarios del puesto.
+modificar operarios del puesto.
+modificar operarios del puesto. 
+- 
+Seleccionamos la línea que queremos corregir.
+línea que queremos corregir.
+línea que queremos corregir.
+línea que queremos corregir. 
+- 
+Una vez seleccionada la línea, debemos escribir en el teclado de la derecha el
+escribir en el teclado de la derecha el
+escribir en el teclado de la derecha el
+escribir en el teclado de la derecha el 
+código correcto
+código correcto
+código correcto
+código correcto que queremos sustituir. 
+- 
+Seleccionaremos el botón de editar para aplicar el cambio.

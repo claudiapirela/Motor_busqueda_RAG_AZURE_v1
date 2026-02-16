@@ -1,0 +1,103 @@
+DOC_ID: 648e47883afd52b11154
+REL_PATH: Captor4/C_TKG Tracking de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TKG Tracking de planta.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0e9458573e6ae077ec388d6a19e5f099
+
+---
+13 
+ 
+- 
+Normas
+Normas
+Normas
+Normas (un bloque por norma con la siguiente información): 
+o Norma: Código y denominación de norma. 
+o Medidas Correctas: Cantidad de mediciones totalmente correctas. 
+o Medidas Correctas tolerancia: Cantidad de mediciones correctas fuera de la 
+tolerancia interna. 
+o Medidas Incorrectas: Cantidad de mediciones incorrectas. 
+ 
+CONSUMOS 
+Al desplegar la pestaña correspondiente a Consumos, se mostrará una línea por cada 
+referencia con su código y denominación. A su derecha, se visualizará una línea por cada 
+referencia indicando los consumos realizados en el puesto asociado en los rangos de 
+tiempo que especifican dichas líneas. 
+Asimismo, se mostrarán los consumos puntuales realizados para una OF concreta 
+mediante rombos. 
+Al hacer clic sobre alguno de los elementos de consumo de puesto, se mostrará otro 
+“bocadillo” que incluirá la siguiente información: 
+- 
+Puesto
+Puesto
+Puesto
+Puesto: Código y denominación del puesto asociado. 
+- 
+Inicio
+Inicio
+Inicio
+Inicio: Fecha y hora en las que se ha comenzado el consumo asociado en el puesto 
+asociado. 
+- 
+Fin
+Fin
+Fin
+Fin: Fecha y hora en las que se ha finalizado el consumo asociado en el puesto 
+asociado. 
+- 
+Referencia
+Referencia
+Referencia
+Referencia: Código y denominación de la referencia tratada en el puesto. 
+- 
+Lo
+Lo
+Lo
+Lote
+te
+te
+te: Código del lote generado. 
+- 
+Almacén
+Almacén
+Almacén
+Almacén: Código y denominación del almacén al que se ha designado el lote 
+generado. 
+- 
+Ubicación
+Ubicación
+Ubicación
+Ubicación: Localización del almacén asociado al lote generado. 
+- 
+Consumo inicial
+Consumo inicial
+Consumo inicial
+Consumo inicial: Cantidad de materia prima consumida. 
+- 
+Cant
+Cant
+Cant
+Cantidad
+idad
+idad
+idad devuelta
+devuelta
+devuelta
+devuelta: Cantidad de materia prima no utilizada y devuelta. 
+- 
+Almacén devuelto
+Almacén devuelto
+Almacén devuelto
+Almacén devuelto: Código y denominación del almacén del que se obtuvo la 
+materia prima no consumida. 
+- 
+Almacén destino devuelto
+Almacén destino devuelto
+Almacén destino devuelto
+Almacén destino devuelto: Código y denominación del almacén al que se 
+devolverá la materia prima no consumida. 
+- 
+Ubicación

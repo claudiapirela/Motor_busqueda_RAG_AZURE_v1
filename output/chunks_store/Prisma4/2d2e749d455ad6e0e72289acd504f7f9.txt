@@ -1,0 +1,30 @@
+DOC_ID: 3f4d18f25971b4bea2ec
+REL_PATH: Prisma4/P4_SEGURIDAD LABORAL.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SEGURIDAD LABORAL.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2d2e749d455ad6e0e72289acd504f7f9
+
+---
+7 
+ 
+GAMAS 
+Sería el mismo concepto que las Clases de Equipo, pero aplicado a una gama en 
+concreto. 
+Se puede definir una serie de riesgos, acciones preventivas, permisos o bien asociarle 
+un plan de seguridad que englobe todos los conceptos. 
+ 
+ 
+ACTIVOS/GAMAS DE FECHAS/MEDIDORES 
+Al igual que en los procesos anteriores, en el programa de asociación de activos/gamas 
+también se pueden establecer unos parámetros de seguridad para llevar a cabo dichos 
+trabajos. 
+ 
+ 
+FAMILIA DE ARTICULOS 
+Prisma permite asociar a las Familias de Artículos una serie de riesgos, acciones 
+preventivas, permisos que posteriormente serán heredadas por todos los artículos 
+pertenecientes a dicha clase de equipo. En el caso de las familias de artículos, no se 
+puede emplear el concepto de plan de seguridad.

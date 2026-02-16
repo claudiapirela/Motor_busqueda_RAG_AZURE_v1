@@ -1,0 +1,86 @@
+DOC_ID: c56d63db2f7b4320447d
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v15.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v15.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7b58d5587815c18215667748517635ad
+
+---
+Boletín de nuevas funcionalidades de release 15 de Prisma 
+ 
+ 
+5 
+ 
+8.8 
+Consulta de Órdenes de Trabajo con esa Norma 
+28 
+8.9 
+Calendario Previsto/Real de un Activo/Gama 
+29 
+9 
+GESTIÓN DE STOCKS ............................................................................................... 30 
+9.1 
+Consulta de Disponibilidad de un Artículo 
+30 
+10 
+COMPRAS ........................................................................................................ 30 
+10.1 
+Análisis de estados de pedidos 
+30 
+10.2 
+Impresión de Pedidos 
+31 
+11 
+PRISMANET ..................................................................................................... 31 
+11.1 
+Contraste de textos en grids de Prismanet 
+31 
+12 
+CAPTURA Y DISPATCHING ............................................................................... 32 
+12.1 
+Redenominación de procesos 
+32 
+12.2 
+Sincronización con Play&Stop en Mobile 
+33 
+13 
+GESTIÓN DEL CONOCIMIENTO ....................................................................... 33 
+13.1 
+Mejoras relativas a Eventos 
+33 
+13.2 
+Alarmsender: Enviar SMS desde servicio en la nube 
+35 
+14 
+ANÁLISIS DE INFORMACIÓN ............................................................................ 36 
+14.1 
+Gráfico de tiempos de estados en consultas 
+36 
+14.2 
+Exportar a Excel Consultas Agrupadas 
+36 
+14.3 
+Nuevos informes de gastos por Equipo 
+37 
+15 
+PRISMA MOBILE .............................................................................................. 39 
+15.1 
+Mejoras relacionadas a Ciberseguridad 
+39 
+15.2 
+Mejoras de la Configuración y Experiencia de Usuario 
+39 
+15.3 
+Mejoras relacionadas a los Activos 
+41 
+15.4 
+Mejoras relacionadas con las Solicitudes de Trabajo 
+45 
+15.5 
+Mejoras en las Ordenes de Trabajo 
+48 
+15.6 
+Mejoras en procesos de Warehouse 
+53

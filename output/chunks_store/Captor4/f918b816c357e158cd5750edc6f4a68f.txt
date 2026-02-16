@@ -1,0 +1,33 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 36
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f918b816c357e158cd5750edc6f4a68f
+
+---
+08/10/2021 
+ 
+ 
+ 
+35 
+ 
+ 
+Los campos From date y To date permiten introducir un intervalo de fechas sobre el que 
+se hará uso de la variable seleccionada. El botón Clear values permite borrar los valores 
+introducidos en estos campos con un solo clic. El botón Copy last used aparece 
+deshabilitado al crear una primera variable, pero en caso de crear más de una, se 
+habilitará para que podamos utilizar el último intervalo de fechas introducido para alguna 
+otra variable. 
+Como en casos anteriores, no es obligatoria la introducción de fechas para estos dos 
+campos. 
+El botón Ok estará habilitado desde el momento en que esté especificado un grupo de 
+puestos y se encargará de validar que la expresión esté definida correctamente. 
+ 
+WORKPLACE GROUP COLOR EXPRESSION EVALUATOR 
+Este objeto (circulo o rectangulo) muestra un color en función de una serie de 
+condiciones establecidas al incorporar el objeto a la lámina. 
+Tras arrastrar el objeto hacia la lámina y soltarlo sobre cualquier zona del objeto 
+WorkplaceGroupArea, aparecerá la siguiente ventana:

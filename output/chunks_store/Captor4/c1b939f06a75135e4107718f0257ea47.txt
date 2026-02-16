@@ -1,0 +1,22 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 40
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c1b939f06a75135e4107718f0257ea47
+
+---
+máquina: “CustomWorkplaceTimes”
+máquina: “CustomWorkplaceTimes”
+máquina: “CustomWorkplaceTimes”
+máquina: “CustomWorkplaceTimes” 
+- 
+Tiempos 
+Tiempos 
+Tiempos 
+Tiempos – hombre: “CustomWorkerTimes”
+hombre: “CustomWorkerTimes”
+hombre: “CustomWorkerTimes”
+hombre: “CustomWorkerTimes”

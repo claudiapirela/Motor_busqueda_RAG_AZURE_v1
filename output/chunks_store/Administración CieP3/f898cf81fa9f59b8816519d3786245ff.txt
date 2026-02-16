@@ -1,0 +1,17 @@
+DOC_ID: 5c06b9b3ffab26223ef6
+REL_PATH: Administración CieP3/Actualización ETPs de proyectos con hoja de carga LoadP3.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\Actualización ETPs de proyectos con hoja de carga LoadP3.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: f898cf81fa9f59b8816519d3786245ff
+
+---
+Y aceptar. 
+ 
+La línea del archivo anterior desaparecerá de la ventana de vinculos de datos y los datos los 
+cogerá de las hojas con el mismo nombre del mismo archivo. 
+ 
+Guardar el archivo, y este archivo ya es válido par cargar los datos de actualización de avance 
+del proyecto a la aplicación del P3.

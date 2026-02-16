@@ -1,0 +1,20 @@
+DOC_ID: a5defb3b306c6f4a4563
+REL_PATH: Administración CieP3/Mapeo unidad de red acceso documentación CieP3.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\Mapeo unidad de red acceso documentación CieP3.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 841b6a08940efa9fba9ebea1c8050b17
+
+---
+Mapeo de unidad: 
+En el servidor de CieP3 ( \\awp3cor ), veremos todas las carpetas comparƟdas a las que nos 
+podemos conectar si disponemos permisos: 
+ 
+ 
+ 
+Ejemplo: 
+Si nos queremos conectar a la carpeta comparƟda de documentación de AlcasƟng 
+Abrir el explorador de archivos de Windows. 
+Click botón derecho en el equipo y seleccionar conectar a unidad de red

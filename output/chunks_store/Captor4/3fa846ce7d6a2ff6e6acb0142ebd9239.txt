@@ -1,0 +1,41 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 60
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3fa846ce7d6a2ff6e6acb0142ebd9239
+
+---
+59 
+ 
+En cada una de las Columnas del fichero podremos parametrizar los siguientes campos: 
+- 
+Column name, dataType, caption y format son campos que no se deben 
+modificar. 
+- 
+Width: es el ancho en % del total de la pantalla que ocupa esa columna.Por 
+ejmplo, si ponemos a un campo width="100" ocupará la pantalla completa. 
+- 
+Orderable: si es ordenable =’true’, si no queremos que lo sea =’False’ 
+- 
+Visible: si queremos o no que este campo sea visible. Valores True o False. 
+ 
+Nota: Es recomendable ocultar aquellos campos que no sean interesantes para planta 
+para no sobrecargar el terminal. 
+ 
+Tal y como aparecen dispuestos los campos en el archivo es como se mostrarían en el 
+terminal. Si se desea cambiar el orden habría que modificar la disposición de las filas para 
+adecuarlo al orden deseado. 
+ 
+ 
+ 
+ 
+ 
+ 
+Tlf. 946 021 200
+Internacional: +34 946 021 200 
+info@sisteplant.com 
+www.sisteplant.com 
+©SISTEPLANT 2019 Prisma, Captor, Promind e Itracker son marcas registradas de Sisteplant en España y otros países

@@ -1,0 +1,30 @@
+DOC_ID: 2155d20c8e4479ae553d
+REL_PATH: Captor4/C_Colas de Trabajo.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Colas de Trabajo.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: fee45c7e94db65e920f4c7f1209c36c4
+
+---
+12 
+ 
+- 
+Duración mínima de afinidad. 
+ 
+MODOS DE TRABAJO 
+En la pestaña Otras características mediante el check “Enrutamiento automático de fase 
+por cola (al cerrar fase anterior)” se indica si al cerrar una OF/Fase se quieren enrutar 
+automáticamente las fases posteriores por colas de trabajo. La fase siguiente se asignará 
+la cola menos saturada dentro de las posibles según la definición de su ruta de 
+fabricación. 
+En caso de que existan fases posteriores en simultaneo se asignará cada una de ellas a la 
+cola correspondiente. 
+ 
+ 
+Es importante saber que, si elegimos esta opción de “Enrutamiento automático”, las 
+OF/Fase se asignan a la cola que el sistema consideré óptima en el momento que termina 
+la Fase anterior, permaneciendo ya siempre en esta cola hasta que se ejecute o se cambié 
+de cola manualmente. El sistema no reasignará automáticamente la OF/Fase a otra cola 
+una vez ya la ha enrutado en una cola.

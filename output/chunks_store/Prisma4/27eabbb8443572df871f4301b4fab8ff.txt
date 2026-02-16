@@ -1,0 +1,26 @@
+DOC_ID: 79eb20fc7ff120a6988b
+REL_PATH: Prisma4/P4_SUPERVISION CORPORATIVA.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SUPERVISION CORPORATIVA.pdf
+PAGE: 33
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 27eabbb8443572df871f4301b4fab8ff
+
+---
+32 
+ 
+Introducir medidas en Prisma. 
+Los datos de Medidas se pueden recoger mensualmente por Informe de Mediciones, 
+por ejemplo: 
+ 
+ 
+Obtener datos sobre las tarifas anualmente 
+Las tarifas pueden variar anualmente por subidas del IPC o bajar por negociaciones con 
+la compañía. Sin embargo, durante el mismo año pueden incrementarse o disminuir por 
+impuestos del gobierno, por penalizaciones entre otras o bonificaciones. 
+Para poder registrar los cambios y no influir a los cálculos pasados se nos presentan2 
+soluciones: 
+- 
+Los valores pueden variar por lo que el medidor debiera ser ‘variable’. Los 
+valores pasados no pueden verse alterados por una variación futura.

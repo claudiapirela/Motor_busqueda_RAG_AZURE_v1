@@ -1,0 +1,41 @@
+DOC_ID: eebce8f96fd76b1a3c12
+REL_PATH: Captor4/C_WFE Work Flow editor.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_WFE Work Flow editor.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ee5573948626617987b3b0a193b3c3cf
+
+---
+5 
+ 
+EDITAR WORKFLOW ACTUAL 
+El área de trabajo representa el workflow actual, y cualquier interacción sobre la misma 
+sirve para editarlo (los cambios no se hacen efectivos mientras no se utilice la operación 
+de “guardar”). Se pueden realizar las siguientes acciones sobre el workflow: 
+- 
+Añadir actividades
+Añadir actividades
+Añadir actividades
+Añadir actividades: Para añadir una nueva actividad al workflow, se arrastra la 
+actividad desde la paleta de actividades. Puede ser que, al ser arrastrada, la nueva 
+actividad muestre un símbolo de exclamación en rojo. 
+ 
+ 
+Esto significa que la actividad no está correctamente configurada, y que hay que 
+establecer los valores de sus propiedades haciendo uso del Grid de propiedades 
+Modificar las propiedades de una actividad: Utilizando el grid de propiedades, se pueden 
+“rellenar” los valores de las propiedades de la actividad utilizando los siguientes valores: 
+- 
+Valores constantes
+Valores constantes
+Valores constantes
+Valores constantes: Por ejemplo, en el campo “Description” de una propiedad 
+podríamos indicar el siguiente valor constante: “Con esta actividad de tipo IF 
+distinguimos si se trata de la primera fase de una orden” 
+- 
+Reglas declarativas
+Reglas declarativas
+Reglas declarativas
+Reglas declarativas:

@@ -1,0 +1,81 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d64715bf05445ff3c6aba8b03880b6f2
+
+---
+10 
+ 
+- 
+Finalizar consumos automáticamente:
+Finalizar consumos automáticamente:
+Finalizar consumos automáticamente:
+Finalizar consumos automáticamente: 
+o Nunca 
+o Finalizar consumos de la misma Referencia: activando este check, al iniciar 
+un nuevo consumo de lote el sistema finaliza los consumos de lotes de la 
+misma referencia. 
+o Finalizar consumos de la misma Familia: activando este check, al iniciar un 
+nuevo consumo de lote el sistema finaliza los consumos de lotes de la 
+misma familia. 
+- 
+Hereda código lote
+Hereda código lote
+Hereda código lote
+Hereda código lote (Se activa con el check de gestión por lotes) 
+o Valor “No” 
+o Valor “Sí”: el lote que se generará en la referencia será igual al lote de la 
+referencia consumida 
+- 
+Lega el código lote
+Lega el código lote
+Lega el código lote
+Lega el código lote (Se activa con el check de gestión por lotes) 
+o Valor “No” 
+o Valor “Sí”: el lote que se generará en la referencia se heredará en el 
+siguiente proceso al ser consumida. 
+- 
+Tipo codificación lote
+Tipo codificación lote
+Tipo codificación lote
+Tipo codificación lote (Se activa con el check de gestión por lotes) 
+o Identificado: posibles ubicaciones que tiene asociada la referencia 
+o Trasportado: contenedores, cajas, etc.…, que tenga asociada la referencia. 
+- 
+Cálculo tamaño lote
+Cálculo tamaño lote
+Cálculo tamaño lote
+Cálculo tamaño lote (Se activa con el check de gestión por lotes) 
+o Calculado
+Calculado
+Calculado
+Calculado: lote que se va calculando en función de la fórmula de código 
+lote. 
+o Tamaño Fijo:
+Tamaño Fijo:
+Tamaño Fijo:
+Tamaño Fijo: valor de lote fijo. 
+- 
+Tamaño lote: 
+Tamaño lote: 
+Tamaño lote: 
+Tamaño lote: número dígitos que tendrá el lote 
+- 
+Tamaño lote editable
+Tamaño lote editable
+Tamaño lote editable
+Tamaño lote editable 
+o Valor “No”: no se puede modificar 
+o Valor “Sí”: se puede modificar 
+- 
+Fórmula código lote:
+Fórmula código lote:
+Fórmula código lote:
+Fórmula código lote: fórmula para que se vaya generando el lote de forma 
+automática. Desde esta pantalla se asociará el/los puestos de la referencia que se 
+comporten de forma distinta a lo parametrizado en la pestaña de “Opciones de 
+Trazabilidad”.

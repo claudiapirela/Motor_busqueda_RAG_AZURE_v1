@@ -1,0 +1,72 @@
+DOC_ID: fdd7708d991b8e5c2e46
+REL_PATH: Captor4/C_Análisis de ratios.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Análisis de ratios.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2ee1d604707fa02ea04b1daf41c23db4
+
+---
+10 
+ 
+GRAFICOS 
+GRAFICO DE INCIDENCIAS DE GRUPOS DE PUESTOS 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Grupos de Puestos; Turnos; Fecha desde; Fecha Hasta; Estados 
+de puesto. 
+ 
+TIEMPOS DE OPERARIOS 
+La información relativa a la calidad se puede obtener de los mismos informes en los que 
+se puede obtener el OEE. Estos son: Informe de seguimiento de grupos de puestos, 
+Informe de seguimiento de puestos. 
+Además, existen otras opciones para analizar estos tiempos, expuestas a continuación. 
+ 
+POR GRUPOS DE PUESTO 
+INFORME DE BONOS DE OPERARIO POR GRUPOS 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Grupos de puestos; Fecha desde; Fecha Hasta; Operarios; 
+Referencias; Órdenes. 
+- 
+Opciones de agrup
+Opciones de agrup
+Opciones de agrup
+Opciones de agrupación
+ación
+ación
+ación: Ordenar puestos dentro del grupo. 
+ 
+INFORME DE ESTADOS DE GRUPOS DE PUESTOS POR OPERARIO 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Grupos de Puestos; Fecha desde; Fecha Hasta; Operarios; 
+Estados de puesto. 
+- 
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación: Mostrar sólo los marcajes que tengan notas; Ordenar 
+puestos dentro del grupo. 
+ 
+POR PUESTO 
+INFORME DE BONOS DE OPERARIO POR PUESTO 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Puestos; Fecha desde; Fecha Hasta; Operarios; Referencias; 
+Órdenes. 
+- 
+Opciones de Informes de salida
+Opciones de Informes de salida
+Opciones de Informes de salida
+Opciones de Informes de salida: Informe de bonos de operario por puesto; Informe 
+de bonos de operario con subtotales.

@@ -1,0 +1,34 @@
+DOC_ID: eebce8f96fd76b1a3c12
+REL_PATH: Captor4/C_WFE Work Flow editor.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_WFE Work Flow editor.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2d783cd840ccfd294dd72d80caede13c
+
+---
+3 
+ 
+ENTRADA DE DATOS 
+Cuando se arranca el editor, veremos que se nos presenta una pantalla como la siguiente: 
+Desde aquí, se pueden realizar las siguientes acciones: 
+ 
+ 
+ABRIR WORKFLOW DESDE SERVIDOR 
+Permite abrir un workflow de usuario almacenado previamente en servidor con la opción 
+guardar workflow en servidor. 
+Al pulsar la opción abrir workflow desde servidor se abrirá un nuevo formulario con un 
+grid que mostrará todos los workflows almacenados en servidor. Al seleccionar el que 
+queremos abrir y pulsemos el botón abrir se cargará en el editor de workflows el 
+seleccionado. 
+ 
+GUARDAR WORKFLOW EN SERVIDOR 
+Los workflows se pueden guardar en servidor. Al seleccionar esta opción se mostrará un 
+diálogo donde deberemos indicar el nombre con el que queremos guardar el workflow. 
+Deberemos indicar un identificador para guardar el workflow. En caso contrario saldrá un 
+diálogo indicándonoslo. 
+En caso de introducir un identificador que ya existe se nos preguntará si deseamos 
+sobrescribir el workflow existente. Si indicamos que no, volveremos al diálogo anterior 
+donde podremos indicar un nuevo nombre de workflow, en caso contrario se 
+sobrescribirá con el nuevo workflow y perderemos el anterior.

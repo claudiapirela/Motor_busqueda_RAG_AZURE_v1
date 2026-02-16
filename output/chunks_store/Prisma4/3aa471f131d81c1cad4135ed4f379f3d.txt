@@ -1,0 +1,30 @@
+DOC_ID: 3663c9dc7f5d0372b174
+REL_PATH: Prisma4/P4_BI OPERACIONAL.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_BI OPERACIONAL.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3aa471f131d81c1cad4135ed4f379f3d
+
+---
+13/02/2020 
+ 
+Consejos Prácticos para el uso del servicio de BI Operacional de Prisma 
+ 
+11 
+ 
+FUNCIONES DE USO FRECUENTE 
+Ampliar un objeto visual 
+Podemos ampliar el tamaño de un objeto visual simplemente con seleccionar el icono 
+Focus Mode 
+ 
+Visualizar los datos subyacentes 
+Si deseamos visualizar los datos subyacentes de un objeto visual podemos mostrarlos con 
+el selector indicado en más opciones en la esquina superior derecha de cada objeto 
+visual, eligiendo “Show as a table”. 
+ 
+Exportar datos 
+Prácticamente todos los objetos visuales permiten además exportar los datos 
+subyacentes resumidos a varios formatos, incluido Excel para descargar los valores a una 
+fecha determinada o utilizar esos datos como fuente para construir informes de análisis.

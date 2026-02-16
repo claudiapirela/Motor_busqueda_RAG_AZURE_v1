@@ -1,0 +1,116 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 19
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a3d55b9dcaf64b3f8642e0175cfedb05
+
+---
+18 
+ 
+Fichero de referencia
+referencia
+referencia
+referencias: 
+manufacturingRefere
+nceDescrip 
+manufacturingRefere
+nceName 
+manufacturingRefere
+nce 
+recordState 
+manufacturingFamily
+Description 
+manufacturingFamily
+Name 
+manufacturingFamily 
+Campo 
+Descripción 
+de referencia 
+Denominación 
+de referencia 
+Referencia 
+Estado 
+de 
+registro 
+Descripción 
+de familia 
+Denominación 
+de 
+familia 
+productiva 
+Familia 
+productiva 
+FieldName 
+String 
+String 
+String 
+String 
+String 
+String 
+String 
+TD 
+2000 
+40 
+20 
+10 
+2000 
+40 
+20 
+Length 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Precision 
+ 
+1 
+1 
+1 
+ 
+1 
+1 
+Required 
+ 
+ 
+1 
+ 
+ 
+ 
+1 
+PK 
+ManufacturingReference 
+ManufacturingReference 
+ManufacturingReference, 
+ManufacturingPhase 
+ManufacturingFamily 
+ManufacturingFamily 
+ManufacturingFamily 
+ManufacturingFamily, 
+ManufacturingReference 
+Tabla destino 
+Puede venir vacío 
+Lo rellena CaptoR con el 
+campo Referencia que 
+baja en el interface; si no 
+baja nada, lo rellena con 
+el campo Referencia 
+Lo rellena CaptoR con el 
+campo Referencia que 
+baja en el interface 
+La importación lo crea 
+con OP por defecto; 
+puede venir vacío 
+Puede venir vacío 
+Puede venir vacío 
+Puede venir vacío 
+Forma de carga 
+Fichero de OFs
+OFs
+OFs
+OFs:

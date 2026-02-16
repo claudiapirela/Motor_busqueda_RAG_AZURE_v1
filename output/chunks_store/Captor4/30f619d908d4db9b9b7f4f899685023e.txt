@@ -1,0 +1,76 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 108
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 30f619d908d4db9b9b7f4f899685023e
+
+---
+107 
+ 
+- 
+Diálogo de detalle de modificaciones de turno
+Diálogo de detalle de modificaciones de turno
+Diálogo de detalle de modificaciones de turno
+Diálogo de detalle de modificaciones de turno 
+ 
+ 
+Este diálogo interactivo permite ver en detalle en qué han consistido todas las 
+modificaciones Offline que ha sufrido un turno. 
+ 
+ 
+Este diálogo en la parte superior mostrará los datos del turno de puesto siendo analizado, 
+mostrando el nombre y la denominación del puesto, la fecha de imputación, y el código 
+y denominación del turno. 
+ 
+ 
+En la parte inferior se mostrarán tantas pestañas como tipos de modificación haya sufrido 
+el puesto en ese turno. Además, en cada título de cada pestaña se indicará entre 
+paréntesis el número de modificaciones por cada tipo (entiendo por modificación 
+grabación de modificaciones). Existen 8 tipos de cambios: 
+- 
+Edición de estados de puesto (con subestados y modos especiales)
+Edición de estados de puesto (con subestados y modos especiales)
+Edición de estados de puesto (con subestados y modos especiales)
+Edición de estados de puesto (con subestados y modos especiales) 
+- 
+Edición de presencias de operario (con incidencias de ope
+Edición de presencias de operario (con incidencias de ope
+Edición de presencias de operario (con incidencias de ope
+Edición de presencias de operario (con incidencias de operario)
+rario)
+rario)
+rario) 
+- 
+Edición de presencias de fase
+Edición de presencias de fase
+Edición de presencias de fase
+Edición de presencias de fase 
+- 
+Edición de asociación de 
+Edición de asociación de 
+Edición de asociación de 
+Edición de asociación de OF
+OF
+OF
+OFs a operarios (con gestión individual de operarios)
+s a operarios (con gestión individual de operarios)
+s a operarios (con gestión individual de operarios)
+s a operarios (con gestión individual de operarios) 
+- 
+Edición de cantidades con reporte por turno
+Edición de cantidades con reporte por turno
+Edición de cantidades con reporte por turno
+Edición de cantidades con reporte por turno 
+- 
+Edición de cantidades con reporte parcial
+Edición de cantidades con reporte parcial
+Edición de cantidades con reporte parcial
+Edición de cantidades con reporte parcial 
+- 
+Edición de cantidades con reporte por lote
+Edición de cantidades con reporte por lote
+Edición de cantidades con reporte por lote
+Edición de cantidades con reporte por lote

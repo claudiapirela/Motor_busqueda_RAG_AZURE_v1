@@ -1,0 +1,46 @@
+DOC_ID: bd3ec6015b380f181160
+REL_PATH: Prisma4/P4_INTRODUCCION.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_INTRODUCCION.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ed54602ca1cedb6fcb9fc962e8aa1e12
+
+---
+9 
+ 
+ 
+ 
+Los registros dejarán de visualizarse en búsquedas, en la selección de datos de un 
+informe… pero existirán en la base de datos pudiendo habilitar su consulta. 
+Al marcar un registro como “No Operativo” el color del icono cambiará a color rojizo. 
+ 
+En ocasiones, la aplicación informará de algo que ha ocurrido y que requerirá de la 
+atención del usuario. 
+Ej. En Prisma existirá la posibilidad de lanzar procesos en segundo plano siguiendo con el 
+proceso actual. Cuando dicho procesamiento termina Prisma informará de ello. 
+Prisma incluirá un icono en la barra inferior de la aplicación donde se permitirá acceder 
+a una ventana de ayuda donde podrá visualizarse el histórico de todas las 
+notificaciones. 
+ 
+ 
+TABLAS Y OTRO TIPO DE CAMPOS 
+En un “grid” (representación en pantalla de una tabla) se podrán llevar a cabo las 
+siguientes acciones: 
+- 
+Se insertará pulsando el botón “Añadir Fila”. 
+- 
+Se eliminará seleccionando una(s) fila(s) y pulsando el botón “Eliminar”. 
+- 
+Opcionalmente se podrá disponer de un botón de “paso a Excel”. 
+- 
+El “doble clic” actuará como en los demás campos (para acceder al maestro 
+solamente se podrá hacer doble clic en los códigos). 
+- 
+Podrá aparecer en la parte inferior una opción de “Más” para obtener más 
+registros. 
+- 
+Paginación: opción disponible en la mayor parte de los procesos con grid: para 
+consultar registros no visualizados habrá que pulsar sobre alguno de los 
+números de cada página

@@ -1,0 +1,48 @@
+DOC_ID: b29988e08c3e5bb47a70
+REL_PATH: Captor4/C_Manual Webservices.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Manual Webservices.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e8a508a0c026f86332b730d9e3b2946f
+
+---
+6 
+ 
+RESULTADOS DE LA CARGA DE DATOS 
+Una vez cargados los datos en la tabla, iremos pestaña pulsando la tecla process para 
+cargar los datos en Captor. Hay una columna que nos da el resultado de la carga de datos. 
+Esta columna está a la derecha de la última columna da datos y a la izquierda de las 
+columnas de validación si las hubiera. Si la carga ha resultado correcta, nos devolverá el 
+resultado “OK”, en el caso de que haya algún error nos devolverá un resultado como, por 
+ejemplo, el siguiente: 
+ 
+“Error Revise la información introducida. No se puede grabar el registro '12304500' de Puestos 
+porque se ha indicado un registro no existente en la tabla Modos de Trabajo.” 
+ 
+Deberemos revisar en este caso la tabla de puestos que el registro este bien o bien 
+escribirlo correctamente en la tabla de modos de trabajo. 
+ 
+PRECAUCIONES PARA TENER EN CUENTA A LA HORA DE 
+INTRODUCIR DATOS 
+Debemos de tener en cuenta el tipo de dato que estamos introduciendo siempre, por 
+ejemplo, si estamos introduciendo códigos que contienen ceros a la izquierda y tenemos 
+definido el campo de dato como tipo numérico, nos eliminara los ceros introducidos. 
+También debemos tener en cuenta la configuración del idioma al ahora de introducir 
+decimales. Por ejemplo, si tenemos configurado el Sistema operativo que los decimales 
+se separen con comas, el Excel los intentara introducir con comas, sin embargo, Captor 
+solo interpreta los puntos como separadores de decimales, esto se debe a la 
+configuración del SQLSERVER o del ORACLE. 
+Aparte de esto, existen campos correlacionados que si no están introducidos 
+previamente en Captor nos dará error (por Ejemplo: jerarquía o un grupo de puestos 
+padre a la hora de dar de alta grupos de puestos). 
+Como consejo, siempre probar con un par de registros antes de hacer la carga total. 
+Debemos tener en cuenta a la hora de modificar registros que el campo que dejemos en 
+blanco se sobrescribirá al dato anterior, es decir, si tenemos ya grabado el registro 
+“PUE009” en nuestra base de datos con denominación “Puesto 009” y calendario “C1” y 
+volvemos a cargar la hoja de puestos, introducimos el código “PUE009” y modificamos la 
+denominación a “Puesto código 009” y dejamos el calendario en blanco, esta última se 
+borrará, no respetado el dato anterior. Sin embargo, si modificamos el calendario y 
+dejamos en blanco la denominación nos devolverá un error porque este campo es 
+ob

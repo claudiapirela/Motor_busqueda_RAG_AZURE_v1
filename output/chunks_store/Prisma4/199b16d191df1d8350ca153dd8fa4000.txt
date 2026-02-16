@@ -1,0 +1,41 @@
+DOC_ID: bbb723881d42c9cad827
+REL_PATH: Prisma4/P4_GESTION DE STOCKS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE STOCKS.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 199b16d191df1d8350ca153dd8fa4000
+
+---
+11 
+ 
+Los datos opcionales que permite el Artículo son los siguientes: 
+1ª pantalla: Parámetros de stock, sólo habilitados para los Artículos Stockables, como 
+son: 
+- 
+Punto de Pedido: permite el lanzamiento de sugerencias de pedido, así como la 
+emisión de mensajes de advertencia si el stock se encuentra por debajo del 
+mismo. Permite la consulta de los Artículos que se encuentren por debajo del 
+mismo. 
+- 
+Stock de Seguridad: parámetro menos conservador que el anterior, por debajo 
+del cual existen serias probabilidades de que se produzca una rotura de Stock 
+(cero unidades del repuesto en el almacén). 
+- 
+Plazo de Entrega: representa un estándar o promedio de los distintos plazos de 
+entrega, esto es, tiempo transcurrido entre el pedido y la recepción, de distintos 
+proveedores del Artículo. 
+- 
+Lote Económico: cantidad de Artículo que tiene unas condiciones especiales 
+(descuento). 
+ 
+NOTA: Para artículos que comparten varios almacenes y estos no comparten los mismos 
+parámetros (almacenes en diferentes regiones con distintos proveedores), debemos 
+definir los parámetros en la pestaña ‘Almacenes’ del maestro de artículos. Ver 
+explicación más adelante. 
+ 
+ 
+- 
+Valoraciones: además del Coste Standard, existen otras dos valoraciones del 
+Artículo que permiten valorar el almacén según distintos criterios:

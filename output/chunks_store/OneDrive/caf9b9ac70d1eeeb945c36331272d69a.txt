@@ -1,0 +1,26 @@
+DOC_ID: 1a1a0fd954f4f227cce3
+REL_PATH: OneDrive/Manual_Configurar_y_usar_OneDrive.pdf
+AREA: OneDrive
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\OneDrive\Manual_Configurar_y_usar_OneDrive.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: caf9b9ac70d1eeeb945c36331272d69a
+
+---
+Contenido 
+1. 
+¿Qué es OneDrive? ........................................................................................................... 2 
+2. 
+Objetivo del manual. .......................................................................................................... 2 
+3. 
+Usar OneDrive desde el ordenador. ................................................................................ 2 
+3.1. Iniciar sesión. ...................................................................................................................... 2 
+3.2. Comparr archivos y carpetas. .......................................................................................... 4 
+4. 
+Usar OneDrive desde el OWA. ........................................................................................ 5 
+4.1. Iniciar sesión. ...................................................................................................................... 5 
+5. 
+Usar OneDrive desde un Smartphone o Tablet. ........................................................... 7 
+5.1. Descargar la aplicación OneDrive desde google play. ........................................................ 7 
+5.2. Iniciar sesión. ...................................................................................................................... 7

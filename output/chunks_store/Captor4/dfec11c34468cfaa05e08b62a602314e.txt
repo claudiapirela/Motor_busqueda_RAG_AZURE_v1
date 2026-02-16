@@ -1,0 +1,47 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: dfec11c34468cfaa05e08b62a602314e
+
+---
+8 
+ 
+SALIDA DE OPERARIOS DE PUESTO 
+Esta opción permite dar de baja a los operarios que están en un puesto, sin necesidad de 
+saber su código de operario. Esto puede ser útil en el supuesto caso de que un operario 
+se olvide de su código, o cuando no se dé de baja al abandonar el puesto y el nuevo 
+operario que se va a dar de alta pueda expulsar al operario anterior sin necesidad de 
+introducir el código de su compañero: 
+ 
+ 
+- 
+Seleccionaremos el boton de presencia.
+presencia.
+presencia.
+presencia. 
+- 
+Seleccionaremos el boton de salida de operarios del puesto.
+salida de operarios del puesto.
+salida de operarios del puesto.
+salida de operarios del puesto. 
+- 
+Seleccionaremos el puesto
+puesto
+puesto
+puesto del que queramos sacar a los operarios. 
+o Una vez hayamos seleccionado el puesto, nos aparecera un boton por cara 
+operario que haya dado de alta en el puesto. 
+- 
+Seleccionaremos el/los operarios que queramos sacar el puesto
+el/los operarios que queramos sacar el puesto
+el/los operarios que queramos sacar el puesto
+el/los operarios que queramos sacar el puesto. 
+- 
+Seleccionaremos el boton de aceptar
+aceptar
+aceptar
+aceptar.

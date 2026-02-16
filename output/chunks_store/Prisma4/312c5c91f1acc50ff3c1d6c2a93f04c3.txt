@@ -1,0 +1,82 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 26
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 312c5c91f1acc50ff3c1d6c2a93f04c3
+
+---
+25 
+ 
+Parám
+Parám
+Parám
+Parámetro
+etro
+etro
+etro (5): Activando este parámetro todas las búsquedas creadas por los usuarios, 
+desde la propia búsqueda, se definirán como globales, es decir accesibles al resto de 
+usuarios/roles. 
+Las búsquedas particulares solo las puede usar el usuario que las creó, si bien se podrán 
+hacer globales desde el programa independiente de definición de búsquedas. 
+Parámetr
+Parámetr
+Parámetr
+Parámetro (6): Se indica el path en el que, por defecto, se encuentran los documentos 
+que se asocian a las diversas entidades de la aplicación. 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (114
+114
+114
+114): Se indica si, por defecto, el usuario conectado va a actuar como 
+solicitante de OTs, Pedidos, Sugerencias de Mejora y Reservas de Artículos. 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (119
+119
+119
+119): Marcando 1 en el árbol de activos aparecerán los repuestos del activo, 
+poniendo 0 dichos repuestos estarán ocultos. 
+ 
+PARÁMETROS DE ORDENES DE TRABAJO 
+ 
+ 
+Pa
+Pa
+Pa
+Parámetro
+rámetro
+rámetro
+rámetro (100
+100
+100
+100): Se indican las fechas que se van a tomar por defecto en el informe de 
+'Análisis de Respuesta'. Estas fechas podrán ser modificadas por el usuario antes de 
+obtener dicho listado. Las fechas posibles son las siguientes: 
+- 
+Fecha de Solicitud. 
+- 
+Fecha de Edición de la Orden de Trabajo. 
+ 
+- 
+Fecha de la primera LOT. 
+- 
+Fecha de la última LOT. 
+- 
+Fecha de Cierre de la OT. 
+Paráme
+Paráme
+Paráme
+Parámetro
+tro
+tro
+tro (101
+101
+101
+101): Se indica si se van a excluir los días de cierre del calendario de 
+empresa a la hora de realizar el cálculo del análisis de respuesta.

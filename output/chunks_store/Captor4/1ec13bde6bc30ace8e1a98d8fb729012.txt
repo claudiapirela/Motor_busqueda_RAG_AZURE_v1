@@ -1,0 +1,32 @@
+DOC_ID: afea38be0972cc9475a2
+REL_PATH: Captor4/C_TAT Gestión personal y accesos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TAT Gestión personal y accesos.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1ec13bde6bc30ace8e1a98d8fb729012
+
+---
+26/02/2019 
+ 
+ 
+ 
+4 
+ 
+INFORMES 
+Mediante la pantalla de Informes se pueden visualizar, crear o editar la ruta física del 
+informe. Si el programa ha sido creado o modificado por el usuario, se debe marcar el 
+check “Creado por el usuario” o “Modificado por el usuario” respectivamente, para que 
+en posteriores actualizaciones se mantengan estos datos. 
+ 
+ 
+ROLES DE USUARIO 
+El Rol se refiere al conjunto de funciones, normas y privilegios que un usuario adquiere o 
+se le atribuyen. 
+ 
+ 
+Se definirán los diferentes roles de la aplicación y las restricciones de acceso de los 
+usuarios de la misma compañía, programas y tipos de datos. 
+ 
+En la pestaña “Grupos de programas”:

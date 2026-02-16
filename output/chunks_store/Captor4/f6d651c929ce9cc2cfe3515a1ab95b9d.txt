@@ -1,0 +1,62 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 124
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f6d651c929ce9cc2cfe3515a1ab95b9d
+
+---
+123 
+ 
+Para una periodicidad de tipo diario, se podrá indicar el intervalo o número de días de 
+separación entre los diferentes eventos periódicos, ‘Repetir cada (días)’
+‘Repetir cada (días)’
+‘Repetir cada (días)’
+‘Repetir cada (días)’. Este número 
+deberá ser siempre mayor que cero. 
+ 
+ 
+Para una periodicidad de tipo mensual se podrá indicar un ‘Día del mes
+‘Día del mes
+‘Día del mes
+‘Día del mes’ específico para 
+la ejecución del evento periódico (un valor fijo entre 1 y 31), o sí el día de ejecución 
+mensual deberá ser el último de cada mes, marcando el check ‘Último’
+‘Último’
+‘Último’
+‘Último’. 
+ 
+INFORMES 
+PROGRAMACIÓN DE INFORMES 
+ 
+ 
+Se ha añadido el maestro “Programación de informes” que permite generar y administrar 
+el lanzamiento o programación de la generación y envío automatizado de informes a 
+partir de los diferentes patrones de informes almacenados. 
+- 
+Programación de informe
+Programación de informe
+Programación de informe
+Programación de informe: : : : Será el código que se dará al lanzamiento de informe 
+que se va a programar. 
+- 
+Denominación de la programación
+Denominación de la programación
+Denominación de la programación
+Denominación de la programación: Nombre descriptivo que se le quiere dar al 
+lanzamiento. 
+- 
+Patrón de informe
+Patrón de informe
+Patrón de informe
+Patrón de informe: : : : Código del informe parametrizado para su lanzamiento (se 
+obtiene previamente al grabar un informe con unos parámetros determinados). 
+- 
+Denominación del patrón de informe
+Denominación del patrón de informe
+Denominación del patrón de informe
+Denominación del patrón de informe: : : : Nombre que se ha dado al informe 
+parametrizado en el campo “Título” previamente al haberse grabado el informe 
+parametrizado.

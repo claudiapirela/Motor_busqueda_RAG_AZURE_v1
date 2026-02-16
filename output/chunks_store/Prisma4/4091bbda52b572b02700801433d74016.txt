@@ -1,0 +1,33 @@
+DOC_ID: c56d63db2f7b4320447d
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v15.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v15.pdf
+PAGE: 16
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 4091bbda52b572b02700801433d74016
+
+---
+Boletín de nuevas funcionalidades de release 15 de Prisma 
+ 
+ 
+16 
+ 
+5 UTILIDADES 
+5.1 CREACIÓN DE EMPRESA 
+Se ha incluido un check en el proceso de creación de empresa, que por defecto estará 
+desmarcado para copiar los documentos de Master a la nueva empresa. Además, se ha 
+modificado el funcionamiento del proceso para que no copie las tablas con la propiedad 
+nonShared en metadatos para optimizar el proceso 
+5.2 DEFINICIÓN DE EXCEL DE IMPORTACIÓN 
+Para reducir el tiempo en las implantaciones se crean por defecto, solo para instalaciones 
+nuevas, unas definiciones de Exel de importación: 
+ 
+5.3 SISTEPLANT IMPORT 
+5.3.1 MOSTRAR TAMAÑO DE CAMPOS 
+Se ha añadido en la SisteplantImport la longitud de los campos en la celda del tipo de 
+dato. 
+ 
+5.3.2 NUEVA TABLA DISPONIBLE 
+Se ha añadido en la SisteplantImport la posibilidad de seleccionar los datos de la tabla 
+Roles por Búsqueda (EntitySearchRole)

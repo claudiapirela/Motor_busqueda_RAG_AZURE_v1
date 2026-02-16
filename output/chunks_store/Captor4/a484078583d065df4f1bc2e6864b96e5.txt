@@ -1,0 +1,43 @@
+DOC_ID: 6e8c02f26ef780d8d7e2
+REL_PATH: Captor4/C_FGP Identificación por huella digital.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_FGP Identificación por huella digital.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a484078583d065df4f1bc2e6864b96e5
+
+---
+2 
+ 
+INTRODUCCION 
+El objetivo de este manual es el de proporcionar una guía que ayude a los usuarios y/u 
+operarios que utilicen Captor en planta tanto a comprender aspectos internos del 
+funcionamiento de esta funcionalidad como a registrarse y darse de baja de un puesto 
+de trabajo mediante un sistema de lectura de huella táctil. 
+ 
+LECTORES 
+Antes de proceder con la guía de usuario propiamente dicha para hacer uso de esta 
+funcionalidad, se van a proponer dos opciones para obtener la misma. 
+OPCION A 
+Consiste en un dispositivo USB compuesto de un software que haga las funciones de 
+terminal y que debe instalarse sobre Windows en cada una de las máquinas donde se 
+quiera reconocer a un operario. Este operario será reconocido por un lector de huellas 
+USB. Esta opción deberá ir acompañada de un servidor central donde se instalará el 
+aplicativo central de gestión; además, este servidor proporcionará las siguientes 
+funcionalidades: 
+- 
+Registro de las huellas de los operarios. 
+- 
+Transferencia de la información de las huellas a dispositivos clientes. 
+- 
+Cada minuto, recogida de las informaciones de operarios registrados y 
+dispositivos remotos y su envío a través de un Web Service. 
+OPCION B 
+La segunda opción consiste en un dispositivo USB conectado a un PC o terminal Captor, 
+donde los operarios registrarán sus huellas. En la pantalla del PC conectado al dispositivo, 
+aparecerá una pantalla indicando al operario si ha sido reconocida su huella. En caso de 
+que se encuentren marcajes del mismo operario dentro del mismo minuto, se 
+considerará que sólo uno de ellos es válido. De cara a asegurar un adecuado 
+funcionamiento de forma centralizada de la aplicación, el identificador de cada operario 
+deberá ser único en el conjunto de plantas conectadas.

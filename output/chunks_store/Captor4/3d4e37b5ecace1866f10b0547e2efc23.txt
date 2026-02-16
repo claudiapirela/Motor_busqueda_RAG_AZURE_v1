@@ -1,0 +1,65 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 56
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3d4e37b5ecace1866f10b0547e2efc23
+
+---
+55 
+ 
+Incluye los siguientes campos: 
+- 
+En puestos no automáticos, parar al inicio y arrancar al final de período
+En puestos no automáticos, parar al inicio y arrancar al final de período
+En puestos no automáticos, parar al inicio y arrancar al final de período
+En puestos no automáticos, parar al inicio y arrancar al final de período: : : : Permite 
+especificar que un puesto manual que esté en producción e inicie el modo de 
+auto-justificación asociado, deberá pasar a parada y volverá a arrancar una vez el 
+modo de auto-justificación haya finalizado. 
+- 
+Sólo se inicia cuando hay operario en el puesto
+Sólo se inicia cuando hay operario en el puesto
+Sólo se inicia cuando hay operario en el puesto
+Sólo se inicia cuando hay operario en el puesto: : : : Permite especificar que el modo 
+de autojustificación asociado únicamente se iniciará cuando haya al menos un 
+operario registrado en el puesto. 
+- 
+El grid Estados adicionales al desconocido a justificar
+El grid Estados adicionales al desconocido a justificar
+El grid Estados adicionales al desconocido a justificar
+El grid Estados adicionales al desconocido a justificar, permitirá indicar el conjunto 
+de estados que queramos que sean justificados además del estado desconocido, 
+estados que se justificarán tanto mediante las acciones por defecto como con las 
+especiales. 
+ 
+La siguiente imagen se corresponde con la segunda pestaña de este maestro: 
+ 
+ 
+- 
+Estado para justificar paros
+Estado para justificar paros
+Estado para justificar paros
+Estado para justificar paros: : : : Campo opcional que permite seleccionar el estado 
+con el que se justificarán los paros desconocidos y los estados adicionales a autojustificar. 
+- 
+Estado al finalizar modo
+Estado al finalizar modo
+Estado al finalizar modo
+Estado al finalizar modo: : : : Campo opcional que permite seleccionar el estado que 
+se asignará al puesto una vez finalizado el modo de auto-justificación asociado. 
+- 
+Estados
+Estados
+Estados
+Estados iniciales excluidos
+iniciales excluidos
+iniciales excluidos
+iniciales excluidos: Grid con el que tenemos la opción de indicar un 
+conjunto de estados. Al iniciarse el modo de autojustificación, todos los estados 
+desconocidos se autojustificarán por defecto con el estado definido, a excepción 
+de cuando el estado en el que se encuentre el puesto en cuestión antes de 
+iniciarse el modo este en está lista o haya alguna acción especial definida con el 
+estado inicial, en cuyo caso se ejecutará únicamente la acción especial.

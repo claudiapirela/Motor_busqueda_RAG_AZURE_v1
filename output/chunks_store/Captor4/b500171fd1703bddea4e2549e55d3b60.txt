@@ -1,0 +1,58 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b500171fd1703bddea4e2549e55d3b60
+
+---
+2 
+ 
+INTRODUCCION 
+Este documento tiene como objetivo conocer el comportamiento tanto de la importación 
+de datos desde un sistema ERP a Captor como de la exportación de los resultados 
+obtenidos en planta de Captor al ERP. 
+ 
+IMPORTACION DE ERP A CAPTOR 
+A lo largo de esta sección, se detallará el modo de funcionamiento de la importación de 
+datos desde un sistema ERP a Captor. 
+Existe un parámetro general en Captor que permite determinar si la importación se 
+realizará mediante ficheros o mediante tablas. Su nombre es “TIPO_IMPORT”, y es 
+posible conocer el tipo de importación gracias a los valores que puede tomar, los cuales 
+son los siguientes: 
+ 
+ 
+1 
+La importación se realizará desde un 1 fichero. 
+2 
+La importación se realizará desde 2 ficheros. 
+3 
+La importación se realizará desde 3 ficheros. 
+10
+10
+10
+10 
+La importación se realizará desde dos tablas, tras lo cual se borrarán los registros 
+de esta. 
+11
+11
+11
+11 
+La importación se realizará desde tres tablas, tras lo cual se borrarán los registros 
+de estas. 
+20
+20
+20
+20 
+La importación se realizará desde dos tablas y se marcarán los registros de estas.
+21
+21
+21
+21 
+La importación se realizará desde tres tablas y se marcarán los registros de estas.
+ 
+Siempre que se realice una importación de datos a Captor, la información que se 
+obtendrá del ERP corresponderá a referencias, órdenes de fabricación y sus posibles 
+fases.

@@ -1,0 +1,33 @@
+DOC_ID: 4a3076eec47e1a910936
+REL_PATH: Prisma4/P4_CONTRATOS DE SERVICIOS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_CONTRATOS DE SERVICIOS.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: bdc46d6ccccf0e9b3dd029f88ce20d91
+
+---
+4 
+ 
+ 
+Tipos de Contrato de Servicio: Se indican los conceptos que se van a facturar para los 
+contratos de ese tipo. 
+ 
+ 
+ 
+Constan de: 
+Parte fija: Si el contrato se integra con el módulo de compras los costes de este se 
+aplican cuando llegue la factura. Si no existe integración, los costes fijos se cargan a los 
+activos (como cargos) desde el contrato. 
+Parte variable: Los costes variables se calculan en el momento de generar los diferentes 
+reportes (mano de obra, materiales externos, cargos), de acuerdo con las condiciones 
+del contrato. El funcionamiento es independiente de que los contratos de este tipo 
+estén o no integrados en compras. No se puede modificar la información de un tipo de 
+contrato en estado “no operativo”. 
+ 
+En general, el coste será fijo y se incluirán todos los conceptos imputables a la OT: 
+- 
+Horas de MO de operario 
+- 
+Materiales

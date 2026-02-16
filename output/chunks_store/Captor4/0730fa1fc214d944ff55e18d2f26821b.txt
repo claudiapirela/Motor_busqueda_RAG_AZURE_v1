@@ -1,0 +1,39 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 97
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0730fa1fc214d944ff55e18d2f26821b
+
+---
+96 
+ 
+ 
+ 
+- 
+Los campos que se permiten modificar al 
+Los campos que se permiten modificar al 
+Los campos que se permiten modificar al 
+Los campos que se permiten modificar al editar estados de puesto son
+editar estados de puesto son
+editar estados de puesto son
+editar estados de puesto son: Estado, 
+Subestado, Nota, Añadir nuevo registro. 
+- 
+Los campos que se permiten modificar al editar fases en puesto son:
+Los campos que se permiten modificar al editar fases en puesto son:
+Los campos que se permiten modificar al editar fases en puesto son:
+Los campos que se permiten modificar al editar fases en puesto son: Fecha 
+inicio, Fecha fin, Orden, Fase, Cabezal: Este campo solo es visible si el puesto 
+tiene cabezales, Añadir nuevo registro. 
+ 
+Si el puesto que está siendo editado tiene gestión individual de operarios el editor 
+mostrará dos Grids: 
+ 
+ 
+El de operarios, que mostrará todas las presencias de operarios en el puesto para el turno 
+seleccionado y el de OF/Fase, que contendrá una línea por cada presencia de cada 
+OF/Fase en el turno para el puesto seleccionado y presencia de operario del puesto 
+seleccionada.

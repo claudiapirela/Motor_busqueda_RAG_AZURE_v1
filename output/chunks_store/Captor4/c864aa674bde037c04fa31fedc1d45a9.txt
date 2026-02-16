@@ -1,0 +1,40 @@
+DOC_ID: d6de8915cc6e6a3f4d20
+REL_PATH: Captor4/C_ICP Integracion_C4 P4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_ICP Integracion_C4 P4.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c864aa674bde037c04fa31fedc1d45a9
+
+---
+10 
+ 
+ 
+ 
+- 
+Clicando en el botón “Aceptar
+Aceptar
+Aceptar
+Aceptar”, se envía la solicitud a Prisma. 
+ 
+Las descripciones transferidas de Captor a Prisma son las siguientes: 
+- 
+La parada permite adjuntar una nota
+La parada permite adjuntar una nota
+La parada permite adjuntar una nota
+La parada permite adjuntar una nota, la cual aportará información de la parda a 
+Captor. 
+- 
+La nota adjunta a la 
+La nota adjunta a la 
+La nota adjunta a la 
+La nota adjunta a la solicitud
+solicitud
+solicitud
+solicitud será la que pase como denominación de la solicitud 
+generada. 
+ 
+Nota: En el caso de que se haya marcado el check “Identificar operario como solicitante”, 
+aparecerá una ventana emergente solicitante el operario que realiza la acción (y que será 
+el solicitante en Prisma).

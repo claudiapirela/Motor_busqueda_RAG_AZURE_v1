@@ -1,0 +1,66 @@
+DOC_ID: c7d5a3ab1370dba87443
+REL_PATH: Captor4/C_Resumen_Características_Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Resumen_Características_Autocontroles.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a5445f70c0bf8898353c318cc6e9437b
+
+---
+3 
+ 
+Modos de lanzamiento antiguos 
+- 
+Por cambio de estado de puesto 
+- 
+Por creación de lote 
+- 
+Por golpes de puesto 
+- 
+Por primer estado productivo de referencia/fase 
+- 
+Por producción de referencia/Fase 
+- 
+Por Tiempo prod. De Referencia/Fase 
+- 
+Por tiempo productivo de puesto 
+- 
+Por tiempo real de puesto 
+- 
+Por tiempo real de referencia/fase 
+- 
+Por variable analógica fuera de límite 
+Modos de lanzamiento nuevos 
+En la nueva versión se incluyen los siguientes modos y opciones: 
+- 
+Por horas fijas de fase 
+- 
+Por horas fijas de puesto 
+- 
+Por evento personalizado: mediante este evento, se abre la posibilidad que 
+mediante un desarrollo se incluya un nuevo evento sobre el que lanzar un 
+autocontrol. 
+ 
+INFORMES 
+- 
+Se ha incluido un nuevo informe de autocontroles (informe de detalle, informe de 
+resumen e informe comparativo en Excel). Con este informe podemos realizar un 
+seguimiento de los reportes realizados y una comparativa entre los mismos. 
+- 
+Se han adaptado los informes existentes al cambio de autocontrol – versión – nivel 
+ 
+TERMINAL 
+- 
+Existen 3 modos de visualización de la ventana de reporte de autocontroles: 
+agrupado por norma, desglosada por norma y automática en base a las muestras 
+de las normas. 
+- 
+Junto a cada una de las normas, según se van reportando, se muestran unos iconos 
+indicándonos si todas las muestras son correctas, alguna esta fuera de límites 
+internos o si está fuera de límites de cliente. 
+- 
+Se puede visualizar los valores reportados en autocontroles anteriores. 
+- 
+Se puede modelizar si se debe rellenar un comentario cuando se introduce un valor 
+de norma erróneo. El comentario puede ser opcional u obligatorio

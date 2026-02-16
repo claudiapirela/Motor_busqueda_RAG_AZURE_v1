@@ -1,0 +1,33 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 24
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b351259da1a023c76dad5767dfb2d7c9
+
+---
+08/10/2021 
+ 
+ 
+ 
+23 
+ 
+WORKPLACE COLOR EXPRESION EVALUATOR 
+Este objeto (circulo o rectangulo) muestra un color en función de una serie de 
+condiciones establecidas al incorporar el objeto a la lámina. 
+Tras arrastrar el objeto hacia la lámina y soltarlo sobre cualquier zona del objeto 
+WorkplaceArea, aparecerá la siguiente ventana: 
+ 
+ 
+Al igual que en casos anteriores, el campo Workplace mostrará, por defecto, el puesto 
+asociado al objeto WorkplaceArea. 
+El grid superior de expresiones mostrará todas las expresiones que se utilizarán para 
+establecer el color definido. Cada vez que se pulse el botón Add, se creará una nueva 
+expresión y se habilitará el campo Expression que aparece encima de los botones Ok y 
+Cancel para la introducción y edición de la misma. Se deberá introducir una expresión 
+booleana que determine si se muestra o no el color asociado. 
+Al igual que en el objeto anterior, esta expresión admite todas las gramáticas de las 
+expresiones de las columnas de los dataTables, con la una única restricción de que el 
+resultado sea acorde con el tipo indicado en el siguiente campo.

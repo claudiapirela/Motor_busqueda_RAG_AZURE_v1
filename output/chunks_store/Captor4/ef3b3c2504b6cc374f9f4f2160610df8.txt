@@ -1,0 +1,54 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ef3b3c2504b6cc374f9f4f2160610df8
+
+---
+11 
+ 
+ORDENES DE FABRICACION 
+Esta pestaña abarca todo lo relativo a las órdenes de fabricación. Aquí se podrá asignar 
+una orden de trabajo a un puesto, modificarla si fuera necesario, reportar cantidades, 
+gestionar cavidades y útiles. 
+ 
+AÑADIR OF/FASE (SIN CABEZALES) 
+ 
+ 
+- 
+Seleccionaremos el botón de órdenes.
+órdenes.
+órdenes.
+órdenes. 
+- 
+Seleccionaremos el puesto
+puesto
+puesto
+puesto en el que queramos meter las órdenes. 
+- 
+Seleccionaremos el botón de Añadir OF/Fase. 
+o En la pantalla central deberíamos ver las ordenes que estén planificas para 
+fabricarse en el puesto seleccionado. Si no existe configurada una ruta de 
+fabricación, debemos seleccionar el botón de fuera de ruta.
+fuera de ruta.
+fuera de ruta.
+fuera de ruta. 
+- 
+Seleccionaremos la OF/Fase
+OF/Fase
+OF/Fase
+OF/Fase que queramos introducir. 
+- 
+Seleccionaremos el botón añadir al puesto.
+añadir al puesto.
+añadir al puesto.
+añadir al puesto. 
+ 
+ 
+*Si se quiere añadir a un puesto una OF/Fase que normalmente no se fabrica en ese 
+puesto, y por tanto no se mostrará a priori en el listado, se puede añadir mediante el 
+botón “Fuera de ruta” (6). Ahí se podrá seleccionar cualquier OF/Fase que esté en 
+producción y posteriormente añadirla al puesto en cuestión.

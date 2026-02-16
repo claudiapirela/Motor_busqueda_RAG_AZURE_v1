@@ -1,0 +1,117 @@
+DOC_ID: 9c4cf28154f99304519c
+REL_PATH: Captor4/C_SDK SDK Sisteplant development kit.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SDK SDK Sisteplant development kit.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ebcf2c5c3fdc7ede9e0573e7c81f4feb
+
+---
+5 
+ 
+Vamos a explicar primeramente la estructura general de la aplicación: 
+En la primera pestaña (Data Types) se definen los diferentes tipos de datos, con lo que se 
+pueden definir los campos de Prisma. 
+- 
+Type ID
+Type ID
+Type ID
+Type ID: : : : Código o nombre del identificador. 
+- 
+Base Type
+Base Type
+Base Type
+Base Type: Define el tipo (numérico, texto lago…) 
+- 
+MaxLength
+MaxLength
+MaxLength
+MaxLength: Longitud máxima del tipo 
+- 
+MinLength
+MinLength
+MinLength
+MinLength: Longitud mínima del tipo 
+- 
+Precision:
+Precision:
+Precision:
+Precision: Número de decimales que se desean mostrar 
+- 
+MaxValue: 
+MaxValue: 
+MaxValue: 
+MaxValue: Valores máximos que puede alcanzar el dato 
+- 
+FixedValues: 
+FixedValues: 
+FixedValues: 
+FixedValues: Se establecen valores predeterminados 
+- 
+IsRoledDisplayed
+sRoledDisplayed
+sRoledDisplayed
+sRoledDisplayed: Se pueden restringir los tipos de datos por rol 
+- 
+IsUserCreated:
+IsUserCreated:
+IsUserCreated:
+IsUserCreated: Está creado por el usuario 
+- 
+IsUserModified:
+IsUserModified:
+IsUserModified:
+IsUserModified: Está modificado por el usuario 
+ 
+Una vez definido el tipo de dato, se selecciona la pestaña que haga referencia a la tabla 
+sobre la cual se quiera hacer la modificación: introducir algún campo nuevo, cambiar la 
+longitud de algunos de los existentes... 
+El resto de las pestañas (Custom, General...) hacen referencia a los módulos de Captor 
+(Parametrización, General...) 
+Dentro de esta pestaña nos movemos en una estructura de árbol. 
+El primer nivel, Entity ID, hace referencia a las distintas Entidades de Prisma (Ordenes de 
+trabajo, medidores, defectos…) 
+ 
+ 
+Como podemos observar, tenemos las diferentes columnas: 
+- 
+Entity ID
+Entity ID
+Entity ID
+Entity ID: Nombre de la entidad 
+- 
+Entity Type
+Entity Type
+Entity Type
+Entity Type: Tipo de la identidad 
+- 
+Entity Process
+Entity Process
+Entity Process
+Entity Process 
+- 
+MaxNumRegs
+MaxNumRegs
+MaxNumRegs
+MaxNumRegs: máximo número de registros que puede tener 
+- 
+MaxNumRegsControlField
+MaxNumRegsControlField
+MaxNumRegsControlField
+MaxNumRegsControlField: 
+- 
+CannotDeleteValue
+CannotDeleteValue
+CannotDeleteValue
+CannotDeleteValue: no se puede borrar el valor de este registro 
+- 
+SearchDisplayField
+SearchDisplayField
+SearchDisplayField
+SearchDisplayField: 
+- 
+SearchOrderField
+SearchOrderField
+SearchOrderField
+SearchOrderField:

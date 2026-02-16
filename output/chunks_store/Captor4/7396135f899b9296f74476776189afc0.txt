@@ -1,0 +1,32 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 23
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7396135f899b9296f74476776189afc0
+
+---
+22 
+ 
+EDICIÓN DE GRUPOS DE OF/FASES (CON CABEZALES) 
+Si el puesto tiene cabezales, se permite el reemplazo de los grupos de OF/Fases existentes 
+por otros grupos o por otras fases. 
+ 
+ 
+Cuando el puesto tiene cabezales, se permite el reemplazo de los grupos de OF/Fases 
+existentes por otros grupos o por otras fases. En este caso, no se mostrará selector de 
+cabezales, esta se realizará de forma automática: 
+- 
+Las fases ya presentes en uno o varios cabezales se reemplazarán por fases que 
+permanecerán en los mismos cabezales. 
+- 
+Las fases nuevas que se introduzcan no irán dirigidas a ningún cabezal concreto, de 
+forma que, si el puesto requiere cabezales, no se introducirán en el puesto. 
+ 
+Antes de realizar la sustitución se pedirá confirmación, indicando las acciones que se van 
+a realizar. 
+En el ejemplo superior se reemplaza el grupo de dos OF/Fases por una OF/Fase, de modo 
+que la primera OF/Fase del grupo será sustituida por OF/Fase entrante y la segunda 
+OF/Fase del grupo se sacará del puesto.

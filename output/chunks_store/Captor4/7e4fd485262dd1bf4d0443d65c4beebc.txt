@@ -1,0 +1,50 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 24
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7e4fd485262dd1bf4d0443d65c4beebc
+
+---
+23 
+ 
+ 
+GESTION DE CAVIDADES (SI EXISTIERAN) 
+- 
+Órdenes Fabricación. 
+- 
+Seleccionar el puesto al que se quiere modificar las cavidades. 
+- 
+Gestión de cavidades (será necesario pulsar la flecha hacia la derecha para ver esta 
+opción). 
+- 
+Seleccionar la OF/Fase a la que se quiere modificar los cabezales. 
+- 
+Seleccionar el corte del turno que se desea modificar las cavidades. 
+- 
+A) Nuevo número de cavidades: crea un nuevo corte en el que aparecerá el número 
+de cavidades indicado. 
+- 
+B) Editar cavidades: permite modificar el número de cavidades de un marcaje. 
+ 
+INFORMACIÓN DE OF/FASES 
+Esta opción permite ver las OF/Fases actualmente cargadas en el puesto, las OF/Fases 
+que estuvieron cargadas a lo largo de la ventana de tiempos del puesto o las OF/Fases 
+que está previsto que se fabriquen en el puesto. 
+- 
+Órdenes Fabricación. 
+- 
+Información de OF/Fase (será necesario pulsar la flecha hacia la derecha para ver 
+esta opción). 
+- 
+Seleccionar el puesto del que se quiere obtener la información. 
+- 
+Seleccionar qué tipo de información se quiere mostrar (Actuales, Futuras o 
+Pasadas). 
+- 
+Elegir la OF/Fase de la que se quiere obtener la información. 
+- 
+Progreso de OF. Al pulsar, emergerá un diálogo con información acerca de cómo se 
+está fabricando la OF, así como la actividad registrada para la fase seleccionada.

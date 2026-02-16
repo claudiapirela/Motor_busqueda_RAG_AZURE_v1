@@ -1,0 +1,37 @@
+DOC_ID: 1ceee9cddff218d0fa84
+REL_PATH: Prisma4/P4_RCM.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_RCM.pdf
+PAGE: 15
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1079ca721477af8b161d93a56f07e5ac
+
+---
+14 
+ 
+A la hora de definir un árbol aparecen 4 opciones: 
+Añadir Nodo. 
+Inserta un nodo hijo en el nodo seleccionado. 
+Como título de la solapa aparece la denominación del nivel del nodo definida en el 
+patrón del árbol. 
+Se solicita un texto libre o un registro en función de la definición del nivel en el patrón. 
+Si el nodo representa una entidad se controla que el registro especificado exista, esté 
+operativo y sea accesible por el usuario, si procede. Como búsqueda por defecto se usa 
+la definida para el nivel en el patrón, pero dicha búsqueda no se aplica como filtro 
+restrictivo. 
+No es posible añadir nodos si el nodo seleccionado pertenece al último nivel definido en 
+el patrón de árboles por el que se rige el árbol. 
+ 
+Editar Nodo. 
+Se accede a una dialogbox para editar el contenido del nodo seleccionado. Se utiliza la 
+misma ventana que en la opción anterior. 
+ 
+Eliminar Nodo 
+Borra el nodo seleccionado y todos sus hijos. El nodo raíz no se puede eliminar. 
+Cambiar Posición de los Nodos. 
+Dos botones permiten desplazar arriba/abajo el nodo seleccionado dentro de su nivel. 
+EL objetivo del anterior árbol es determinar las causas raíz de este. 
+Con las causas raíces deducidas del análisis anterior (u otras que conozcamos), 
+rellenamos la tabla de causas del fallo funcional. Para extraer las causas del árbol, 
+pulsamos la opción “Causas Raíces del Árbol de Causas”

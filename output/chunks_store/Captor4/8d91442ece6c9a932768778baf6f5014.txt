@@ -1,0 +1,43 @@
+DOC_ID: 6e9413329bb8a6340659
+REL_PATH: Captor4/C_TMG Gestión de útiles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TMG Gestión de útiles.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8d91442ece6c9a932768778baf6f5014
+
+---
+12 
+ 
+En caso de que no se reemplace ningún útil (esté vacía la posición) la opción de sustituir 
+y cambiar estado estará deshabilitada. 
+Si la posición de útil donde vamos a sustituir el útil es principal, se podrá indicar un nuevo 
+número de cavidades. El campo de cavidades se cargará con las cavidades por defecto. 
+Este número de cavidades no modifica las cavidades por defecto del útil en su maestro, 
+sino que modificará las cavidades en el seguimiento de órdenes de la orden que esté en 
+el cabezal del puesto relacionado con el nuevo útil. 
+ 
+ 
+Tras realizar el cambio de útil, se mostrará un mensaje indicando que se ha cambiado el 
+útil de la posición. 
+ 
+ 
+INFORME DE REVISIONES PREVISTAS DE ÚTILES 
+Este informe permite la consulta y seguimiento de las revisiones de útiles. En el informe 
+solo saldrán los útiles que se encuentren en un intervalo de tiempo que tenga revisiones 
+definidas. Las revisiones dadas de alta se reflejarán en el informe de Revisiones de Útiles. 
+ 
+ 
+- 
+Útiles de puesto:
+Útiles de puesto:
+Útiles de puesto:
+Útiles de puesto: Filtro de selección de los útiles de puesto a mostrar en el 
+informe. 
+- 
+Solo aquellas que han alcanzado el periodo de aviso:
+Solo aquellas que han alcanzado el periodo de aviso:
+Solo aquellas que han alcanzado el periodo de aviso:
+Solo aquellas que han alcanzado el periodo de aviso: si se activa, mostrará sólo 
+los útiles que han superado su porcentaje de uso.

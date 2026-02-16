@@ -1,0 +1,37 @@
+DOC_ID: d6f4a28eaf2681bc130a
+REL_PATH: Prisma4/P4_PRISMA MOBILE.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_PRISMA MOBILE.pdf
+PAGE: 87
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 18b077e19b8c473d859a608384e85f66
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+87 
+ 
+ 
+realizar movimientos de entradas (altas), salidas (bajas), transferencias (cambios de 
+ubicación) y ajustes en las unidades por inventarios parciales o totales. La mayoría de estos 
+(a excepción del movimiento de Entradas) se encontraban disponibles en la descatalogada 
+aplicación PRISMA WAREHOUSE (discontinuada desde el 2022 y retirada de las tiendas) y 
+operan de un modo muy similar a como lo hacía aquella aplicación, pero con actualización 
+directa de datos en la base de datos en modo online. Conservan la posibilidad de trabajar 
+en modo desconectado (u offline) con sincronización posterior por comunicación con el 
+servidor de Prisma (modo online). 
+Estos procesos tienen varios elementos en común, como son la posibilidad de reconocer 
+códigos de barras (lineales o bidimensionales) y tags NFCs asociados a los artículos, así como 
+a las posiciones en el almacén (almacén/estante). También se ha incorporado esta 
+posibilidad al campo documento de dichos movimientos para poder registrar en los mismos 
+otros documentos vinculados a los movimientos (como puede ser el caso de un albarán de 
+proveedor en procesos de entrada). En estos dos últimos casos (posiciones y documento) 
+sólo se ha asociado el escáner de códigos de barras. 
+5.3.1 INVENTARIOS 
+Este proceso, herencia de la anterior app PRISMA WAREHOUSE ha sido trasladado a la app 
+PRISMA MOBILE para permitir el ajuste, parcial o total, de unidades en stock a partir de 
+procesos de recuento o inventario de artículos de stock. El proceso es accesible 
+exclusivamente si se cuenta con las funcionalidades del módulo STOCKS (P_INV) y de la 
+licencia PRISMA MOBILE WAREHOUSE, y está disponible en los modos ‘online’ y ‘offline’.

@@ -1,0 +1,152 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 23
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0c041a788c4ec11102fa2421d7648442
+
+---
+22 
+ 
+m1CalculationFactor 
+recordState 
+countPhase 
+manufacturingState 
+workOrderFactor 
+plcFactor 
+closedQuantity 
+plannedQuantity 
+endDate 
+startDate 
+standardProdRate 
+Campo 
+Factor 
+de 
+cálculo 
+de 
+M1 
+Estado 
+de 
+registro 
+Es fase de 
+caída 
+Estado 
+de 
+orden 
+Factor 
+de 
+orden 
+Factor PLC 
+Cantidad de 
+cierre 
+Cantidad 
+planificada 
+Fecha fin 
+Fecha inicio 
+Producción 
+estándar 
+media 
+FieldName 
+Decimal 
+String 
+Boolean 
+String 
+Decimal 
+Decimal 
+Decimal 
+Decimal 
+DateTime 
+DateTime 
+Decimal 
+TD 
+13 
+10 
+ 
+10 
+13 
+13 
+13 
+13 
+ 
+ 
+13 
+Length 
+3 
+ 
+ 
+ 
+3 
+3 
+3 
+3 
+ 
+ 
+3 
+Precision 
+ 
+1 
+ 
+1 
+ 
+ 
+ 
+ 
+ 
+ 
+1 
+Required 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PK 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+Tabla destino 
+Si no viene informado, rellenar 
+con un 1 
+La importación lo crea con OP 
+por defecto 
+Puede 
+venir 
+vacío; 
+por 
+defecto, no es de caída 
+Introducir estado por defecto 
+parametrizable en fichero; 
+definir gestión de estados con 
+el ERP; si la fase existe, no 
+actualizar este campo 
+Si no viene informado, rellenar 
+con un 1 
+Si no viene informado, rellenar 
+con un 1 
+ 
+Si viene vacío, rellenar con la 
+cantidad planificada de la OF; 
+multiplicar por factor de fase 
+Fecha necesaria para el Gantt 
+de OFs 
+Fecha necesaria para el Gantt 
+de OFs 
+Piezas a realizar en el tiempo 
+estándar 
+Forma de carga

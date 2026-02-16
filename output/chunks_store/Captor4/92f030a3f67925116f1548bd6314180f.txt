@@ -1,0 +1,53 @@
+DOC_ID: 648e47883afd52b11154
+REL_PATH: Captor4/C_TKG Tracking de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TKG Tracking de planta.pdf
+PAGE: 43
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 92f030a3f67925116f1548bd6314180f
+
+---
+42 
+ 
+- 
+Botón Guardar
+Botón Guardar
+Botón Guardar
+Botón Guardar: Guarda los cambios realizados. 
+- 
+Botón Cerrar
+Botón Cerrar
+Botón Cerrar
+Botón Cerrar: Cierra el cuadro de edición dejando unicamente el gantt. 
+ 
+ELEMENTOS COMUNES PARA LOS TRES HISTORICOS 
+DIAS DE BLOQUEO PARA EDITORES OFFLINE 
+A través de una formula se podrá establecer un intervalo válido para poder modificar 
+datos a través de los editores offline, dejando de solo lectura los datos anteriores a dicho 
+periodo. La fórmula será del tipo estándar utilizado en eventos sobre KPI y 
+monitorización (Ej. @Now-2D). 
+ 
+ 
+- 
+Formula días activos para editores offline
+Formula días activos para editores offline
+Formula días activos para editores offline
+Formula días activos para editores offline: : : : En base a una fórmula similar al de la 
+monitorización permite indicar el número de días disponibles para edición. 
+- 
+Ch
+Ch
+Ch
+Check Permitir editar turnos abiertos en editores offline
+eck Permitir editar turnos abiertos en editores offline
+eck Permitir editar turnos abiertos en editores offline
+eck Permitir editar turnos abiertos en editores offline: : : : Al marcar el check 
+indicamos que es posible editar turnos abiertos en los editores offline (los editores 
+vistos en los puntos anteriores) 
+ 
+EDICION OFFLINE DE ESTADOS DE PUESTO 
+Para acceder a la edición de estados habrá que seleccionar alguna fila de estado puesto 
+y acceder a través del menú de la parte superior de acciones. También se puede acceder 
+a través del menú contextual de acciones que se despliega en la parte del grid al hacer 
+clic con el botón derecho sobre una fila de estados de puesto.

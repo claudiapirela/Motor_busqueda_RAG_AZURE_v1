@@ -1,0 +1,22 @@
+DOC_ID: 2b83a552cb3380cb88cb
+REL_PATH: Portal del empleado/2024_03_18 Manual Riesgo Accidentes_ver1.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_03_18 Manual Riesgo Accidentes_ver1.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 26d2f6c56512e74825f5d5a332b5d005
+
+---
+3 
+ 
+ 
+En este punto, el supervisor podría rechazar la sugerencia hecha por el empleado 
+mediante el botón de Rechazar. Para que el botón se habilite, hay que poner un comentario que 
+explique el motivo de rechazo. O bien, podría aceptar la propuesta de mejora pulsando el botón 
+Aceptar. 
+En caso de rechazar la propuesta, ésta volvería al empleado para que conozca el 
+resultado del proceso y pueda cerrarla poniendo un comentario al respecto. 
+En caso de aceptarse por parte del supervisor, la propuesta pasaría a estar gestionada 
+por Carmen. Carmen puede acceder a las notificaciones de riesgo de accidentes a través del 
+portal del empleado, opción:

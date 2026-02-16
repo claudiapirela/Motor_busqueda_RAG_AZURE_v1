@@ -1,0 +1,20 @@
+DOC_ID: 8ce81c0cea14da2c3864
+REL_PATH: Portal del empleado/2024_03_18 Manual Vacaciones_ver1.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_03_18 Manual Vacaciones_ver1.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8cd58bf1b3a280f1b90afc17cd34b1a2
+
+---
+9 
+ 
+ 
+Una vez seleccionado el empleado, se visualiza un calendario con las peticiones pendientes de 
+vacaciones. Para validar las vacaciones se puede pinchar una vez en el día solicitado, este día 
+cambiara de color, de verde oscuro a verde claro, indicando este último que estamos de acuerdo 
+con la solicitud. Si se vuelve a pinchar sobre un día verde claro, este cambia de color, se volverá 
+azul claro, indicando que no autorizamos ese día de vacación. También existen unos botones 
+para autorizar todos los días de golpe y otro para denegarlos. Una vez hecho todos los cambios 
+oportunos, se pincha en el botón Grabar cambios para que el resultado le llegue al empleado.

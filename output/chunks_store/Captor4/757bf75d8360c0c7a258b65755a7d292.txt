@@ -1,0 +1,57 @@
+DOC_ID: 999fa228c0590e97fa8f
+REL_PATH: Captor4/C_Ratios_Indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Ratios_Indicadores.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 757bf75d8360c0c7a258b65755a7d292
+
+---
+4 
+ 
+O lo que es lo mismo para la opción 1 (sin calendario): 
+Tiempo Operación = Pue Tiempo Marcajes Productivos 
+ 
+PÉRDIDAS DE RENDIMIENTO 
+ 
+Pérdidas de Rendimiento = 
+Tiempo Operación – [OF (Cantidad Piezas Total * Tiempo Unitario Estándar) ] * F 
+ 
+Siendo F = Pue 
+Pue 
+Pue 
+Pue Tiempos Marcajes Productivos
+Tiempos Marcajes Productivos
+Tiempos Marcajes Productivos
+Tiempos Marcajes Productivos / / / / OF 
+OF 
+OF 
+OF Tiempos Marcajes Productivos
+Tiempos Marcajes Productivos
+Tiempos Marcajes Productivos
+Tiempos Marcajes Productivos 
+ 
+TIEMPO EFECTIVO DE OPERACIÓN 
+Tiempo Efectivo Operación = Tiempo Operación – Pérdidas de Rendimiento 
+ 
+ 
+O lo que es los mismo: 
+Tiempo Efectivo Operación = 
+[OF (Cantidad Piezas Total * Tiempo Unitario Estándar) ] * F 
+Siendo F = Pue 
+Pue 
+Pue 
+Pue Tiempos Marcajes 
+Tiempos Marcajes 
+Tiempos Marcajes 
+Tiempos Marcajes Productivos
+Productivos
+Productivos
+Productivos / / / / OF 
+OF 
+OF 
+OF Tiempos Marcajes Productivos
+Tiempos Marcajes Productivos
+Tiempos Marcajes Productivos
+Tiempos Marcajes Productivos

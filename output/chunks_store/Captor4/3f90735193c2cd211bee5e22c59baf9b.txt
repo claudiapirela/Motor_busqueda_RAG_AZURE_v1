@@ -1,0 +1,39 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 21
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3f90735193c2cd211bee5e22c59baf9b
+
+---
+08/10/2021 
+ 
+ 
+ 
+20 
+ 
+Siempre que se vaya a introducir un valor en algún parámetro de tipo fecha, aparecerá 
+una ayuda en la parte superior de los botones Ok y Cancel. 
+Hasta que no tengamos seleccionados un puesto y una propiedad, no se habilitará el 
+botón Ok. 
+ 
+WORKPLACE COLOR PROPERTY 
+Este objeto (circulo o rectángulo) aporta la simple funcionalidad de mostrar el color del 
+estado en el que se encuentra el puesto. 
+Tras arrastrar el objeto hacia la lámina y soltarlo sobre cualquier zona del objeto 
+WorkplaceArea, aparecerá la siguiente ventana: 
+ 
+ 
+Como se ha comentado en casos anteriores, el campo Workplace seleccionará por 
+defecto el puesto asociado al objeto WorkplaceArea. 
+En este caso, el campo Category, a pesar de incorporar un combo de selección, sólo 
+dispone de la opción General Properties. 
+El campo Property también incorpora un combo de selección en el cual encontramos la 
+opción State color, que es la que aporta la funcionalidad al objeto. En el momento en que 
+la seleccionemos, se habilitará el botón Ok y aparecerá la opción Date junto al campo 
+Parameters para que introduzcamos, en caso de que lo necesitemos, una fecha. 
+El objeto se actualizará cada vez que se arranque y se pare un puesto y cada vez que se 
+justifique un cambio de estado. 
+El campo Format es similar al que encontramos en otros objetos.

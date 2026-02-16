@@ -1,0 +1,32 @@
+DOC_ID: 8d7ba0537913c8f604c2
+REL_PATH: Prisma4/P4_GESTION DE COMPRAS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE COMPRAS.pdf
+PAGE: 18
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6ded750d1c6acff29196d51768007608
+
+---
+17 
+ 
+CONSULTA DE SOLICITUDES POR SOLICITANTE / ESTADO 
+Desde esta pantalla el usuario podrá consultar por Solicitante / Estado las Solicitudes de 
+Pedido. 
+Como los campos de Solicitante y Estado de Solicitud, son opcionales, si el Solicitante 
+está en blanco el sistema mostrará todas las solicitudes. 
+Si se rellena el campo solicitante, se mostrará todas las solicitudes para el solicitante 
+que las ha creado, independientemente del estado. 
+Si además se rellena el campo estado, se muestran las solicitudes para el solicitante que 
+las ha creado con el estado solicitado. 
+ 
+ 
+GESTION DE PETICIONES DE OFERTA 
+En la Gestión de Ofertas podemos utilizar el circuito largo: 
+• Genero Solicitud de Pedido 
+• Se generan Peticiones de Oferta a los Proveedores 
+• Se reciben las Ofertas de los Proveedores 
+• Se acepta la Oferta del Proveedor Correspondiente 
+• Se genera el Pedido al Proveedor 
+• Se acepta el Pedido, se realiza y presenta Albarán 
+• Se introduce el Albarán y se genera cargo contra OT

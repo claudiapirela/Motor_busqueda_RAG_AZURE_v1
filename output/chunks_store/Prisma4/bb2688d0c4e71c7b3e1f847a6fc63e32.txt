@@ -1,0 +1,55 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 82
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: bb2688d0c4e71c7b3e1f847a6fc63e32
+
+---
+81 
+ 
+Es obligatorio que este establecido el parámetro 6 “Path por defecto para los 
+documentos”, la ruta de este puede ser tipo UNC (Ej. \\servidor\carpeta\) o estar 
+dentro del propio sitio web, para lo cual es necesario indicar el nombre del sitio (Ej. 
+/Prisma/Documentos). 
+ 
+ 
+Se pueden añadir a los documentos a subir un prefijo y/o un número aleatorio, esto se 
+define como parámetro global a nivel de empresa, parámetro 9 “Añadir prefijos al subir 
+archivos”. Por defecto se añade como prefijo el nombre de la entidad a la que hace 
+referencia el grid donde está el botón y un número aleatorio. 
+ 
+ 
+Tendremos la posibilidad de indicar mediante un Check de “Imprimir doc.” de imprimir 
+dichos documentos anexados cuando se imprima el registro. En el caso de que la tabla 
+de documentos asociados no tenga la columna “Imprimir doc.”’ se imprimirán todos los 
+documentos de tipo PDF de esta. 
+De cara a poder imprimir documentos PDF es necesario tener en cuenta a la hora de 
+ubicarlos que se imprimen desde un navegador web y que por tanto es necesario que el 
+usuario ASP.NET de la máquina que imprime tenga al menos permisos de lectura y de 
+visualización para ver el contenido de la carpeta por lo que es altamente recomendable 
+ubicar una carpeta con los posibles documentos a imprimir debajo del sitio web para de 
+esta manera tener permiso de acceso. Si los archivos se ubican en una carpeta de red es 
+necesario 
+que 
+ruta 
+sea 
+indicada 
+como 
+una 
+dirección 
+UNC 
+(\\servidor\carpeta\documento.pdf), en este caso es frecuente que dicha carpeta este 
+protegido por permisos a ciertos usuarios de la intranet\dominio por lo que es 
+necesario indicar a ASP.NET que suplante la identidad de algún usuario que tenga 
+permisos en esa carpeta de red. Para ello se deberá contactar con el responsable 
+interno de sistemas para determinar el usuario y la clave que se va a usar. Una vez 
+seleccionado dicho usuario y clave (User1/clave) y bastará con habilitar las siguientes 
+líneas del web.config sustituyendo los valores de domain, user1 y clave1 y habilitar los 
+permisos correspondientes al usuario. 
+ <!--Dominio que se usará para autenticar usuarios--> 
+ <add key="UserAuthenticationDomain" value="domain"/> 
+ <!--Usuario del dominio para impersonar determinados procesos--> 
+ <add key="UserName" value="user1"/>

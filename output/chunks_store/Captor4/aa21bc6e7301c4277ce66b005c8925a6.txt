@@ -1,0 +1,28 @@
+DOC_ID: eebce8f96fd76b1a3c12
+REL_PATH: Captor4/C_WFE Work Flow editor.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_WFE Work Flow editor.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: aa21bc6e7301c4277ce66b005c8925a6
+
+---
+7 
+ 
+ 
+ 
+Aviso: Para bindear propiedades se debe hacer clic en el cilindro amarillo. Si se pulsa en el típico 
+botón con tres puntitos al lado de la propiedad, sacará un diálogo que variará en función del tipo 
+de datos editado, pero puede ser que no saque el diálogo de enlace de propiedades 
+ 
+ 
+- 
+Borrar 
+Borrar 
+Borrar 
+Borrar actividades
+actividades
+actividades
+actividades: Para borrar actividades se selecciona la actividad a borrar y se 
+pulsa la tecla “Supr”.

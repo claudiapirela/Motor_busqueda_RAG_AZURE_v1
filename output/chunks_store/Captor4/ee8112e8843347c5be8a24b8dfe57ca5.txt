@@ -1,0 +1,104 @@
+DOC_ID: 9c4cf28154f99304519c
+REL_PATH: Captor4/C_SDK SDK Sisteplant development kit.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SDK SDK Sisteplant development kit.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ee8112e8843347c5be8a24b8dfe57ca5
+
+---
+7 
+ 
+Las columnas que veremos para este campo son: 
+- 
+TableFieldID
+TableFieldID
+TableFieldID
+TableFieldID: 
+- 
+IsKey
+IsKey
+IsKey
+IsKey: es clave 
+- 
+FieldType
+FieldType
+FieldType
+FieldType: tipo de campo 
+- 
+RealFieldID
+RealFieldID
+RealFieldID
+RealFieldID 
+- 
+Datatype
+Datatype
+Datatype
+Datatype tipo de dato 
+- 
+DefaultValue
+DefaultValue
+DefaultValue
+DefaultValue valor por defecto 
+- 
+IsRequiredField
+IsRequiredField
+IsRequiredField
+IsRequiredField: si es o no campo obligatorio 
+- 
+ForceIndex
+ForceIndex
+ForceIndex
+ForceIndex: 
+- 
+NoRelation
+NoRelation
+NoRelation
+NoRelation: se indica si tiene relación 
+- 
+IsForAdvancedSearch
+IsForAdvancedSearch
+IsForAdvancedSearch
+IsForAdvancedSearch: 
+- 
+IsUserCreated
+IsUserCreated
+IsUserCreated
+IsUserCreated: es un registro creado por el usuario 
+- 
+IsUserModified
+IsUserModified
+IsUserModified
+IsUserModified: es un registro modificado por el usuario 
+ 
+Ej. Imaginemos que queremos añadir un campo con el número de teléfono del taller 
+responsable del activo en la tabla de Activos. Se selecciona la pestaña Equipment
+Equipment
+Equipment
+Equipment, 
+después EntityID
+EntityID
+EntityID
+EntityID\ Asset 
+Asset 
+Asset 
+Asset y por último TableID
+TableID
+TableID
+TableID\Asset
+Asset
+Asset
+Asset. De este modo se selecciona la tabla 
+Activos
+Activos
+Activos
+Activos. 
+ 
+ 
+Una vez aquí, haciendo click sobre la opción Add fieldBand
+Add fieldBand
+Add fieldBand
+Add fieldBand que se encuentra en la parte 
+inferior de la pantalla. Una vez hecho esto, se establece el tipo de variable que 
+anteriormente se haya definido en la pestaña DataTypes.

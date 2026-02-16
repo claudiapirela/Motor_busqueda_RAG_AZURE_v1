@@ -1,0 +1,98 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 33
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 770fc027c9adbf087fc8a11dd759ce6f
+
+---
+32 
+ 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (302
+302
+302
+302): Se indican las cantidades a tener en cuenta en los diferentes controles 
+de stock del material: Cantidad Real + Cantidad Pedida - Cantidad Reservada. 
+El sistema utilizará la información contenida en este parámetro para comprobar si un 
+material se encuentra bajo punto de pedido, afectando a las sugerencias de pedido y a 
+los chequeos de disponibilidades de material. 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (303
+303
+303
+303): Se indica si se permite realizar salidas contra OTs no creadas todavía. 
+Si se aceptan órdenes no existentes, el proceso de conciliación se realizará 
+automáticamente en el momento de creación de dichas OTs. 
+Par
+Par
+Par
+Parámetro
+ámetro
+ámetro
+ámetro (304
+304
+304
+304): Se indica si es posible realizar salidas contra órdenes de trabajo 
+cerradas, sin ser necesaria su reapertura. 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (305
+305
+305
+305): Se indica si se va a gestionar o no la reserva de artículos en almacén. 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (306
+306
+306
+306): Se indica si se visualiza la columna de precio en los movimientos de 
+almacén. Cada posición identifica un tipo de movimiento: 
+- 
+Ajustes. 
+- 
+Salidas. 
+- 
+Transferencia entre empresas. 
+En los movimientos de entradas se visualiza siempre y en las transferencias entre 
+almacenes de la misma empresa no se visualiza nunca (el precio es 0). 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (307
+307
+307
+307): Indica si se permiten entradas de artículos/números de serie 
+peligrosos si el proveedor no es un gestor homologado. 
+Se aplica en las entradas de almacén y en los procesos de compras. 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (308
+308
+308
+308): Indica si, al realizar un movimiento, se va a dar o no aviso al usuario 
+cuando el artículo queda bajo punto de pedido/stock de seguridad. 
+Parámetro
+Parámetro
+Parámetro
+Parámetro (309
+309
+309
+309): Se indica el proveedor que selecciona el sistema para cada material en 
+el momento de realizar sugerencias de pedido de forma automática. Es uno de los 
+valores: 
+- 
+Proveedor del último pedido. 
+- 
+Proveedor de menor coste. 
+- 
+Proveedor de menor plazo de entrega.

@@ -1,0 +1,45 @@
+DOC_ID: cbbc7f439bced006b6a1
+REL_PATH: Captor4/C_SFP Programación de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SFP Programación de planta.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7b1a553771f6bfb165f5349363636e70
+
+---
+26/02/2019 
+ 
+ 
+ 
+10 
+ 
+ 
+MODIFICACION DE NODOS DE PLANIFICACIÓN 
+Los elementos de planificación se podrán modificar de varias formas: 
+- 
+Es posible modificar tanto el inicio como el fin planificado. Al posicionarnos sobre 
+uno de los extremos de un timeitem, el cursor cambiará a una doble fecha que 
+permitirá modificar el inicio o fin de esta, permitiéndonos cambiar la duración de 
+la planificación. 
+- 
+Es posible desplazar el timeitem sin modificar su duración, pero sí cambiando sus 
+fechas de inicio y fin. Para esto, no habrá más que arrastrar y soltar. 
+- 
+Es posible cambiar una planificación de un puesto. Al cambiar de puesto, aunque 
+desplacemos el timeitem en la línea de tiempos, éste volverá a su posición al 
+soltarlo sobre el puesto al que lo hayamos arrastrado. 
+ 
+Al hacer clic derecho sobre la línea de tiempo correspondiente a alguna estimación de 
+planificación, nos aparecerán las siguientes opciones: 
+- 
+Puesto
+Puesto
+Puesto
+Puesto: Elemento deshabilitado y únicamente informativo. 
+- 
+Añadir fase a la planificación
+Añadir fase a la planificación
+Añadir fase a la planificación
+Añadir fase a la planificación: Tras pulsar esta opción, nos aparecerá la siguiente 
+ventana:

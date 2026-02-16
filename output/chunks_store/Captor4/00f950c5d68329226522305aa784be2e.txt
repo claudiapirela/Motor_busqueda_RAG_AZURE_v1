@@ -1,0 +1,41 @@
+DOC_ID: 6e9413329bb8a6340659
+REL_PATH: Captor4/C_TMG Gestión de útiles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TMG Gestión de útiles.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 00f950c5d68329226522305aa784be2e
+
+---
+11 
+ 
+ 
+ 
+- 
+Útil actual y denominación:
+Útil actual y denominación:
+Útil actual y denominación:
+Útil actual y denominación: Datos del útil saliente. 
+- 
+Nuevo útil y denominación:
+Nuevo útil y denominación:
+Nuevo útil y denominación:
+Nuevo útil y denominación: Datos del útil entrante. Podrá elegirse mediante una 
+búsqueda donde se mostrarán los útiles del tipo de la posición, que no estén 
+siendo utilizados en ningún otro puesto y que tengan activada la opción 
+“disponible”. 
+ 
+Si el campo “Nuevo útil” se deja vacío, se sacará el útil actualmente cargado en la 
+posición. 
+Mediante el botón “Sustituir útil y cambiar estado” además de sustituir un útil por otro 
+podremos cambiar el estado del útil reemplazado. 
+ 
+ 
+El nuevo estado del útil reemplazado será de tipo “no disponible”. 
+Si sólo existe un estado de útil de tipo “no disponible” no habrá interacción con el usuario. 
+Se asignará directamente. En caso de existir más de uno se mostrará un diálogo de 
+selección de estados de útil de tipo no disponible. El usuario seleccionará uno y con el 
+botón “aceptar” sustituirá el útil y cambiará el estado del útil reemplazado al que 
+hayamos seleccionado previamente. Si cancela la selección del nuevo estado se volverá 
+a la vista principal del plugin y no se realizará ninguna sustitución.

@@ -1,0 +1,93 @@
+DOC_ID: cbbc7f439bced006b6a1
+REL_PATH: Captor4/C_SFP Programación de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SFP Programación de planta.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 4ba6aae9f163d15139b9a0f7d94bf1fe
+
+---
+26/02/2019 
+ 
+ 
+ 
+9 
+ 
+Al hacer clic sobre cualquier línea correspondiente a una Estimación de planificación para 
+la fase de un puesto asociado, se mostrará un “bocadillo” que incluirá la siguiente 
+información: 
+- 
+Puesto
+Puesto
+Puesto
+Puesto: Código y denominación del puesto asociado. 
+- 
+Orden
+Orden
+Orden
+Orden: Código de la orden de trabajo asociada al puesto. 
+- 
+Fase
+Fase
+Fase
+Fase: Código de la fase de la orden asociada al puesto. 
+- 
+Inicio Calculada
+Inicio Calculada
+Inicio Calculada
+Inicio Calculada: Fecha y hora en las que se estima que comenzará a tratarse la OF 
+en el puesto asociado. 
+- 
+Fin Calculada
+Fin Calculada
+Fin Calculada
+Fin Calculada: Fecha y hora en las que se estima que finalizará de tratarse la OF 
+en el puesto asociado. 
+- 
+Tiempo previsto de operario
+Tiempo previsto de operario
+Tiempo previsto de operario
+Tiempo previsto de operario: Tiempo esperado para tratar la fase asociada 
+medido por operario. 
+- 
+Operarios concurrentes previstos
+Operarios concurrentes previstos
+Operarios concurrentes previstos
+Operarios concurrentes previstos: Cantidad de operarios que se espera que 
+trabajen concurrentemente en el puesto asociado para tratar la fase asociada. 
+- 
+Tiempo de preparación restante
+Tiempo de preparación restante
+Tiempo de preparación restante
+Tiempo de preparación restante: Duración del tiempo de preparación restante. 
+- 
+Tiempo productivo restante
+Tiempo productivo restante
+Tiempo productivo restante
+Tiempo productivo restante: Duración del tiempo productivo restante. 
+- 
+Número de operarios actuales
+Número de operarios actuales
+Número de operarios actuales
+Número de operarios actuales: Cantidad de operarios que se encuentran 
+trabajando actualmente en el puesto asociado con la fase asociada. 
+- 
+Tiempo total de operarios restante
+Tiempo total de operarios restante
+Tiempo total de operarios restante
+Tiempo total de operarios restante: Tiempo estimado que los operarios del 
+puesto requerirán para gestionar la fase. 
+- 
+Tiempo total restante
+Tiempo total restante
+Tiempo total restante
+Tiempo total restante: Sumatorio de todos los tiempos restantes para la 
+finalización del tratamiento de la fase asociada en el puesto asociado. 
+ 
+Junto a las líneas de estimaciones, se mostrarán los períodos excluidos de planificación; 
+al hacer clic sobre estas líneas de período, se mostrará otro bocadillo con la siguiente 
+información: 
+- 
+Puesto
+Puesto

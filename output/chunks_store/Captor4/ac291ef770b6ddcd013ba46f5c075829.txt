@@ -1,0 +1,36 @@
+DOC_ID: 9c4cf28154f99304519c
+REL_PATH: Captor4/C_SDK SDK Sisteplant development kit.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SDK SDK Sisteplant development kit.pdf
+PAGE: 18
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ac291ef770b6ddcd013ba46f5c075829
+
+---
+17 
+ 
+Tras dar a OK, comprobamos que en la columna de los campos ya disponemos de 
+CustomPhone. 
+ 
+ 
+Tras esto, simplemente tendremos que arrastrar el campo al informe y colocarle un label. 
+Una vez los informes estén a nuestro gusto, debemos incorporar nuestros informes a la 
+aplicación. Para ello, en Captor, iremos a 
+ 
+ 
+Le asignamos un nombre (por ejemplo, AssetWorkload_BreakCustom
+AssetWorkload_BreakCustom
+AssetWorkload_BreakCustom
+AssetWorkload_BreakCustom), le damos un 
+nombre y le indicamos la ruta del manejador del programa, WorkOrder/ 
+AssetWorkLoad_Break.Custom, , , , marcamos la opción de modificado por el usuario y 
+guardamos. Ahora vamos a Programas, y cargamos el programa AssetWorkLoad. 
+Simplemente le tendremos que añadir a nuestro programa el informe creado y guardar. 
+ 
+ 
+Tlf. 946 021 200
+Internacional: +34 946 021 200 
+info@sisteplant.com 
+www.sisteplant.com 
+©SISTEPLANT 2019 Prisma, Captor, Promind e Itracker son marcas registradas de Sisteplant en España y otros países

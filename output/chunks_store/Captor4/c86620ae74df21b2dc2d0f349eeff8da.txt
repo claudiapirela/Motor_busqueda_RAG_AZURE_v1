@@ -1,0 +1,51 @@
+DOC_ID: 765083da9bdf89c6a2f1
+REL_PATH: Captor4/C_QAS Calidad. Pautas de control.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_QAS Calidad. Pautas de control.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c86620ae74df21b2dc2d0f349eeff8da
+
+---
+11 
+ 
+TIPO DE AUTOCONTROL 
+Daremos de alta los diferentes tipos de Autocontrol con los que vamos a trabajar, y 
+después les asociaremos a cada uno un icono diferente que veremos en el terminal 
+cuando nos salte ese autocontrol sobre el puesto. 
+ 
+ 
+AUTOCONTROL 
+Un autocontrol se compondrá de versiones y estas a su vez de niveles. Solo podrá haber 
+una versión activa en cada instante. Una misma versión puede tener varios niveles 
+independientes entre ellos. 
+ 
+ 
+NUEVA VERSION 
+Un autocontrol puede tener varias versiones. Y dentro de cada versión podremos meter 
+diferentes niveles. En este campo tendremos la opción de poner la fecha en la que 
+queremos que se active la versión. Solamente podrá haber una versión activa al mismo 
+tiempo. 
+- 
+Versión
+Versión
+Versión
+Versión: : : : En el campo “versión” pondremos el código de la versión que vamos a 
+generar. 
+- 
+Fecha de inicio
+Fecha de inicio
+Fecha de inicio
+Fecha de inicio: : : : En este campo pondremos la fecha en la que queremos que esta 
+versión empiece a funcionar. Una vez llegue dicha fecha, la versión antigua 
+quedará inactiva y el autocontrol empezará a trabajar con la nueva versión. 
+Ej.
+Ej.
+Ej.
+Ej. Nosotros estamos trabajando con la versión 1 del Autocontrol X y el cliente nos solicita 
+que hagamos un cambio en las tolerancias de medición del producto para ajustar los 
+parámetros de medición a una nueva normativa. Tendremos que comenzar a trabajar 
+con las nuevas tolerancias en 2019. No podemos cambiar las tolerancias de una versión 
+que ya está en uso, por lo que crearemos una nueva versión con unas tolerancias nuevas 
+y pondremos en el parámetro fecha Inicio escribiremos 01/01/2019.

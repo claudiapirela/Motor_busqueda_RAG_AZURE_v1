@@ -1,0 +1,86 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 58
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: fa8051f2ae01232411737c6e42c9e665
+
+---
+57 
+ 
+Por puesto
+Por puesto
+Por puesto
+Por puesto 
+- 
+Informe de marcajes de Puestos
+Informe de marcajes de Puestos
+Informe de marcajes de Puestos
+Informe de marcajes de Puestos 
+- 
+Informe de grupos de marcajes de puestos
+Informe de grupos de marcajes de puestos
+Informe de grupos de marcajes de puestos
+Informe de grupos de marcajes de puestos 
+- 
+Informe agrupado de tiempos de estados de puestos
+Informe agrupado de tiempos de estados de puestos
+Informe agrupado de tiempos de estados de puestos
+Informe agrupado de tiempos de estados de puestos 
+- 
+Informe de incidencias por puesto
+Informe de incidencias por puesto
+Informe de incidencias por puesto
+Informe de incidencias por puesto 
+Gráficos
+Gráficos
+Gráficos
+Gráficos 
+- 
+Gráfico de Incidencias de grupos de puestos
+Gráfico de Incidencias de grupos de puestos
+Gráfico de Incidencias de grupos de puestos
+Gráfico de Incidencias de grupos de puestos 
+TIEMPOS DE OPERARIOS 
+Por grupos de puesto
+Por grupos de puesto
+Por grupos de puesto
+Por grupos de puesto 
+- 
+Informe 
+Informe 
+Informe 
+Informe de Seguimiento de Grupos de Puestos
+de Seguimiento de Grupos de Puestos
+de Seguimiento de Grupos de Puestos
+de Seguimiento de Grupos de Puestos 
+- 
+Informe de Bonos de Operario por Grupos
+Informe de Bonos de Operario por Grupos
+Informe de Bonos de Operario por Grupos
+Informe de Bonos de Operario por Grupos 
+- 
+Informe de estados de grupos de puestos por operario
+Informe de estados de grupos de puestos por operario
+Informe de estados de grupos de puestos por operario
+Informe de estados de grupos de puestos por operario 
+Por puesto
+Por puesto
+Por puesto
+Por puesto 
+- 
+Informe de Seguimiento de Puestos
+Informe de Seguimiento de Puestos
+Informe de Seguimiento de Puestos
+Informe de Seguimiento de Puestos 
+- 
+Informe de Bonos de operario por puesto
+Informe de Bonos de operario por puesto
+Informe de Bonos de operario por puesto
+Informe de Bonos de operario por puesto 
+- Informe de estados de puestos por operario
+Informe de estados de puestos por operario
+Informe de estados de puestos por operario
+Informe de estados de puestos por operario

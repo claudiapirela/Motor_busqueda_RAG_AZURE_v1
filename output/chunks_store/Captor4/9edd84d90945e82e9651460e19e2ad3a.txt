@@ -1,0 +1,27 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9edd84d90945e82e9651460e19e2ad3a
+
+---
+13 
+ 
+PODER AÑADIR DATOS ADICIONALES A UN LOTE 
+A la hora de generar un lote en Captor puede requerirse el añadir información asociada 
+dicho lote. Se da la posibilidad de añadir información bien desde el terminal o bien desde 
+la modelización de lotes. 
+Los datos requeridos por lote podrán definirse en función de la referencia a que dicho 
+lote pertenezca. 
+En el maestro de referencias se definirán los datos a pedir por cada lote de dicha 
+referencia. Para todos los lotes generados de esa referencia, se podrán añadir esos datos. 
+ 
+ 
+Para cada campo se indicará el tipo de dato a pedir (texto, entero o decimal). En el 
+maestro de lotes podrán registrarse / modificarse los datos asociados a dicho lote. Los 
+datos del lote a pedir dependerán de la definición de la referencia a la que pertenezca. 
+En el terminal, cada vez que se genere un lote cuya referencia tenga definidos datos 
+adicionales, el usuario tendrá la posibilidad de incluir estos datos.

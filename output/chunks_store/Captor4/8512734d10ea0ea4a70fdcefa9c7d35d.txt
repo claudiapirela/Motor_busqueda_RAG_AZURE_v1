@@ -1,0 +1,71 @@
+DOC_ID: fdd7708d991b8e5c2e46
+REL_PATH: Captor4/C_Análisis de ratios.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Análisis de ratios.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8512734d10ea0ea4a70fdcefa9c7d35d
+
+---
+3 
+ 
+INTRODUCCION 
+Este documento pretende dar otro punto de vista para el análisis de información en 
+Captor. El objetivo es transmitir al usuario a qué informes debe de acceder para analizar 
+una ratio, por ejemplo, las paradas de una máquina o el rendimiento de una línea de 
+producción. Para ello, se listan los diferentes ratios o datos que resultan interesantes 
+extraer de Captor; los informes a través de los cuales se puede analizar este ratio, y 
+dentro de cada apartado: 
+- 
+La ruta de acceso
+La ruta de acceso
+La ruta de acceso
+La ruta de acceso: dónde encontrar dentro del menú de navegación de Captor el 
+informe deseado. 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : determina qué datos de entrada se le pueden dar a un informe 
+para mostrar la información agrupada por dichos datos. 
+- 
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación: en algunos informes, además de los filtros de entrada 
+establecidos en el punto anterior, se ofrecen opciones adicionales de agrupación, 
+para simplificar la salida de información. Por ejemplo, agrupar el informe 
+semanalmente, de manera que haga un sumatorio de lo ocurrido en la semana. 
+- 
+Opciones de informes de s
+Opciones de informes de s
+Opciones de informes de s
+Opciones de informes de salida
+alida
+alida
+alida: algunos informes de Captor permiten mostrar la 
+misma información agrupada con mayor o menor nivel de detalle. En estas 
+opciones se especifican cuáles. 
+ 
+OEE 
+POR GRUPOS DE PUESTOS 
+INFORME DE OEE DE GRUPOS DE PUESTOS 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Grupos de puestos; Turnos; Fecha desde; Fecha Hasta. 
+- 
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación: Ordenar puestos dentro del grupo. 
+- 
+Opciones de Informes de salida
+Opciones de Informes de salida
+Opciones de Informes de salida
+Opciones de Informes de salida: Informe de OEE por día; Informe de OEE por 
+semana; Informe de OEE por mes; OEE por OF/Fase y día; OEE por OF/Fase y 
+semana; OEE por OF/Fase y mes; OEE por referencia, OF/Fase y día; OEE por 
+referencia, OF/Fase y semana; OEE por referencia, OF/Fase y mes.

@@ -1,0 +1,11 @@
+DOC_ID: 2b83a552cb3380cb88cb
+REL_PATH: Portal del empleado/2024_03_18 Manual Riesgo Accidentes_ver1.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_03_18 Manual Riesgo Accidentes_ver1.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b28c5b87af3a6ea2f9d7713f0a4fbb9d
+
+---
+5

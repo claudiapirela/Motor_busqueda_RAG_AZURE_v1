@@ -1,0 +1,95 @@
+DOC_ID: 648e47883afd52b11154
+REL_PATH: Captor4/C_TKG Tracking de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TKG Tracking de planta.pdf
+PAGE: 19
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 13b86f1e29d23391b401e094a287e539
+
+---
+18 
+ 
+OPERARIOS 
+Al desplegar la pestaña correspondiente a Operarios, se mostrará una línea por cada 
+operario con su código y denominación; a su derecha, se visualizará una nueva línea con 
+barras indicando los rangos de tiempo en los que el operario asociado estuvo presente, 
+mostrando las presencias segmentadas con los cambios de turno. Al hacer clic sobre 
+cualquier línea de rangos de tiempo, se mostrará otro “bocadillo” que incluirá la siguiente 
+información: 
+- 
+Puesto
+Puesto
+Puesto
+Puesto: Código y descripción del puesto asociado. 
+- 
+Operario
+Operario
+Operario
+Operario: Código y denominación del operario asociado. 
+- 
+Inicio
+Inicio
+Inicio
+Inicio: Fecha en la que el operario se ha dado de alta en el puesto asociado. 
+- 
+Fin
+Fin
+Fin
+Fin: Fecha en la que el operario se ha dado de baja en el puesto asociado. 
+- 
+Turno operario
+Turno operario
+Turno operario
+Turno operario: Código y denominación del turno correspondiente al momento 
+en el que se ha registrado el operario en el puesto. 
+- 
+Desc. turno
+Desc. turno
+Desc. turno
+Desc. turno: Descripción del turno indicado en el campo anterior. 
+- 
+Turno máquina
+Turno máquina
+Turno máquina
+Turno máquina: Código y denominación del turno en el que ha comenzado a 
+trabajar el operario en el puesto. 
+- 
+Desc. turno
+Desc. turno
+Desc. turno
+Desc. turno: Descripción del turno indicado en el campo anterior. 
+ 
+FASES 
+Al desplegar la pestaña correspondiente a Fases, se mostrará una línea por cada orden 
+con su código y la denominación de la fase asociada; a su derecha, se visualizará una 
+nueva línea con barras indicando los rangos de tiempo en los que la fase asociada estuvo 
+presente, mostrando las presencias segmentadas con los cambios de turno. 
+Al hacer clic sobre cualquier línea de rangos de tiempo, se mostrará otro “bocadillo” que 
+incluirá la siguiente información: 
+- 
+Puesto
+Puesto
+Puesto
+Puesto: Código y denominación del puesto asociado. 
+- 
+Orden
+Orden
+Orden
+Orden: Código de la orden de trabajo asociada al puesto. 
+- 
+Fase
+Fase
+Fase
+Fase: Código de la fase de la orden asociada al puesto. 
+- 
+Inicio
+Inicio
+Inicio
+Inicio: Fecha y hora en las que ha comenzado a tratarse la OF en el puesto 
+asociado. 
+- 
+Fin
+Fin
+Fin
+Fin: Fecha y hora en las que ha finalizado de tratarse la OF en el puesto asoci

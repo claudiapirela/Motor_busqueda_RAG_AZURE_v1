@@ -1,0 +1,37 @@
+DOC_ID: 73cadcf2fffdee1a26d5
+REL_PATH: Prisma4/P4_CONSULTAS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_CONSULTAS.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6abb2649b4162300d78852085b33cf78
+
+---
+8 
+ 
+Posición: Este campo sirve para dar la posición en la tabla de resultado de datos de los 
+campos seleccionados en la consulta SQL (en este caso worker, workername). 
+Tipo Datos: Se muestra una lista con las opciones que pueden tener los campos 
+seleccionados, en este caso, el Código de Operario y la Denominación del Operario. 
+Los posibles tipos de dato que puede tomar esta columna: 
+- 
+Alfanumérico: datos alfanuméricos 
+- 
+Numérico entero: datos para número enteros 
+- 
+Numérico Decimal: datos para números decimales 
+- 
+Fecha: datos que son fechas 
+- 
+Tiempo: dato en el que el tiempo se guarda en segundos que lo muestre como 
+hh:mm. 
+Anchura: este campo permite parametrizar la longitud del campo en la tabla que 
+mostrará los datos. 
+Título: descripción que se visualizará en la cabecera de la tabla que mostrará los datos. 
+Formato: permite formatear el dato: 
+ 
+EjEjEjEj. . . . Fecha muestra dd/mm/yyyy hh:mm, si solo se quiere que muestre la fecha, en la 
+columna “Formato”, se escribirá: dd/mm/yyyy. 
+Entidad (opcional): Permite que cuando se lance a pantalla se pueda realizar un “doble 
+clic” sobre el resultado y acceder al maestro correspondiente.

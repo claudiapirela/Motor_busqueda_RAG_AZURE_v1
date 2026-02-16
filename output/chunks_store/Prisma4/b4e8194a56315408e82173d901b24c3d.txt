@@ -1,0 +1,43 @@
+DOC_ID: 7e182bc1cfe2541160db
+REL_PATH: Prisma4/P4_ACTIVOS LINEALES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ACTIVOS LINEALES.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b4e8194a56315408e82173d901b24c3d
+
+---
+11 
+ 
+DESPLAZAMIENTO EN DÍAS DE LOS TRAMOS 
+CÁLCULO DE LA FECHA DE LAS TAREAS 
+• Al definir los tramos en el activo/gama se indica cual es el tramo inicial y el 
+desplazamiento del resto de tramos respecto al inicial. 
+• El tramo inicial se calcula de acuerdo con la definición del activo/gama, 
+desplazándose por tolerancias… si es necesario. 
+• Para el resto de los tramos se suma el desplazamiento en días a la fecha final 
+calculada de la tarea del tramo inicial, es decir una vez desplazada por las 
+tolerancias, si ha sido necesario. 
+• Se comprueba que la fecha desplazada sea válida y si no lo es (días excluidos, 
+calendarios…) se intenta mover por las tolerancias del activo/gama (podrían 
+acumularse varios tramos con desplazamientos diferentes en la misma fecha). 
+• En activos/gamas de fechas siempre se encontrará una fecha correcta (la del 
+tramo inicial). Para activos/gamas de medidores (que no usan las tolerancias, 
+sino que van sumando 1) puede pasar que se salga del periodo de planificación) 
+ 
+CONSULTA Y MODIFICACIÓN DE TAREAS PLANIFICADAS 
+• Las N tareas generadas para los N tramos se pueden excluir, modificar… de 
+forma independiente. 
+• Lo datos de posición inicio / fin y sentido de las tareas de activos lineales NO se 
+pueden modificar, pero se visualizan para poder diferenciar las tareas (su activo, 
+gama y fecha son iguales). Estos valores también se visualizan, si existen, para 
+las tareas que representan OTs ya existentes que se han añadido a la 
+planificación. 
+CONSULTA Y MODIFICACIÓN EN MODO GRID 
+• Se visualizan en nuevas columnas las posiciones de inicio / fin y el sentido. Las 
+columnas estarán ocultas si el módulo de activos lineales no está activo. 
+• En la dialog box de datos de la tarea existe una nueva solapa con los datos de 
+activos lineales: posiciones de inicio/fin, sentido, marca de tramo lineal, 
+desplazamiento y motivo de que el desplazamiento no se haya aplicado, si es el 
+caso. Esta solapa estará oculta si no está activo de módulo de activos lineales.

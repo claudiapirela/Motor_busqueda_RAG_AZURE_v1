@@ -1,0 +1,22 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 78
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6e249cf0e834444aa4f528c0d8cddb4b
+
+---
+08/10/2021 
+ 
+ 
+ 
+77 
+ 
+ANEXO IV: GENERAL PROPERTIES (KPIS STATISTICS) 
+Para todos los KPIs es posible utilizar las variables estadísticas siguientes: 
+Average of 
+Maximum of 
+Minimum of 
+Standard Deviation of

@@ -1,0 +1,87 @@
+DOC_ID: fdd7708d991b8e5c2e46
+REL_PATH: Captor4/C_Análisis de ratios.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Análisis de ratios.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2d47bc9b95d234e7f9f4e9d610b28b4e
+
+---
+9 
+ 
+INFORME AGRUPADO DE TIEMPOS DE ESTADOS DE GRUPOS DE PUESTOS 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Grupos de puestos; Fecha desde; Fecha Hasta; Estados de 
+puesto. 
+- 
+Opciones de agrup
+Opciones de agrup
+Opciones de agrup
+Opciones de agrupación
+ación
+ación
+ación: Periodo mensual, semanal, diario y por turno; Agrupar 
+marcajes consecutivos. 
+ 
+INFORME DE INCIDENCIAS POR GRUPOS DE PUESTO 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Grupos de puestos; Turnos; Fecha desde; Fecha Hasta; Estados 
+de puesto; Incluir tiempos productivos en el Pareto. 
+ 
+POR PUESTO 
+INFORMES DE MARCAJES DE PUESTOS 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Puestos; Turnos; Fecha desde; Fecha Hasta; Estados de puesto. 
+- 
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación: Agrupar marcajes consecutivos; Mostrar sólo los marcajes 
+que tengan notas. 
+- 
+Opciones de 
+Opciones de 
+Opciones de 
+Opciones de Informes de salida
+Informes de salida
+Informes de salida
+Informes de salida: Marcajes de puestos; Detalle de Marcajes de 
+puestos; Detalle de Marcajes de Estados; ABC de Estados de Puestos; Marcajes de 
+Puestos con detalle de Modos Especiales; Detalle de Marcajes de Puestos con 
+detalle de Modos Especiales. 
+ 
+INFORME DE GRUPOS DE MARCAJES DE PUESTOS 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Puestos; Turnos; Fecha desde; Fecha Hasta; Grupo de Estados 
+de puesto. 
+ 
+INFORME AGRUPADO DE TIEMPOS DE ESTADOS DE PUESTOS 
+- 
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada
+Filtros de entrada: : : : Puestos; Fecha desde; Fecha Hasta; Estados de puesto. 
+- 
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación
+Opciones de agrupación: Periodo mensual, semanal, diario y por turno; Agrupar 
+marcajes consecutivos. 
+ 
+INFORMES DE INCIDENCIAS POR PUESTO 
+- 
+Filtros de entrada
+Filtros de entrada

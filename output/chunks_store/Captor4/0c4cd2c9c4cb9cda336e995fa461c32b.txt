@@ -1,0 +1,27 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 22
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0c4cd2c9c4cb9cda336e995fa461c32b
+
+---
+21 
+ 
+CREACION DE LOTE 
+Desde esta opción el operario podrá crear lotes de fabricación de la referencia que se 
+está fabricando. 
+ 
+ 
+- 
+Se selecciona el botón “Trazabilidad”. 
+- 
+Se clica en el botón “Crear Lote”. 
+- 
+Se selecciona la OF/Fase que generará el lote de fabricación de la referencia que 
+se está fabricando. 
+- 
+Clicamos en Nuevo Lote. 
+Existe la opción de copiar lotes existentes, clicando en el botón de “Copiar lotes”.

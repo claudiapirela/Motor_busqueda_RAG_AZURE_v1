@@ -1,0 +1,60 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f75fbdac8cfad13b1f4952b65dc421a7
+
+---
+7 
+ 
+Esta pestaña permite la edición de los valores de los datos extra de normas definidos y 
+que luego podrán ser visualizados en el reporte de autocontrol. Los datos extra que se 
+visualizarán aquí serán todos los operativos definidos para la compañía. La información 
+que se muestra en el grid es la siguiente: 
+- 
+Dato extra
+Dato extra
+Dato extra
+Dato extra: identificador del dato extra. 
+- 
+Denominación
+Denominación
+Denominación
+Denominación: texto identificativo del dato extra. 
+- 
+Valor
+Valor
+Valor
+Valor: texto específico a indicar para la plantilla de norma. Esta columna será la 
+única editable del grid. Cuando el dato extra sea de tipo “Texto Libre”, el valor se 
+indicará por medio de una caja de texto, mientras que cuando sea de tipo “Texto 
+Predefinido”, la edición se realizará por medio de una lista desplegable en la que 
+se mostrarán todos los posibles valores indicados en el maestro de datos extra. 
+ 
+ 
+Esta pestaña consiste en un grid con todos los documentos adjuntos de la norma. El grid 
+tiene los siguientes campos: camino de navegación, nombre, descripción y documento. 
+ 
+TIPOS DE AUTOCONTROL 
+Permite definir tipos de autocontrol con un icono por tipo. Este icono se mostrará en el 
+plugin de avisos de autocontroles. 
+ 
+Este maestro consiste en los siguientes campos: 
+- 
+Tipo de autocon
+Tipo de autocon
+Tipo de autocon
+Tipo de autocontrol
+trol
+trol
+trol: código y denominación del tipo de autocontrol. 
+- 
+Icono
+Icono
+Icono
+Icono: desplegable con diferentes tipos de icono: ajuste, alerta, aviso, calidad, 
+laboratorio, logística, mantenimiento, medida, pieza de seguridad y/o 
+reglamentación, pieza significativa y seguridad.

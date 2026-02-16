@@ -1,0 +1,52 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 50
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7c352f8f6507d157581c9a2907537aa9
+
+---
+49 
+ 
+ 
+ 
+- 
+Límite inferior
+Límite inferior
+Límite inferior
+Límite inferior: : : : Límite de muestreo. 
+- 
+Límite superior
+Límite superior
+Límite superior
+Límite superior: : : : Límite de muestreo. 
+- 
+Periodo de muestreo fuera de límites (seg)
+Periodo de muestreo fuera de límites (seg)
+Periodo de muestreo fuera de límites (seg)
+Periodo de muestreo fuera de límites (seg): : : : Indica cada cuántos segundos 
+almacena una muestra de una lectura si está fuera de los límites establecidos 
+anteriormente. 
+- 
+Periodo de muestreo dentro de límites (seg)
+Periodo de muestreo dentro de límites (seg)
+Periodo de muestreo dentro de límites (seg)
+Periodo de muestreo dentro de límites (seg): : : : Indica cada cuántos segundos 
+almacena una muestra de una lectura si está dentro de los límites establecidos 
+previamente. 
+- 
+Capturar sólo en máquina arrancada
+Capturar sólo en máquina arrancada
+Capturar sólo en máquina arrancada
+Capturar sólo en máquina arrancada: : : : Check que permite indicar si se obtendrán 
+datos únicamente con la máquina arrancada. 
+Mediante la pestaña Excepciones al Calendario de Puesto, podremos asignar los días que 
+no vayamos a tener en cuenta del calendario asignado al puesto; estas excepciones se 
+tienen en cuenta a la hora de calcular el OEE. 
+ 
+ 
+La pestaña Almacenes para consumo permite indicar qué almacén y localización debe 
+sugerirse en el terminal para una referencia concreta. Para más información consultar el 
+manual de Trazabilidad.

@@ -1,0 +1,61 @@
+DOC_ID: b21ea704d0d2b0b79b3a
+REL_PATH: Captor4/C_GDP Gestión de precedencias.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_GDP Gestión de precedencias.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f5f45713b83dc9f6a44204e257efc07e
+
+---
+3 
+ 
+Si una regla definida por referencia fase depende para su aplicación de cambios de estado 
+en referencias distintas a ella misma, se aplicarán sólo a las OF/fases que pertenezcan a 
+las OFs que compartan este nuevo campo. 
+Si una regla definida por referencia/fase sólo depende de los cambios de estado de fases 
+pertenecientes a sí misma, sólo se aplicará para OF/Fases que pertenezcan todas a la 
+misma OF. 
+ 
+REGLAS POR REFERENCIA FASE 
+ 
+ 
+En este maestro se definen las reglas de cambio de estado para Referencias/Fase. 
+Estas reglas, definirán a qué estado debe cambiar una fase, en función de los cambios de 
+estado que se produzcan en otras fases distintas o en sí misma. 
+Puede haber varias reglas para una misma referencia/fase, pero sólo una regla por cada 
+Referencia/Fase y estado de destino. Por lo tanto, para cargar una regla de cambio de 
+estado por Referencia/Fase deberemos indicar los siguientes campos: 
+- 
+Referencia
+Referencia
+Referencia
+Referencia: Es el identificador de la Referencia para la que definimos la regla de 
+cambio de estado. 
+- 
+Fase
+Fase
+Fase
+Fase: Identificador de la Fase. La búsqueda mostrará todas las reglas definidas por 
+referencia, fase y estado destino definidas. También muestra la descripción de 
+cada regla. 
+- 
+Estado destino
+Estado destino
+Estado destino
+Estado destino: Estado al que cambiará la Referencia/Fase si se cumplen todas las 
+condiciones de la regla de cambio de estado. 
+- 
+Descripción
+Descripción
+Descripción
+Descripción: Nos permite describir el tipo de regla de forma que nos sea más 
+sencillo saber que regla es y qué cambios realiza. 
+- 
+Ámbito de apli
+Ámbito de apli
+Ámbito de apli
+Ámbito de aplicación
+cación
+cación
+cación: Seleccionamos uno de los dos ámbitos de aplicación.

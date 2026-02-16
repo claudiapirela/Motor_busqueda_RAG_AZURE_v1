@@ -1,0 +1,24 @@
+DOC_ID: 782b470b513b2e5b2b9b
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v14.pdf
+PAGE: 60
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: bf647fff26149afc189206725398c0a2
+
+---
+60 
+ 
+se ha incluido también en la edición de la OT y en la pantalla de creación de solicitudes 
+para poder crear OTs y solicitudes con proveedor desde mobile. 
+ 
+ 
+ 
+18.6.7 MOSTRAR SOLO GAMAS DEL ACTIVO AL GENERAR OT 
+En lo sucesivo el check de “mostrar solo gamas del activo” en la pantalla de “Generar 
+nueva OT” o en la edición de la OT, estará marcada por defecto. 
+ 
+18.6.8 NO MOSTRAR CRUZ EN NORMAS DE ESTADO NO REPORTADAS 
+En la lista de normas de la OT si la norma es de estados y no hay estado reportado se 
+mostrará el cuadro vacío.

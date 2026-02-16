@@ -1,0 +1,21 @@
+DOC_ID: 782b470b513b2e5b2b9b
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v14.pdf
+PAGE: 66
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 49a5402245873632e4f67b8c49b4125f
+
+---
+66 
+ 
+ 
+18.7.2 LECTURA DE ETIQUETAS CON UN SEPARADOR ENTRE LOS CAMPOS 
+Se puede configurar mediante los parámetros 610 y 611 la lectura de varios campos 
+desde una etiqueta. El separador puede estar formado por uno o varios caracteres y 
+puede ser un espacio. Los campos posibles son Almacén, Estante, Artículo, Número de 
+Serie y Documento. Puede obviarse una parte del código mediante el número 0. Si hay 
+un separador configurado al leer el código de barras se cargaran los valores en los campos 
+correspondientes excepto en la pantalla de transferencias en la que los valores de origen 
+y destino no se cargaran.

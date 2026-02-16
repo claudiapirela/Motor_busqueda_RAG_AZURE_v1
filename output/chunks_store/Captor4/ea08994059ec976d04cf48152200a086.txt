@@ -1,0 +1,42 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 44
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ea08994059ec976d04cf48152200a086
+
+---
+43 
+ 
+- 
+El gráfico inferior derecha será el desglose de tiempo/número de microparos 
+clasificados por referencia para uno o varios puestos. 
+ 
+Los tres gráficos por defecto mostrarán información como un gráfico ABC clasificados de 
+mayor a menor cantidad hasta un número determinado de elementos, con una última 
+columna representando el agregado de todos los elementos restantes no mostrados 
+individualmente. 
+Por medio de la configuración del terminal se podrá configurar cada de uno de estos 
+gráficos para determinar cuántos elementos individuales se mostrarán y si se deberá ver 
+o no la última columna con la información agregada de elementos restantes. 
+Para la elaboración del informe se mostrarán los datos del turno actual a no ser que haya 
+habido un cambio de turno durante la ventana de tiempo formada entre la fecha de 
+generación del informe y los minutos hacia atrás indicados en el maestro de 
+configuraciones de grupos de dispositivos. En caso de que en ese tiempo sí haya habido 
+uno o varios cambios de turno, se considerará el último turno cerrado. 
+En el caso de que entre los puestos asociados al terminal haya diferentes rangos horarios 
+a considerar derivados de estar trabajando en turnos diferentes, los puestos se agruparán 
+en los que tengan rangos horarios coincidentes, puesto que solo es significativa la 
+comparación entre los puestos de cada uno de estos grupos. 
+Cuando no hay ningún puesto seleccionado en el gráfico superior, los gráficos inferiores 
+mostrarán información acumulada de todos los puestos considerados en el gráfico 
+superior. Cuando se selecciona un puesto en el gráfico superior, los datos del gráfico 
+inferior solo harán referencia a ese puesto. 
+Al generar el informe de microparos, cuando los puestos asociados al terminal se 
+encuentren en turnos de rangos horarios diferentes, en la parte izquierda del terminal 
+tendremos un selector de los diferentes rangos horarios detectados para todos esos 
+puestos. Inicialmente siempre aparecerá seleccionado el primero de ellos. En caso de que 
+todos los puestos compartan la misma combinación de rangos horarios, esta opción no 
+se mostrará.

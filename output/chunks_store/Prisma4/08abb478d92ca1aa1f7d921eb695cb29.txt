@@ -1,0 +1,68 @@
+DOC_ID: cac37102d75d4daee42d
+REL_PATH: Prisma4/P4_VENTAS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_VENTAS.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 08abb478d92ca1aa1f7d921eb695cb29
+
+---
+12 
+ 
+MANO DE OBRA 
+Se definen los diferentes tipos de hora indicando: 
+- 
+Oficio
+Oficio
+Oficio
+Oficio: Dato opcional. Si no se indica se asume que se aplican las condiciones de 
+facturación del tipo de hora independientemente del oficio de la LOT. 
+- 
+Coste fijo
+Coste fijo
+Coste fijo
+Coste fijo: Si se ha indicado oficio por defecto se carga el del mismo (para que sirva 
+de orientación al usuario). 
+- 
+Tasa horaria
+Tasa horaria
+Tasa horaria
+Tasa horaria: Si se ha indicado oficio, por defecto la del oficio/tipo de hora. 
+- 
+Tiempo mínimo que facturar
+Tiempo mínimo que facturar
+Tiempo mínimo que facturar
+Tiempo mínimo que facturar: 
+ 
+ 
+FAMILIAS DE ARTICULOS 
+Para simplificar la definición de artículos a facturar es posible definir las condiciones a 
+nivel de familia, añadiendo las posibles excepciones en la tabla de artículos 
+correspondiente. Se usa para salidas y para materiales externos codificados. 
+- 
+% Incremento sobre precio. Referirse a las observaciones. 
+- 
+Precio del artículo al que se aplica el incremento. Por defecto el PMP. 
+ 
+ 
+ARTICULOS 
+Se aplica a salidas y a materiales externos codificados. Prevalece sobre una posible 
+definición por familia. 
+- 
+Artículo
+Artículo
+Artículo
+Artículo: NO existe la restricción de que sea stockable porque en los materiales 
+externos se permite ese tipo de artículos. 
+- 
+Precio
+Precio
+Precio
+Precio: Se trata de un precio fijo no de un incremento. Por defecto se sugiere el 
+precio del artículo definido en el parámetro 301 (ItemPriceForStockMovs). 
+- 
+Un botón de selección sirve de ayuda a la carga de la tabla. 
+- 
+Es posible paginar la tabla activando el check correspondiente para el programa de 
+contratos (por defecto NO va activado).

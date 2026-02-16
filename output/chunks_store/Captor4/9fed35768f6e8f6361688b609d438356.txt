@@ -1,0 +1,24 @@
+DOC_ID: 6e8c02f26ef780d8d7e2
+REL_PATH: Captor4/C_FGP Identificación por huella digital.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_FGP Identificación por huella digital.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9fed35768f6e8f6361688b609d438356
+
+---
+8 
+ 
+CONDICIONES DE ACEPTACION 
+Al igual con el alta de operarios, también es posible comprobar si se ha realizado la baja 
+de operario correctamente. 
+Para ello, primeramente, hay que lanzar el terminal para después acceder al puesto de 
+trabajo en el que se acaba de dar de baja el operario. 
+ 
+ 
+A continuación, en el mismo menú de Presencia, pulsamos en la opción Salida de operario 
+para realizar dicha comprobación; en este submenú, únicamente hay que introducir el 
+código de operario que se acaba de dar de baja, tras lo cual se mostrarán todos los 
+puestos en los que ese mismo operario está registrado, entre los cuales no debería estar 
+el puesto en el que el operario se ha dado de baja recientemente.

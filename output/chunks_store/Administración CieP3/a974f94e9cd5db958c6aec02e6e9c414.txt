@@ -1,0 +1,32 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 35
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: a974f94e9cd5db958c6aec02e6e9c414
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+35 
+ 
+ 
+2.11 Proyecto > Cambio de fase 
+ 
+ 
+ 
+El objetivo de esta pantalla es proporcionar un espacio donde el Jefe de Proyecto 
+pueda establecer y verificar que están todos los entregables de la fase, y lanzar la 
+decisión de cambio de fase, bien sea para pasar la barrera, bien sea por una 
+modificación al proyecto (vuelta a una fase previa). 
+ 
+Para lanzar una nueva decisión de cambio de fase usaremos el botón Añadir Cambio 
+de Fase que añadirá una nueva pestaña de cambio de fase al listado. 
+ 
+ 
+ 
+ 
+ 
+En esta pestaña se indica el estado, cuando se ha creado la decisión de cambio de 
+fase y a qué fase se quiere ir.

@@ -1,0 +1,64 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 109
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 15a94c307967d5c821cc15fb0224496f
+
+---
+108 
+ 
+ 
+ 
+Todos ellos constarán de un área dividida en dos partes por una barra gris vertical que 
+permitirá el arrastre y ajuste del área dedicada para cada parte: 
+- 
+La parte de la izquierda contendrá los grados de comparación. 
+- 
+La parte de la derecha contendrá el grid de selección de versiones a comparar. 
+ 
+El área de versiones seleccionables será igual para todos los tipos de cambios y contendrá 
+un grid enumerando todos los cambios del tipo seleccionado que ha sufrido el turno. 
+Mostrará las siguientes columnas: 
+- 
+Usuario
+Usuario
+Usuario
+Usuario: : : : El usuario autor del cambio. 
+- 
+Fecha cambio
+Fecha cambio
+Fecha cambio
+Fecha cambio: : : : La fecha en la que realizó la modificación 
+- 
+Terminal
+Terminal
+Terminal
+Terminal: : : : El PC desde el que realizó la modificación. 
+- 
+Motivo
+Motivo
+Motivo
+Motivo: : : : El motivo alegado para la modificación. 
+- 
+Original
+Original
+Original
+Original: Campo de check que permite la selección de los datos a cargar en el grid 
+de datos originales. Al desmarcar un elemento vaciará los datos del grid de datos 
+originales y deshabilitará el resalte de modificaciones. El check de dato original 
+será exclusivo, sólo permitiendo uno o ninguno seleccionado. Al marcar un 
+elemento se forzará a que haya una selección válida, desmarcar el check de 
+modificado que fuera de un cambio anterior al original seleccionado. 
+- 
+Modificado
+Modificado
+Modificado
+Modificado: : : : Campo de check que permite la selección de los datos a cargar en el 
+grid de datos modificados. Al desmarcar un elemento vaciará los datos del grid de 
+datos modificados y desactivará el resalte de modificaciones. El check de dato 
+modificado será exclusivo, sólo permitiendo uno o ninguno seleccionado. Al 
+marcar un elemento se forzará a que haya una selección válida, desmarcar el 
+check de original que fuera de un cambio posterior al modificado seleccionado.

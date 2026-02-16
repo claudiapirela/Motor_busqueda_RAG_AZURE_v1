@@ -1,0 +1,55 @@
+DOC_ID: 765083da9bdf89c6a2f1
+REL_PATH: Captor4/C_QAS Calidad. Pautas de control.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_QAS Calidad. Pautas de control.pdf
+PAGE: 17
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a7ac10e188d6bc7b61ee9ac39bc34184
+
+---
+16 
+ 
+LANZAMIENTO 
+En esta pestaña configuraremos las formas de lanzamiento del autocontrol. 
+ 
+ 
+- 
+Puestos
+Puestos
+Puestos
+Puestos: : : : Puestos en los que aplica este modo de lanzamiento. Por defecto va 
+contra todos lo puestos en los que aplica este autocontrol. 
+ 
+ 
+Reiniciar por cambio de turno: : : : Los valores se reiniciarán cuando haya un cambio de turno 
+para que el nuevo turno comience con valor 0. (Ej. Contaje de piezas) 
+- 
+Reiniciar por cambio de fecha de imputación
+Reiniciar por cambio de fecha de imputación
+Reiniciar por cambio de fecha de imputación
+Reiniciar por cambio de fecha de imputación: : : : Cuando establecemos una fecha 
+nueva, que el valor se reinicie. 
+- 
+Reiniciar con cada entrada de Fase
+Reiniciar con cada entrada de Fase
+Reiniciar con cada entrada de Fase
+Reiniciar con cada entrada de Fase: : : : Cuando metemos una fase nueva, que 
+comience a contar desde 0. 
+ 
+ 
+ 
+- 
+Es Ciclo
+Es Ciclo
+Es Ciclo
+Es Ciclo: : : : Se lanzará la acción cíclicamente cada vez que se cumpla la acción (Ej. 
+Tiempo Productivo del Puesto) 
+- 
+Manuales Afectan
+Manuales Afectan
+Manuales Afectan
+Manuales Afectan: : : : Los lanzamientos manuales del autocontrol afectarán al modo. 
+Ej. Tenemos configurado que el autocontrol se lance 2 veces con un intervalo de 
+1h. 
+Si lanzo la 2ª 30min antes, ya no se va a lanzar otra dentro de otros 30min.

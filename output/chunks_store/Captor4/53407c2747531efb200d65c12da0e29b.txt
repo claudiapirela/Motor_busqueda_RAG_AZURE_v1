@@ -1,0 +1,62 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 123
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 53407c2747531efb200d65c12da0e29b
+
+---
+122 
+ 
+TAREAS PROGRAMADAS 
+PERIODICIDADES 
+ 
+ 
+Este maestro permite definir diferentes periodicidades de forma genérica para su 
+posterior uso desde las tareas periódicas. 
+El 
+aspecto 
+dependerá 
+del 
+tipo 
+de 
+periodicidad 
+que 
+queramos 
+definir. 
+Independientemente del tipo de periodicidad, en todas ellas se podrán indicar los 
+siguientes campos: 
+- 
+Periodicidad
+Periodicidad
+Periodicidad
+Periodicidad: : : : Código único con el que se identificará la entidad. 
+- 
+Denominación de la periodicidad
+Denominación de la periodicidad
+Denominación de la periodicidad
+Denominación de la periodicidad: : : : Nombre descriptivo para la periodicidad. 
+- 
+Fecha de inicio
+Fecha de inicio
+Fecha de inicio
+Fecha de inicio: : : : Fecha a partir de la que estará vigente. 
+- 
+Fecha de expiración
+Fecha de expiración
+Fecha de expiración
+Fecha de expiración: : : : Campo opcional con la fecha a partir de la que la periodicidad 
+no se aplicará. 
+- 
+Tipo de periodicidad
+Tipo de periodicidad
+Tipo de periodicidad
+Tipo de periodicidad: : : : Desplegable con los diferentes tipos de periodicidad que se 
+pueden definir: 
+o Diario: La tarea o evento periódico se lanzará cada cierto número fijo de días. 
+o Mensual: El lanzamiento se producirá cierto día del mes. 
+ 
+Según el tipo de periodicidad asignado la información adicional necesaria cambiará, con 
+lo que el aspecto de la pestaña Periodicidades será diferente.

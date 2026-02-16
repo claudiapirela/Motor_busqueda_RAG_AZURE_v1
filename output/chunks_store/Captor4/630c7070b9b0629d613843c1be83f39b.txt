@@ -1,0 +1,44 @@
+DOC_ID: 862a268df869dd90babb
+REL_PATH: Captor4/C_KPI Editor KPIs.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_KPI Editor KPIs.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 630c7070b9b0629d613843c1be83f39b
+
+---
+ROUPTIME
+STGROUPTIME
+STGROUPTIME: Obtiene el tiempo que un puesto ha estado en marcajes de un 
+determinado grupo. Como parámetros, permite el uso de uno o varios grupos de 
+puestos. 
+Por 
+ejemplo, 
+si 
+a 
+un 
+KPI 
+le 
+asignamos 
+la 
+fórmula 
+STGROUPTIME[(Preparacion)], éste almacenará el tiempo que un puesto ha 
+estado en marcajes del grupo Preparacion. 
+- 
+STTYPENUMBERBYGROUP
+STTYPENUMBERBYGROUP
+STTYPENUMBERBYGROUP
+STTYPENUMBERBYGROUP: Obtiene el número de un determinado tipo de 
+marcajes de un grupo de marcajes. Los marcajes consecutivos de un mismo turno 
+serán considerados como un marcaje único. Como parámetros, admite el grupo 
+del tipo de marcajes en cuestión. Así, si creamos un indicador con la fórmula 
+[STTYPENUMBERBYGROUP(PRODUCTIVEGROUP)], éste almacenará la cantidad 
+de tipos de marcajes del grupo PRODUCTIVEGROUP que se hayan dado en un 
+puesto. 
+- 
+THEOPROD
+THEOPROD
+THEOPROD
+THEOPROD: Obtiene el tiempo teórico de producción de todas las cantidades en 
+segundos. No admite parámetros.

@@ -1,0 +1,35 @@
+DOC_ID: 862a268df869dd90babb
+REL_PATH: Captor4/C_KPI Editor KPIs.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_KPI Editor KPIs.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3892d4c9573420aa049d50ef5cc21e41
+
+---
+NOCKNUMBER
+KNOCKNUMBER: Obtiene el número de golpes recibidos de los contadores 
+automáticos de los PLCs durante estados productivos de puesto para el OEE. No 
+admite parámetros. 
+- 
+MICROS
+MICROS
+MICROS
+MICROS: Obtiene el tiempo de Microparos en segundos (mientras el puesto está 
+en un estado productivo para el OEE). No admite parámetros. 
+- 
+MICROSNUMBER
+MICROSNUMBER
+MICROSNUMBER
+MICROSNUMBER: Obtiene el número de Microparos (mientras el puesto está en 
+un estado productivo para el OEE). No admite parámetros. 
+- 
+PARTSOFQTGROUP
+PARTSOFQTGROUP
+PARTSOFQTGROUP
+PARTSOFQTGROUP: Obtiene el número de piezas de un determinado grupo de 
+tipo de calidad. Como parámetros, admite los identificadores de grupo de tipos 
+de calidad. Permite también indicar varios de ellos. De esta forma, si creamos un 
+KPI con la fórmula [PARTSOFQTGROUP(Good;Bad)], éste almacenará la suma de 
+las piezas fabricadas que estén dentro de los grupos de buenas y malas.

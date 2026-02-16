@@ -1,0 +1,37 @@
+DOC_ID: e30a6902c010efcd4f16
+REL_PATH: Captor4/C_RDR Lector de dispositivos remotos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_RDR Lector de dispositivos remotos.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8a8028ab9822e2af8a03d139f4c31774
+
+---
+9 
+ 
+El primero es de tipo MultipleValueDataInterface ya que se sabe que el medidor de 
+espesor de borde mide dos valores físicos, el máximo y el mínimo. Seguido introducimos 
+los valores correctivos que deseamos para cada norma devuelta. Este valor correctivo 
+será el que aparezca por defecto, pero después en la aplicación se puede cambiar en 
+cualquier momento. Eso sí, para que en la aplicación aparezca la opción de introducir un 
+valor correctivo, se debe de meter en este fichero algún valor por defecto. 
+El segundo Interfaz es de tipo ExpressionDataInterface, ya que se trata de una norma 
+calculada. Se ha optado por este interfaz, pero podría haberse utilizado el tipo 
+MultiNormExpressionDataInterface si se trata de un calculado que se va a utilizar en más 
+referencias. 
+ 
+NOMBREPC.XML 
+Este fichero lleva en cada caso el nombre de cada PC con la extensión “.xml” (en el 
+ejemplo PC098.xml). En este fichero tenemos la configuración de la comunicación de 
+datos, que será específica de cada equipo (puede ocurrir que un equipo tenga conectada 
+la balanza en un puerto COM distinto a los demás equipos). Para el ejemplo que estamos 
+tratando el fichero es el siguiente: 
+ 
+ 
+Para cada “dispositivo” indicaremos las características de la comunicación: puerto, 
+velocidad, bits de datos, paridad, bits de parada y control de flujo. Ahora falta por 
+establecer la relación entre el interfaz de datos y el dispositivo físico. El dispositivo físico 
+se limita a leer uno o más valores, mientras que el interfaz de datos presenta toda la 
+funcionalidad adicional: aplicar factores correctivos, realizar cálculos, y otras necesidades 
+que pudieran surgir en el futuro.

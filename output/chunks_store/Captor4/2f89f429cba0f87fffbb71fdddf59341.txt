@@ -1,0 +1,40 @@
+DOC_ID: 648e47883afd52b11154
+REL_PATH: Captor4/C_TKG Tracking de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TKG Tracking de planta.pdf
+PAGE: 29
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2f89f429cba0f87fffbb71fdddf59341
+
+---
+pción del estado representado en el campo anterior. 
+- 
+Inicio
+Inicio
+Inicio
+Inicio: Fecha y hora en las que ha comenzado la incidencia de operario o el estado 
+de puesto. 
+- 
+Fin
+Fin
+Fin
+Fin: Fecha y hora en las que ha finalizado la incidencia de operario o el estado de 
+puesto. 
+- 
+Inicio puesto
+Inicio puesto
+Inicio puesto
+Inicio puesto: Fecha y hora en las que ha comenzado a darse el marcaje en el 
+puesto asociado. 
+- 
+Fin puesto
+Fin puesto
+Fin puesto
+Fin puesto: Fecha y hora en las que ha finalizado el marcaje en el puesto asociado. 
+- 
+Fecha imputación puesto
+Fecha imputación puesto
+Fecha imputación puesto
+Fecha imputación puesto: Fecha y hora a las que debe imputarse el marcaje del 
+puesto.

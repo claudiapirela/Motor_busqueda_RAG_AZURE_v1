@@ -1,0 +1,39 @@
+DOC_ID: 79eb20fc7ff120a6988b
+REL_PATH: Prisma4/P4_SUPERVISION CORPORATIVA.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SUPERVISION CORPORATIVA.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: debe832793e2f6061104a6508f789a4b
+
+---
+5 
+ 
+Las mayusculas (D, M, Y) seleccionan unidades (años, meses y dias) enteros desde el 
+primer día del mes año correspondiente. Las minusculas (d, m, y) seleccionan desde la 
+fecha exacta introducida en el del sistema. 
+ 
+Titulo columna: A definir por usuario 
+Precisión: Numero de dígitos a visualizar después de la coma. 
+ 
+ 
+3 pestaña Indicadores 
+Se insertan los indicadores deseados. Al igual que en la pestaña de columnas a mostrar 
+se puede cambiar el orden de los indicadores añadidos. 
+ 
+- 
+Indicador y Denominación Indicador: 
+- 
+Columna base Orden. Elem.: Permite seleccionar una columna para ordenar los 
+resultados en base a la columna seleccionada. 
+- 
+Desc: Orden de valores descendente 
+- 
+Nº max. Elementos a mostrar: Número máximo de elementos. 
+- 
+Indicador padre: Si se quiere que un indicador se desglose en diferentes niveles 
+en este campo se indicará al indicador padre que pertenece. 
+- 
+Campo de la entidad principal: Campo de la entidad principal del indicador por el 
+cual se relaciona con el indicador padre.

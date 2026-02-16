@@ -1,0 +1,38 @@
+DOC_ID: 1ceee9cddff218d0fa84
+REL_PATH: Prisma4/P4_RCM.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_RCM.pdf
+PAGE: 19
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: bcbf4d7631fd8e6e44c3435d2dfbd4b8
+
+---
+18 
+ 
+Los marcados con (*) se consideran observaciones de ‘reseteo’ para el cálculo de la 
+función de probabilidad de fallo, es decir eventos que dejan el activo ‘como nuevo’ y 
+modifican la fecha de reseteo para el cálculo. 
+Para rellenar esta tabla, se proporciona una ayuda que selecciona las ots que se deseen. 
+El tipo de la observación por defecto será Preventivo/Avería con rectificación perfecta 
+en función de que la OT tenga o no gama. Un icono de información junto al botón avisa 
+al usuario que deberá revisar dicho tipo para las OTs seleccionadas. El usuario podrá 
+cambiar el tipo de observación. 
+ 
+ 
+La aplicación rellena el campo Valor Observación, que consiste en el número de días / 
+unidades de medida que han pasado desde el anterior reseteo. 
+Al pulsar sobre la opción de “Función de Probabilidad de Fallo” el sistema calcula la 
+función de probabilidad que mejor se ajusta a la aparición del fallo según las 
+observaciones introducidas. Esta función de probabilidad representará una 
+aproximación a la aparición de la causa de fallo a lo largo del tiempo o referente a la 
+actividad del medidor. 
+ 
+ 
+La función de Probabilidad de Fallo que nos propone puede ser alguna de estas: 
+- 
+Exponencial 
+- 
+Weibull de dos parámetros 
+- 
+Curva de bañera (formada por dos Weibulls)

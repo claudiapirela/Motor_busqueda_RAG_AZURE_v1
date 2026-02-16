@@ -1,0 +1,25 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 26
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: ea1e184fe5f84deed70ecc9747944ef8
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+26 
+ 
+ 
+Para añadir actividades se tienen 2 opciones. 
+ 
+1. Aplicar plantilla 
+ 
+Usando el botón Aplicar Plantilla el Jefe de Proyecto seleccionará una plantilla del 
+listado de plantillas genéricas. Además de la plantilla tendrá que seleccionar la 
+fecha de inicio desde la que se aplicará. 
+ 
+2. Añadir actividad 
+ 
+Usando el botón de Añadir Actividad se creará una actividad para ese proyecto.

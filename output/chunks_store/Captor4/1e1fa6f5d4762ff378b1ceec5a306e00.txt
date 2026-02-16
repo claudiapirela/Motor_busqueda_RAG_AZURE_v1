@@ -1,0 +1,38 @@
+DOC_ID: d6de8915cc6e6a3f4d20
+REL_PATH: Captor4/C_ICP Integracion_C4 P4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_ICP Integracion_C4 P4.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1e1fa6f5d4762ff378b1ceec5a306e00
+
+---
+8 
+ 
+La siguiente pantalla que se muestra: 
+ 
+ 
+- 
+Selección de marcaje para justificar.
+Selección de marcaje para justificar.
+Selección de marcaje para justificar.
+Selección de marcaje para justificar. 
+- 
+Selecció
+Selecció
+Selecció
+Selección del grupo de marcajes.
+n del grupo de marcajes.
+n del grupo de marcajes.
+n del grupo de marcajes. 
+- 
+Selección de la incidencia a justificar.
+Selección de la incidencia a justificar.
+Selección de la incidencia a justificar.
+Selección de la incidencia a justificar. 
+- 
+Clicar en el botón “Aceptar”
+Clicar en el botón “Aceptar”
+Clicar en el botón “Aceptar”
+Clicar en el botón “Aceptar”

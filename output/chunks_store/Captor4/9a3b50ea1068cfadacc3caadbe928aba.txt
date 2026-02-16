@@ -1,0 +1,21 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 77
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9a3b50ea1068cfadacc3caadbe928aba
+
+---
+08/10/2021 
+ 
+ 
+ 
+76 
+ 
+CAMPOS EN EL MAESTRO DE PUESTO: 
+ 
+ 
+CAMPOS EN EL MAESTRO DE INDICADORES INDUSTRIALES: 
+Apareceran todos los KPIs creados en el meastro.

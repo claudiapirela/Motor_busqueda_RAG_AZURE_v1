@@ -1,0 +1,43 @@
+DOC_ID: bd3ec6015b380f181160
+REL_PATH: Prisma4/P4_INTRODUCCION.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_INTRODUCCION.pdf
+PAGE: 22
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 15b92093bfc225a1724b9534b1d28516
+
+---
+21 
+ 
+- 
+Selección de Búsqueda ‘Por Defecto’ para todos los Roles. 
+- 
+Selección de Búsqueda ‘Por Defecto’ o ‘Principal’ para una selección de Roles. 
+- 
+Inclusión de múltiples tablas. 
+- 
+Ejecución de forma automática o previa modificación de condiciones. 
+- 
+Para estos casos será necesario recurrir al proceso de Definición de Búsquedas 
+en Modelización/Parametrización/Personalización/Definición de Búsquedas. 
+Pestaña principal “Búsquedas”: 
+ 
+- 
+Entidad: conjunto de tablas donde se vinculará la búsqueda. 
+- 
+Búsqueda/Denominación: Código y Nombre que identificará la búsqueda. En el 
+combo de selección se ordenarán las búsquedas por su denominación. 
+- 
+Posibles opciones para la búsqueda creada: 
+- 
+Posibilidad de incluir registros no operativos. 
+- 
+Permite definir si, al ejecutar la búsqueda, se accede directamente a la solapa de 
+visualización de resultados o a la de condiciones; es decir, marcando la ejecución 
+automática no aparecerá el cuadro de diálogo con la condición de búsqueda. 
+- 
+Por defecto: Indicará si la búsqueda actual es la búsqueda por defecto para la 
+entidad. Si existiese búsqueda por defecto para el rol del usuario prevalecerá la 
+del rol. En caso contrario, se considerará como búsqueda por defecto la que 
+tenga esa marca.

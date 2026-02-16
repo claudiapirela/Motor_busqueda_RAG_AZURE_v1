@@ -1,0 +1,31 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 45
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a56eb021e7453430efa602ed1943dcbf
+
+---
+44 
+ 
+JERARQUIAS DE PUESTOS 
+Mediante este maestro, se crearán las distintas jerarquías que permitirán después 
+agrupar los puestos para la explotación de la información. Deberá haber, como mínimo, 
+una jerarquía. 
+ 
+ 
+Habrá que introducir, obligatoriamente, un código único de Jerarquía y una 
+denominación, siendo opcional la introducción de una descripción. Además, el check 
+Jerarquía principal nos permitirá indicar si la jerarquía en cuestión es una de las 
+principales de la aplicación. 
+ 
+GRUPOS DE PUESTOS 
+En este maestro, se crearán los distintos grupos de puestos que permitirán después 
+agrupar los distintos puestos. 
+Obligatoriamente, hay que introducir un código de grupo y una denominación, y también 
+hay que seleccionar una de las jerarquías creadas anteriormente para asignársela al 
+grupo. 
+Opcionalmente, podemos introducir una descripción más detallada del grupo, así como 
+asociar al grupo en cuestión un Grupo de puestos padre para la visualización de informes.

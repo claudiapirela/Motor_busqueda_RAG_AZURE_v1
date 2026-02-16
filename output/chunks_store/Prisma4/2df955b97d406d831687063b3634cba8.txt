@@ -1,0 +1,39 @@
+DOC_ID: b845e226badc0767ab4a
+REL_PATH: Prisma4/P4_GESTION DE PROYECTOS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE PROYECTOS.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2df955b97d406d831687063b3634cba8
+
+---
+proyectos 
+ 
+5 
+ 
+En la tabla de abajo aparecen los posibles datos a rellenar: 
+- 
+Tarea: código de las tareas que se van asociando al patrón de proyectos. 
+- 
+Denominación Tarea: descripción de la tarea. 
+- 
+Tarea Precedente: aparecerá la tarea anterior a la que se va creando 
+- 
+Desplazamiento: tiempo que trascurrirá desde que se inicia la tarea precedente 
+para empezar a realizarse la tarea que se está creando 
+- 
+Genera OT: opción que se activará si una tarea generará una OT. 
+- 
+Gama: código de la gama asociada a la tarea. 
+- 
+Peso Reparto: se indica el reparto de tiempo en %, que se les aplicara a las OT 
+hijas de una tarea, partiendo de la OT padre de una tarea. 
+ 
+ 
+Desde la pestaña “Consultas”: podemos visualizar los proyectos asociados a un patrón 
+de proyectos. 
+ 
+RESUMEN IMPRESO PROYECTO 
+Desde esta pantalla el usuario podrá imprimir el impreso de proyecto con los costes 
+asociados.

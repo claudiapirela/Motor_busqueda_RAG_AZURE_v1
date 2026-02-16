@@ -1,0 +1,33 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 18
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 67b8cfca59ea8a9b23b8cdc0419efc96
+
+---
+17 
+ 
+SUSTITUIR OF/FASES DE PUESTO 
+- 
+Órdenes Fabricación. 
+- 
+Sustituir OF/Fases de puesto. 
+- 
+Seleccionar el puesto al que se le quiere sustituir la OF/Fase. 
+- 
+Seleccionar la OF/Fase que se quiere sustituir. En caso de que una OF/Fase que se 
+quiere editar estuviera en un cabezal, no se permitirá cambiarla de ese cabezal. Sin 
+embargo, sí se permitirá asociar una OF/Fase a uno o varios cabezal/es que no 
+tengan asignada ninguna OF/Fase. 
+- 
+Elegir si se quiere sustituir por una OF/Fase o por un Grupo de OF/Fases (si 
+existiera). 
+- 
+Mediante búsqueda o escribiéndolo, poner la OF “nueva”. 
+El botón de búsqueda de OF/Fase funciona de la siguiente manera: 
+ 
+Si se pulsa en el botón “Búsqueda de OF/Fase”, se despliega un diálogo modal que 
+permite seleccionar una OF/Fase.

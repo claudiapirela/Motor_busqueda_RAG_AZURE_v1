@@ -1,0 +1,33 @@
+DOC_ID: b5c8b4f0fe00e5bfc7de
+REL_PATH: Captor4/AN_Manual de Usuario.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\AN_Manual de Usuario.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ff180c1bf21af32de645750c9d12259f
+
+---
+2 
+ 
+CLM PORTAL 
+La plataforma CLM Portal es un entorno en el que el cliente podrá suscribirse a cursos de 
+formación, realizar consultas o reportar incidencias sobre el producto al Departamento de CLM 
+(Customer Lifecycle Management). 
+Además, el cliente podrá modificar los datos de su licencia para que Sisteplant pueda contactar 
+con la persona adecuada. 
+El acceso a CLM Portal se realiza a través del siguiente enlace: https://clmportal.sisteplant.com 
+ 
+PORTAL DEL USUARIO 
+Esta sección está orientada a la gestión de las licencias del cliente. Se puede cambiar el password 
+de acceso a CLM Portal y los datos de la licencia con el fin de que Sisteplant tenga la información 
+adecuada para saber con quién contactar en caso de necesitarlo. 
+ 
+PERFIL DEL USUARIO 
+Desde esta pantalla el cliente puede cambiar la clave de acceso a CLM Portal cuando lo precise 
+(Por seguridad es recomendable hacerlo en el momento que Sisteplant mande los datos de acceso 
+por primera vez al cliente). 
+ 
+ 
+Simplemente debemos seleccionar el botón de “Establecer Contraseña” y escribir la contraseña 
+que tenemos actualmente y la nueva que queremos poner.

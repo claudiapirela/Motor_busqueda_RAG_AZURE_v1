@@ -1,0 +1,34 @@
+DOC_ID: 79eb20fc7ff120a6988b
+REL_PATH: Prisma4/P4_SUPERVISION CORPORATIVA.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SUPERVISION CORPORATIVA.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a0145d14d5f834c8309ced6073803c61
+
+---
+10 
+ 
+Elaboración de indicadores 
+En todos los casos el proceso será el mismo: 
+Definición del Indicador: 
+- 
+Definición de código y denominación del indicador 
+- 
+Asociación al tipo de indicador correspondiente 
+- 
+Definición de la base temporal: En nuestro caso la base temporal es la misma 
+para todos ellos pues tenemos por objetivo obtener un cuadro de mando con 
+actualización de valores Mensual 
+Tipo de Indicador: 
+- 
+Cálculo Prisma: Obtenido en base a los datos existentes en Prisma 
+- 
+Operación entre indicadores: Obtenido de la combinación de otros indicadores 
+ 
+Definición de la Entidad Principal: Representa el elemento sobre el cual tenemos que 
+obtener valores, por ejemplo, Empresa, Activos, Clases de Trabajo, etc. Existe la 
+posibilidad de hacer Filtros, por ejemplo, si queremos obtener horas de paro por activos 
+de nivel 2, elegiremos entidad principal Activos y filtraremos por aquellos cuyo nivel en 
+la estructura sea igual a 2.

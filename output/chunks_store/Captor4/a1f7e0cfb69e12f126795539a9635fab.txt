@@ -1,0 +1,85 @@
+DOC_ID: afea38be0972cc9475a2
+REL_PATH: Captor4/C_TAT Gestión personal y accesos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TAT Gestión personal y accesos.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a1f7e0cfb69e12f126795539a9635fab
+
+---
+26/02/2019 
+ 
+ 
+ 
+10 
+ 
+Tenemos que seguir los del nivel 2, y seguidamente editamos el script 
+(updateAppUsersFromAd.wsf) para configurarlo con los parámetros de nuestro 
+directorio activo. 
+Abrimos el fichero para editarlo y modificamos los datos en negrita por los datos de 
+nuestro directorio activo y configuración de Captor: 
+ 
+ 
+Estos sin los principales parámetros a modificar con una breve descripción (en verde): 
+ 
+ 
+Nombre del NetBios dominio
+Nombre del NetBios dominio
+Nombre del NetBios dominio
+Nombre del NetBios dominio 
+dim strDomain: StrDomain = "NOMBREDOMINIO
+NOMBREDOMINIO
+NOMBREDOMINIO
+NOMBREDOMINIO" 
+La URL de 
+La URL de 
+La URL de 
+La URL de Captor
+Captor
+Captor
+Captor donde está el Web Service
+donde está el Web Service
+donde está el Web Service
+donde está el Web Service 
+Dim webServiceUrl: WebServiceUrl = 
+http://SERVIDOR/
+http://SERVIDOR/
+http://SERVIDOR/
+http://SERVIDOR/Captor
+Captor
+Captor
+Captor/WebServices/public/SaveData.asmx
+/WebServices/public/SaveData.asmx
+/WebServices/public/SaveData.asmx
+/WebServices/public/SaveData.asmx 
+El Código de la compañía destino
+El Código de la compañía destino
+El Código de la compañía destino
+El Código de la compañía destino 
+Dim company: Company = "MASTER
+MASTER
+MASTER
+MASTER" 
+El nombre del usuario que queremos que inserte los datos
+El nombre del usuario que queremos que inserte los datos
+El nombre del usuario que queremos que inserte los datos
+El nombre del usuario que queremos que inserte los datos 
+Dim user: user = "CAPTOR
+CAPTOR
+CAPTOR
+CAPTOR" 
+Obtenemos los usuarios desde el Active Directory donde OU= Nombre de Unidad 
+Obtenemos los usuarios desde el Active Directory donde OU= Nombre de Unidad 
+Obtenemos los usuarios desde el Active Directory donde OU= Nombre de Unidad 
+Obtenemos los usuarios desde el Active Directory donde OU= Nombre de Unidad 
+Organizativa y DC: Nombre NetBios de Dominio seguida de la extensión del dominio.
+Organizativa y DC: Nombre NetBios de Dominio seguida de la extensión del dominio.
+Organizativa y DC: Nombre NetBios de Dominio seguida de la extensión del dominio.
+Organizativa y DC: Nombre NetBios de Dominio seguida de la extensión del dominio. 
+Dim objComputer 
+Set objComputer = GetObject("LDAP://OU=NOMBREDOMINIO
+NOMBREDOMINIO
+NOMBREDOMINIO
+NOMBREDOMINIO Mail and Users
+Mail and Users

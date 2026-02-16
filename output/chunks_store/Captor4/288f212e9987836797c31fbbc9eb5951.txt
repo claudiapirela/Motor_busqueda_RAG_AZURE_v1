@@ -1,0 +1,56 @@
+DOC_ID: 999fa228c0590e97fa8f
+REL_PATH: Captor4/C_Ratios_Indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Ratios_Indicadores.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 288f212e9987836797c31fbbc9eb5951
+
+---
+5 
+ 
+PÉRDIDAS DE CALIDAD 
+Pérdidas de Calidad = 
+[OF (Cantidad Piezas Malas * Tiempo Unitario Estándar) ] * F 
+Siendo F = Pue 
+Pue 
+Pue 
+Pue Tiempos Marcajes Productivos
+Tiempos Marcajes Productivos
+Tiempos Marcajes Productivos
+Tiempos Marcajes Productivos / / / / OF 
+OF 
+OF 
+OF Tiempos Marcajes 
+Tiempos Marcajes 
+Tiempos Marcajes 
+Tiempos Marcajes Productivos
+Productivos
+Productivos
+Productivos 
+ 
+TIEMPO EFECTIVO DE VALOR AÑADIDO 
+ 
+Tiempo Efectivo de Valor Añadido = Tiempo Efectivo Operación - Pérdidas de Calidad 
+ 
+O lo que es lo mismo: 
+ 
+Tiempo Efectivo de Valor Añadido = 
+[OF (Cantidad Piezas Buenas * Tiempo Unitario Estándar) ] * F 
+Siendo F = Pue 
+Pue 
+Pue 
+Pue Tiempos Marcajes Productivos
+Tiempos Marcajes Productivos
+Tiempos Marcajes Productivos
+Tiempos Marcajes Productivos / / / / OF 
+OF 
+OF 
+OF Tiempos Marcajes Productivos
+Tiempos Marcajes Productivos
+Tiempos Marcajes Productivos
+Tiempos Marcajes Productivos 
+DISPONIBILIDAD 
+ 
+Disponibilidad = Tiempo Operación / Tiempo Útil de Trabajo

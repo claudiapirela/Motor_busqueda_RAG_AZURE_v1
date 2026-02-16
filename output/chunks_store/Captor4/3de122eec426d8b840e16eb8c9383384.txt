@@ -1,0 +1,42 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 32
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3de122eec426d8b840e16eb8c9383384
+
+---
+08/10/2021 
+ 
+ 
+ 
+31 
+ 
+ 
+ 
+Al igual que ocurre con el objeto WorkplaceColorProperty, el campo Category, a pesar de 
+incorporar un combo de selección, sólo dispone de la opción General Properties. 
+Igualmente, en el campo Property sólo existe una opción, Manufacturing Phase List. Al 
+seleccionarla podremos visualizar la lista de OF/Fases que haya en el grupo de puestos 
+en un momento dado. Es posible obtener todos los datos de la orden, aunque se puede 
+especificar el formato de visualización el campo siguiente. La información visualizada se 
+actualizará al añadir y quitar órdenes del puesto y al modificar la fase de las órdenes; 
+asimismo, es posible su refresco de forma periódica. 
+El campo Format es similar al que encontramos en otros objetos, aunque en este caso, al 
+pulsar en el campo de texto contiguo, se habilitará una ayuda en la parte inferior para el 
+establecimiento del formato de introducción y visualización de datos. 
+En dicha ayuda, se mostrarán todos los datos disponibles que se puedan visualizar, así 
+como el formato que se debe introducir en el campo Format para su correcta 
+visualización. En caso de no utilizar este campo, se mostrarán, por defecto, los valores de 
+código de orden, código de fase, cantidad planificada y cantidad real que corresponden 
+a los códigos {0}, {1}, {2} y {3} que aparecen en la ayuda; estos datos se mostrarán 
+separados por el carácter “/” y siempre que se haya elegido la primera propiedad. 
+ 
+WORKPLACE GROUP TEXT PROPERTY 
+Este objeto da la opción de elegir un ratio que queramos visualizar sobre el grupo de 
+puestos asociado. Sus características y funcionamiento son similares a las que incorpora 
+y proporciona el objeto WorkplaceTextProperty, con la salvedad de que la información 
+que se mostrará mediante este objeto corresponderá a un grupo de puestos y no a un 
+único puesto. Aun así, se detalla toda la información correspondiente a este objeto.

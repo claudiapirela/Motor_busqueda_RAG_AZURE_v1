@@ -1,0 +1,50 @@
+DOC_ID: a7a409a4accfaad04356
+REL_PATH: Captor4/C_Carga Masiva desde Excel.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Carga Masiva desde Excel.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 280a5c29ed224beeca7601b62a9d5ea9
+
+---
+2 
+ 
+DESCARGAR EXCEL DEL SERVIDOR DE PRISMA 
+Para ello debemos introducir la ruta de descarga en el navegador. 
+La ruta es la siguiente: 
+http:// Nombre
+http:// Nombre
+http:// Nombre
+http:// Nombre del servidor/Captor3 /Uti
+del servidor/Captor3 /Uti
+del servidor/Captor3 /Uti
+del servidor/Captor3 /Utils /SisteplantImport.xls
+ls /SisteplantImport.xls
+ls /SisteplantImport.xls
+ls /SisteplantImport.xls 
+(En la ruta real debemos escribir el nombre real del servidor y el nombre real de la 
+aplicación) 
+ 
+Una vez escrita la ruta, se nos descargará el fichero Excel. 
+ 
+ 
+ABRIR Y CONECTAR LA EXCEL A PRISMA 
+- 
+De ser necesario, habrá que “habilitar contenido
+habilitar contenido
+habilitar contenido
+habilitar contenido”. 
+ 
+- 
+Nos dirigimos a la pestaña de complementos
+complementos
+complementos
+complementos. 
+ 
+- 
+Una vez estemos en la sección de complementos, debemos acceder a 
+“Connection
+Connection
+Connection
+Connection”.

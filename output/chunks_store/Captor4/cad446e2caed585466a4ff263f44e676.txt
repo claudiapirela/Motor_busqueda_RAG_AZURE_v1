@@ -1,0 +1,40 @@
+DOC_ID: 648e47883afd52b11154
+REL_PATH: Captor4/C_TKG Tracking de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TKG Tracking de planta.pdf
+PAGE: 40
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: cad446e2caed585466a4ff263f44e676
+
+---
+39 
+ 
+- 
+Cantidad previa turno:
+Cantidad previa turno:
+Cantidad previa turno:
+Cantidad previa turno: Muestra la cantidad del tipo de calidad de la OF/Fase en 
+todo el turno antes de la edición. Se muestra como referencia (sólo con reporte 
+parcial). 
+- 
+Cantidad turno:
+Cantidad turno:
+Cantidad turno:
+Cantidad turno: Muestra la cantidad del tipo de calidad de la OF/Fase en todo el 
+turno. Se auto calculará según modifiquemos la cantidad del tipo de calidad de la 
+presencia seleccionada (sólo con reporte parcial). 
+- 
+Golpes en periodo:
+Golpes en periodo:
+Golpes en periodo:
+Golpes en periodo: Muestra los golpes relacionados con cantidades automáticas. 
+ 
+ 
+Por otro lado, también es posible editar los modos especiales de los estados de puesto. 
+Al mostrar la historia de estados por los que ha pasado un puesto aparece una columna 
+donde es posible indicar el modo especial. 
+ 
+ 
+Aparece una lista con los modos especiales que son posibles en el puesto. Los registros 
+consecutivos que tienen el mismo modo se asocian a un único registro de modo especial.

@@ -1,0 +1,81 @@
+DOC_ID: ea21fcc7c242fc866e7c
+REL_PATH: Prisma4/P4_INTEGRACION DIRECTORIO ACTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_INTEGRACION DIRECTORIO ACTIVO.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 81563d4b27c081a8f06303b62f45a76c
+
+---
+3 
+ 
+INSTALACION Y CONFIGURACION 
+Para instalar la aplicación es necesario ejecutar el setup correspondiente. El programa 
+se instalará en el directorio seleccionado (por defecto %prog
+%prog
+%prog
+%program files%
+am files%
+am files%
+am files%\Sisteplant
+Sisteplant
+Sisteplant
+Sisteplant\AD 
+AD 
+AD 
+AD 
+User Inte
+User Inte
+User Inte
+User Integration
+gration
+gration
+gration\). 
+Antes de ejecutar la aplicación hay que configurar el archivo Sisteplant.
+Sisteplant.
+Sisteplant.
+Sisteplant. Utils.
+Utils.
+Utils.
+Utils. 
+ADUserIntegration
+ADUserIntegration
+ADUserIntegration
+ADUserIntegrationLauncher.exe.config
+Launcher.exe.config
+Launcher.exe.config
+Launcher.exe.config con un editor de texto. 
+Los parámetros que habría que configurar serían: 
+Dentro del tag AppSettings: 
+• LogFile
+LogFile
+LogFile
+LogFile: Ubicación del fichero de traceo (que se activará en el tag 
+system.diagnostics) 
+• User
+User
+User
+User: Usuario de la aplicación con el que se van a realizar las operaciones de 
+consulta / borrado. Este usuario debe existir en todas las compañías a integrar 
+previamente a la integración. En el caso de que se utilice login integrado en 
+Windows (windowsIntegratedLogin=true del fichero web.config) es necesario 
+que el usuario con el que se ejecute la aplicación esté previamente dado de alta 
+en todas las compañías que se desee integrar. 
+• WebAppUrl
+WebAppUrl
+WebAppUrl
+WebAppUrl: Es la URL (local o remota) donde se encuentra publicada la 
+aplicación Prisma. 
+• ADUrl
+ADUrl
+ADUrl
+ADUrl: Consulta LDAP de donde se obtendrán los grupos a integrar. Es 
+conveniente que sea los más restrictiva posible. La ruta debe apuntar a la unidad 
+organizativa más alta donde podamos obtener todos los grupos a integrar. Esta 
+consulta deberá personalizarse para cada directorio activo. 
+• Notification
+Notification
+Notification
+Notification: Email (o conjunto de emails separados por comas) donde se 
+enviarán las notificaciones de error

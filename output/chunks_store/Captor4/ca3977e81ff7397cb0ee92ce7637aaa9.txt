@@ -1,0 +1,77 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 91
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ca3977e81ff7397cb0ee92ce7637aaa9
+
+---
+90 
+ 
+podrían perderse si se edita el marcaje. A pesar de esto, se permite la edición de ese 
+resultado. 
+En caso de editar un marcaje con reportes manuales de cantidades asociados y guardar 
+los cambios, como se ha comentado, se perderán los reportes manuales asignados a ese 
+marcaje y se mostrará un diálogo con todos los reportes perdidos. 
+En esta nueva ventana, nos aparecerá, además del puesto asociado, la siguiente 
+información: 
+- 
+Desde
+Desde
+Desde
+Desde: Indica la menor fecha de inicio en la que se hayan realizado reportes 
+manuales en el puesto asociado. 
+- 
+Hasta
+Hasta
+Hasta
+Hasta: : : : Indica la mayor fecha de inicio en la que se hayan realizado reportes 
+manuales en el puesto asociado. 
+- 
+Fecha reporte
+Fecha reporte
+Fecha reporte
+Fecha reporte: : : : Fecha en la que se realizó el reporte manual. 
+- 
+Fecha de imputación
+Fecha de imputación
+Fecha de imputación
+Fecha de imputación: : : : Fecha en la que se imputó el reporte manual de cantidades. 
+- 
+Turno
+Turno
+Turno
+Turno: : : : Turno en el que se dio el reporte. 
+- 
+Orden reporte
+Orden reporte
+Orden reporte
+Orden reporte: : : : Orden sobre la que se realizó el reporte. 
+- 
+Fase reporte
+Fase reporte
+Fase reporte
+Fase reporte: : : : Fase de la orden sobre la que se realizó el reporte. 
+- 
+Nueva 
+Nueva 
+Nueva 
+Nueva OF
+OF
+OF
+OF/Fase
+/Fase
+/Fase
+/Fase: : : : Indica la OF/Fase a la que se asignará el reporte para que no 
+permanezca perdido. Este campo muestra las OF/Fases presentes actualmente 
+en turno del reporte. Si existe sólo una, se sugiere automáticamente; en caso 
+contrario, se cargan en el combo todas las presentes para su selección manual. 
+Al pulsar el botón Aceptar, se reasignarán los reportes perdidos a una nueva fase que 
+está presente en su turno, por lo que ya no estarán perdidos. Si todos han sido 
+reasignados, se mostrará un diálogo indicando que la grabación se ha realizado 
+correctamente y, al pulsar el botón Aceptar de la nueva ventana que aparece, se cierra el 
+diálogo de reasignación y vuelve a la edición de históricos de órdenes. Se mantiene el 
+puesto y la fecha para poder cargar los marcajes y poder ver los resultados. 
+En caso de que algún reporte perdido no sea reasignado, se

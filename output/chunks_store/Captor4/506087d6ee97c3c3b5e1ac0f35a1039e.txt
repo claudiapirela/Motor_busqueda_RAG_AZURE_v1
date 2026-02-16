@@ -1,0 +1,54 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 93
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 506087d6ee97c3c3b5e1ac0f35a1039e
+
+---
+92 
+ 
+ 
+- 
+Aceptar
+Aceptar
+Aceptar
+Aceptar: : : : Al pulsar el botón aceptar reasignaremos los reportes perdidos a una 
+nueva fase que está presente en su turno por lo que ya no estarán perdidos. Si 
+todos han sido reasignados se mostrará un diálogo indicando que la grabación se 
+ha realizado correctamente y al confirmar (pulsar botón aceptar) se cierra el 
+diálogo de reasignación y vuelve a la edición de históricos de órdenes. 
+ 
+En caso de que algún reporte perdido no sea reasignado se mostrará un aviso de que 
+todos no han sido reasignados preguntando si se desea continuar. Si aceptamos los que 
+hayan sido reasignados se guardarán y el resto permanecerán perdidos. Si cancelamos 
+volveremos al diálogo de reasignación. 
+- 
+Cancelar
+Cancelar
+Cancelar
+Cancelar: : : : Cierra el diálogo de reasignación y vuelve al de edición. 
+ 
+HISTORICO DE CANTIDADES 
+Este submenú permite acceder a la realización de modificaciones sobre las cantidades 
+que se hayan generado en un puesto y una OF/Fase determinados, sobre una referencia 
+dada y en un turno concreto. 
+Accedemos a una primera pestaña en la que debemos indicar, obligatoriamente, un 
+Puesto y una Fecha concretos y, opcionalmente, un Turno. La selección de puesto se 
+puede realizar de forma tradicional o mediante el botón de búsqueda jerarquizada. En 
+caso de no indicar ningún turno, aparecerían, en el grid inferior, todos los turnos 
+asociados a ese puesto y fecha. 
+Para poder realizar las modificaciones pertinentes, debemos seleccionar una de las filas 
+del grid de resultados y pulsar en el botón Editar de la parte inferior, tras lo cual se nos 
+habilitará la pestaña Resultado de cantidades sobre la que podremos realizar las 
+modificaciones. 
+En esta pestaña, nos aparecerá una línea por cada tipo de calidad que hayamos definido 
+previamente en la modelización acompañado de la cantidad fabricada de cada tipo. 
+Tal y como aparece en la imagen superior, únicamente podrán realizarse modificaciones 
+sobre las cantidades correspondientes a los tipos de calidad cuya fórmula no dependa de 
+ninguna otra. Así, por ejemplo, si en la fórmula del tipo Buenas se ha especificado, tal y 
+como corresponde al ejemplo de la imagen superior, BUENAS = TOTALES – MALAS, 
+únicamente podremos modificar las cantidades de los tipos de calidad TOTALES y MALAS, 
+ya que estas modificaciones influirán automáticamente en la cantidad del tipo BUENAS.

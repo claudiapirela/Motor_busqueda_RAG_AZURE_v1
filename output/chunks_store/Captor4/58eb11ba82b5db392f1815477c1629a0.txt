@@ -1,0 +1,48 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 82
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 58eb11ba82b5db392f1815477c1629a0
+
+---
+81 
+ 
+Los tipos de variables a utilizar son los siguientes: 
+- 
+Variables KPI
+Variables KPI
+Variables KPI
+Variables KPI: : : : Variables calculadas por código del servidor. Admiten parámetros 
+entre paréntesis junto al nombre de la variable. 
+- 
+Grupos de OEE
+Grupos de OEE
+Grupos de OEE
+Grupos de OEE: Variables que cuantifican el tiempo acumulado de un grupo de 
+marcajes incluido en cierto grupo de OEE. No admiten parámetros. 
+- 
+Otros indicadores
+Otros indicadores
+Otros indicadores
+Otros indicadores: Se permite hacer referencia a otros indicadores para facilitar 
+la introducción y legibilidad de las fórmulas. No admiten parámetros. 
+ 
+Además, deberemos indicar el Tipo de dato del indicador para facilitar el establecimiento 
+de formato por defecto en la monitorización. Los KPIs pueden reflejarse en porcentaje, 
+números enteros, números decimales o en formato de tiempo de duración. 
+Disponemos también del check Es indicador de OEE, que permite indicar que el indicador 
+sea calculado en las peticiones que se hagan a través de la antigua interfaz de cálculo del 
+OEE. 
+Adicionalmente, disponemos en la parte inferior de un cuadro de ayuda que nos puede 
+servir de utilidad a la hora de introducir las fórmulas. Para más información, consultar el 
+manual de Indicadores de Rendimiento. 
+La pestaña Indicadores Padre muestra un grid con la lista de los códigos de indicadores 
+que hacen referencia al indicador en sus fórmulas. 
+ 
+ 
+EVENTOS SOBRE INDICADORES 
+Este maestro permite gestionar toda la información relacioanda con eventos sobre 
+indicadores de rendimiento.

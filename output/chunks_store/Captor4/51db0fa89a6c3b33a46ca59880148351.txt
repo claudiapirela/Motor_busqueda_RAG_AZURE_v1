@@ -1,0 +1,23 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 73
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 51db0fa89a6c3b33a46ca59880148351
+
+---
+08/10/2021 
+ 
+ 
+ 
+72 
+ 
+ANEXO III: GENERAL PROPERTIES (WORKPLACE PHASES KPIS) 
+Listado de properties que se pueden seleccionar en el objeto WorkplaceListProperty. 
+Dicha información con la que vamos a trabajar esta referenciada a los campos guardados 
+en BBDD para dichos “Maestros”: 
+ 
+ 
+CAMPOS EN EL MAESTRO DE REFERENCIAS

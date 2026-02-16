@@ -1,0 +1,43 @@
+DOC_ID: 2155d20c8e4479ae553d
+REL_PATH: Captor4/C_Colas de Trabajo.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Colas de Trabajo.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e4462ccb0a3a2b338de97b83576e95ad
+
+---
+11 
+ 
+REFERENCIAS FASE 
+ 
+- 
+ La OF/Fase se asigna a la Cola 4. 
+- 
+La Cola 4 tiene 2 puestos (3509 y 29) que dan servicio a los clientes (OFs). 
+- 
+El tiempo de ciclo para una misma OF/Fase puede ser diferente en un puesto que 
+otro. 
+ 
+En caso de que dependiendo de en qué puesto se fabrique una fase de la referencia los 
+tiempos puedan variar, como en el siguiente ejemplo, es necesario definir estos datos 
+desde la pestaña Datos de Fabricación (Producción): 
+- 
+Puesto: puesto para el que van a establecer los tiempos de producción. 
+- 
+Duración estándar 
+- 
+Duración preparación 
+- 
+Producción estándar media 
+- 
+Afinidad productiva
+Afinidad productiva
+Afinidad productiva
+Afinidad productiva: Campo de texto en el que se puede indicar una afinidad 
+productiva. A la hora de ir a asignar una fase a un puesto, será un criterio más de 
+priorización de una cola para intentar minimizar los cambios entre afinidades 
+productivas. 
+ 
+“Hacer seguidas/Juntar” referencias para optimizar los tiempos de cambio.

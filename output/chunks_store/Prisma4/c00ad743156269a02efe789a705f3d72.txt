@@ -1,0 +1,21 @@
+DOC_ID: 91480480b0baffad80ce
+REL_PATH: Prisma4/P4_Manual Prisma Mobile para V14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_Manual Prisma Mobile para V14.pdf
+PAGE: 42
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c00ad743156269a02efe789a705f3d72
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+42 
+ 
+ 
+ 
+Pantalla de selección de Solicitudes pendientes 
+Se presentarán los resultados de la consulta y por pulsación en cada solicitud, se permitirá 
+la aprobación de la OT o el rechazo. 
+º

@@ -1,0 +1,75 @@
+DOC_ID: 9c4cf28154f99304519c
+REL_PATH: Captor4/C_SDK SDK Sisteplant development kit.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SDK SDK Sisteplant development kit.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a7c6d1d220d8efc29dab6ca6497b91f3
+
+---
+2 
+ 
+INTRODUCCION Y CONSEJOS PREVIOS / MANUAL DE BUENAS 
+PRÁCTICAS 
+Un “Software 
+oftware 
+oftware 
+oftware Development 
+evelopment 
+evelopment 
+evelopment Kitititit” (SDK) es generalmente un conjunto de herramientas de 
+desarrollo que le permite a un programador crear aplicaciones para un sistema concreto, 
+por ejemplo ciertos paquetes de software, frameworks, plataformas de hardware, 
+ordenadores, videoconsolas, sistemas operativos, etc.” 
+En el caso que nos incumbe, las herramientas avanzadas consisten en un kit de desarrollo 
+(Sisteplant SDK) que nos permiten modificar el comportamiento o la apariencia de la 
+aplicación Captor. 
+Dado que los cambios pueden implicar no solo modificaciones a nivel de apariencia, sino 
+que pueden modificar datos y el comportamiento de la aplicación, a continuación, 
+procedemos a recomendar unas prácticas que nos asegurarán que la perdida de datos o 
+elementos cruciales para nuestra aplicación. 
+En este punto podemos elegir entre una serie de diferentes acciones a realizar en función 
+de nuestras posibilidades. 
+- 
+Rep
+Rep
+Rep
+Replicar el entorno en una Máquina Virtual
+licar el entorno en una Máquina Virtual
+licar el entorno en una Máquina Virtual
+licar el entorno en una Máquina Virtual: Prepararemos una máquina virtual 
+con los recursos que precisa Captor. Aparte de esto, necesitaremos un gestor de 
+base de datos. 
+- 
+Replicar el entorno en otro equipo
+Replicar el entorno en otro equipo
+Replicar el entorno en otro equipo
+Replicar el entorno en otro equipo: De igual manera que en el anterior sólo que 
+en un equipo físico. 
+- 
+Replicar el sitio Web y la base de datos en el mismo servidor
+Replicar el sitio Web y la base de datos en el mismo servidor
+Replicar el sitio Web y la base de datos en el mismo servidor
+Replicar el sitio Web y la base de datos en el mismo servidor: En el caso de no 
+disponer de ninguna de las dos opciones anteriores. En este caso es muy 
+recomendable modificar el logo de la pantalla principal como veremos más 
+adelante. 
+- 
+Realiza
+Realiza
+Realiza
+Realizar un Back
+r un Back
+r un Back
+r un BackUp Completo de la aplicación 
+p Completo de la aplicación 
+p Completo de la aplicación 
+p Completo de la aplicación antes de realizar algún cambio. 
+- 
+Realizar la copia de justo los archivos a modificar
+Realizar la copia de justo los archivos a modificar
+Realizar la copia de justo los archivos a modificar
+Realizar la copia de justo los archivos a modificar. 
+ 
+En cualquiera de estos casos se dispone en el Departamento

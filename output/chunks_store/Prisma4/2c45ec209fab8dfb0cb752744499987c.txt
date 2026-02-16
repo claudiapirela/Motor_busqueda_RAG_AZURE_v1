@@ -1,0 +1,52 @@
+DOC_ID: cac37102d75d4daee42d
+REL_PATH: Prisma4/P4_VENTAS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_VENTAS.pdf
+PAGE: 16
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2c45ec209fab8dfb0cb752744499987c
+
+---
+15 
+ 
+EXPLOTACION 
+FACTURAS DE VENTA 
+Desde este proceso que permite crear facturas de venta y/o modificar las generadas 
+automáticamente desde contratos y órdenes de trabajo. Independientemente de su 
+origen (y al contrario que las facturas de compras), las facturas y sus líneas son 
+modificables siempre (mientras su estado lo permita). 
+ 
+Las facturas (y sus líneas) pueden tener los siguientes orígenes: 
+- 
+Manual
+Manual
+Manual
+Manual: Posibilidad de crear manualmente una factura de ventas contra un contrato 
+de ventas. 
+- 
+Proceso Externo
+Proceso Externo
+Proceso Externo
+Proceso Externo 
+- 
+Generada desde contrato
+Generada desde contrato
+Generada desde contrato
+Generada desde contrato 
+ 
+Como parámetros de entrada se introducen la fecha de factura y la fecha hasta de las OTs 
+que se quieren facturar. 
+ 
+ 
+Pinchando el botón de Generar Facturas de Ventas, se generan las facturas 
+correspondientes a los parámetros de entrada introducidos. 
+- 
+Generada desde OTs
+Generada desde OTs
+Generada desde OTs
+Generada desde OTs: Como parámetros de entrada se introducen la fecha de factura 
+y la fecha hasta de las OTs que se quieren facturar. 
+ 
+También existe la posibilidad de filtrar las OTs. Esto no permite seleccionar aquellas OTs 
+de un cliente en concreto.

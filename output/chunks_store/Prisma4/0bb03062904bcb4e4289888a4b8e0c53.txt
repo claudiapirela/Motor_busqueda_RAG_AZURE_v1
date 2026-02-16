@@ -1,0 +1,36 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 17
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0bb03062904bcb4e4289888a4b8e0c53
+
+---
+16 
+ 
+Lanzamiento de procesos en segundo plano 
+También se permite lanzar en segundo plano procesos largos en una ventana en 
+segundo plano. Ahora se podrá seguir utilizando Prisma mientras estos procesos se 
+ejecutan sin que nos afecte para nada. Esta opción se ha incluido en los procesos de 
+generación de tareas, lanzamiento de planificación y en recálculo de importe de mano 
+de obra. 
+Para que se active esta opción habrá que incluir en el fichero xui de dichos procesos en 
+la línea del form la siguiente propiedad. 
+canLaunchBackgroundProcesses=" true " 
+También habrá que activar un check de lanzamiento de proceso en segundo plano en la 
+ventana de programas. 
+ 
+ 
+Cuando se lance el proceso en segundo plano, saltará un aviso de que se está realizando 
+en segundo plano. 
+ 
+Cada vez que en Prisma se navega de un programa a otro o cuando se llama al 
+webservice SessionService para mantener viva la sesión (se hace cada 50 segundos) se 
+consultará a ver si ha finalizado algún proceso en segundo plano. Si es así se mostrará el 
+mensaje. 
+ 
+Hay que tener en cuenta que si hay más de una persona conectada con el mismo 
+usuario el mensaje puede que le aparezca a una persona distinta a la que lanzó el 
+proceso.

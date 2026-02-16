@@ -1,0 +1,103 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 34
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 24efedd0371feb65aa8044baf0990b52
+
+---
+33 
+ 
+closedQuantity 
+plannedQuantity 
+endDate 
+startDate 
+standardProdRate 
+standardProdDuratio
+n 
+preparationDuration 
+Campo 
+Cantidad de 
+cierre 
+Cantidad 
+planificada 
+Fecha fin 
+Fecha inicio 
+Producción 
+estándar 
+media 
+Duración 
+estándar 
+(hh:mm) 
+Duración 
+preparación 
+(hh:mm) 
+FieldName 
+Decimal 
+Decimal 
+DateTime 
+DateTime 
+Decimal 
+int 
+int 
+TD 
+13 
+13 
+ 
+ 
+13 
+10 
+10 
+Length 
+3 
+3 
+ 
+ 
+3 
+ 
+ 
+Precision 
+ 
+ 
+ 
+ 
+1 
+1 
+ 
+Required 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PK 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+ManufacturingPhase 
+Tabla destino 
+ 
+Si viene vacío, rellenar con la 
+cantidad planificada de la OF; 
+multiplicar por factor de fase 
+Fecha necesaria para el Gantt 
+de OFs 
+Fecha necesaria para el Gantt 
+de OFs 
+Piezas a realizar en el tiempo 
+estándar 
+Obligatorio; si viene vacío, 
+introducir 
+3600 
+segundoss 
+(prod estándar; tendrán que 
+pasar piezas hora) 
+Puede venir vacío 
+Forma de carga

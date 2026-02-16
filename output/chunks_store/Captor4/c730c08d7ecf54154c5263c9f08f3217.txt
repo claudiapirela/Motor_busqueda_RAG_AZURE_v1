@@ -1,0 +1,58 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c730c08d7ecf54154c5263c9f08f3217
+
+---
+2 
+ 
+INTRODUCCION 
+Permitirá llevar una trazabilidad de las referencias fabricadas con una codificación de 
+lotes que será parametrizable por el usuario. Igualmente permitirá saber en todo 
+momento donde se encuentran los lotes de MP (materias primas), SE (semi elaborados), 
+PT (producto terminado) y la cantidad que se dispone de cada uno de ellos. 
+ 
+MODELIZACION 
+PROVEEDORES 
+ 
+ 
+- 
+Proveedor
+Proveedor
+Proveedor
+Proveedor: Código y denominación del proveedor. 
+- 
+Contacto técni
+Contacto técni
+Contacto técni
+Contacto técnico
+co
+co
+co: Información para contactar con el técnico del proveedor. 
+- 
+Contacto Administración
+Contacto Administración
+Contacto Administración
+Contacto Administración: Información para contactar con el administrativo del 
+proveedor. 
+- 
+URL
+URL
+URL
+URL: dirección web del proveedor. 
+ 
+En la pestaña de “Delegaciones” se podrán añadir diferentes delegaciones de un mismo 
+proveedor, indicando información sobre su localización y CIF de empresa. 
+ 
+ 
+ALMACENES 
+En este maestro se dará de alta los almacenes tanto de Materia Prima, Producto 
+Semielaborado o Producto Terminado. 
+ 
+ 
+Existe la opción de crear un almacén que está en el proveedor, activando el check y 
+asociándolo al código.

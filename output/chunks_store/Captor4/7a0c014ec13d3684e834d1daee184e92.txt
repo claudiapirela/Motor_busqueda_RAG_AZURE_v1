@@ -1,0 +1,50 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 42
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7a0c014ec13d3684e834d1daee184e92
+
+---
+08/10/2021 
+ 
+ 
+ 
+41 
+ 
+En modo diseño solo se verá un dibujo genérico; los datos reales se pueden ver en modo 
+visualización. 
+El menú de configuración se divide en dos partes. En la parte izquierda, dispondremos de 
+la configuración en si con los parámetros habituales. Por otro lado, en la derecha, 
+aparecerá las opciones de visualización (mostrar todos los elementos o un número 
+concreto): 
+ 
+El campo Chart Type, incorpora un combo de selección que dispone de las siguientes 
+opciones de gráficos: 
+- 
+Gráfico de incidencias: Muestra la información de los paros del puesto. 
+- 
+Gráfico de microparos: Muestra la información de microparos del puesto. 
+- 
+Gráfico de OEE: Muestra información del KPI OEE para el puesto. 
+- 
+Gráfico de tiempos productivos: Muestra la información de los tiempos 
+productivos del puesto. 
+- 
+Gráfico de cantidades: Muestra la información de las cantidades producidas en el 
+puesto. 
+La combinación de Parámetros que disponemos en la parte izquierda: 
+- 
+Dimension: Permite seleccionar entre “By time” y “By number” y con ello se 
+selecciona las unidades en los gráficos. 
+- 
+Refresh Interval (minutes): Refresco de los gráficos. 
+- 
+From date/To date: Permiten establecer un rango de fechas del que se mostrará 
+el ratio indicado en el campo Property (ver Anexo: Fechas). 
+- 
+Time Range Resolution: Permite seleccionar entre “from min to max” y viceversa. 
+- 
+Shifts: Permite seleccionar el turno a visualizar.

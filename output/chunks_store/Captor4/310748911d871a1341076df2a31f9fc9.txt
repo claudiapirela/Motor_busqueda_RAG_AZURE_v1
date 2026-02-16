@@ -1,0 +1,35 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 50
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 310748911d871a1341076df2a31f9fc9
+
+---
+49 
+ 
+ 
+ 
+Cada columna del gráfico superior se corresponderá con un puesto, que podrá ser 
+seleccionado haciendo clic en cualquier parte de dicha columna. Automáticamente los 
+dos gráficos inferiores pasarán a ofrecer información relativa a ese puesto 
+exclusivamente. Para volver de nuevo a la situación en la que estos gráficos muestran 
+datos acumulados de todos los puestos, habrá que deseleccionar la columna del puesto 
+en el gráfico superior haciendo clic de nuevo en cualquier parte de su área. 
+Cuando se selecciona un puesto en el gráfico superior, se habilitará el botón Detalle. Este 
+botón permitirá abrir la ventana de detalle de análisis de turno para el puesto, rangos 
+horarios y turnos seleccionados en este gráfico. 
+ 
+DETALLE DE LOS ANÁLISIS GRÁFICO DE TURNO 
+Como hemos explicado en los apartados anteriores el análisis de gráfico por turno, cuenta 
+en cada una de sus opciones con el botón Detalle. La ventana de detalle de análisis de 
+turno muestra el conjunto de registros de marcaje para el puesto seleccionado en el 
+gráfico de análisis de turno desde el que se lance esta ventana. También se aplicarán 
+como filtros para estos marcajes los rangos horarios y turnos seleccionados para el 
+gráfico. 
+Adicionalmente, también permite ver para cada marcaje los operarios y fases que han 
+intervenido. 
+Se accede pulsando el botón Detalle, que aparece en los análisis gráficos de turno 
+explicados anteriormente.

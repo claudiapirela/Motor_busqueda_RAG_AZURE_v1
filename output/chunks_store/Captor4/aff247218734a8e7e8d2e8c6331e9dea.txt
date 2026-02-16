@@ -1,0 +1,67 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 71
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: aff247218734a8e7e8d2e8c6331e9dea
+
+---
+70 
+ 
+ORDENES 
+En términos generales, una orden va asociada a un pedido en el que se incluye la 
+referencia, la cantidad y el tiempo de fabricación. Dependiendo de la empresa, este 
+concepto puede adoptar varias nomenclaturas. 
+Aunque esta información se suele importan de los ERP, podemos modelizar órdenes de 
+trabajo mediante Captor. Para ello, debemos introducir, obligatoriamente, un código y 
+una denominación por cada orden, asignar una referencia, establecer la duración 
+estándar que tendrá la orden y asignarle un estado, el cual podrá ir cambiando en función 
+de la situación en la que dicha orden se encuentre. Además, también disponemos, 
+además de la posibilidad de añadir una descripción de la orden, de los siguientes campos 
+en la primera pestaña de este maestro: 
+- 
+Versión
+Versión
+Versión
+Versión: : : : Versión que se asociará al producto indicado en el campo Referencia. 
+- 
+Can
+Can
+Can
+Cantidad planificada
+tidad planificada
+tidad planificada
+tidad planificada: : : : Número de unidades que se espera fabricar a lo largo de la 
+orden. 
+- 
+Fecha de lanzamiento
+Fecha de lanzamiento
+Fecha de lanzamiento
+Fecha de lanzamiento: Fecha en la que se debe lanzar la orden para fabricarla. 
+- 
+Fecha requerida
+Fecha requerida
+Fecha requerida
+Fecha requerida: : : : Fecha en la que se necesita que la orden esté finalizada. 
+- 
+Fecha inicio
+Fecha inicio
+Fecha inicio
+Fecha inicio: : : : Fecha en la que se estima que la orden debe iniciarse. 
+- 
+Fecha fin
+Fecha fin
+Fecha fin
+Fecha fin: : : : Fecha en la que se estima que debe terminar la orden. 
+- 
+Fecha inicio real
+Fecha inicio real
+Fecha inicio real
+Fecha inicio real: : : : Fecha en la que la orden se inicia realmente. 
+- 
+Fecha fin real
+Fecha fin real
+Fecha fin real
+Fecha fin real: : : : Fecha en la que la orden termina realmente.

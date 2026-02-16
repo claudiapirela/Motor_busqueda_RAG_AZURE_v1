@@ -1,0 +1,64 @@
+DOC_ID: 8530c5020b9dbaed5f40
+REL_PATH: Captor4/C_AQL Calidad. Muestreo por atributos AQL.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AQL Calidad. Muestreo por atributos AQL.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 4cd1c5aeff9ab2d5c1cfcb9fa50a2427
+
+---
+11 
+ 
+Esta tabla muestra la información relativa al muestreo seleccionado: 
+- 
+Inicio Muestreo Actual
+Inicio Muestreo Actual
+Inicio Muestreo Actual
+Inicio Muestreo Actual: Fecha / Hora del inicio del muestreo. 
+- 
+N.º Muestreos Pendientes
+º Muestreos Pendientes
+º Muestreos Pendientes
+º Muestreos Pendientes: número de sondeos pendientes del mismo tipo para el 
+mismo puesto, OF y Fase que se encuentran abiertos (Incluyendo el sondeo 
+seleccionado). 
+- 
+Elementos Que Muestrear
+Elementos Que Muestrear
+Elementos Que Muestrear
+Elementos Que Muestrear: Cantidad de elementos a muestrear. 
+- 
+Proc. Control Muestreo
+Proc. Control Muestreo
+Proc. Control Muestreo
+Proc. Control Muestreo: Nombre del procedimiento de control de muestreo, tal y 
+como está puesto en la descripción de la modelización. 
+- 
+Lotes fabricados asociados al muestreo
+Lotes fabricados asociados al muestreo
+Lotes fabricados asociados al muestreo
+Lotes fabricados asociados al muestreo: Los lotes fabricados desde que se inició el 
+lote de sondeo: 
+o Código del Lote 
+o Fecha de Creación del lote 
+o Tamaño de Lote 
+ 
+Un muestreo se puede finalizar de manera manual o automática. Una vez en este punto 
+disponemos de 3 acciones: 
+ 
+ 
+Finalizar Muestreo: Finaliza el muestreo. 
+- 
+Cierre manual
+Cierre manual
+Cierre manual
+Cierre manual: Al pulsar el botón pueden ocurrir dos cosas: 
+o Que los defectos registrados hasta el momento exijan la realización de un 
+nuevo muestreo (según la configuración del muestreo). En este caso se 
+pregunta al usuario si se quiere iniciar el nuevo muestreo. Si el usuario 
+responde que sí, se cerrará el muestreo actual y se iniciará uno nuevo. 
+o Que los resultados del muestreo sean concluyentes, y se pueda cerrar el 
+muestreo. En este caso, se realiza una pregunta de confirmación al usuario 
+antes de proceder al cierre del muestreo (un muestreo cerrado no se puede 
+reabrir).

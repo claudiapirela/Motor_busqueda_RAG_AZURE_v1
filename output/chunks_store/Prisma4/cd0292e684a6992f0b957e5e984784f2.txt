@@ -1,0 +1,46 @@
+DOC_ID: bbb723881d42c9cad827
+REL_PATH: Prisma4/P4_GESTION DE STOCKS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE STOCKS.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: cd0292e684a6992f0b957e5e984784f2
+
+---
+4 
+ 
+PUESTA EN MARCHA DEL MODULO 
+El factor más importante para tener en cuenta a la hora de informatizar el almacén es el 
+esfuerzo inicial de organización e introducción de datos, (puede que el almacén esté 
+correctamente estructurado y únicamente falte la informatización). En todo caso, dicha 
+fase de introducción de datos en la aplicación puede llegar a ser penosa, ya que, 
+normalmente, el número de referencias que hay que dar de alta en el ordenador es 
+importante. En otros casos, el almacén ya está codificado e informatizado de alguna 
+manera, y puede ser posible un traspaso masivo de los datos básicos (a través de las 
+herramientas de importación de Prisma). Partiendo de la situación más desfavorable, 
+que sería la de aquella empresa que ni siquiera posee un listado de referencias de 
+almacén codificado, los pasos a seguir para la introducción de datos a la base de datos 
+serían los siguientes: 
+- 
+Establecer un criterio de codificación para todos los materiales/artículos; agruparlos 
+por familias y asignarles un precio. Efectivamente, el Código, Denominación, Familia 
+y Precio Standard son los únicos datos obligatorios para dar de alta un 
+Material/Artículo. En cuanto a la codificación, hay que observar que, estando 
+basado el acceso a cualquier material en la denominación, no es tan crítico el hecho 
+de tener una buena lógica de códigos, siendo quizá más importante una "política de 
+denominaciones homogénea"; (por ejemplo, que todos los rodamientos tengan la 
+palabra Rodamiento en su denominación y no algunos "Rod.", otros "Rodam."…). 
+- 
+Ordenar físicamente el Almacén, situando cada referencia en su Estante 
+correspondiente y haciendo un recuento de estas. Esta ubicación se realiza en el 
+GMAO mediante un movimiento de "Ajuste +" por cada material en el que los datos 
+a introducir serán el Almacén (previamente codificado), Estante, Cantidad y Precio. 
+- 
+Para aquellas empresas que no posean el módulo de Correctivo o que poseyéndolo 
+deciden comenzar el proyecto por el módulo de Stocks, tendrán que disponer de 
+una mínima estructura de Activos a la que asignar la salida. Una Salida siempre se 
+carga a un Activo bien directamente o a través de una Orden de Trabajo. 
+Llegados a este punto, la base de datos está preparada para cualquier movimiento 
+que se produzca en el Almacén (Salidas, Ajustes, Transferencias) y para hacer una 
+valoración de este.

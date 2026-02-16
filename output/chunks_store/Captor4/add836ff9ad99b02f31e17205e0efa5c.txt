@@ -1,0 +1,90 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 17
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: add836ff9ad99b02f31e17205e0efa5c
+
+---
+16 
+ 
+IMPORTACIÓN MEDIANTE TRES FICHEROS 
+El servicio Sisteplant Importer monitorizará un directorio definido en el servidor de 
+CaptoR, de modo que, cuando se creen los ficheros, cuyos nombres deben acoplarse al 
+patrón, se lanzará al proceso de importación. Una vez importados los ficheros, se 
+copiarán los errores al directorio de errores y el fichero original a un directorio de copias. 
+El servicio introducirá la información obtenida del ERP en las siguientes tablas de Captor: 
+- 
+ManufacturingFamily (Familia)
+ManufacturingFamily (Familia)
+ManufacturingFamily (Familia)
+ManufacturingFamily (Familia) 
+- 
+ManufacturingReference (Re
+ManufacturingReference (Re
+ManufacturingReference (Re
+ManufacturingReference (Referencia)
+ferencia)
+ferencia)
+ferencia) 
+- 
+ManufacturingOrder (OF)
+ManufacturingOrder (OF)
+ManufacturingOrder (OF)
+ManufacturingOrder (OF) 
+- 
+ManufacturingPhase (Fases)
+ManufacturingPhase (Fases)
+ManufacturingPhase (Fases)
+ManufacturingPhase (Fases) 
+ 
+CONFIGURACION DEL SERVICIO DE IMPORTACIÓN 
+A continuación, se detallan ciertos parámetros que se deben tener en cuenta para 
+obtener una correcta importación de datos mediante tres ficheros: 
+- 
+Ruta 
+de 
+instalación 
+del 
+servicio 
+de 
+importación: 
+C:\Archivos 
+de 
+programa\Sisteplant\Sisteplant Importer Service. 
+- 
+Fichero de configuración: C:\Archivos de programa\Sisteplant\Sisteplant 
+Importer Service\Sisteplant.Importer.Service.exe.config. 
+- 
+Nombre de los ficheros de importación: el nombre de los ficheros es 
+parametrizable, aunque se propone darles los nombres “Referencias”, “OFs” y 
+“Fases”. 
+- 
+Carácter separador entre campos del fichero: el carácter separador es 
+parametrizable y se define en el fichero de configuración. 
+- 
+Buzón de generación del fichero de OFs parametrizable en el fichero de 
+configuración: 
+C:\Archivos 
+de 
+programa\Sisteplant\Sisteplant 
+Importer 
+Service\IN. 
+- 
+Buzón de copia del fichero importado parametrizable en el fichero de 
+configuración: 
+C:\Archivos 
+de 
+programa\Sisteplant\Sisteplant 
+Importer 
+Service\OUT. 
+- 
+Buzón de copia del fichero de errores importado parametrizable en el fichero de 
+configuración: 
+C:\Archivos 
+de 
+programa\Sisteplant\Sisteplant 
+Importer 
+Service\Log. Esta ruta contendrá el log de la importación.

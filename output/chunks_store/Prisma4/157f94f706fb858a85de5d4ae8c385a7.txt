@@ -1,0 +1,46 @@
+DOC_ID: abe30f78c48326cec82f
+REL_PATH: Prisma4/P4_EXPLOTACION OT.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 157f94f706fb858a85de5d4ae8c385a7
+
+---
+8 
+ 
+- 
+Pestaña principal: muestra los datos principales y obligatorios en toda Orden de 
+Trabajo: Nº, Descripción resumida, Fecha/Hora de edición, Activo, Estado de la 
+OT, Origen… Botón de imprimir que llama al formulario de impresión de OTs. 
+Mediante este botón agilizamos la impresión de las y evitamos tener que 
+navegar desde el menú para llegar a esa opción. 
+- 
+Otros datos secundarios para la intervención: Gama, Proveedor asignado, 
+Proyecto, Contrato, Plan de seguridad, Lista de artículos a utilizar, Descripción 
+detallada del trabajo u incidencia, Fechas previstas (incluyendo máxima y 
+mínima), Tiempo previsto de intevención… 
+- 
+Solicitudes de trabajo: en el caso de editar una OT que procede de una solicitud 
+(véase punto 2.3) se podrá visualizar en esta pestaña. Es posible que varias 
+solicitudes den lugar a una misma OT (o vincular una OT a distintas solicitudes). 
+- 
+Mano de obra prevista: correspondiente a las horas de mano de obra 
+necesarias. Estas horas pueden estar imputadas a una persona (operario) u 
+oficio (caso de proveedores o de no asignarse el trabajo de modo personal). 
+- 
+Artículos previstos: permite la previsión y reserva de artículos para la OT. 
+- 
+Otras previsiones: cargos (costes con implicación de mano de obra y material), 
+materiales externos (no procedentes del almacén, es decir, comprados para su 
+utilización directa en la OT), herramientas… 
+- 
+Otras pestañas: permisos, riesgos, acciones prev., competencias necesarias. 
+- 
+Textos: En esta pestaña se reflejarán las observaciones anotadas por los 
+operarios en la intervención 
+- 
+Documentos: vinculación de documentos previos o resultantes a/de la ejecución 
+del trabajo. Si se desea su visualización desde cualquier equipo deberán estar 
+disponibles en un servidor de documentación.

@@ -1,0 +1,23 @@
+DOC_ID: 6e9413329bb8a6340659
+REL_PATH: Captor4/C_TMG Gestión de útiles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TMG Gestión de útiles.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: dcca76ba21264a400210591cc371ede7
+
+---
+6 
+ 
+LAMINAS DE MONITORIZACION PARA UTILES 
+A parte de la sustitución “convencional” de útiles desde el terminal (que se explicará más 
+adelante), también se puede hacer de manera gráfica, pulsando sobre una lámina de 
+monitorización. Para ello, primero habrá que modelizar dicha lámina. 
+ 
+ 
+Dentro de las figuras de “Captor Shapes”, se utilizará “WorkplaceToolPositionObserver”. 
+ 
+ 
+Arrastrando la figura a la lámina, aparecerá una ventana emergente para configurar dicha 
+figura:

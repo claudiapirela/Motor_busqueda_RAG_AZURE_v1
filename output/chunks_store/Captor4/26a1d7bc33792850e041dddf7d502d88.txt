@@ -1,0 +1,70 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 125
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 26a1d7bc33792850e041dddf7d502d88
+
+---
+124 
+ 
+- 
+Rango temporal
+Rango temporal
+Rango temporal
+Rango temporal: Espacio de tiempo para el que se va a lanzar el informe, que se 
+podrá indicar directamente o a través de un rango temporal previamente 
+almacenado en el maestro de rangos temporales (Explicado anteriormente). La 
+fecha desde y hasta del rango temporal vendrá definida por una fórmula que la 
+calculará tomando como referencia el propio momento en que se ejecuta cada 
+lanzamiento. La sintaxis para la definición de estas fórmulas se puede consultar 
+en el plan de pruebas del maestro de rangos temporales. Cuando se seleccione 
+un rango temporal del maestro de rangos temporales, se rellenarán 
+automáticamente los campos Fecha desde y Hasta fecha, aunque se podrá saltar 
+este paso e indicar directamente los valores en estos dos últimos campos. 
+- 
+Destino
+Destino
+Destino
+Destino: Desplegable con las siguientes opciones: 
+o Fichero: el informe generado se almacenará en un fichero dentro de la 
+carpeta de red definida en la ruta indicada para la empresa en el maestro de 
+compañías. 
+o Email: el fichero con el informe generado será incluido como adjunto en un 
+email a las direcciones indicadas en el campo Correos destino. 
+- 
+Formato
+Formato
+Formato
+Formato: Desplegable donde se definirá el formato en el que generará el informe, 
+pudiendo ser Excel (solo datos) o PDF. 
+- 
+Correos destino
+Correos destino
+Correos destino
+Correos destino: : : : Campo habilitado únicamente cuando se haya elegido 
+previamente como opción de destino el envío de email. Se podrá indicar una o 
+varias direcciones de correo electrónico separadas por punto y coma. 
+- 
+Fichero destino
+Fichero destino
+Fichero destino
+Fichero destino: Campo habilitado únicamente cuando se haya elegido 
+previamente como opción de destino la generación de fichero. Este campo de 
+solo lectura mostrará la ruta de red junto con el nombre de fichero que se 
+empleará para almacenar el informe generado. El nombre del fichero resultante 
+será resultado de la concatenación de la denominación del patrón del informe 
+junto con la fecha y hora de la compañía en el momento de la generación del 
+informe. 
+- 
+Periodicidad
+Periodicidad
+Periodicidad
+Periodicidad: Código de la periodicidad para la generación y envío de los informes, 
+seleccionada a partir de las creadas en el maestro de periodicidades (Explicado 
+anteriormente). 
+- 
+Denominación de periodicidad
+Denominación de periodicidad

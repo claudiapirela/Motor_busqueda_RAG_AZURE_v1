@@ -1,0 +1,29 @@
+DOC_ID: d4227abe54f6d0d6a098
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v12.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v12.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 4e7d11e005c1f3ca49e4f3dc8fd62941
+
+---
+13 
+ 
+ 
+ Asignación Desasignación 
+ 
+4.6.3 RUTAS PARA LA REALIZACIÓN DE TRABAJOS 
+Disponible en versión 8 y reléase 12. 
+Cálculo de Rutas en Mis Ots: sólo compatible con Google Maps instalado en el dispositivo. 
+En modalidad gratuita visualiza la ruta según el orden marcado en la lista de órdenes, a 
+partir de la ubicación del dispositivo. 
+Para cálculo de la ruta óptima se requiere estar suscrito a la función de rutas dinámicas 
+de Google (consultar dicha opción con el equipo de Soporte de Sisteplant). 
+ 
+4.7 BÚSQUEDAS DE ACTIVOS 
+Disponible desde versión 8 y en cualquiera de las releases a partir de la 8.2.1 (última de 
+Prisma 3). 
+Mejora para la localización de activos a través de palabras clave en su código y 
+descripción. Esta búsqueda representa en una lista todas las posibles coincidencias como 
+paso previo para la selección del activo. Disponible en cualesquiera de las pantallas que

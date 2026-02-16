@@ -1,0 +1,38 @@
+DOC_ID: 91480480b0baffad80ce
+REL_PATH: Prisma4/P4_Manual Prisma Mobile para V14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_Manual Prisma Mobile para V14.pdf
+PAGE: 31
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 534725159091a9c0a2ba90de3bf9dff7
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+31 
+ 
+ 
+• Marcado como favorito, según indicado en Elementos Favoritos (disponible en 
+offline y online) 
+• Reporte de Medición sobre medidores del Activo 
+• Acceso a Documentación (y subida de documentos a partir de la v11) 
+• Acceso a Características Técnicas (y edición de las mismas) 
+• Registro de Salidas de Artículos de Stock, directo sobre Activos (disponible en offline 
+y online) 
+• Posicionamiento (por georreferencia) del Activo 
+A continuación, se describe con más detalle alguna de estas opciones: 
+5.1.2.1 Marcado de Activo Favorito 
+Se explica con más detalle en el punto Elementos Favoritos. Es una opción que básicamente 
+simplifica las operaciones de filtrado a realizar por un usuario que trabaja habitualmente en 
+un inmueble asociado a un activo, pero no debe tener restricciones de visualización del resto 
+de inmuebles o activos similares. 
+5.1.2.2 Reporte de Mediciones 
+El reporte de mediciones, bien se trate de valores de actividad de instalaciones como de 
+variables de proceso, puede ser generado por distintas vías, con o sin órdenes de trabajo. 
+En este caso se puede generar desde el árbol de activos, y el detalle sobre el registro de 
+mediciones se explicita en el punto Reporte de Mediciones, bien se realice desde el menú 
+principal, desde el árbol de activos o desde una OT. 
+ 
+Punto de menú para el registro de mediciones sobre un activo

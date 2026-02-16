@@ -1,0 +1,41 @@
+DOC_ID: 2f86c58138ad8ce5a6e0
+REL_PATH: Prisma4/P4_GESTION ENERGETICA.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION ENERGETICA.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 073ad901aa700a7f2f10bc1ea63a030b
+
+---
+4 
+ 
+Los datos de cabecera son los siguientes: Código del Contrato de Suministro, 
+Denominación del Contrato, Tipo de Suministro, Proveedor, Intervalo de Fechas del 
+Contrato, Activo Principal. 
+Se tiene en cuenta el medidor asociado a este Activo para el cálculo de la cantidad a 
+aplicar en las factruas de suminitros en base a incrementos de medidor. 
+ 
+Referencia del Contrato 
+Para contratos electricos podemos utilizar este campo para informar el CUPS 
+En la 2ª pestaña se definen los conceptos incluidos en el contrato: 
+ 
+ 
+Para cada Concepto se definen: 
+- 
+Denominación 
+- 
+Tipo de Reparto: 
+o Sin reparto 
+o Factor de Reparto: definido cuando se crean los Criterios de Reparto 
+o Según dato en un campo del activo (ej. superficie) 
+o Según valor en un Medidor del activo (ej. horas de funcionamiento) 
+- 
+Tipo de Medidor: en caso de que el Tipo de Reparto sea en base al incremento 
+de un medidor. Los Activos incluidos en el Criterio de Reparto tienen que tener 
+un medidor del mismo tipo de medidor. 
+- 
+Criterio de Reparto: están incluidos los Activos sobre los que se va repartir el 
+coste de las facturas. 
+- 
+Tipo de IVA: a aplicar a las facturas de Suministro.

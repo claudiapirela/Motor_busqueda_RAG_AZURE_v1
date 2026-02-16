@@ -1,0 +1,72 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 93bc4b32fb9b3600f9b284a13cccb5d1
+
+---
+5 
+ 
+- Entidad principal
+Entidad principal
+Entidad principal
+Entidad principal: Se corresponde a la principal funcionalidad (en las que está 
+estructurada Prisma) sobre la cual se realizarán los cálculos. Si, por ejemplo, 
+queremos calcular los costes de intervenciones u órdenes de trabajo por clase de 
+trabajo esta entidad deberá ser la de Clases de Trabajo. 
+- Filtr
+Filtr
+Filtr
+Filtro Entidad 
+ntidad 
+ntidad 
+ntidad Principal
+Principal
+Principal
+Principal: en el caso de que sólo quieran evaluarse determinados 
+registros de la entidad principal, habrá que establecer un filtro para su selección 
+(Ej. se seleccionará la clase de trabajo preventiva si sólo se quieren calcular los 
+costes de órdenes preventivas). 
+ 
+Se controla que la búsqueda exista y esté en un estado operativo. No es posible indicar 
+búsquedas con condiciones variables (del tipo @p1...). La búsqueda por defecto 
+visualiza las búsquedas definidas para la entidad principal. 
+Si se desea crear una búsqueda nueva se accede al proceso de búsquedas con doble 
+clic. En este caso el tipo de búsqueda por defecto es Evento/Indicador, pero se puede 
+modificar (la única diferencia con una búsqueda de usuario es que las búsquedas de 
+evento/indicador no aparecen en el combo de la Dialog box de búsquedas). 
+- Selecci
+elecci
+elecci
+elección d
+ón d
+ón d
+ón de la 
+e la 
+e la 
+e la entidad de cálculo
+entidad de cálculo
+entidad de cálculo
+entidad de cálculo: a través de este campo se indica la entidad de 
+la cual se desea obtener la información para el indicador (en el ejemplo serán las 
+Órdenes de Trabajo). Esta entidad también permite realizar filtrados. 
+- Filtro Entidad de Cálculo
+Filtro Entidad de Cálculo
+Filtro Entidad de Cálculo
+Filtro Entidad de Cálculo: Mismos controles que en el filtro de la principal 
+(búsqueda existente, operativa y sin condiciones variables) y acceso al proceso de 
+búsquedas para creación una nueva. 
+ 
+La búsqueda por defecto visualiza las búsquedas definidas para la entidad de cálculo. 
+ 
+NOTA
+NOTA
+NOTA
+NOTA - Si la entidad principal del indicador y la entidad de cálculo son la misma y se 
+indican filtros para ambas se avisa al usuario de que, si los filtros son excluyentes, el 
+indicador no devolverá resultados (el indicador devuelve 0 para todos los registros que 
+cumplan el filtro de la entidad principal). Se determina dicho aviso al cargar un 
+indicador ya grab

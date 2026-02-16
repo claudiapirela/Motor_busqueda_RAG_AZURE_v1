@@ -1,0 +1,17 @@
+DOC_ID: 8ce81c0cea14da2c3864
+REL_PATH: Portal del empleado/2024_03_18 Manual Vacaciones_ver1.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_03_18 Manual Vacaciones_ver1.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 333a8478a4255dbd52fc1f1c83e4682c
+
+---
+7 
+ 
+ 
+En el modo supervisor pasamos a gestionar las distintas opciones que tenemos de nuestros 
+subordinados. Para validar las vacaciones de nuestros subordinados iremos a la opción de menú 
+Acciones de responsable – Validar acciones de subordinados y luego iremos a Elija una opción a 
+validar – Solicitar Vacaciones

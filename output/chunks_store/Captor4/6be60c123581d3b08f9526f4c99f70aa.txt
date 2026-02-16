@@ -1,0 +1,27 @@
+DOC_ID: a498954bd82345d31064
+REL_PATH: Captor4/C_Extracción de datos Captor para la explotación.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Extracción de datos Captor para la explotación.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6be60c123581d3b08f9526f4c99f70aa
+
+---
+8 
+ 
+PARAMETRIZAR INFORME 
+Para parametrizar un informe en Captor: Modelización / Tareas Programadas/ Informes/ 
+Programación de informes 
+ 
+A continuación, se explican cada uno de los pasos y maestros a utilizar para completar 
+esta pantalla: 
+1- Dar código y denominación a la Programación de informe. 
+2- En Patrón de Informe introducir el informe grabado. 
+3- Crear un Rango temporal: Para ello, hay que definir uno. Entrar en el maestro 
+para definirlo. Los valores de fórmulas de fechas se explican en la misma pantalla. 
+ 
+ 
+4- Elegir el tipo de fichero a exportar, en este caso será un Excel. 
+5- Introducir Ruta de Red: La ruta de red se definirá previamente en Modelización/ 
+Parametrización /Empresas y siempre será una ruta del servidor.

@@ -1,0 +1,49 @@
+DOC_ID: b0fa4e96925a98811976
+REL_PATH: Captor4/C_Instalación Pre-requisitos y Terminal CaptoR4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Instalación Pre-requisitos y Terminal CaptoR4.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 84b75ea41a79a223a60fa80a19cadee0
+
+---
+2 
+ 
+ 
+INSTALACION REQUERIMIENTOS MINIMOS CAPTOR 
+Previamente a la instalación de Captor se deben de instalar algunos componentes 
+necesarios para su funcionamiento. Después de la instalación de algunos componentes 
+Windows solicitará reiniciar el PC. A continuación, describiremos el proceso de instalación 
+paso a paso: 
+ 
+DISTRIBUCIONES WINDOWS 
+- 
+Microsoft .NET Framework. 
+Microsoft .NET Framework. 
+Microsoft .NET Framework. 
+Microsoft .NET Framework. 2.0
+2.0
+2.0
+2.0: Ejecutar el archivo DOTNETFX.EXE. 
+- 
+Microsoft .NET Framework. 3.0
+Microsoft .NET Framework. 3.0
+Microsoft .NET Framework. 3.0
+Microsoft .NET Framework. 3.0: Ejecutar el archivo NETFX30.EXE. 
+- 
+Windows Installer 3.1
+Windows Installer 3.1
+Windows Installer 3.1
+Windows Installer 3.1: Ejecutar el archivo WINDOWSINSTALLER31.EXE. 
+ 
+WINDOWS MESSAGE QUEUE (MSMQ) 
+- 
+Windows 2000 / XP
+Windows 2000 / XP
+Windows 2000 / XP
+Windows 2000 / XP: Existe una instalación desatendida suministrada por 
+Sisteplant que consiste en ejecutar un archivo BATCH. No obstante, detallaremos 
+como habilitarlo manualmente: 
+Abrimos el Panel de Control/Agregar o Quitar Programas/Agregar o Quitar componentes 
+de Windows. Marcamos Message Queue Server:

@@ -1,0 +1,81 @@
+DOC_ID: 6e9413329bb8a6340659
+REL_PATH: Captor4/C_TMG Gestión de útiles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TMG Gestión de útiles.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 83b0efaec827d27865dc3e41ab151acc
+
+---
+13 
+ 
+Al lanzar el informe, por cada útil se obtendrá la siguiente información: 
+ 
+ 
+- 
+Útil:
+Útil:
+Útil:
+Útil: Código del útil de la revisión. 
+- 
+Denominación:
+Denominación:
+Denominación:
+Denominación: Denominación del útil. 
+- 
+Intervalo:
+Intervalo:
+Intervalo:
+Intervalo: Cada cuanto golpe del útil se realiza la revisión de este. 
+- 
+Última revisión:
+Última revisión:
+Última revisión:
+Última revisión: Golpes que llevaba el útil al hacerse la última revisión. 
+- 
+Fecha:
+Fecha:
+Fecha:
+Fecha: Cuando se realizó la última revisión del útil. 
+- 
+Operario:
+Operario:
+Operario:
+Operario: Identificador del operario que realizo la última revisión. 
+- 
+Denominación:
+Denominación:
+Denominación:
+Denominación: Nombre del operario. 
+- 
+Próxima:
+Próxima:
+Próxima:
+Próxima: Golpes (acumulados) con los que se realizará la próxima revisión. 
+- 
+Valor actual:
+Valor actual:
+Valor actual:
+Valor actual: Golpes que lleva el útil actualmente después de la última revisión. 
+Después de una revisión el contaje de golpes del útil empieza desde cero. 
+- 
+Uso actual:
+Uso actual:
+Uso actual:
+Uso actual: Porcentaje de uso del útil después de la última revisión. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Tlf. 946 021 200
+Internacional: +34 946 021 200 
+info@sisteplant.com 
+www.sisteplant.com 
+©SISTEPLANT 2019 Prisma, Captor, Promind e Itracker son marcas registradas de Sisteplant en España y otros países

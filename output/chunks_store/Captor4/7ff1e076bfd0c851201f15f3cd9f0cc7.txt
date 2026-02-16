@@ -1,0 +1,20 @@
+DOC_ID: c7d5a3ab1370dba87443
+REL_PATH: Captor4/C_Resumen_Características_Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Resumen_Características_Autocontroles.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 7ff1e076bfd0c851201f15f3cd9f0cc7
+
+---
+1 
+ 
+CONTENIDO 
+AUTOCONTROLES ............................................................................................................. 2 
+MODELIZACIÓN ............................................................................................................. 2 
+MODOS DE LANZAMIENTO ANTIGUOS ..................................................................... 3 
+MODOS DE LANZAMIENTO NUEVOS......................................................................... 3 
+INFORMES ..................................................................................................................... 3 
+TERMINAL ..................................................................................................................... 3 
+GRÁFICOS ...................................................................................................................... 4

@@ -1,0 +1,31 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c7f6a4c3aff91ec7dac263be4710ace5
+
+---
+08/10/2021 
+ 
+ 
+ 
+13 
+ 
+ 
+ 
+El botón Open permanecerá deshabilitado hasta que no se selecciona alguna de las 
+láminas. 
+La ventana que se abre al pulsar en la opción Delete sheet es análoga a la anterior, 
+cambiando únicamente el botón Delete por el de Open. 
+En la parte inferior, visualizaremos la barra de progreso en las cargas iniciales de láminas 
+y en el cambio de fechas; esta barra indica el progreso de la finalización de la carga. 
+ 
+ 
+Sin embargo, la barra no informará de las actualizaciones que se efectúen por refresco. 
+Captor ofrece la posibilidad de que, cada vez que se acceda al diseñador de láminas, éste 
+abra una lámina concreta. Podemos conseguir esto modificando la cadena de 
+lanzamiento del programa diseñador. Para ello, debemos acceder, primeramente, a dicho 
+programa, tal y como muestra la siguiente imagen:

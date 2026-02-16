@@ -1,0 +1,37 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 110
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 16b57c1004766ef1f00ddcf9ead76914
+
+---
+109 
+ 
+El área de comparación por su parte contendrá el control de comparación de datos que 
+permite comparar dos versiones de datos resaltando sus modificaciones. 
+Al principio de cada fila habrá dos celdas. La primera celda indicará la fila seleccionada y 
+sobre la que tendrán acción los botones de ajustar periodo y mostrar detalle (cuando lo 
+tenga). La segunda celda mostrará un icono de estado teniendo 4 posibles valores: 
+- 
+: Icono de fila modificada 
+- 
+: Icono de fila nueva 
+- 
+: Icono de fila borrada 
+- 
+: Fila sin modificar (Sin icono) 
+ 
+ 
+Estos iconos además tendrán un cuadro explicativo que será mostrado al ubicar el cursor 
+sobre el icono. 
+Los elementos modificados se resaltarán en un amarillo claro indicando el dato específico 
+modificado con un amarillo oscuro (en casos de tipos de cambio con detalle puede ser 
+que los datos de resumen sean iguales pero que las diferencias estén en el detalle). 
+Los elementos nuevos se resaltarán con un color verde claro (toda la fila). 
+Los elementos borrados se resaltarán con un color rosa (toda la fila). 
+ 
+Para facilitar la navegación existirán dos botones que permitirán seleccionar la fila 
+equivalente más cercana a la fila seleccionada en el otro grid.

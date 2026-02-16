@@ -1,0 +1,24 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 39
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 2939db1fce90a8f7bd86aae046bcbc2e
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+39 
+ 
+ 
+2.12 Proyecto > Lecciones 
+ 
+El objetivo de esta pantalla es que cualquier usuario pueda documentar las lecciones 
+aprendidas en cualquier punto de la ejecución del proyecto. 
+ 
+ 
+ 
+Para documentar una lección, el usuario deberá seleccionar el tipo, teclear una 
+descripción, las causas, las consecuencias y las acciones a tomar, así como 
+seleccionar el rol destinatario y la fase en la que se aplica la lección.

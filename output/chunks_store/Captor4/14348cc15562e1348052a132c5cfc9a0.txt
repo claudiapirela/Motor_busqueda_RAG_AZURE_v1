@@ -1,0 +1,55 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 42
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 14348cc15562e1348052a132c5cfc9a0
+
+---
+41 
+ 
+- 
+Al cambiar el número de fases en el puesto
+Al cambiar el número de fases en el puesto
+Al cambiar el número de fases en el puesto
+Al cambiar el número de fases en el puesto: : : : Cuando varía el número de operarios 
+presentes en un puesto (bien sea por darse un alta o una baja), se producirá un 
+corte en la presencia. 
+- 
+Intervalo ajuste (min.) para ent.7sal. de operarios y órde
+Intervalo ajuste (min.) para ent.7sal. de operarios y órde
+Intervalo ajuste (min.) para ent.7sal. de operarios y órde
+Intervalo ajuste (min.) para ent.7sal. de operarios y órdenes
+nes
+nes
+nes: Este campo, permite 
+indicar un periodo de cortesía para que los eventos que se produzcan dentro de 
+dicho periodo, los unifique a un único momento de tiempo. El objetivo es reducir 
+el número de cortes y de reportes parciales. Este criterio afecta a las entradas y 
+salidas de operarios y/o fases. 
+ 
+REGLAS PERSONALIZADAS 
+Este maestro permite crear ciertas reglas para realizar tareas automáticas en Captor. Por 
+ejemplo: “Sacar a todos los operarios de un puesto cuando se produzca un cambio de 
+turno” o “Parar un puesto cuando se quita una OF/Fase de un puesto”. Los campos de 
+los que disponemos en esta pestaña son: 
+ 
+ 
+- 
+Regla
+Regla
+Regla
+Regla: : : : Código que se le da a la regla 
+- 
+Descripción
+Descripción
+Descripción
+Descripción: : : : Explicación, opcional, de qué hace la regla 
+- 
+Evento
+Evento
+Evento
+Evento: : : : Indica el evento disparador que aplicará la regla. Puede tomar uno de los 
+siguientes valores:

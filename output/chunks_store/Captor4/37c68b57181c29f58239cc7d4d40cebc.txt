@@ -1,0 +1,77 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 121
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 37c68b57181c29f58239cc7d4d40cebc
+
+---
+120 
+ 
+En este caso se ha parametrizado el Campo “Categoría” como obligatorio, por lo que este 
+dato en la pantalla de petición de datos aparecerá en verde. (Hay que introducir algún 
+dato en ese campo, porque si no la consulta genera error). 
+Si se pulsa en el botón “Lanzar Consultas”, se muestra los datos en forma de tabla. 
+Si se pulsa en el botón “Lanzar Consulta Excel”, se muestran los datos en una hoja de 
+Excel, a partir de la cual se podrá manipulará la información. 
+Nota: Existen una serie de parámetros implícitos que siempre son utilizables: 
+[COMPANY]
+[COMPANY]
+[COMPANY]
+[COMPANY]: : : : Corresponde a la compañía conectada. Si no se indica este parámetro en el 
+Si no se indica este parámetro en el 
+Si no se indica este parámetro en el 
+Si no se indica este parámetro en el 
+SQL
+SQL
+SQL
+SQL, la consulta se realizará sobre todas las compañías de la base de datos.
+, la consulta se realizará sobre todas las compañías de la base de datos.
+, la consulta se realizará sobre todas las compañías de la base de datos.
+, la consulta se realizará sobre todas las compañías de la base de datos. 
+[CONNECTEDUSER]: 
+[CONNECTEDUSER]: 
+[CONNECTEDUSER]: 
+[CONNECTEDUSER]: Corresponde al usuario conectado que ejecuta la consulta. 
+ 
+Columnas Consulta: 
+Esta opción permite dar formato al resultado de la consulta. 
+SELECT worker, workerName FROM Worker (Mostrará los “Códigos de operarios” 
+(worker) y “Nombre de operarios” (workerName) de la tabla de “Operarios” (Worker)). 
+Una vez escrita la consulta SQL se parametriza la pestaña “Columnas Consulta”. 
+- 
+Posición
+Posición
+Posición
+Posición: este campo sirve para dar la posición en la tabla de resultado de datos 
+de los campos seleccionados en la consulta SQL (en este caso worker, 
+workername). 
+- 
+Tipo Datos
+Tipo Datos
+Tipo Datos
+Tipo Datos: : : : Se muestra una lista con las opciones que pueden tener los campos 
+seleccionados, en este caso, el Código de Operario y la Denominación del 
+Operario. 
+ 
+Los posibles tipos de dato que puede tomar esta columna: 
+- 
+Alfanumérico
+Alfanumérico
+Alfanumérico
+Alfanumérico: : : : Datos alfanuméricos. 
+- 
+Numérico entero
+Numérico entero
+Numérico entero
+Numérico entero: : : : Datos para número enteros. 
+- 
+Numérico Decimal
+Numérico Decimal
+Numérico Decimal
+Numérico Decimal: Datos para números decimales. 
+- 
+Fecha
+Fecha

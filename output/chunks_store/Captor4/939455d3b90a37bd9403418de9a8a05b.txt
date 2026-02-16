@@ -1,0 +1,75 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 24
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 939455d3b90a37bd9403418de9a8a05b
+
+---
+23 
+ 
+ 
+Para añadir reglas personalizadas por compañía basta con insertar reglas en el grid, de 
+las que ya están definidas en el maestro de Reglas personalizadas. Al seleccionar una 
+regla, se rellenarán automáticamente el resto de la información. 
+Se puede cambiar el orden de las reglas (haciendo clic con el botón derecho sobre el 
+número de la fila, sale un campo de texto con la nueva posición que debe ocupar dicha 
+celda), ya que el orden en el que estén en el grid será el orden de ejecución. Estás reglas 
+tienen prioridad sobre las que asociamos a nivel de modo de trabajo y puesto; y por tanto 
+se ejecutan antes que las anteriores. 
+ 
+MAESTROS GENERALES 
+Mediante el submenú de Maestros Generales podemos acceder a las siguientes opciones: 
+- 
+Operarios
+Operarios
+Operarios
+Operarios: Permite la creación, gestión y eliminación de operarios, grupos de 
+operario, categorías de operario, incidencias de operario y grupos de incidencias 
+de operario. 
+- 
+Dispositivos
+Dispositivos
+Dispositivos
+Dispositivos: : : : Permite definir terminales Captor y grupos de terminales, además 
+de configurarlos. 
+- 
+Puestos
+Puestos
+Puestos
+Puestos: : : : Se emplea para la gestión de modos de trabajo, jerarquías, puestos y 
+grupos de puestos, estados de puesto y grupos de estados de puesto, modos de 
+autojustificación y para configurar períodos excluidos para la planificación de 
+fases. 
+- 
+Tipos de Calidades
+Tipos de Calidades
+Tipos de Calidades
+Tipos de Calidades: : : : Se utiliza para definir tipos y grupos de calidades, además de 
+las fórmulas de cada tipo. 
+- 
+Ordenes
+rdenes
+rdenes
+rdenes: : : : Permite definir familias productivas, estados de órdenes, referencias, 
+órdenes y fases, grupos de OF/fases, programas de fabricación y referencias fase; 
+permite también configurar programas de fabricación y editar las OF/fases. 
+- 
+Indicadores de Rendimiento
+Indicadores de Rendimiento
+Indicadores de Rendimiento
+Indicadores de Rendimiento: : : : Mediante este submenú, podemos introducir los 
+grupos de OEE, los propios KPIs y eventos sobre indicadores. 
+- 
+Unidades de medida
+Unidades de medida
+Unidades de medida
+Unidades de medida: : : : Se emplea para definir las unidades que posteriormente se 
+asociaran a las variables analógicas para poder medirlas. 
+- 
+Variables Ana
+Variables Ana
+Variables Ana
+Variables Analógicas

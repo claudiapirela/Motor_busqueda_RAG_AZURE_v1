@@ -1,0 +1,24 @@
+DOC_ID: d3057337fd6e66a1a57a
+REL_PATH: Prisma4/P4_DIAGNOSTICO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_DIAGNOSTICO.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 30b750a029c1f0e1db2b8aeae9cdd56b
+
+---
+diagnostico 
+ 
+4 
+ 
+Ej: Si para las clases de equipo seleccionadas, ocurren los defectos 1, 2 y 3, también 
+ocurrirá el defecto 4 o el 5. 
+ 
+CAUSA/ACCION 
+En este caso, se definen una serie de acciones a llevar a cabo cuando ocurran una serie 
+de causas en las clases de equipo seleccionadas (Causas separadas por “o” dan lugar a 
+acciones). 
+ 
+Ejemplo: Si para las clases de equipo seleccionadas, ocurren las causas 1 o 2, entonces 
+se tendrán que llevar a cabo las acciones 1 y 2.

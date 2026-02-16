@@ -1,0 +1,32 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 106
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 55255043d49f6edb0dc93f9a5dee20e6
+
+---
+105 
+ 
+Área de visualización de parámetros 
+ 
+ 
+Esta área muestra los filtros seleccionados en la parte web. 
+Área de resumen y navegación de modificaciones 
+ 
+ 
+En esta área se muestran todas las modificaciones encontradas resumidas. Permite 
+navegar entre diferentes niveles de detalle para filtrar las modificaciones encontradas. 
+A nivel raíz tendrá siempre una fila con el resumen de todos los datos y una fila por cada 
+puesto modificado. 
+ 
+ 
+La fila resumen representa el conjunto total de modificaciones, indicando el número de 
+puestos con cambios, el número de total de fechas de imputación con cambios, el 
+número total de turnos con cambios y por último el número total de cambios 
+encontrados. 
+A su vez por cada subnivel se irán indicando el número de subelementos con 
+modificaciones. Todas las celdas que enumeran el número de subelementos tendrán un 
+color azul claro cuando no están seleccionadas.

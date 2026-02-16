@@ -1,0 +1,53 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 33
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 158929c83020716f8895033d0f20d177
+
+---
+32 
+ 
+ACTIVIDAD DE OPERARIO EN PUESTO 
+Este plugin permite ver de manera más extensa la información del panel de la derecha 
+en la pantalla de descanso, mostrando la actividad de los distintos operarios que han 
+pasado por un puesto. Los datos que se mostrarán serán los que se encuentren dentro 
+de la ventana de tiempo del terminal. Se mostrará una línea por cada estado del puesto 
+siempre que el operario no esté en incidencia o incidencia si el operario está en 
+incidencia. 
+- 
+Control de puesto. 
+- 
+Actividad de operarios en puesto (será necesario pulsar la flecha hacia la derecha 
+para ver esta opción). 
+- 
+Seleccionar el puesto del que se quiera obtener la información. 
+ 
+Los datos que se muestran son: 
+- 
+Operario: Operario del que muestra su actividad en el puesto seleccionado. 
+- 
+Nombre operario: Nombre del operario. 
+- 
+Orden: Orden fabricada en el puesto por el operario. 
+- 
+Nombre orden: Nombre de la orden. 
+- 
+Fase: Fase fabricada en el puesto por el operario. 
+- 
+Nombre fase: Nombre de la fase. 
+- 
+Fecha inicio: Fecha y hora del inicio del estado del puesto o la incidencia de 
+operario. 
+- 
+Fecha fin: Fecha y hora del fin 
+- 
+Estado/Incidencia: Estado del puesto o incidencia de operario. Prevalece la 
+incidencia de operario sobre el estado del puesto. 
+- 
+Nota: Nota de la historia del puesto. 
+- 
+La columna operario siempre se mantiene visible a pesar de hacer scroll en grid 
+hacia la derecha.

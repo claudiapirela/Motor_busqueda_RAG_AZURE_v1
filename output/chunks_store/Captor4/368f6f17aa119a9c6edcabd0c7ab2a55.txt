@@ -1,0 +1,27 @@
+DOC_ID: d6de8915cc6e6a3f4d20
+REL_PATH: Captor4/C_ICP Integracion_C4 P4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_ICP Integracion_C4 P4.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 368f6f17aa119a9c6edcabd0c7ab2a55
+
+---
+2 
+ 
+INTRODUCCION 
+La integración de Captor y Prisma permite traspasar el tiempo de paro de las maquinas 
+desde Producción a Mantenimiento. Estos paros podrán generar Solicitudes de Trabajo 
+en Prisma. 
+ 
+MODELIZACION DEL SISTEMA 
+PARAMETRIZACION DE PRISMA 
+COMUNICACION 
+Para establecer la comunicación entre Prisma y Captor, desde Captor decidimos si el 
+solicitante que genere las órdenes de trabajo sea el propio operario de forma automática, 
+o bien, de no marcar este check, identificará el nombre del equipo Terminal de Captor 
+que genere la solicitud. 
+ 
+ 
+EjEjEjEj. Identificando el operario como solicitante:

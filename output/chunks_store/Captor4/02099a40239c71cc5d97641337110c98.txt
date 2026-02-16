@@ -1,0 +1,52 @@
+DOC_ID: 648e47883afd52b11154
+REL_PATH: Captor4/C_TKG Tracking de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TKG Tracking de planta.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 02099a40239c71cc5d97641337110c98
+
+---
+6 
+ 
+ 
+ 
+Las pestañas de esta ventana son las siguientes. 
+- 
+Resultado de la Búsqueda:
+Resultado de la Búsqueda:
+Resultado de la Búsqueda:
+Resultado de la Búsqueda: Muestra los registros asociados a la búsqueda en 
+grupos de 18, con lo que, si en base de datos existe un mayor número de registros, 
+se podrá visualizar el resto haciendo uso de los botones que aparecen en la parte 
+inferior izquierda. Permite, además, filtrar registros de manera sencilla; mostrar 
+todos los registros que haya en base de datos, independientemente de que sean 
+operativos o no, mediante la desactivación del check activado por defecto Solo 
+registros Operativos; y realizar Búsquedas complejas, seleccionando esta opción 
+en el combo que aparece a la derecha del check anterior. 
+- 
+Campos que visualizar:
+Campos que visualizar:
+Campos que visualizar:
+Campos que visualizar: Permite modificar las columnas a visualizar, tanto añadir 
+nuevas como suprimir las que se muestras por defecto; permite también alterar 
+su orden y la posibilidad de Incluir campos avanzados que, por defecto, no se 
+muestran como opción al usuario. 
+- 
+Opciones avanzadas:
+Opciones avanzadas:
+Opciones avanzadas:
+Opciones avanzadas: Esta pestaña es a la que se accede al seleccionar la opción 
+de Búsquedas complejas en la primera pestaña. Permite incluir condiciones sobre 
+alguno de los campos de las tablas involucradas en la búsqueda y asociar esas 
+condiciones mediante y/o. Es posible también incluir condiciones parametrizadas 
+mediante el símbolo @; al incluir un valor en la condición con este símbolo, se 
+fuerza al sistema que nos pida que introduzcamos ese valor en una ventana 
+nueva. 
+ 
+Una vez hecha la búsqueda, dentro de la primera pestaña, el programa permite filtrar los 
+resultados mediante el botón filtrar…; el filtrado se puede realizar por letras y/o palabras, 
+y es posible hacer uso de un conjunto de operadores que se comentan más adelante. 
+Además, pulsando en una determinada columna, los registros se ordenan 
+alfanuméricamente.

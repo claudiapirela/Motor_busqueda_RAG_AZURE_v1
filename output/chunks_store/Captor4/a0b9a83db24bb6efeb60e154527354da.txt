@@ -1,0 +1,21 @@
+DOC_ID: 9c4cf28154f99304519c
+REL_PATH: Captor4/C_SDK SDK Sisteplant development kit.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SDK SDK Sisteplant development kit.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a0b9a83db24bb6efeb60e154527354da
+
+---
+aplicación 
+p Completo de la aplicación antes de realizar algún cambio. 
+- 
+Realizar la copia de justo los archivos a modificar
+Realizar la copia de justo los archivos a modificar
+Realizar la copia de justo los archivos a modificar
+Realizar la copia de justo los archivos a modificar. 
+ 
+En cualquiera de estos casos se dispone en el Departamento de Soporte Post Venta 
+Prisma de la documentación y la información necesaria y complementaria en función de 
+las necesidades particulares de cada cliente.

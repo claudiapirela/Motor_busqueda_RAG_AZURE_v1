@@ -1,0 +1,48 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2954430483d7fc2f0c6b041bfd090b13
+
+---
+9 
+ 
+MODIFICAR EL MAESTRO DE REFERENCIAS 
+Desde esta pantalla se parametrizará los campos que afectan a los módulos de 
+trazabilidad y almacenes. 
+En la primera pantalla se seleccionará la referencia a la que se le quiere aplicar la 
+trazabilidad y la gestión de almacenes, y posteriormente se parametrizarán las pestañas 
+“Opciones de trazabilidad” y “Comportamiento en Puestos”. 
+ 
+ 
+ 
+Opciones de Trazabilidad: 
+- 
+Check “Es materia Prima”
+Check “Es materia Prima”
+Check “Es materia Prima”
+Check “Es materia Prima”: se activará para aquellas referencias que se traten 
+como materias primas 
+- 
+Check “Gestión por Lotes”
+Check “Gestión por Lotes”
+Check “Gestión por Lotes”
+Check “Gestión por Lotes”: se activará para aquellas referencias que se quiere 
+tener trazabilidad. Activando este check se habilitan todos los campos de esta 
+pantalla referente a lotes. 
+- 
+Check “Gestión cantidades”
+Check “Gestión cantidades”
+Check “Gestión cantidades”
+Check “Gestión cantidades”: se activará para aquellas referencias que se quiere 
+tener gestión de stocks. 
+- 
+Check “Gestión de almacenes”
+Check “Gestión de almacenes”
+Check “Gestión de almacenes”
+Check “Gestión de almacenes”: se activará para aquellas referencias que se quiere 
+saber su ubicación. El sistema propone las posibles ubicaciones que tiene 
+asociada la referencia.

@@ -1,0 +1,17 @@
+DOC_ID: 4be98899f2987716245c
+REL_PATH: Prisma4/P4_EXPLOTACION OT & PRISMET.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT & PRISMET.pdf
+PAGE: 23
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2c4bb038e2c9f42d966bbb88963525e4
+
+---
+22 
+ 
+Reporte de Mano de Obra: reporte de horas de técnicos o de proveedores. 
+ 
+ 
+Reporte de Normas: reporte de trabajos preventivos (sólo en órdenes Preventivas con 
+gamas-normas).

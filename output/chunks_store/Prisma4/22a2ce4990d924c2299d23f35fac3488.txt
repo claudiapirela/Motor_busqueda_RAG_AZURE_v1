@@ -1,0 +1,43 @@
+DOC_ID: 1b8b6b149819633aad8f
+REL_PATH: Prisma4/P4_ANALISIS DE RESULTADOS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ANALISIS DE RESULTADOS.pdf
+PAGE: 50
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 22a2ce4990d924c2299d23f35fac3488
+
+---
+49 
+ 
+OTS CORRECTIVAS 
+OTs sin gama o con un activo/gama que no existe y con una clase de trabajo que afecta 
+al MTBF. DCAs directos. Se contabilizan junto a las OTs de correctivo 
+ 
+OTRAS OTS 
+Como las anteriores, pero con una clase que no afecta al MTBF (mejoras…). 
+ 
+PASO A EXCEL 
+Un botón en la solapa principal permite el paso a Excel de los datos de las tablas 
+mostradas (NO es necesario lanzar la consulta previamente). 
+ 
+Observaciones: Se detallan a continuación diversas consideraciones sobre la selección 
+de datos y su representación que podrían llevar a engaño a la hora de interpretar los 
+datos. 
+• El N.º de OTs de la fila ‘resumen’ a nivel de activo no tiene por qué coincidir con 
+la suma de las OTs de sus filas de gamas/causas. 
+• Tabla de Activos/Gamas. Si una misma causa es evitada por N gamas las 
+OTs con reporte de esta aparecerán N veces en las filas de gamas y una 
+única vez en la fila resumen. 
+• Tabla de Activos/Causas. Si una misma gama evita N causas las OTs de la 
+misma aparecerán N veces en las filas de causas y una única vez en la fila 
+resumen. 
+• Pueden existir OTs que aparezcan en la fila resumen y no en las otras: las OTs 
+que no son de preventivo y que no tienen reporte de DCAs. 
+• Las OTs de preventivo (verdes/amarillas) que a su vez tienen reporte de causas 
+no se identifican de ninguna forma (ese caso no se debería dar), salvo en la 
+solapa de activos/gamas si se selecciona la causa reportada en el combo (se 
+recuadrarán). 
+• Como ya se indicó anteriormente, los DCAs directos aparecen contabilizados 
+junto a las OTs correctivas (cuadritos rojos) por lo que el nº de OTs visualizadas 
+en la consulta podría no coincidir con el nº representado en el cuadro.

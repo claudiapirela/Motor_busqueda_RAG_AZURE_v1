@@ -1,0 +1,23 @@
+DOC_ID: a7a409a4accfaad04356
+REL_PATH: Captor4/C_Carga Masiva desde Excel.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Carga Masiva desde Excel.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d742feafb36e4d7a027a6484a916523b
+
+---
+5 
+ 
+4- Una vez hayamos completado la tabla con los datos necesarios seleccionaremos 
+el botón de “process
+process
+process
+process” para volcarlos a Captor. 
+ 
+ 
+ 
+5- Si los datos introducidos en la tabla son correctos, nos pondrá un “OK” en la última 
+columna de la tabla. Si hay algún error, nos mostrará el tipo de error en la última 
+columna de la tabla.

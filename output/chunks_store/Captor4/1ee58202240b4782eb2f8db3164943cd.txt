@@ -1,0 +1,61 @@
+DOC_ID: 2155d20c8e4479ae553d
+REL_PATH: Captor4/C_Colas de Trabajo.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Colas de Trabajo.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1ee58202240b4782eb2f8db3164943cd
+
+---
+5 
+ 
+Fecha fin 
+Fecha fin 
+Fecha fin 
+Fecha fin operación cliente: F
+operación cliente: F
+operación cliente: F
+operación cliente: FFOC
+FOC
+FOC
+FOC 
+Para el cálculo del FFOC se partirá de la fecha de asignación de la fase a la cola y sólo se 
+tendrá en cuenta la fase o fases inmediatamente posteriores. 
+ 
+ 
+La parte de la fórmula resaltada en verde variará según la tipología de la(s) fase(s) 
+posterior(es): 
+- 
+Una sola fase posterior: si la fase para la que se quiere calcular la fecha fin de la 
+operación cliente únicamente tiene una fase posterior, no habrá que realizar la 
+parte de Max/Min. 
+- 
+Fases posteriores simultáneas: si la fase para la que se está calculando el Ffoc tiene 
+más de una fase posterior e indica que sus fases posteriores son simultáneas se 
+calculará el máximo. (Max) 
+- 
+Fases posteriores NO simultáneas: si la fase para la que se está calculando el Ffoc 
+indica que sus fases posteriores no son simultáneas se calculará el mínimo. (Min) 
+ 
+La parte de la fórmula resaltada en rojo variará en función del enrutamiento de la 
+siguiente fase: 
+- 
+Sin ruta asignada: si la fase no tiene asignada una ruta definitiva el cálculo del 
+tiempo de ciclo será el indicado en la fórmula. Se calculará el tiempo de ciclo de la 
+fase en todas las posibles colas, teniendo en cuenta la actual carga de trabajo de 
+esas posibles colas y se elegirá el de menor duración, por donde la fase acabaría 
+antes. 
+- 
+Fase asignada a puesto: si la fase a fabricar ya tiene un puesto asignado, su tiempo 
+de ciclo será el de la fase en ese puesto. 
+Ttfp 
+- 
+Fase asignada a un grupo de puestos: si la fase a fabricar ya tiene un grupo de 
+puestos asignado, su tiempo de ciclo será la media aritmética del tiempo de ciclo 
+de la fase en todos los grupos del puesto. 
+ 
+- 
+Fase asignada a una cola: si la fase a fabricar ya tiene una cola de trabajo definitiva 
+asignada, su tiempo de ciclo será el de la fase en esa cola más la carga real de 
+trabajo de la cola.

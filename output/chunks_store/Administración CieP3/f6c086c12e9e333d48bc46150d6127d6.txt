@@ -1,0 +1,24 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: f6c086c12e9e333d48bc46150d6127d6
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+13 
+ 
+ 
+ 
+ 
+Mediante el botón de seleccionar documentos se accede al diálogo para seleccionar 
+ficheros. 
+ 
+ 
+ 
+Tras seleccionar los documentos deseados, se accede al panel que permitirá subirlos. 
+Desde este panel podemos subir los documentos uno a uno o todos a la vez, así 
+como descartar algún documento seleccionado por error (o todos).

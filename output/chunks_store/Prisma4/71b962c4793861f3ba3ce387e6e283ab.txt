@@ -1,0 +1,24 @@
+DOC_ID: 782b470b513b2e5b2b9b
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v14.pdf
+PAGE: 31
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 71b962c4793861f3ba3ce387e6e283ab
+
+---
+31 
+ 
+En ambos casos se accede a una pantalla intermedia en la que se puede Crear, Crear y 
+Acceder y/o Cancelar. 
+Crear OTs: 
+ 
+Crear Solicitudes: 
+ 
+7.9 RESUMEN IMPRESO DE OTS 
+Nueva opción en el Resumen Impreso de OTs ‘Elementos a Imprimir’: Se puede elegir lo 
+que se desea imprimir, por defecto viene marcadas las opciones que existían antes: 
+ 
+Existen nuevas opciones que por defecto vienen desmarcadas: Mediciones y 
+herramientas.

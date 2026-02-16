@@ -1,0 +1,56 @@
+DOC_ID: 8530c5020b9dbaed5f40
+REL_PATH: Captor4/C_AQL Calidad. Muestreo por atributos AQL.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AQL Calidad. Muestreo por atributos AQL.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8fb43027451b685a7d7df318e36ce3a6
+
+---
+5 
+ 
+PROCEDIMIENTOS DE CONTROL DE MUESTREO 
+Esto permite crear los procedimientos de control para los productos de la empresa, con 
+todos los datos definidos en los pasos anteriores. 
+ 
+ 
+- 
+Proc. Control por Muestreo:
+Proc. Control por Muestreo:
+Proc. Control por Muestreo:
+Proc. Control por Muestreo: Se da de alta el código y una breve descripción sobre los 
+procedimientos que se van a seguir para los productos de la empresa, por ejemplo: 
+“Artículo X templado”, “Artículo Y mecanizado”, “Artículo Z alta gama”. 
+- 
+Descripción:
+Descripción:
+Descripción:
+Descripción: Opcionalmente se puede ampliar la descripción anterior 
+- 
+Clase inspección inicial:
+Clase inspección inicial:
+Clase inspección inicial:
+Clase inspección inicial: Este campo se corresponde con las clases de inspección que 
+dicta la norma (Reducida, Normal, Rigurosa), respectivamente en Captor: Reducida, 
+Normal y Exhaustiva. 
+- 
+Muestreo múltiple:
+Muestreo múltiple:
+Muestreo múltiple:
+Muestreo múltiple: Con este check activado, y dependiendo de los valores 
+registrados, si la muestra no se encuentra entre límites de aceptación solicitará más 
+piezas para hacer un muestreo doble o múltiple y poder aceptar o rechazar dicho lote. 
+Con el check NO marcado hará un muestreo simple para determinar la aceptación o 
+rechazo del lote. 
+- 
+Permitir cambio automático de la clase de inspección inic
+Permitir cambio automático de la clase de inspección inic
+Permitir cambio automático de la clase de inspección inic
+Permitir cambio automático de la clase de inspección inicial:
+ial:
+ial:
+ial: Con este check marcado 
+y dependiendo de los valores registrados en los resultados de lotes de control, se 
+cambiaría automáticamente la clase de inspección en los controles siguiendo este 
+esquema:

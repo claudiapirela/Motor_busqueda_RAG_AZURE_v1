@@ -1,0 +1,63 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 59
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2a65523cf7187128f3467f4485febf4c
+
+---
+58 
+ 
+Para ello, hay que parametrizar la tarea a Ejecutar: … Sisteplant SDK\TaskLauncher.exe 
+/TSK:SumReport /COD:<Código Patrón de Informe> 
+ 
+LANZAMIENTO DE FICHEROS A INFORMES (EXCEL O PDF) 
+El objetivo de la utilidad es el lanzamiento de informes a través de un comando 
+ejecutado remotamente con las siguientes premisas: 
+- Los parámetros de selección del informe han sido establecidos previamente. 
+- Las fechas de selección son relativas hoy. 
+- El output del informe puede ser un fichero PDF o “Excel sólo datos”. 
+- El informe generado puede ubicarse en un directorio predefinido o enviarse a una 
+dirección email. 
+- El comando puede ser ejecutado en el servidor web o en un equipo remoto. Dicha 
+ejecución puede ser automatizada utilizando herramientas tipo programador de 
+tareas. 
+Prerrequisitos
+Prerrequisitos
+Prerrequisitos
+Prerrequisitos: Si se desea que el fichero que se genere se ubique en un directorio del 
+servidor, dicho directorio debe existir y el usuario que ejecute el servicio ASP.Net (por 
+defecto el usuario local Network Service) debe tener premisos de escritura sobre la 
+carpeta destino. 
+Si se desea que el fichero se envíe a través de email, debe existir un servidor SMTP 
+disponible que pueda recibir correos desde el servidor Web de Prisma. Se debe 
+configurar los parámetros de dicho servidor en el web.config del sitio web de Prisma. 
+ 
+Generación del informe
+Generación del informe
+Generación del informe
+Generación del informe 
+Instalación y configurac
+Instalación y configurac
+Instalación y configurac
+Instalación y configuración del proceso
+ión del proceso
+ión del proceso
+ión del proceso Task La
+Task La
+Task La
+Task Launcher
+uncher
+uncher
+uncher. 
+En el ordenador remoto donde se desea iniciar / automatizar el lanzamiento del 
+informe habrá que instalar el proceso Task Launcher. 
+Una vez instalado el proceso hay que acceder al fichero TaskLauncher.exe.config e 
+indicar dónde se encuentra instalado el sitio web de Prisma. 
+ 
+<appSettings> 
+<add key="WebAppUrl" value="http://svrtestprisma/Prisma" /> 
+<add key="LogFile" value="tasklauncher.log" /> 
+</appSettings>

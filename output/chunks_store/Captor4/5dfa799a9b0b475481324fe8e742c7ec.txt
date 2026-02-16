@@ -1,0 +1,19 @@
+DOC_ID: 9c4cf28154f99304519c
+REL_PATH: Captor4/C_SDK SDK Sisteplant development kit.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SDK SDK Sisteplant development kit.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5dfa799a9b0b475481324fe8e742c7ec
+
+---
+1 
+ 
+CONTENIDO 
+INTRODUCCION Y CONSEJOS PREVIOS / MANUAL DE BUENAS PRÁCTICAS...................... 2 
+TRADUCIR STRING ............................................................................................................. 3 
+METADATA EDITOR ........................................................................................................... 4 
+METADATA UPDATE .......................................................................................................... 9 
+SCREEN DESIGNER .......................................................................................................... 10 
+REPORT DESIGNER .......................................................................................................... 13

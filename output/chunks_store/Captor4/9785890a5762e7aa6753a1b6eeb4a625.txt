@@ -1,0 +1,23 @@
+DOC_ID: 8530c5020b9dbaed5f40
+REL_PATH: Captor4/C_AQL Calidad. Muestreo por atributos AQL.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AQL Calidad. Muestreo por atributos AQL.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9785890a5762e7aa6753a1b6eeb4a625
+
+---
+1 
+ 
+CONTENIDO 
+INTRODUCCION ................................................................................................................. 2 
+MODELIZACION ................................................................................................................. 3 
+DEFECTOS EN MUESTREO ............................................................................................. 3 
+NIVELES DE CALIDAD EN MUESTREO ............................................................................ 3 
+SEVERIDAD DE DEFECTOS EN MUESTREO..................................................................... 4 
+PROCEDIMIENTOS DE CONTROL DE MUESTREO .......................................................... 5 
+EDICION DE REPORTES DE MUESTREO ......................................................................... 7 
+AÑADIR LOTE DE MUESTREO EN EL MAESTRO DE REFERENCIAS ................................. 8 
+ANALISIS .......................................................................................................................... 10 
+REPORTE DE MUESTREOS EN EL TERMINAL ............................................................... 10

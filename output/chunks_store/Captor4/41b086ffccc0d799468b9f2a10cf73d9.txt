@@ -1,0 +1,39 @@
+DOC_ID: 765083da9bdf89c6a2f1
+REL_PATH: Captor4/C_QAS Calidad. Pautas de control.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_QAS Calidad. Pautas de control.pdf
+PAGE: 23
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 41b086ffccc0d799468b9f2a10cf73d9
+
+---
+22 
+ 
+Al anular una norma, se ocultarán todos los controles que permiten rellenarla y se 
+mostrará un mensaje de que esa norma ha sido marcada como que “No aplica”. 
+ 
+ 
+Es posible, una vez anulada una norma, volverla a marcar como que “Si aplica”, con solo 
+volver a pulsar el botón anteriormente citado. En caso de un autocontrol tipo “Atributo”, 
+tendremos algo así: 
+ 
+ 
+Tanto los autocontroles manuales como los que lanza el sistema pueden rellenarse de 
+forma parcial cuando la opción “Permitir rellanar en varios reportes” del autocontrol esté 
+activada. Todos los autocontroles parcialmente completados se añaden al plugin de 
+avisos del terminal. Desde ahí podemos seleccionarlos y seguir rellenándolos cuando sea 
+necesario. 
+ 
+Al seleccionar el autocontrol parcialmente completado automáticamente nos 
+posicionaremos en la siguiente norma/muestra a rellenar. Podremos seguir rellenando el 
+autocontrol y completarlo o volver a dejarlo parcialmente completado. 
+ 
+ 
+Cuando un autocontrol no se completa al pulsar el botón aceptar se avisa al usuario del 
+estado del reporte y si desea continuar, al pulsar “Sí” se continúa con la grabación del 
+autocontrol dejándolo parcialmente completado. Si pulsamos “No” podremos seguir 
+rellenando el autocontrol. 
+También puede pasar que se quiera cerrar el autocontrol habiendo realizado 
+modificaciones. En ese caso, le aparecerá un mensaje al usuario preguntándole si desea 
+continuar y perder dichos cambios.

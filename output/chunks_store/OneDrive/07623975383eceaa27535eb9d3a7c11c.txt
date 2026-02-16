@@ -1,0 +1,14 @@
+DOC_ID: 1a1a0fd954f4f227cce3
+REL_PATH: OneDrive/Manual_Configurar_y_usar_OneDrive.pdf
+AREA: OneDrive
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\OneDrive\Manual_Configurar_y_usar_OneDrive.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 07623975383eceaa27535eb9d3a7c11c
+
+---
+Para ellos indicamos en un explorador de internet la ruta: portal.oﬃce.com y nos logueamos 
+con nuestra cuenta de correo y contraseña actual. 
+ 
+

@@ -1,0 +1,32 @@
+DOC_ID: 91480480b0baffad80ce
+REL_PATH: Prisma4/P4_Manual Prisma Mobile para V14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_Manual Prisma Mobile para V14.pdf
+PAGE: 61
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 918195f3ee7c3755cc39992468df14b7
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+61 
+ 
+ 
+5.2.3.5 Paradas (tiempos de parada) 
+Esta opción de la OT, disponible en modos online y offline, permite el registro de tiempos 
+de parada de un equipo o instalación. Supone la selección de un tipo de parada y la 
+aportación de la fecha y hora de inicio y la de finalización. Se presenta un campo de 
+observaciones de forma optativa. 
+ 
+ 
+ 
+Secuencia de pasos en el registro del tiempo de parada sobre una OT 
+5.2.3.6 Operarios Previstos 
+Esta opción de la OT, sólo disponible en modo online, permite programar la actividad de un 
+trabajo por asignación a un Operario. En versión 11 será posible, aparte del operario, indicar 
+la fecha, la hora de inicio y la duración prevista, que quedará computada en la tabla de mano 
+de obra prevista de la OT. 
+ 
+Operarios previstos de una OT

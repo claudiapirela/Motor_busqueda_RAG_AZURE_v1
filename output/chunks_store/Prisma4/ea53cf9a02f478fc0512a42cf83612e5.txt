@@ -1,0 +1,32 @@
+DOC_ID: 1b8b6b149819633aad8f
+REL_PATH: Prisma4/P4_ANALISIS DE RESULTADOS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ANALISIS DE RESULTADOS.pdf
+PAGE: 37
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ea53cf9a02f478fc0512a42cf83612e5
+
+---
+36 
+ 
+ANALISIS DE ACCIONES 
+Obtiene una lista de acciones (y su número de apariciones) que han ocurrido en los 
+activos seleccionados y las OTs del filtro (si existe) entre las fechas dadas. El orden que 
+se muestra es por número de apariciones descendente. 
+Al pulsar en una de las acciones, se obtienen los defectos asociadas a esa acción en los 
+activos seleccionados, entre esas fechas con ese filtro. 
+ Al pulsar en uno de los defectos se obtiene las causas asociadas a ese defecto/acción 
+en esos activos seleccionados entre esas fechas con ese filtro. 
+ 
+ 
+ANALISIS DE DEFECTOS POR ACTIVO 
+Proceso que permite obtener en un informe los defectos que han aparecido en un 
+determinado activo. Se pueden obtener 2 informes: 
+ 
+DETALLE ACTIVO A ACTIVO 
+En una hoja por activo se obtienen las siguientes columnas: 
+Defecto, Denominación, N.º Apariciones, Media días (Fecha Hasta – Fecha Desde +1) / 
+(N.º apariciones +1). . . . Y para cada Activo/Defecto Causa, Denominación, N.º Apariciones. . . . 
+Y para Activo/Defecto / Causa- Acción, Denominación, N.º Apariciones ordenado por N.º 
+Apariciones del defecto, N.º apariciones causa, N.º apariciones acción.

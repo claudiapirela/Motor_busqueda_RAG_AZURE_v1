@@ -1,0 +1,88 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c4e022ed8a8d38422a04339a58bb5a9c
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+Icono
+Descripción
+ 
+Borrar 
+ 
+Borrar la selección realizada 
+ 
+Visualizar/Modificar 
+ 
+Cambiar del modo de visualización al de modificación y viceversa 
+ 
+ 
+Clasificar 
+ 
+Clasificación ascendente/descendente 
+ 
+Simular 
+ 
+Simulación de una transacción 
+ 
+Detalle 
+ 
+ 
+Mostrar detalle de la selección 
+ 
+ 
+ 
+Marcar/ 
+Desmarcar 
+ 
+ 
+Marcar/desmarcar la selección 
+ 
+Otro objeto 
+ 
+ 
+Cambiar de objeto 
+ 
+ 
+Opciones de selección 
+ 
+Seleccionar todo/Seleccionar bloque/Eliminar toda selección 
+ 
+Deshacer 
+ 
+ 
+Deshacer la última entrada 
+ 
+Filtrar 
+ 
+ 
+Filtrar un grupo de elementos 
+ 
+Verificar 
+ 
+ 
+Verificar 
+ 
+Existen otros iconos en el sistema además de los aquí mostrados. Si se desea conocer su 
+funcionalidad, se sitúa el ratón sobre el icono, sin pulsarlo, y aparece una pequeña descripción del 
+mismo. Por ejemplo:

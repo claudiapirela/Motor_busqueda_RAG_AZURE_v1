@@ -1,0 +1,28 @@
+DOC_ID: 6b1d38e10dcfbdd9c409
+REL_PATH: Prisma4/P4_ROLES DE USUARIO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ROLES DE USUARIO.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a702f7ce51d26ee0b8c50ecb4b4ef792
+
+---
+5 
+ 
+FILTRAR LA INFORMACIÓN A LA QUE TENDRÁ ACCESO EL ROL DE 
+USUARIO 
+Existen dos maneras de filtrar la información a la que tendrá acceso el Rol de Usuario: 
+Activo Inicial para el Rol de Usuario: 
+Se puede definir un activo que será el activo raíz de la estructura de activos para este 
+Rol de Usuario. 
+Ej. En el caso del Rol de Usuario “Operador”, se ha indicado que el activo padre sea el 
+“ALJN – Aljibe Norte”, de modo que este rol de usuario sólo verá este activo y sus 
+activos hijos, pero no el resto de los activos de la estructura. 
+ 
+ 
+Definición de las búsquedas a las que tendrá acceso cada Rol de Usuario: 
+En el caso del Rol de Usuario “Operador”, se han creado dos búsquedas: 
+- Búsqueda que muestra el histórico de OTs realizadas por el Operario 
+- Búsqueda que muestra la carga de trabajo pendiente 
+Histórico de OTs:

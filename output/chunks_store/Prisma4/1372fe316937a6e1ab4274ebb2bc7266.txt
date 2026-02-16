@@ -1,0 +1,22 @@
+DOC_ID: 2e45d744567ddb2d0969
+REL_PATH: Prisma4/P4_SCADA-PRISMET.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SCADA-PRISMET.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1372fe316937a6e1ab4274ebb2bc7266
+
+---
+1 
+ 
+Contenido 
+INTRODUCCION ..................................................................................................................... 2 
+INTEGRACION CON SCADA .................................................................................................... 3 
+IMPORTACION SCADA A PRISMA .......................................................................................... 4 
+SCADA-PRISMA: SOLICITUDES DE OT ............................................................................... 5 
+TEXTOS ASOCIADOS A LA SOLICITUD DE OT .................................................................... 6 
+SCADA-PRISMA: MEDIDAS DESDE SCADA ...................................................................... 10 
+FUNCIONAMIENTO DEL SISTEMA ....................................................................................... 11 
+FUNCIONAMIENTO ASISTIDO ......................................................................................... 11 
+FUNCIONAMIENTO AUTOMÁTICO ................................................................................. 12

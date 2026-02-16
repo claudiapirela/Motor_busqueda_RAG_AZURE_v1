@@ -1,0 +1,64 @@
+DOC_ID: 2155d20c8e4479ae553d
+REL_PATH: Captor4/C_Colas de Trabajo.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Colas de Trabajo.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 92249fea5e9bbbf4b2b421cd90ec6186
+
+---
+1 
+ 
+FUNCIONALIDAD 
+El módulo de colas de trabajo en CaptoR3 tiene como objetivo el reducir el lead time del 
+proceso productivo. Además, incluye el concepto de afinidad productiva que ayuda a 
+mejorar el OEE de un puesto minimizando los tiempos de cambio entre fases de distinta 
+naturaleza. 
+Para la gestión de las colas de trabajo de manera periódica y automática, es necesario 
+calcular dos parámetros de todas aquellas fases que estén asignadas a una cola de 
+trabajo, que son el Critical Ratio (CR
+Critical Ratio (CR
+Critical Ratio (CR
+Critical Ratio (CR- Representación numérica de la viabilidad de acabar 
+la fase en tiempos adecuados respecto de la fecha requerida de entrega de la OF) y la 
+Fecha Fin de Operación Cliente (F
+Fecha Fin de Operación Cliente (F
+Fecha Fin de Operación Cliente (F
+Fecha Fin de Operación Cliente (FFOC
+FOC
+FOC
+FOC). ). ). ). Estos dos valores se almacenarán a nivel de fase. 
+Para el cálculo del CR es necesario aclarar antes otros conceptos y el cálculo de estos: 
+Tiempo teórico de una fase en un puesto T
+Tiempo teórico de una fase en un puesto T
+Tiempo teórico de una fase en un puesto T
+Tiempo teórico de una fase en un puesto Ttfp
+tfp
+tfp
+tfp 
+ 
+Dónde: 
+- 
+Tprep es el tiempo de preparación de la fase en el puesto. 
+- 
+Tstd es el stardardProdDuration de la fase en el puesto. Si no hay especificado un 
+tiempo a nivel de fase-puesto se utilizará el genérico de la fase. 
+- 
+Qstd es el standardProdRate de la fase en el puesto. Si no hay especificado un ratio 
+a nivel de fase-puesto se utilizará el genérico de la fase. 
+- 
+Qpend es la cantidad pendiente de fabricar de la fase. 
+- 
+OEE es un indicador o valor constante configurable a nivel de puesto (campo 
+remainingTimeCalcPerf del puesto). 
+ 
+Tiempo teórico de una fase en una cola de trabajo T
+Tiempo teórico de una fase en una cola de trabajo T
+Tiempo teórico de una fase en una cola de trabajo T
+Tiempo teórico de una fase en una cola de trabajo Ttfq
+tfq
+tfq
+tfq 
+El tiempo teórico de una fase en una cola será la media aritmética de los tiempos de fase 
+en cada uno de los puestos que conforman la cola de trabajo.

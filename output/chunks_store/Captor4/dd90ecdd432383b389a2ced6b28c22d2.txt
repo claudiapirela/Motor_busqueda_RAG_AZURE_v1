@@ -1,0 +1,51 @@
+DOC_ID: d6de8915cc6e6a3f4d20
+REL_PATH: Captor4/C_ICP Integracion_C4 P4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_ICP Integracion_C4 P4.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: dd90ecdd432383b389a2ced6b28c22d2
+
+---
+6 
+ 
+ESTADOS DE PUESTOS 
+Estado de puesto en Captor está configurado con envío confirmado y el tipo de solicitud 
+01.
+ 
+ 
+ 
+Desde esta pantalla el usuario parametrizará los estados que generaran solicitudes de 
+trabajo en Prisma. Tipo de envío a mantenimiento: 
+- 
+Envío automático
+Envío automático
+Envío automático
+Envío automático: al justificar una incidencia en un puesto de trabajo Captor se 
+envía a Prisma automáticamente. 
+- 
+Envío confirmado
+Envío confirmado
+Envío confirmado
+Envío confirmado: al justificar una incidencia en un puesto de trabajo Captor, se 
+pregunta el operario si se quiere enviar a Prisma. 
+- 
+No enviar
+No enviar
+No enviar
+No enviar: se justifica le incidencia en el puesto de trabajo Captor y no se envía a 
+Prisma. 
+ 
+- 
+Check de “Enviar fin de Estado”
+Check de “Enviar fin de Estado”
+Check de “Enviar fin de Estado”
+Check de “Enviar fin de Estado”: Si se activa este check, el sistema enviará a 
+Prisma el tiempo del paro en el momento del cierre de la incidencia. 
+- 
+Tipo de Solicitud
+Tipo de Solicitud
+Tipo de Solicitud
+Tipo de Solicitud: Código del tipo de solicitud existente en Prisma, que se asociará 
+a l solicitud.

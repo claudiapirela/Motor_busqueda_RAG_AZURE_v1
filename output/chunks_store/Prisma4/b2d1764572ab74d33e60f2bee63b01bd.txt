@@ -1,0 +1,42 @@
+DOC_ID: 1ceee9cddff218d0fa84
+REL_PATH: Prisma4/P4_RCM.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_RCM.pdf
+PAGE: 17
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b2d1764572ab74d33e60f2bee63b01bd
+
+---
+16 
+ 
+ 
+- 
+Detectabilidad y probabilidad. Son dos combos con los registros ordenados de 
+mayor a menor en función de su peso. 
+- 
+Tabla de Consecuencias. Se rellena con todas las consecuencias introducidas en 
+el maestro, no pudiéndose añadir o eliminar ninguna. Sólo podrá variarse el 
+valor, el cual se carga a partir del combo de valores de la consecuencia (por 
+defecto el de mayor valor). 
+- 
+Se muestra el factor de riesgo que se compone del producto de: 
+Riesgo = PesoProbabilidad * (100-PesoDetectabilidad) * PesoConsecuencia donde: 
+PesoProbabilidad es el peso de la probabilidad seleccionada. 
+PesoDetectabilidad es el peso de la detectabilidad seleccionada. 
+PesoConsecuencia es la suma ponderada de los valores de la consecuencia * el peso de 
+cada consecuencia. 
+ 
+ANALISIS RCM DE CAUSAS 
+El proceso tiene como objetivo analizar cada una de las causas potenciales que puede 
+aparecer en un activo dos objetivos: 
+- 
+Analizar la función de probabilidad de aparición de una causa. Para ello 
+partiremos de un histórico de aparición de la causa y determinaremos cómo 
+aparece esa causa. 
+- 
+Determinar la mejor política de preventivo mediante una simulación que 
+minimiza los costes de mantenimiento. 
+El análisis se realiza sobre una causa y su aparición en un activo o en una familia 
+de activos. Puede provenir de un análisis de un fallo funcional o no. 
+Se indica la fecha de análisis.

@@ -1,0 +1,30 @@
+DOC_ID: 6e8c02f26ef780d8d7e2
+REL_PATH: Captor4/C_FGP Identificación por huella digital.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_FGP Identificación por huella digital.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d4dcfa029df1846cd836b6fd023edcd4
+
+---
+6 
+ 
+ 
+ 
+Hay que tener presente que tanto la compañía sobre la que se ha lanzado el terminal 
+para dicha comprobación como el puesto de trabajo comprobado deben ser aquellos 
+especificados en el servicio web. 
+ 
+BAJA 
+Deberá existir un terminal a la salida de la planta con un lector de huellas que esté 
+conectado por USB al terminal Captor. 
+Al igual que ocurre con el alta de operarios, la relación lector – puesto será de 1 a 1, por 
+lo que, en principio, sólo se podrá utilizar un mismo lector de huellas para un único puesto 
+por cada terminal. De esta forma, si queremos hacer uso de la aplicación de lectura de 
+huellas digitales para n puestos, necesitaremos n lectores de huellas. 
+De nuevo, el operario pasará el dedo por el lector y la aplicación leerá el dato enviado 
+por el dispositivo por el puerto USB; a continuación, la aplicación residente en el servidor 
+solicitará la información que tiene el dispositivo cliente lector cada minuto. 
+En caso de que se encuentren marcajes del mismo operario dentro del mismo minuto, se 
+considerará que sólo uno de ellos es válido el más antiguo.

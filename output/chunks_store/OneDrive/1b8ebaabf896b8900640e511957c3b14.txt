@@ -1,0 +1,23 @@
+DOC_ID: 1a1a0fd954f4f227cce3
+REL_PATH: OneDrive/Manual_Configurar_y_usar_OneDrive.pdf
+AREA: OneDrive
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\OneDrive\Manual_Configurar_y_usar_OneDrive.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1b8ebaabf896b8900640e511957c3b14
+
+---
+El desnatario entonces, recibirá un correo donde podrá abrir el enlace que lo llevará a la 
+descarga de lo compardo. 
+ 
+ 
+ 
+ 
+4. Usar OneDrive desde el OWA. 
+ 
+4.1. Iniciar sesión. 
+ 
+Por si en alguna ocasión no tenemos la posibilidad de acceder al OneDrive instalado en nuestro 
+ordenador, siempre podremos acceder a nuestro OneDrive desde el llamado OWA 
+(OﬃceWebAccess).

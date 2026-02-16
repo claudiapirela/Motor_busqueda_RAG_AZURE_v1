@@ -1,0 +1,15 @@
+DOC_ID: abe30f78c48326cec82f
+REL_PATH: Prisma4/P4_EXPLOTACION OT.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT.pdf
+PAGE: 27
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 932b6ebeb202eab828d8b7c51aa7bc18
+
+---
+Por defecto se toma la de la línea anterior. Si el 
+DCA se generó desde un reporte de mano de obra no es posible modificar la fecha. 
+Activo: Por defecto es el activo de la OT, pero se puede indicar otro, que tiene que ser 
+hijo del activo de cabecera, para ‘centrar’ más el defecto. La búsqueda por defecto ya 
+tiene en cuenta esta condición. Oculto si no se activa el Check box correspondiente.

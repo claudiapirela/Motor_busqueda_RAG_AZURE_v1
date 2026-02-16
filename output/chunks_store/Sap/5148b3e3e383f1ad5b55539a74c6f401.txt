@@ -1,0 +1,48 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5148b3e3e383f1ad5b55539a74c6f401
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+ 
+ 
+ 
+Campo
+Descripción
+Mandante: 
+El mandante es el nivel jerárquico más alto de SAP; es el entorno en el que 
+se trabajará. 
+Usuario: 
+Nombre de acceso para el grupo o usuario (según se especifique). 
+ 
+Clave de acceso: 
+Clave de acceso del grupo o usuario. 
+ 
+Idioma: 
+Idioma en el que se desea trabajar. El idioma establecido por defecto es: 
+“ES” - Español 
+ 
+ 
+ 
+Pulsando INTRO aparece el menú principal de SAP:

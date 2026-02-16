@@ -1,0 +1,59 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 139c7f4d3c18725ba2082f850688350a
+
+---
+10 
+ 
+Operaciones sobre versiones 
+Nueva version
+Nueva version
+Nueva version
+Nueva version: permite crear una nueva versión del autocontrol a través del diálogo de 
+creación de versiones. En este diálogo se introducirán los datos relativos a la versión: 
+- 
+Autocontrol
+Autocontrol
+Autocontrol
+Autocontrol: muestra los datos de cabecera (código y denominación) para saber 
+a qué autocontrol le estamos generando una nueva versión. Ninguno de los dos 
+campos serán editables. 
+- 
+Versión
+Versión
+Versión
+Versión: permitirá la introducción del código de versión (valor alfanumérico). Se 
+comprobará que no exista ninguna otra versión para el autocontrol con el mismo 
+código mostrando un código de error. Es un dato obligatorio. 
+- 
+Fecha 
+Fecha 
+Fecha 
+Fecha inicio
+inicio
+inicio
+inicio: permite establecer la fecha a partir de la cual pasará a estar operativa 
+la versión y sus niveles. No es un campo obligatorio. Se validará además que la 
+fecha sea una fecha futura (por compañía con gestión de usos horarios) y que no 
+exista ninguna otra versión para el mismo autocontrol con la misma fecha de 
+activación, mostrando errores informativos. 
+- 
+Reiniciar programa de lanzamiento
+Reiniciar programa de lanzamiento
+Reiniciar programa de lanzamiento
+Reiniciar programa de lanzamiento: indica si al activarse la versión se forzará el 
+reinicio de los programas de lanzamiento. De no forzarse, si en la nueva versión 
+existiera un nivel existente en la versión anterior; y además éste preservara el 
+mismo programa de lanzamiento con los mismos pasos y mismo tipo de 
+lanzamiento; entonces intentaría continuar el programa de lanzamiento en el 
+punto en el que quedó para el nivel de la anterior versión. 
+ 
+ 
+Copiar versión en autocontrol existente: permite copiar una versión del autocontrol y 
+todos sus niveles en una nueva versión de un autocontrol existente. Este botón sólo 
+estará habilitado cuando se seleccione una línea en el grid de versiones/niveles.

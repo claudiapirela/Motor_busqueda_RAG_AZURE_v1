@@ -1,0 +1,41 @@
+DOC_ID: 91480480b0baffad80ce
+REL_PATH: Prisma4/P4_Manual Prisma Mobile para V14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_Manual Prisma Mobile para V14.pdf
+PAGE: 30
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2035adf822621cd29e91fa044f297b26
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+30 
+ 
+ 
+y todos sus descendientes en el árbol relacionadas con las Solicitudes, Ordenes de Trabajo 
+o consultas específicas sobre el activo. 
+El activo puede ser localizado por distintos medios: despliegue del árbol de activos, 
+búsqueda de palabra clave en código o denominación, escaneado de códigos de barras 
+(lineales o bidimensionales), NFC (Near Field Communication), estando todas estas opciones 
+disponibles en modos online y offline. 
+ 
+ 
+Opciones del Activo 
+ A partir de la selección de un activo, las opciones principales son las siguientes: 
+• Creación de Ordenes o Solicitudes de Trabajo 
+• Consulta de Ordenes y Solicitudes pendientes 
+• Consulta de Histórico de Ordenes 
+5.1.2 QUE SE EXPLICARÁN CON MÁS DETALLE EN EL APARTADO ACTUALIZACIÓN DE 
+MAESTROS 
+Este proceso servirá a efectos de actualizar los maestros almacenados localmente en la base 
+de datos del dispositivo. Esta actualización se realiza de modo automático con cada inicio de 
+sesión pero para aquellos casos en los que no se realice un inicio de sesión, y a efectos de 
+poder disponer de los activos actualizados, así como otros maestros (artículos) o cuestiones 
+relacionadas con la configuración, se recomienda forzar la actualización de maestros de 
+forma periódica o iniciar la sesión con cierta frecuencia. 
+ 
+ 
+Procesos de Mantenimiento, así como una serie de posibilidades adicionales que se 
+presentarán en función de la configuración de la app para el perfil o rol conectado:

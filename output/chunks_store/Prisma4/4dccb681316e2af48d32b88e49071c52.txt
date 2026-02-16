@@ -1,0 +1,46 @@
+DOC_ID: b16ec447302f53381b42
+REL_PATH: Prisma4/P4_MTTO PREVENTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MTTO PREVENTIVO.pdf
+PAGE: 35
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 4dccb681316e2af48d32b88e49071c52
+
+---
+34 
+ 
+• Selección de activos a planificar. Dependiendo del ámbito o responsabilidad del 
+planificador podrá optar por uno, una selección u todos los activos. Si este 
+planificador tiene asignada una serie de unidades de negocio sobre las cuales 
+tiene total competencia podrá recurrir a la opción de ‘Todos’ los activos sin 
+necesidad de selecciones previas (para ello es requisito que previamente se 
+haya asignado la unidad de negocio a su rol de usuario y a los activos que le 
+competen). 
+• En la generación de tareas se pueden limitar los operarios, almacenes, clases de 
+trabajo y estados de Órdenes de Trabajo. Mediante esto las diferentes tareas 
+programadas mediante la planificación podrán realizarse o no, en función de si 
+hay recursos suficientes. 
+ 
+Opciones de: 
+Inclusión de activos hijos: en el caso de realizar una selección de activos esta opción 
+incluirá no solo los seleccionados sino sus hijos. 
+Indicar condiciones de preventivo: por defecto activada. Permite descartar (si se 
+desmarca) o considerar los trabajos preventivos en la planificación. Permite escoger qué 
+gamas, planes de preventivo o proveedores se quiere tener en cuenta en la 
+planificación. 
+• La opción de no indicar las condiciones de preventivos consideraría 
+exclusivamente las órdenes de trabajo seleccionadas en la tercera pestaña. 
+• Incluir selección de órdenes de trabajo: permite incluir en la planificación OT’s 
+programadas desde los programas de Creación de OT’s (en modo manual). 
+• Asignar Mano de Obra: Por defecto aparecen seleccionados todos los operarios 
+y dedicación 100%. 
+• A las condiciones de selección indicadas por el usuario se añade siempre la de 
+operarios en un estado operativo y pertenecientes a talleres de unidades de 
+negocio accesibles por el usuario actual (control de filtros). 
+• Asignar Artículos: Esta opción permite seleccionar los almacenes a tener en 
+cuenta en la planificación para determinar la capacidad. 
+• A las condiciones de selección indicadas por el usuario se añade siempre la de 
+almacenes en un estado operativo y perteneciente a unidades de negocio 
+accesibles por el usuario actual (control de filtros). 
+• Asignar Disponibilidad de Activos.

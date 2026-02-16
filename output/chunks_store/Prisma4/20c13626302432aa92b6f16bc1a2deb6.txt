@@ -1,0 +1,35 @@
+DOC_ID: 4be98899f2987716245c
+REL_PATH: Prisma4/P4_EXPLOTACION OT & PRISMET.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT & PRISMET.pdf
+PAGE: 37
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 20c13626302432aa92b6f16bc1a2deb6
+
+---
+36 
+ 
+Entidad: tabla se la que obtendrá los datos la búsqueda creada 
+Búsqueda: código de la búsqueda. 
+Denominación de la Búsqueda: descripción de la búsqueda. Esta descripción es el que 
+visualizará en la lista de las búsquedas. 
+Check “Incluir No Operativos”: Permite añadir o no la condición de registros operativos a 
+las condiciones de la búsqueda 
+Check “Ejecución Automática”: Permite definir si, al ejecutar la búsqueda, se accede 
+directamente a la solapa de visualización de resultados o a la de condiciones, es decir, 
+marcando la ejecución automática, no aparece el cuadro de diálogo con la condición 
+de búsqueda 
+Check “Por defecto”: Indica si la búsqueda actual es la búsqueda por defecto para la 
+entidad. Si existe búsqueda por defecto para el rol del usuario prevalece la del rol, sino 
+se considera como búsqueda por defecto la que tenga esta marca. No se puede 
+‘desmarcar’ la búsqueda por defecto: si se desea cambiarlo se debe definir otra 
+búsqueda como por defecto. 
+Check “Todos los roles”: Indica si todos los roles tienen acceso a la búsqueda. No se 
+puede marcar la casilla de selección si se han insertado roles en la tabla, será necesario 
+eliminar previamente las líneas de esta. 
+Botón “Condiciones de Búsqueda”: Solo es posible acceder a la definición si el usuario 
+tiene permisos, esto es, si la búsqueda tiene activa la opción de ‘Todos los Roles’ o si 
+alguno de los roles del usuario está incluido en la tabla de roles con permiso de 
+modificación. 
+Clicando el botón “Condiciones de Búsquedas” aparece la siguiente pantalla.

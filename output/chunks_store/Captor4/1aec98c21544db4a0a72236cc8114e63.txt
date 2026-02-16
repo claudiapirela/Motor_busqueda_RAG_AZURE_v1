@@ -1,0 +1,18 @@
+DOC_ID: e30a6902c010efcd4f16
+REL_PATH: Captor4/C_RDR Lector de dispositivos remotos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_RDR Lector de dispositivos remotos.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1aec98c21544db4a0a72236cc8114e63
+
+---
+8 
+ 
+ 
+ 
+A continuación, se ilustra un ejemplo de configuración de DataInterfaces.xml que 
+contiene dos interfaces, cuyos nombres deben coincidir con los nombres de los 
+instrumentos de medida introducidos en Captor. Esta configuración es la que 
+correspondería al autocontrol PRUEBAESPESORBOR introducido en Captor.

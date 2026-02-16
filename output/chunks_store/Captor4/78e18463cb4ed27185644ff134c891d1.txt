@@ -1,0 +1,53 @@
+DOC_ID: 9496aa2aa01d961835f7
+REL_PATH: Captor4/C_MLG Mensajería.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MLG Mensajería.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 78e18463cb4ed27185644ff134c891d1
+
+---
+4 
+ 
+AGENTE EXTERNO 
+El maestro de Agente externo sirve para definir los posibles agentes externos a Captor a 
+los que se pueden enviar mensajes desde Captor. 
+ 
+ 
+- 
+Agente externo
+Agente externo
+Agente externo
+Agente externo: Código del agente externo. 
+- 
+Nombre agente externo
+Nombre agente externo
+Nombre agente externo
+Nombre agente externo: Nombre del agente externo. 
+- 
+E-Mail
+Mail
+Mail
+Mail: E-Mail al que se enviarán los mensajes. 
+- 
+Teléfono móvil
+Teléfono móvil
+Teléfono móvil
+Teléfono móvil: Número de teléfono al que se enviarán los mensajes. 
+ 
+ASOCIACIÓN DE OPERARIOS PARA LA RECEPCIÓN DE MENSAJES 
+En el maestro de operarios se ha añadido un nuevo campo: “Usuario web para recibir 
+alertas de mensajería en planta”. Esto permite al operario recibir avisos en planta de un 
+usuario web, autenticarse para poder leer los mensajes recibidos por el usuario y mandar 
+mensajes desde el terminal de planta (los que requieran autenticación). 
+ 
+ 
+BANDEJA DE ENTRADA 
+Permite consultar los mensajes del usuario web (lectura y borrado) y enviar nuevos 
+mensajes. 
+ 
+ 
+Al entrar en la bandeja de entrada vemos un grid paginado con los mensajes recibidos 
+por el usuario web actual y aparece seleccionado automáticamente el último mensaje 
+recibido.

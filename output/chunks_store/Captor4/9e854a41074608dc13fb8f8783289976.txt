@@ -1,0 +1,54 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 34
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9e854a41074608dc13fb8f8783289976
+
+---
+08/10/2021 
+ 
+ 
+ 
+33 
+ 
+Si se han modelizado variables analógicas y se selecciona Analog Variables en el combo 
+del campo Category, las opciones de las que dispondremos en el campo Property son 
+Average of, Last Value of, Maximum of y Minimum of para cada una de las variables 
+modelizadas. Estos valores se actualizarán periódicamente. 
+El campo Format es análogo al campo Label del objeto anterior. 
+La combinación de opciones que incorpora el campo Parameters varía en función de la 
+opción seleccionada en el campo Property. Podemos disponer de hasta 2 opciones en 
+este campo: 
+- 
+Date: Permite indicar una fecha de la que se mostrará la información indicada en 
+el campo Property (ver Anexo: Fechas). 
+- 
+From date/To date: Permiten establecer un rango de fechas del que se mostrará 
+el ratio indicado en el campo Property (ver Anexo: Fechas). 
+Hay que tener presente que la introducción de valores para las opciones del campo 
+Parameters son opcionales y en ningún caso se exigirá la introducción de algún valor para 
+alguno de ellos. 
+De esta forma, tras haber seleccionado General Properties en el campo Category, 
+dispondremos de las siguientes combinaciones en la sección Parameters: 
+- 
+Se habilitará únicamente el campo Date siempre que elijamos la opción 
+Manufacturing phase number. 
+- 
+Se habilitarán los campos From date y To date cuando elijamos como propiedad 
+un KPI modelizado; de esta forma, el ratio indicado se calculará para el rango de 
+fechas establecido. 
+Siempre que se deje algún parámetro vacío, el ratio indicado se calculará para el turno 
+actual. 
+Siempre que se vaya a introducir un valor en algún parámetro de tipo fecha, aparecerá 
+una ayuda en la parte superior de los botones Ok y Cancel. 
+Hasta que no tengamos seleccionados un grupo de puestos y una propiedad, no se 
+habilitará el botón Ok. 
+WORKPLACE GROUP EXPRESION EVALUATOR 
+Este objeto permite representar un dato (fecha, número, porcentaje…) correspondiente 
+a un grupo de puestos, que depende de una expresión definida previamente en las 
+propiedades del objeto. 
+Tras arrastrar el objeto hacia la lámina y soltarlo sobre cualquier zona del objeto 
+WorkplaceGroupArea, aparecerá la siguiente ventana:

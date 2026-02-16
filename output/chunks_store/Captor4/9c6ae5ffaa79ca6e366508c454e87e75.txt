@@ -1,0 +1,21 @@
+DOC_ID: a498954bd82345d31064
+REL_PATH: Captor4/C_Extracción de datos Captor para la explotación.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Extracción de datos Captor para la explotación.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9c6ae5ffaa79ca6e366508c454e87e75
+
+---
+9 
+ 
+ 
+ 
+ 
+6- Periodicidad  Para ello, hay que definir uno. Entrar en el maestro para definirla. 
+ 
+ 
+Una vez realizados estos pasos se guarda la programación del informe. Se crearán tantos 
+programas como informes con rangos y periodicidades distintas haya que exportar (ej: 
+turno de mañana, turno de tarde, turno de noche)

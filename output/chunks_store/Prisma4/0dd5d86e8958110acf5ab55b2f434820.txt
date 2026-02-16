@@ -1,0 +1,27 @@
+DOC_ID: 91480480b0baffad80ce
+REL_PATH: Prisma4/P4_Manual Prisma Mobile para V14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_Manual Prisma Mobile para V14.pdf
+PAGE: 84
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 0dd5d86e8958110acf5ab55b2f434820
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+84 
+ 
+ 
+En la segunda pestaña se definen las condiciones de puntos de Láminas Mobile. 
+Se definen las condiciones sobre el valor del indicador del activo, indicándose el icono a 
+visualizar en cada caso. Es posible indicar más de una condición para que, por ejemplo, se 
+visualice un icono si el valor del indicador es mayor que 0, otro si es mayor de 2... La 
+búsqueda del icono visualiza la lista de imágenes definidas en /Images/SheetImages. 
+5.4.3.2 Consulta de Laminas 
+En el modo online de Prisma Mobile, se permite buscar láminas definidas a través del activo 
+y el tipo de lámina. 
+ 
+Selección de activo y tipo de lámina 
+Una vez seleccionada la lámina, permite lanzarla, editarla o borrarla.

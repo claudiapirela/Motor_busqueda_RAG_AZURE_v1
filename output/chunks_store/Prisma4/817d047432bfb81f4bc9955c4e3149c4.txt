@@ -1,0 +1,28 @@
+DOC_ID: 6b1d38e10dcfbdd9c409
+REL_PATH: Prisma4/P4_ROLES DE USUARIO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ROLES DE USUARIO.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 817d047432bfb81f4bc9955c4e3149c4
+
+---
+2 
+ 
+INTRODUCCION 
+Los roles de usuario sirven para dotar al usuario de una serie de permisos, así como de 
+un menú a medida. 
+ 
+DEFINICIÓN DE UN ROL DE USUARIO 
+Por ejemplo, podemos crear un rol de usuario llamado “Operador”. 
+ 
+ 
+CREACION DE UN GRUPO DE PROGRAMAS 
+Este proceso consiste en definir los programas de Prisma4 a los que el Rol de Usuario 
+tendrá acceso. 
+Por ejemplo, en el Rol “Operador”, hemos creado dos grupos de programas: 
+“Operador1” y “Operador2”. 
+El motivo de haber creado 2 programas es que al grupo de programas “Operador1” le 
+vamos a dar permisos para crear, consultar y modificar registros, mientras que al grupo 
+de programas “Operador2” sólo le vamos a dar permisos de consultar.

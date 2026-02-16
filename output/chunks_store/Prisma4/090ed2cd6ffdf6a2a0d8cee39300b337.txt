@@ -1,0 +1,35 @@
+DOC_ID: 3f4d18f25971b4bea2ec
+REL_PATH: Prisma4/P4_SEGURIDAD LABORAL.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SEGURIDAD LABORAL.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 090ed2cd6ffdf6a2a0d8cee39300b337
+
+---
+4 
+ 
+Además, suelen requerir permisos adicionales: 
+- 
+Los trabajos en caliente. 
+- 
+Los trabajos en altura. 
+- 
+Los que requieren la entrada en un recipiente o espacio confinado. 
+- 
+Los que requieren manipulación de elementos normalmente en movimiento. 
+- 
+Los que requieren utilización de grúas y movimiento de cargas pesadas. 
+ 
+Definición de las condiciones necesarias para realizar una intervención indicando los 
+roles que puede autorizar el permiso. La autorización se realiza a nivel de OT. 
+ 
+ 
+ACCIONES PREVENTIVAS 
+Definición de las diferentes acciones preventivas que van a servir para contrarrestar los 
+riesgos. 
+ 
+ 
+TIPOS DE RIESGOS 
+Definición de las diferentes agrupaciones de riesgos (seguridad, higiene industrial…).

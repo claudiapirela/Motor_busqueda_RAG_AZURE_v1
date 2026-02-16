@@ -1,0 +1,42 @@
+DOC_ID: b21ea704d0d2b0b79b3a
+REL_PATH: Captor4/C_GDP Gestión de precedencias.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_GDP Gestión de precedencias.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: dd2f274a2a6381e593681a903b6af2a5
+
+---
+2 
+ 
+INTRODUCCION 
+En este módulo de Captor, se permiten establecer reglas de precedencias entre las 
+diferentes fases, de manera que se pueda establecer un flujo de trabajo en planta y la 
+visibilidad para los operarios en el terminal sea más intuitiva, sencilla y precisa. 
+Esas reglas, definirían a qué estado debe cambiar una fase, en función de los cambios de 
+estado que se produzcan en otras fases distintas o en sí misma. 
+El criterio preferido para definir las reglas sería el de referencia fase. En caso de que 
+existiese alguna regla definida para una OF/Fase, se anularía la aplicación de todas las 
+reglas de referencia/fase para esa OF/fase. 
+ 
+Ej.
+Ej.
+Ej.
+Ej. Para la OF1/10, pasar a estado “X” cuando la OF1/20 cambie a estado “X” y la OF2/10 
+cambie a estado “Z”. Puede haber varias reglas para una misma OF/Fase o 
+referencia/fase, pero sólo una regla por cada OF/Fase y estado destino, o Referencia/fase 
+y estado de destino. 
+ 
+MODELIZACION 
+CAMBIOS EN EL MAESTRO DE ORDENES 
+En el maestro de órdenes se ha añadido un nuevo campo: 
+ 
+ 
+- 
+Relación para precedencia fases (Parentesco)
+Relación para precedencia fases (Parentesco)
+Relación para precedencia fases (Parentesco)
+Relación para precedencia fases (Parentesco): Campo de texto libre que permite 
+“agrupar/identificar” distintas órdenes para la funcionalidad de cálculo de 
+precedencia de fases (solo se utiliza para el caso de definirlo a nivel de referenciafase).

@@ -1,0 +1,33 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 46
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 5c0d57549f716ae5f8228b94c9578ce2
+
+---
+45 
+ 
+Los autocontroles a punto de ser lanzados se muestran con el fondo de color verde. La 
+parte inferior de los botones que representan autocontroles en esta situación tiene una 
+barra de progreso que muestra el grado de avance o porcentaje de progreso de la 
+condición de lanzamiento hasta su cumplimiento. El grado de avance inicial en el que 
+estos autocontroles comenzarán a mostrarse en la barra de avisos estará definido dentro 
+del maestro web. En el caso de pulsar en autocontrol pendiente de ser lanzado, se cargará 
+en el terminal el plugin de completado de autocontrol un nuevo reporte manual. En el 
+caso de que el autocontrol por definición desde el maestro web no permita el 
+lanzamiento de autocontroles manuales, al pulsar se indicará esta situación por medio de 
+un cuadro de dialogo. Si en la definición del autocontrol se ha especificado que los 
+reportes manuales afectan a los siguientes automáticos, comenzará de nuevo desde el 
+ciclo de progreso hasta el siguiente lanzamiento automático. 
+Si el autocontrol ya se ha lanzado, se mostrará con el fondo rojo. Cuando se pulsa el botón 
+de un autocontrol ya lanzado se cargará en el terminal el plugin para completar el reporte 
+de autocontrol correspondiente. Desde ese plugin no se podrá seleccionar ningún otro 
+autocontrol ni puesto diferente al del reporte seleccionado en el botón de la barra de 
+avisos. 
+La funcionalidad de precedencia de niveles también se mostrará en estos botones 
+individuales de autocontroles en forma de icono de candado. Al pulsar sobre él se 
+mostrará un cuadro de diálogo con la información de identificación del autocontrol 
+bloqueante.

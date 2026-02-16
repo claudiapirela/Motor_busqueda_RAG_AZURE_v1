@@ -1,0 +1,29 @@
+DOC_ID: b0fa4e96925a98811976
+REL_PATH: Captor4/C_Instalación Pre-requisitos y Terminal CaptoR4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Instalación Pre-requisitos y Terminal CaptoR4.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 97f26a295d4cff9975874d855c7ebf88
+
+---
+3 
+ 
+Pulsamos el botón Detalles: 
+ 
+ 
+- 
+Windows 7
+Windows 7
+Windows 7
+Windows 7: : : : Para instalar Message Queue Server en Windows 7. 
+o Abra Panel de control. 
+o Haga clic en Programas y, después, en Programas y características, haga clic 
+en Activar o desactivar las características de Windows. 
+o Haga clic en Vista clásica, haga doble clic en Programas y características y, a 
+continuación, en el panel de tareas, haga clic en Activar o desactivar las 
+características de Windows. 
+o Expanda Microsoft Message Queue (MSMQ) Server, expanda Núcleo de 
+Microsoft Message Queue (MSMQ) Server y, a continuación, active las 
+siguientes casillas:

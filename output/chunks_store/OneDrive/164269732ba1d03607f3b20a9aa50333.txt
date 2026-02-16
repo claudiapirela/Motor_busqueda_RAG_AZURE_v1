@@ -1,0 +1,35 @@
+DOC_ID: 1a1a0fd954f4f227cce3
+REL_PATH: OneDrive/Manual_Configurar_y_usar_OneDrive.pdf
+AREA: OneDrive
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\OneDrive\Manual_Configurar_y_usar_OneDrive.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 164269732ba1d03607f3b20a9aa50333
+
+---
+1. ¿Qué es OneDrive? 
+ 
+OneDrive es un sistema desarrollado por Microsoft que nos permite almacenar datos en 
+su propia nube y compartirlos con otras personas. 
+ 
+2. Objetivo del manual. 
+ 
+A fin de securizar los medios por los que se comparte la información corporativa, se ha 
+decidido denegar el acceso a páginas generales dedicadas a ello, dejando solamente 
+el medio de OneDrive para este fin. 
+ 
+3. Usar OneDrive desde el ordenador. 
+ 
+3.1. Iniciar sesión. 
+ 
+Por lo general, OneDrive vendrá instalado por defecto en cada ordenador, de no tener el 
+so$ware instalado por favor póngase en contacto con su administrador de sistemas. 
+Lo primero es iniciar sesión en el programa, indicando primero nuestro correo electrónico y 
+después la contraseña que tengamos. 
+
+
+ 
+ 
+La carpeta por defecto donde se ubican los ﬁcheros que alojamos en OneDrive se puede 
+modiﬁcar, pero recomendamos dejarlo por defecto.

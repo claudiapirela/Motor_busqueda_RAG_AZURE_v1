@@ -1,0 +1,53 @@
+DOC_ID: 2155d20c8e4479ae553d
+REL_PATH: Captor4/C_Colas de Trabajo.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Colas de Trabajo.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 49b842a5fd98d9433109cac953c58c2e
+
+---
+7 
+ 
+MODELIZACIÓN 
+COLAS DE TRABAJO 
+El maestro de colas de trabajo tiene la siguiente apariencia: 
+ 
+En la pestaña de Colas de trabajo: 
+- 
+Código y Denominación 
+- 
+Duración estándar (hh:mm): Capacidad estándar de la cola, en formato horas y 
+minutos. 
+- 
+Nivel de saturación: 
+ 
+Carga real de trabajo de la cola
+Duración estándar de la cola 
+ 
+- 
+Carga real de trabajo (hh:mm): Suma de los tiempos teóricos en el puesto de todas 
+las fases asignadas a la cola. 
+Hay que recordar que el tiempo teórico de una fase en un puesto es: 
+ 
+Dónde: 
+- 
+Tprep es el tiempo de preparación de la fase en el puesto. 
+- 
+Tstd es el stardardProdDuration de la fase en el puesto. Si no hay especificado un 
+tiempo a nivel de fase-puesto se utilizará el genérico de la fase. 
+- 
+Qstd es el standardProdRate de la fase en el puesto. Si no hay especificado un ratio 
+a nivel de fase-puesto se utilizará el genérico de la fase. 
+- 
+Qpend es la cantidad pendiente de fabricar de la fase. 
+- 
+OEE es un indicador o valor constante configurable a nivel de puesto (campo 
+remainingTimeCalcPerf del puesto). 
+ 
+- 
+Nivel máximo de saturación: Máxima relación entre carga real y capacidad que 
+puede tener una cola. A partir de este valor de saturación, la cola se considera 
+saturada y no admitirá más fases hasta que deje de estar saturada. Como consejo 
+se suele indicar a la cola inicial (1º proceso) un nivel de saturación máximo muy alto

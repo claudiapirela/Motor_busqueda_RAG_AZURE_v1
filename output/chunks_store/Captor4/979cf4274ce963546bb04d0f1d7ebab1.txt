@@ -1,0 +1,77 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 75
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 979cf4274ce963546bb04d0f1d7ebab1
+
+---
+74 
+ 
+La pestaña Estimaciones de fase incluye una serie de campos auto-calculados que, por 
+tanto, estarán deshabilitados y otros de configuración o editables relacionados con el 
+cálculo dinámico de las duraciones estimadas y el inicio y fin estimado de la OF/Fase. Este 
+cálculo es un proceso automático que recalcula el fin estimado de una fase y el inicio, si 
+es que no está ya iniciada. Se calculará también el tiempo previsto para las fases en curso. 
+- 
+Tiempo previsto de operación
+Tiempo previsto de operación
+Tiempo previsto de operación
+Tiempo previsto de operación: Campo editable que permite indicar el tiempo de 
+operario necesario para completar la fase en puestos con cálculo de tiempo 
+productivo restante por operario. 
+- 
+Operarios concurren
+Operarios concurren
+Operarios concurren
+Operarios concurrentes previstos
+tes previstos
+tes previstos
+tes previstos: : : : Campo obligatorio que permite indicar el 
+número de operarios que se estima que deberían trabajar a la vez en la fase en 
+cuestión. Por defecto, su valor es 1. 
+- 
+Fecha inicio calculada
+Fecha inicio calculada
+Fecha inicio calculada
+Fecha inicio calculada: : : : Campo no editable que se utilizada para indicar la fecha en 
+la que se estima que la fase puede comenzar. 
+- 
+Fecha fin calculada
+Fecha fin calculada
+Fecha fin calculada
+Fecha fin calculada: : : : Campo análogo al anterior para estimar la fecha de 
+finalización de la fase. 
+ 
+ 
+- 
+Tiempo de preparación restante
+Tiempo de preparación restante
+Tiempo de preparación restante
+Tiempo de preparación restante: : : : Campo no editable utilizado para indicar el 
+tiempo que queda para que finalice la preparación de la fase. Este tiempo, 
+sumado al tiempo productivo, forma el tiempo restante para que finalice la fase 
+en curso. 
+- 
+Tiempo productivo restante
+Tiempo productivo restante
+Tiempo productivo restante
+Tiempo productivo restante: : : : Campo análogo al anterior utilizado para indicar el 
+tiempo de producción de la fase. 
+- 
+Núme
+Núme
+Núme
+Número de operarios actuales
+ro de operarios actuales
+ro de operarios actuales
+ro de operarios actuales: Campo no editable empleado para indicar el 
+número de operarios que estaban trabajando con la OF/Fase en el puesto en el 
+momento del cálculo de la estimación, siempre que la estimación sea por tiempo 
+de operario restante. 
+- 
+Tiempo total de operarios restante
+Tiempo total de operarios restante
+Tiempo total de operarios

@@ -1,0 +1,35 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 27
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 0f221b145e3585cbad14b9fd91f871f2
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+27 
+ 
+ 
+Ya se haya creado la actividad mediante aplicar plantilla o creándola manualmente 
+para este proyecto al hacer click sobre su nombre podremos entrar a gestionarla. 
+Aquí se nos presentan varias situaciones. 
+ 
+1. La actividad está sin lanzar 
+ 
+Se mostrará la siguiente pantalla, accediendo por defecto al panel de Lanzar 
+actividad. 
+ 
+ 
+a. Lanzar actividad 
+ 
+Esta pantalla servirá para especificar los datos de lanzamiento de la 
+actividad. 
+ 
+ 
+ 
+b. Modificar actividad 
+ 
+Esta pantalla servirá para modificar los datos de la actividad y su 
+planificación.

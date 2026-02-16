@@ -1,0 +1,38 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 45
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 47ff0be093df4ec5f29fb9d00c274f51
+
+---
+08/10/2021 
+ 
+ 
+ 
+44 
+ 
+WORKPLACE PROPERTY GAUGE 
+Se ha añadido la figura WorkplacePropertyGauge en la monitorización para poder 
+visualizar en formato medidor de aguja varias propiedades del puesto. 
+ 
+Los parámetros que disponemos: 
+- 
+From date/To date: Permiten establecer un rango de fechas del que se mostrará 
+el ratio indicado en el campo Property (ver Anexo: Fechas). 
+- 
+Min/Max Value: Permite establecer entre que rangos se va a visualizar el objeto 
+(por defecto 0.000 y 1.000 para tener el 100%) 
+- 
+Label Number: Número de barras con etiquetas 
+- 
+Ticks Between Labels: Número de minibarras situadas entre las barras con 
+etiqueta. 
+- 
+Labels’ Value Format: Formato de las etiquetas 
+ 
+WORKPLACE PROPERTY PROGRESS BAR 
+Se ha añadido la figura WorkplacePropertyProgressBar en la monitorización para poder 
+visualizar en formato medidor de aguja varias propiedades del puesto.

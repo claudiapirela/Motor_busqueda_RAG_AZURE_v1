@@ -1,0 +1,42 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 48
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ec7ef8a0203af025204db0790270b8c0
+
+---
+47 
+ 
+LANZAMIENTO DE LAS LAMINAS DE MONITORIZACION 
+Este proceso permite activar las láminas y sus funciones de monitorización. Se 
+encuentra en la siguiente ruta de Prisma: 
+ 
+ 
+Tras la escritura del código de la principal lámina y su aceptación se pasa a la 
+monitorización: 
+Haciendo clic en el icono se ejecuta la acción asignada en la definición de la lámina: en 
+este caso se amplía la visualización ya que se llama a una sublámina que tiene por 
+efecto un zoom de la anterior. 
+En este caso se habilita un botón para retornar a la lámina anterior. 
+En este caso al hacer clic con el botón izquierdo del ratón se visualizan las descripciones 
+de las acciones definidas asociadas al icono, por ejemplo: 
+- Consulta de la carga de trabajo. 
+- Consulta de los datos del activo ubicado en la localización del mapa. 
+ 
+GENERADOR DE INFORMES 
+UTILIDADES DEL GENERADOR DE INFORMES 
+La principal función del Generador de Informes radica en la unión de un conjunto de 
+informes (sean los incluidos en la versión estándar de Prisma o los definidos a medida) 
+de cara a su emisión y con unas reglas preestablecidas. 
+De este modo no es necesario ejecutar la preparación y emisión de cada uno de los 
+informes, sino que a través de un patrón de informes pueden ser emitidos con 
+pequeñas variaciones por cada nuevo período a emitir. 
+ 
+GRABACION DE PATRON DE INFORMES 
+Paso 1:
+Paso 1:
+Paso 1:
+Paso 1: Generar los patrones

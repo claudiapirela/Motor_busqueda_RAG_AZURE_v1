@@ -1,0 +1,51 @@
+DOC_ID: 862a268df869dd90babb
+REL_PATH: Captor4/C_KPI Editor KPIs.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_KPI Editor KPIs.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ca0d51990cfd28532387b3bc68774a9c
+
+---
+3 
+ 
+Desde la siguiente pantalla, se puede dar de alta los grupos de OEE mediante un código 
+único, de manera obligatoria, y una denominación, opcionalmente. 
+Estos grupos de OEE se asociarán a cada estado de puesto desde el maestro Estados de 
+puesto. Debido a que tanto los grupos de OEE como los indicadores de rendimiento son 
+variables que después utilizaremos para realizar operaciones con los valores acumulados 
+en los mismos, se ponen 2 condiciones para la codificación de los mismos: 
+- 
+No utilizar únicamente codificación numérica, ya que el sistema podría 
+interpretarlo como una constante en lugar de una variable. El código podrá ser 
+alfanumérico, pero nunca únicamente numérico, y menos correlativo. 
+- 
+No pueden tener el mismo código que los acumulados de tiempo. 
+ 
+ 
+Debajo del código, disponemos del check de No considerar como tiempo disponible. En 
+caso de tenerlo marcado, los tiempos correspondientes a los marcajes derivados a ese 
+grupo de OEE no se considerarán para el cálculo de otras ratios como, por ejemplo, la 
+disponibilidad… 
+Los cuatro grandes grupos (bolsas de tiempo) que se van a considerar son: 
+- 
+No OEE
+No OEE
+No OEE
+No OEE: Tiempo que no se trabaja (sin calendario de máquina, sin energía...) 
+- 
+PP
+PP
+PP
+PP: Paros Planificados (Preventivos, Limpiezas, Engrases…) 
+- 
+PNP
+PNP
+PNP
+PNP: Paros No Planificados (Averías, Falta de material, Ajustes...) 
+- 
+PROD
+PROD
+PROD
+PROD: Producción

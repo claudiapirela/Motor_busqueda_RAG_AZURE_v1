@@ -1,0 +1,31 @@
+DOC_ID: d6f4a28eaf2681bc130a
+REL_PATH: Prisma4/P4_PRISMA MOBILE.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_PRISMA MOBILE.pdf
+PAGE: 80
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 07477e0ba81ec9e3362340ae4e821a3c
+
+---
+Manual de Configuración y de Usuario 
+ 
+Prisma Mobile (Maintenance y Warehouse) 
+80 
+ 
+ 
+En la relación de documentos, que pueden ser de cualquier tipología (incluyendo las 
+imágenes y firmas) se indica el origen del documento. 
+ 
+Muestra de documentos vinculados a una OT 
+Por pulsación en el botón de descarga el documento se descarga a la memoria local del 
+dispositivo y se abre para su visualización. La apertura es posible siempre y cuando el 
+sistema operativo del dispositivo disponga de una aplicación para la apertura del tipo de 
+documento a visualizar. 
+5.2.4.16 Descargar 
+Esta opción, disponible en modo online, permite descargar en la memoria local del 
+dispositivo de órdenes de trabajo a las que se quiere acceder en modo offline. La descarga 
+será automatizada en ciertos casos (como las órdenes favoritas) en la versión 11 prevista 
+para el 2024, junto con la reléase web 15. 
+ 
+Mensaje de descarga completada de una OT

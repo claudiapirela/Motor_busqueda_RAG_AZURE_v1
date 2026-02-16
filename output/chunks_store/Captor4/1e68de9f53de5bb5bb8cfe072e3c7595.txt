@@ -1,0 +1,56 @@
+DOC_ID: 6e8c02f26ef780d8d7e2
+REL_PATH: Captor4/C_FGP Identificación por huella digital.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_FGP Identificación por huella digital.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1e68de9f53de5bb5bb8cfe072e3c7595
+
+---
+4 
+ 
+FUNCIONAMIENTO 
+La aplicación del servidor en hora, una vez recogida la información de los dispositivos 
+lectores de huella cliente, realizará una llamada al servicio web de Captor con los datos 
+que se detallan a continuación: 
+- 
+Compañía
+Compañía
+Compañía
+Compañía: Dato obligatorio. Habrá que comprobar si es posible, dependiendo de 
+cada caso particular, que la planta proporcione el formato del campo dispositivo 
+de Captor. 
+- 
+Código de terminal
+Código de terminal
+Código de terminal
+Código de terminal: Código del terminal existente en Captor, es decir, nombre del 
+equipo dispositivo en el maestro correspondiente de Captor Web. Habrá que 
+comprobar si es posible, dependiendo de cada caso particular, que la planta 
+proporcione el formato del campo dispositivo de Captor. 
+- 
+Código de puesto
+Código de puesto
+Código de puesto
+Código de puesto: Código de puesto existente en Captor. En el maestro de 
+puestos de Captor, existirá un check para indicar que este puesto es de baja o de 
+alta de operarios. Habrá que comprobar si es posible, dependiendo de cada caso 
+particular, que la planta proporcione el formato del campo dispositivo de Captor. 
+- 
+Operario
+Operario
+Operario
+Operario: Código de operario en Captor. Hay que dar de alta al operario tanto en 
+Captor como en el lector de base de datos. Habrá que comprobar si es posible, 
+dependiendo de cada caso particular, que la planta proporcione el formato del 
+campo dispositivo de Captor. 
+- 
+Fecha de alta de operario en dispositivo
+Fecha de alta de operario en dispositivo
+Fecha de alta de operario en dispositivo
+Fecha de alta de operario en dispositivo: Campo cuyo formato es ddmmyyyy 
+hh:mm:ss. 
+Una vez enviados los datos al servicio web de Captor, éste dará de alta al operario en el 
+puesto Captor de la compañía que viene en la llamada al web service con la hora de 
+entrada que viene del dispositivo.

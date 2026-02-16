@@ -1,0 +1,16 @@
+DOC_ID: b845e226badc0767ab4a
+REL_PATH: Prisma4/P4_GESTION DE PROYECTOS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE PROYECTOS.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f0d67be417ee4e9529f78d0bdfb3cc2e
+
+---
+proyectos 
+ 
+6 
+ 
+Desde esta pantalla existe la opción de imprimir el Resumen Impreso o incluyendo el 
+detalle de OT.

@@ -1,0 +1,29 @@
+DOC_ID: eebce8f96fd76b1a3c12
+REL_PATH: Captor4/C_WFE Work Flow editor.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_WFE Work Flow editor.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ca5e184af21291d64718185704805931
+
+---
+8 
+ 
+EDITAR CONTROLADOR DE CANCELACION DEL WORKFLOW ACTUAL 
+Se accede seleccionando el punto de entrada del workflow (la flechita verde). Esto nos 
+da acceso a un menú contextual desde el que se puede entrar en el controlador de 
+cancelación. 
+ 
+ 
+El controlador de cancelación se utiliza cuando una actividad que puede tener múltiples 
+ramas activas simultáneamente, por ejemplo, ParalleActivity. Si en una rama se lanza una 
+excepción las otras ramas se cancelarán y el controlador de cancelación se ejecutará para 
+hacer cualquier limpieza que sea necesaria. El controlador de cancelación se define 
+utilizando la misma mecánica que el workflow principal. Normalmente no se utiliza. 
+ 
+EDITAR CONTROLADORES DE ERRORES DEL WORKFLOW ACTUAL 
+Los controladores de errores se acceden utilizando el menú en el punto de entrada del 
+workflow. Estos controladores permiten definir un workflow para cada tipo de excepción 
+que se pueda dar en el workflow principal. Al entrar en este modo de diseño, la pantalla 
+del editor muestra el siguiente aspecto:

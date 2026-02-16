@@ -1,0 +1,60 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 15
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 1ca73f1b17fc70a417e650f6309e4fba
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+4. 
+Trabajar en multisesión 
+ 
+ 
+El sistema SAP ofrece la posibilidad de trabajar con varios modos de forma simultánea; es decir, 
+permite tener varias ventanas abiertas al mismo tiempo. 
+ 
+La barra de menú muestra siempre esta opción bajo el título Sistema o pulsando 
+ 
+ 
+ 
+ 
+ 
+ 
+4.1 
+Crear modo 
+ 
+La creación de un nuevo modo se puede realizar desde cualquier posición del sistema. 
+ 
+Por ejemplo: 
+ 
+Nos hallamos contabilizando un documento en la contabilidad general (Acceso: Finanzas  Gestión 
+financiera  Libro mayor  Contabilización  Contab. cta. mayor), y deseamos abrir un nuevo 
+modo para realizar otra operación, sin salir de esta pantalla. 
+ 
+Se selecciona la opción de la barra de menú Sistema  Crear modo, y se abrirá una nueva pantalla 
+con el menú principal (primera pantalla a la que se accede al entrar al sistema). 
+ 
+En este momento hay dos modos abiertos. Para pasar de uno a otro emplearemos las teclas Alt + 
+tabuladores. 
+ 
+Si se desea conocer cuantos modos permanecen abiertos, se escribe /o en el campo de comandos y 
+se pulsa INTRO.

@@ -1,0 +1,71 @@
+DOC_ID: d6de8915cc6e6a3f4d20
+REL_PATH: Captor4/C_ICP Integracion_C4 P4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_ICP Integracion_C4 P4.pdf
+PAGE: 8
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b9ccfd0ff480e5ee5c0fbf69a642a346
+
+---
+7 
+ 
+PARAMETRIZACION DE LA INTEGRACION 
+Desde esta pantalla se parametrizará la ubicación del Webservice: 
+- 
+Se debe configurar la URL 
+Se debe configurar la URL 
+Se debe configurar la URL 
+Se debe configurar la URL del archivo MES_IntegrationService.asmx 
+- 
+Compañía
+Compañía
+Compañía
+Compañía: compañía correspondiente al código de empresa en Prisma. 
+- 
+Usuario de 
+Usuario de 
+Usuario de 
+Usuario de MTTO
+MTTO
+MTTO
+MTTO.: Prisma  Este es el usuario con el que nos conectamos a 
+PRISMA en la pantalla inicial del log-in. Como hemos dicho anteriormente, este 
+usuario debe disponer de permiso de tratamiento de solicitudes. 
+ 
+GENERACION DE SOLICITUDES DESDE EL TERMINAL DE CAPTOR 
+Una vez que el sistema está parametrizado, el operario podrá generar solicitudes desde 
+el Terminal de Captor. 
+Para poder generar solicitudes desde la pantalla del terminal, habrá que seleccionar el 
+puesto desde la barra inferior, donde aparecen los puestos pendientes de justificar las 
+incidencias. 
+ 
+ 
+- 
+Se 
+Se 
+Se 
+Se clica
+clica
+clica
+clica en el botón “Control de puestos”
+en el botón “Control de puestos”
+en el botón “Control de puestos”
+en el botón “Control de puestos” 
+- 
+Se 
+Se 
+Se 
+Se clica
+clica
+clica
+clica en el puesto que 
+en el puesto que 
+en el puesto que 
+en el puesto que está
+está
+está
+está parado para enviar la solicitud a Prisma.
+parado para enviar la solicitud a Prisma.
+parado para enviar la solicitud a Prisma.
+parado para enviar la solicitud a Prisma.

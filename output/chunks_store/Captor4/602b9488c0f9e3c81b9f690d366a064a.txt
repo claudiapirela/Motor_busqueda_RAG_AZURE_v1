@@ -1,0 +1,26 @@
+DOC_ID: a498954bd82345d31064
+REL_PATH: Captor4/C_Extracción de datos Captor para la explotación.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Extracción de datos Captor para la explotación.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 602b9488c0f9e3c81b9f690d366a064a
+
+---
+1 
+ 
+EXPLOTACIÓN EN TABLAS DINÁMICAS 
+A continuación, se explica cómo realizar la explotación de datos de CaptoR en Excel 
+mediante tablas dinámicas. 
+MODELIZACIÓN DE PARÁMETROS 
+El primer paso a realizar es activar la opción Excel sólo Datos, ya que por defecto no 
+está activada en Captor. 
+ 
+ 
+Como se puede ver en la explicación inferior de la imagen, hay que activar (poner un 1) 
+en la posición número 5 de Excel sólo Datos, ya que lo utilizaremos en un paso posterior. 
+ 
+CREAR PLANTILLA DE EXCEL 
+1- Elegir Informe en Captor Web: Es importante saber que funciona solo con un 
+informe.

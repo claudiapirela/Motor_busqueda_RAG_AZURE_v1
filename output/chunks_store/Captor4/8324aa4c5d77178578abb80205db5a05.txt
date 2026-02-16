@@ -1,0 +1,44 @@
+DOC_ID: 999fa228c0590e97fa8f
+REL_PATH: Captor4/C_Ratios_Indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Ratios_Indicadores.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8324aa4c5d77178578abb80205db5a05
+
+---
+2 
+ 
+INTRODUCCIÓN 
+Para el cálculo de ratios en Captor previamente se han de definir los marcajes que se 
+imputarán en la máquina. Existen en Captor cuatro tipos de marcajes: 
+- 
+No aparece en el OEE: Esto significa que el tiempo en que el puesto ha estado en 
+esa incidencia no es un tiempo que influye en la disponibilidad de máquina. Por 
+ejemplo, incidencia '011' (Falta de trabajo Fin de Semana ) 
+- 
+Parada Planificada: Es un tiempo que aparece en el gráfico OEE y dicho tiempo 
+queda registrado, pero no resta tiempo de disponibilidad porque son paradas 
+previstas y programadas. Por ejemplo: '090’ (Mantenimiento Programado) 
+- 
+Paradas no planificadas: Es un tiempo que aparece en el gráfico OEE, es un tiempo 
+que resta disponibilidad porque son paradas imprevistas. Por ejemplo: '100 ‘(avería 
+mecánica) 
+- 
+Paradas Productivas: son tiempo tratados como productivos. 
+ 
+En este documento se explica el cálculo de los ratios que Captor realiza en los informes 
+Glasswall. 
+ 
+OEE PUESTO 
+A continuación, se detalla el cálculo que realiza el Glasswall para el ratio del OEE a nivel 
+de máquina. 
+ 
+TIEMPO NORMAL DISPONIBLE 
+Existe la posibilidad en Captor de generar un calendario de puestos en el que se 
+especifican las Horas Normales y Horas extras del Turno. Dependiendo de la opción 
+elegida este tiempo( parámetro GW_TIPOHORAOEE) se calcula de una u otra forma: 
+ 
+OPCIÓN 1 (TIEMPOS MARCAJES) 
+Tiempo Normal Disponible = Pue Tiempos Marcajes(excepto Marcajes NO OEE)

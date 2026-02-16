@@ -1,0 +1,35 @@
+DOC_ID: abe30f78c48326cec82f
+REL_PATH: Prisma4/P4_EXPLOTACION OT.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_EXPLOTACION OT.pdf
+PAGE: 16
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 521ea4d888ab3ef8445dac8a813d1f1a
+
+---
+15 
+ 
+En la tabla: 
+- 
+Insertar número de OT. 
+- 
+Hora de inicio / Hora fin. 
+- 
+Tiempo total empleado. 
+- 
+Tipo de hora: el sistema sugerirá el asignado por defecto al técnico. 
+- 
+Estado de la OT: es importante actualizar el estado pues los siguientes pasos 
+dependerán de la finalización del trabajo a través de este campo. 
+- 
+DCA 
+- 
+Textos/Observaciones: a través de un parámetro se establece el destino de los 
+comentarios sobre el trabajo reflejados por el técnico. 
+ 
+El reporte puede ser realizado de modo alternativo en una ventana: 
+En este caso para introducir nuevas líneas se utilizarán los botones inferiores. Si no se 
+desea este modo de reporte se volverá a la tabla cerrando la ventana. Si se precisara 
+crear una OT se puede recurrir al doble clic en el código de esta que dará acceso al 
+programa de OT Completa.

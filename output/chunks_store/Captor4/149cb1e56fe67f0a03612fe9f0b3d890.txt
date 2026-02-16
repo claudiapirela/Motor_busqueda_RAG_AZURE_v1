@@ -1,0 +1,85 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 149cb1e56fe67f0a03612fe9f0b3d890
+
+---
+5 
+ 
+Los campos disponibles en el maestro son los siguientes: 
+- 
+Norma
+Norma
+Norma
+Norma: se da de alta el código y denominación de la norma. 
+- 
+Tipo de norma
+Tipo de norma
+Tipo de norma
+Tipo de norma: 
+o Atributo: se trata de un check (correcto o incorrecto) sobre un atributo de 
+la referencia. 
+o Medición: se trata de realizar una medida de una propiedad de la 
+referencia (un diámetro, una longitud, su peso, su acabado). 
+- 
+Tamaño de la muestra
+Tamaño de la muestra
+Tamaño de la muestra
+Tamaño de la muestra: indica el número de piezas sobre las que se va a tomar la 
+medida o comprobar el atributo. 
+- 
+Número de reportes anteriores a visualizar
+Número de reportes anteriores a visualizar
+Número de reportes anteriores a visualizar
+Número de reportes anteriores a visualizar: indicará el número de reportes 
+anteriores a mostrar en el reporte de autocontrol y en la edición offline. 
+- 
+Clase de norma
+Clase de norma
+Clase de norma
+Clase de norma: Se mostrará en el panel informativo del reporte de autocontrol 
+del terminal junto con su icono asociado. 
+ 
+ 
+En el caso en el que hayamos seleccionado el tipo de norma “medición” se habilitará una 
+nueva pestaña en donde se introducirán los parámetros de la medida: 
+- 
+Instrumento de Medida
+Instrumento de Medida
+Instrumento de Medida
+Instrumento de Medida: permite seleccionar el instrumento con el que se va a 
+realizar la medida. 
+- 
+Unidad de Medida
+Unidad de Medida
+Unidad de Medida
+Unidad de Medida: permite seleccionar la unidad en la que se va a realizar la 
+medida (milímetros, gramos...). 
+- 
+Valor Nominal
+Valor Nominal
+Valor Nominal
+Valor Nominal: Es el valor teórico que debe tener la medida. 
+- 
+Fondo de Medida
+Fondo de Medida
+Fondo de Medida
+Fondo de Medida: para medidas en las que el instrumento de medida no tiene un 
+rango de medida suficiente y se utiliza un zócalo, este campo sería el tamaño del 
+zócalo. 
+- 
+Precisión Mínima
+Precisión Mínima
+Precisión Mínima
+Precisión Mínima: indica los decimales que debe tener la medida tomada. En el 
+terminal no se permite introducir datos con una precisión menor a la indicada. 
+- 
+Modo de tolerancias
+Modo de tolerancias
+Modo de tolerancias
+Modo de tolerancias: con el valor “Absolutas” funcionará como hasta ahora, 
+indic

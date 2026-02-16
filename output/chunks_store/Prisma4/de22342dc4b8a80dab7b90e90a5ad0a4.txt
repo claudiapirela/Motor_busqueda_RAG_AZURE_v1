@@ -1,0 +1,29 @@
+DOC_ID: b16ec447302f53381b42
+REL_PATH: Prisma4/P4_MTTO PREVENTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MTTO PREVENTIVO.pdf
+PAGE: 37
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: de22342dc4b8a80dab7b90e90a5ad0a4
+
+---
+36 
+ 
+CONSULTA Y MODIFICACION DE LAS TAREAS PLANIFICADAS 
+ 
+ 
+En este programa se permiten determinadas modificaciones sobre las Tareas que han 
+sido generadas en el proceso anterior: 
+• Prioridad 
+• Fecha de Realización 
+• Exclusión de la tarea: las tareas excluidas no generarán OT’s 
+• Aceptación: las tareas que hayan sido excluidas por el sistema (normalmente por 
+tratarse de fechas excluidas en los calendarios o por no contar con los recursos 
+necesarios para su realización) podrán ser aceptadas con esta columna- 
+En la parte inferior se paginan las tareas en el caso de que superen la capacidad 
+de la primera ventana. 
+Una vez realizadas las modificaciones, éstas se confirmarán a través del botón 
+de guardar de la barra superior de botones. 
+Desde esta pantalla podremos acceder al Activo/Gama mediante el siguiente 
+botón.

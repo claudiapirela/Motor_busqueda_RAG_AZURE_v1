@@ -1,0 +1,55 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: b8a1878bd024b1fdda8b9e3694132aa4
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+2. 
+Elementos típicos de una ventana 
+ 
+ 
+Una ventana común de SAP contiene los siguientes elementos: 
+ 
+Barra de título: muestra la denominación de la pantalla informando de la posición en la que se halla 
+el usuario dentro del sistema. 
+ 
+Barra de menú: contiene los títulos bajo los cuales se despliegan los submenús. 
+ 
+Barra de herramientas estándar: contiene los iconos con las funciones básicas y el campo de 
+comandos donde se puede introducir las transacciones para un acceso directo a una operación. 
+ 
+Barra de herramientas de la transacción: contiene los iconos de uso más frecuente en la 
+transacción. 
+ 
+Área de trabajo: contiene campos, grupos de cajas, iconos, botones, tablas, listas, indicadores, etc. 
+ 
+Barra de estado: barra en la que aparecen los mensajes de advertencia, error... enviados por el 
+sistema. 
+ 
+Las ventanas de diálogo carecen de algunos de estos elementos y habitualmente son más 
+pequeñas. 
+ 
+ 
+A continuación se muestra una ventana principal y otra secundaria con sus elementos más 
+característicos:

@@ -1,0 +1,46 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 53
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e092e6c4bca810d6ec4aa259eb25a307
+
+---
+52 
+ 
+Cuando se selecciona un marcaje en el grid superior también se habilitan los botones de 
+filtros de marcaje. Se podrán elegir uno de estos dos filtros: 
+- 
+Mostrar mismos marcajes
+Mostrar mismos marcajes
+Mostrar mismos marcajes
+Mostrar mismos marcajes, para visualizar en el grid superior solo los marcajes que 
+coincidan con el tipo del que está seleccionado. Este filtro solo se puede aplicar una 
+única vez, una vez seleccionado solo se podrá volver a la situación sin filtros 
+mediante el botón Mostrar Todos. 
+- 
+Ocultar mismos marcajes
+Ocultar mismos marcajes
+Ocultar mismos marcajes
+Ocultar mismos marcajes, para ocultar en el grid superior todos los marcajes que 
+coincidan en tipo con el seleccionado. Este filtro se puede aplicar de forma 
+incremental, seleccionando un nuevo registro y haciendo clic en este mismo botón, 
+con lo que se dejarán de ver las ya ocultas más las del último tipo seleccionado. 
+También se podrá hacer clic en Mostrar mismos marcajes, con lo que se cancelará 
+el filtro anterior y solo se pasarán a visualizar los que coincidan con el del 
+seleccionado. Por último, se podrá cancelar cualquier filtro haciendo clic en 
+Mostrar Todos. 
+ 
+ANEXO: PARAMETRIZACIÓN DEL TERMINAL 
+Este manual explica las posibles personalizaciones de las columnas que se muestran en 
+el terminal de planta. 
+ 
+PARAMETRIZACIÓN DE LÁMINA DE INICIO 
+Se permite que una lámina concreta se cargue en el estado “idle” del terminal, es decir 
+en el estado de reposo del terminal. Habría que modificar la situación de reposo de 
+‘Sisteplant.Captor.Terminal.exe.config’. 
+Al abrir el estándar nos encontramos: 
+ 
+Habría que comentar las dos líneas de ‘plugin’ y añadir la del plugin de monitorización

@@ -1,0 +1,27 @@
+DOC_ID: f53364870b0e7fa3e1dd
+REL_PATH: Portal del empleado/2024_07_16 Manual Solicitudes de EPIs_ver2.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_07_16 Manual Solicitudes de EPIs_ver2.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 50418dd5c883e796ff0493e91742f71c
+
+---
+3 
+ 
+ 
+En cuanto a los supervisores, tenemos que distinguir entre los supervisores directos de 
+los empleados y los supervisores elegidos para la tarea de gestionar la entrega de EPIs. 
+El supervisor directo accedería al portal del empleado y desde su perfil de supervisor 
+gestionaría las solicitudes que tuviera pendientes. 
+ 
+ 
+ 
+Se muestra la pantalla desde la que se validan las distintas solicitudes hechas por sus 
+subordinados. 
+ 
+ 
+ 
+Desplegando el combo de selección y eligiendo “Solicitud EPIS” aparecerán las 
+solicitudes de los subordinados.

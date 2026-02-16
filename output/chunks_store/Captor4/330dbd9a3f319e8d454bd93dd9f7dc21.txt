@@ -1,0 +1,23 @@
+DOC_ID: 2155d20c8e4479ae553d
+REL_PATH: Captor4/C_Colas de Trabajo.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Colas de Trabajo.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 330dbd9a3f319e8d454bd93dd9f7dc21
+
+---
+8 
+ 
+de forma que no se pueda dar el caso de que se el proceso se quede saturado desde 
+su primera etapa. 
+- 
+Trabaja con fases en paralelo: Marcar el check cuando se da el caso de que se pueda 
+trabajar en fases en paralelo. 
+ 
+Pestaña de Puestos de la cola de trabajo: Insertar los puesto/s que proporcionan el 
+servicio a los clientes (OF/Fases) de la cola. 
+ 
+Pestaña de Niveles de saturación de la cola de trabajo: Definición de los rangos de 
+saturación para monitorizar en tiempo real el estado de la cola (terminal y laminas).

@@ -1,0 +1,43 @@
+DOC_ID: b16ec447302f53381b42
+REL_PATH: Prisma4/P4_MTTO PREVENTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MTTO PREVENTIVO.pdf
+PAGE: 15
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f6310c0be861275c473676d1a25d5747
+
+---
+14 
+ 
+CALCULO DE PREVENTIVO EN CIERRE/REAPERTURA DE OTS 
+Cierre: Para preventivo por equipo, si la OT que se cierra es del activo/gama, pero no 
+del equipo actual del mismo no se hace nada. 
+Reapertura: Para preventivo por equipo, si la OT que se reabre es del activo/gama, pero 
+no del equipo actual del mismo no se hace nada. 
+Para recalcular el preventivo al reabrir una OT se cogen los datos de la última OT 
+cerrada del activo/gama. Si el que manda en el activo/gama es el equipo hay que añadir 
+la condición de equipo a la hora de seleccionar OTs. 
+ 
+GENERACION Y LANZAMIENTO DE TAREAS LA PLANIFICACION 
+Si el preventivo es por equipo a la hora de seleccionar la OT hay que añadir la condición 
+de que sea del equipo del activo/gama. 
+Selección de OTs que excluyen a la tarea si el preventivo es por activo, para que una OT 
+excluya la tarea, debe ser del activo/equipo/gama. 
+Selección de tareas incluidas en otras tareas para excluir la actual. Si el preventivo es 
+por equipo se añade la condición de equipo a la hora de seleccionar tareas. 
+En las tareas de planificación se graban el equipo y la marca de preventivo por equipo. 
+La marca de preventivo por equipo también se graba en la OT generada en el 
+lanzamiento. 
+ 
+ESTADOS DE REGISTRO 
+Campo para indicar estado no operativo por defecto. Es el estado que se usara en 
+procesos automáticos que ponen registros no operativos. 
+ 
+ 
+El estado no operativo por defecto no puede anularse ni marcarse como operativo. 
+Insertar “NOP” como estado no operativo por defecto. 
+Pueden darse los siguientes casos: 
+Si el registro NOP no existe se crea. Si el registro NOP ya existe como no operativo se 
+pone la marca de registro no operativo por defecto. Si el registro NOP ya existe, pero 
+está definido como operativo es error.

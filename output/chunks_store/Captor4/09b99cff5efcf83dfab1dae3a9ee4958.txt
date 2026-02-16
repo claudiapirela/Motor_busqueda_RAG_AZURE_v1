@@ -1,0 +1,40 @@
+DOC_ID: afea38be0972cc9475a2
+REL_PATH: Captor4/C_TAT Gestión personal y accesos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TAT Gestión personal y accesos.pdf
+PAGE: 10
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 09b99cff5efcf83dfab1dae3a9ee4958
+
+---
+26/02/2019 
+ 
+ 
+ 
+9 
+ 
+Por último, necesitaremos realizar una pequeña modificación en el IIS
+IIS
+IIS
+IIS para que nos 
+permita autenticar contra el directorio activo de Windows. 
+ 
+ 
+Siguiendo este proceso los usuarios accederían automáticamente en Captor 
+(directamente además a la BDD seleccionada) sin necesidad de introducir login ni 
+password. 
+ 
+El único problema que pudiéramos tener a estas alturas seria la necesidad de crear los 
+usuarios en Captor y asignarles los roles para que puedan autenticar contra el directorio 
+activo. 
+ 
+NIVEL 3 (INTEGRACIÓN COMPLETA + ACTUALIZACIÓN AUTOMÁTICA DESDE ACTIVE 
+DIRECTORY) 
+La diferencia es la creación de un script que a una hora concreta y diariamente acceda y 
+compruebe las modificaciones en el directorio activo. Se tendrán en cuenta las 
+modificaciones a nivel de usuarios como a nivel del grupo al que pertenecen. Una vez 
+hecho esto actualizara los datos en Captor. Los grupos de usuario relacionados con los 
+roles nos permitirán automatizar del todo el proceso de login de la aplicación. Este script, 
+lo podemos encontrar en la siguiente ruta: 
+Ruta: Captor\Utils\WebServices\updateAppUsersFromAd.wsf

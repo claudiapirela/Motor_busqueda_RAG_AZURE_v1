@@ -1,0 +1,75 @@
+DOC_ID: cac37102d75d4daee42d
+REL_PATH: Prisma4/P4_VENTAS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_VENTAS.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 4c1630dfb1693ff2e12d4e72f65f3b5d
+
+---
+8 
+ 
+- 
+Día factura Activo
+Día factura Activo
+Día factura Activo
+Día factura Activo: Indica el día del mes en que se generará la factura. 
+- 
+Factura último día del mes
+Factura último día del mes
+Factura último día del mes
+Factura último día del mes: Si se selecciona, la factura se generará a último día del 
+mes. Deshabilitará el campo “día factura Activo”. 
+- 
+Un único concepto línea
+Un único concepto línea
+Un único concepto línea
+Un único concepto línea: En este caso se generará una línea del plan por cada 
+frecuencia (por defecto mes), desde “fecha de Inicio” hasta la “fecha Fin” del 
+contrato. En caso contrario se deberá crear una línea por Activo y periodo de validez 
+del contrato en el activo. 
+- 
+Frecuencia
+Frecuencia
+Frecuencia
+Frecuencia: se generará una factura por cada periodo de meses indicado en la 
+frecuencia. Permite emitir una factura por ejemplo cada dos meses. 
+- 
+Activo
+Activo
+Activo
+Activo: Cada uno de los activos que servirá de base para generar la factura. 
+- 
+Precio primer mes, precio último mes y precio mes
+Precio primer mes, precio último mes y precio mes
+Precio primer mes, precio último mes y precio mes
+Precio primer mes, precio último mes y precio mes: Serán los precios que se aplicarán 
+el primer mes de validez, último mes de validez y el resto de los meses. 
+- 
+Fecha desde, fecha hasta
+Fecha desde, fecha hasta
+Fecha desde, fecha hasta
+Fecha desde, fecha hasta: Indican la validez del contrato en el activo. Deben estar 
+comprendidos en el periodo de validez del activo. 
+- 
+Actualizar
+Actualizar
+Actualizar
+Actualizar: Generará el plan de facturación con las condiciones dadas. 
+ 
+Si se hacen modificaciones en la pestaña de “Activos” bien sea de importes, añadir más 
+Activos, cambiar fechas de alta o baja, quitar activos… y se pincha de nuevo en el botón 
+de “Generar Plan de Facturación”, deberá actualizar el plan con el siguiente criterio: 
+Se actualiza el plan para las fechas que no haya factura, no tenga activado el check que 
+acabamos de comentar de “Factura por línea” o para las que la factura esté “ANULADA”. 
+ 
+PLAN DE FACTURACION CONTRATO VENTAS 
+Solo se permite insertar líneas, y en ese caso son obligatorias, si el modo de facturación 
+define que este es el origen de facturación. 
+- 
+Fecha de factura
+Fecha de factura
+Fecha de factura
+Fecha de factura: Fecha con la que se genera la factura. Puede ser posterior a la 
+fecha fin de vigencia del contrato, pero no

@@ -1,0 +1,28 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 21
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 97b2db46fd5a15d6f96a41df61f581e3
+
+---
+20 
+ 
+ 
+ 
+Esta es la pantalla que aparece para generar consumos. Los consumos se pueden hacer 
+sobre “Lotes” o “Referencias”. Los campos que aparecen en gris son campo 
+deshabilitados. Ej. Si una Referencia no está ubicada en un Almacén/Ubicación, al 
+seleccionarla estos campos aparecerán deshabilitados. 
+El botón “Buscar Coincidencias” permite que el sistema nos muestre, por ejemplo, varios 
+lotes para una misma referencia. 
+ 
+ 
+Esta es la pantalla que se muestra al haber clickado en el botón “Buscar Coincidencias”. 
+Desde esta pantalla se puede elegir la referencia a consumir: 
+- 
+La referencia seleccionada aparece sombreada en gris. 
+- 
+Botón “Aceptar”.

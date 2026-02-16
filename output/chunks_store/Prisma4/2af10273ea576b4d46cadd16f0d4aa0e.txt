@@ -1,0 +1,27 @@
+DOC_ID: c56d63db2f7b4320447d
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v15.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v15.pdf
+PAGE: 49
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2af10273ea576b4d46cadd16f0d4aa0e
+
+---
+Boletín de nuevas funcionalidades de release 15 de Prisma 
+ 
+ 
+49 
+ 
+A continuación, se detallan todas las novedades. 
+15.5.1 MEJORA DE CONSULTA DE OTS PENDIENTES E HISTÓRICO DE OTS 
+Se ha modificado la consulta para que no sea obligatorio indicar las fechas, como 
+tampoco lo es el activo. 
+ 
+15.5.2 NAVEGACIÓN POR OPCIONES DE OTS 
+Se ha añadido la posibilidad de navegar entre las distintas pantallas de edición de datos 
+de la OT mediante un menú superior y mediante el deslizamiento lateral de la pantalla. 
+ 
+Además, esto se ha visto complementado por la posibilidad de transitar por las opciones 
+a través de deslizamiento lateral de la pantalla en los dos sentidos (hacia la derecha o la 
+izquierda).

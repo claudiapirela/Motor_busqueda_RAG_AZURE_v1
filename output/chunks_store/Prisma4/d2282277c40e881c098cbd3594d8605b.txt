@@ -1,0 +1,43 @@
+DOC_ID: bbb723881d42c9cad827
+REL_PATH: Prisma4/P4_GESTION DE STOCKS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE STOCKS.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d2282277c40e881c098cbd3594d8605b
+
+---
+6 
+ 
+Habrá que tener en cuenta que: 
+- 
+El PMP (precio medio ponderado), será calculado por compañía, es decir si 
+trabajamos con varias unidades de negocio, el PMP, será el mismo para cada 
+una de ellas. 
+- 
+Es posible hacer transferencias directas de artículos entre almacenes 
+correspondientes a diferentes compañías. 
+- 
+No es posible hacer transferencias directas de artículos entre almacenes que 
+están en diferentes unidades de negocio (si el usuario solo tiene acceso a los 
+almacenes de una unidad de negocio). 
+ 
+El almacén lleva asociados unos determinados campos con las siguientes aplicaciones: 
+- 
+Estado de Almacén: permite la utilización/o no utilización de los artículos 
+ubicados en el mismo. 
+- 
+Unidades de Negocio: a través de la asociación de Unidades de Negocio se 
+permite la visualización y consecuente utilización de los artículos del almacén. 
+Resulta de gran utilidad para empresas con varios almacenes que son utilizados, 
+cada uno de ellos, por grupos o talleres distintos de Mantenimiento. 
+ 
+CAUSAS DE AJUSTE DE INVENTARIOS 
+Representan los distintos motivos por los que se producen los Ajustes de cantidades (al 
+alza o a la baja). Los Ajustes pueden ser Externos (caso de los realizados por procesos de 
+comunicación con otros sistemas, normalmente corporativos de compras) o Manuales 
+(para la corrección de cantidades tras la realización de un recuento del Inventario). Un 
+tercer tipo de Ajuste corresponde con el provocado por un Despiece de N.º de Serie. 
+Este ajuste produce un decremento en una unidad del N.º de Serie, y un incremento en 
+una unidad de sus componentes.

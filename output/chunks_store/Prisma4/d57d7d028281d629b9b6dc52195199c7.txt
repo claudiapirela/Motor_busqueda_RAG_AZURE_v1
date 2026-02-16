@@ -1,0 +1,36 @@
+DOC_ID: 782b470b513b2e5b2b9b
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v14.pdf
+PAGE: 62
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d57d7d028281d629b9b6dc52195199c7
+
+---
+62 
+ 
+ 
+ 
+ 
+ 
+ 
+Al pulsar play en nueva OT 
+ Confirmar finalización 
+ Nuevo inicio 
+18.6.10 
+MOSTRAR LOS DOCUMENTOS DEL ACTIVO Y DEL PLAN DE SEGURIDAD 
+Hasta ahora al acceder a los documentos de la OT se mostraban los documentos de la 
+OT, los de la gama y los del activo gama. Se han añadido también los documentos del 
+activo y los del plan de seguridad. 
+18.6.11 
+MOSTRAR EL ORIGEN DE LOS DOCUMENTOS 
+En las listas de documento se mostrará la entidad origen del documento, ya que por 
+ejemplo en la OT se muestran documentos de entidades diferentes a la OT. Además, se 
+ha quitado la URL del documento, ya que era un dato irrelevante para el usuario. 
+Los orígenes de los documentos a visualizar pueden ser los siguientes: 
+• Orden de Trabajo 
+• Activo 
+• Gama 
+• Activo-Gama 
+• Plan de Seguridad

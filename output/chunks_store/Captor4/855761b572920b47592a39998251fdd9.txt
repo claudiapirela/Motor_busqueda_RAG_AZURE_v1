@@ -1,0 +1,36 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 119
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 855761b572920b47592a39998251fdd9
+
+---
+118 
+ 
+ 
+ 
+Aparece esta pantalla intermedia, en la cual hay 2 opciones de lanzamiento: 
+- 
+Lanzar Consulta
+Lanzar Consulta
+Lanzar Consulta
+Lanzar Consulta: : : : se muestra una tabla en pantalla con los datos de la consulta: 
+- 
+Lanzar consulta Excel
+Lanzar consulta Excel
+Lanzar consulta Excel
+Lanzar consulta Excel: : : : se muestran los datos de la consulta en Excel. Desde la 
+Excel se pueden manipular loa datos, realizar gráficos… 
+ 
+Parámetros Consulta: 
+Mediante esta pestaña se definen los diferentes parámetros de entrada a la consulta. A 
+partir de dichos parámetros el sistema dibujará una pantalla de entrada. 
+Estos parámetros se deberán incluir en la consulta como condiciones de esta. Para ello 
+utilizaremos el código del parámetro rodeado de corchetes y lo incluiremos. 
+Para parametrizar la pestaña de “Parámetros Consulta”, en la consulta creada (C02, en el 
+ejemplo) tiene que haber condiciones en la selección de datos: 
+SELECT worker, WorkerName FROM Worker WHERE category= [CATEGORIA] (Operarios 
+de una Categoría).

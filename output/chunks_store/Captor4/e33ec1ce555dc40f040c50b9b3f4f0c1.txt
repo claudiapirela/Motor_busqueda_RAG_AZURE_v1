@@ -1,0 +1,87 @@
+DOC_ID: 765083da9bdf89c6a2f1
+REL_PATH: Captor4/C_QAS Calidad. Pautas de control.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_QAS Calidad. Pautas de control.pdf
+PAGE: 19
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e33ec1ce555dc40f040c50b9b3f4f0c1
+
+---
+18 
+ 
+PERMISOS 
+- 
+Req
+Req
+Req
+Requiere presencia en puesto
+uiere presencia en puesto
+uiere presencia en puesto
+uiere presencia en puesto: Será obligatorio que el operario que vaya a 
+completar el autocontrol, este dado de alta previamente en el puesto necesario. 
+De no ser así, deberá darse de alta en el puesto antes de completar el autocontrol. 
+- 
+Requiere password
+Requiere password
+Requiere password
+Requiere password: El operario que vaya a realizar el autocontrol, deberá 
+introducir la contraseña de su usuario de captor adjunto a su código de operario. 
+ 
+ 
+AVISOS 
+Podremos configurar los avisos que queremos que nos envíe el sistema. La mensajería 
+interna de captor permite actualmente el envío de mensajes tanto a terminales, a 
+operarios, como a correos electrónicos. Se utilizará este sistema de comunicación para 
+enviar notificaciones de autocontroles. 
+ 
+ 
+- 
+Al completar OK
+Al completar OK
+Al completar OK
+Al completar OK: : : : Nos mostrará un aviso cuando un autocontrol se haya 
+completado correctamente. 
+- 
+Por cierre incompleto
+Por cierre incompleto
+Por cierre incompleto
+Por cierre incompleto: : : : Nos avisará cuando un autocontrol se haya cerrado 
+incompleto. 
+- 
+Al expirar
+Al expirar
+Al expirar
+Al expirar: : : : Nos avisará cuando un autocontrol haya expirado por algún motivo 
+previamente configurado en el entorno web. 
+- 
+Por fuera de 
+Por fuera de 
+Por fuera de 
+Por fuera de tolerancias
+olerancias
+olerancias
+olerancias cliente
+cliente
+cliente
+cliente: : : : Nos avisará cuando estemos tomando una 
+medición que esta fuera de tolerancias de cliente. 
+- 
+Por fuera de tolerancia interna
+Por fuera de tolerancia interna
+Por fuera de tolerancia interna
+Por fuera de tolerancia interna: : : : Nos avisará cuando estemos tomando una 
+medición que esta fuera de tolerancias internas. 
+- 
+Grupos de agentes
+Grupos de agentes
+Grupos de agentes
+Grupos de agentes: : : : Se seleccionarán los grupos de agentes a los que irán dirigidos 
+los mensajes y en qué condiciones serán notificados de las diferentes situaciones 
+(Ej. Por cierre de autocontrol incompleto, por expiración de autocontrol…). 
+- 
+Nombre del grupo de agentes
+Nombre del grupo de agentes
+Nombre del grupo de agentes
+Nombre del grupo de agentes: : : : Se introducirá el nombre de los agentes a los que 
+se les enviará dicho aviso.

@@ -1,0 +1,34 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 24
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: bb13a4b8eeef2838d90e20a35d2b7df5
+
+---
+KPIs y eventos sobre indicadores. 
+- 
+Unidades de medida
+Unidades de medida
+Unidades de medida
+Unidades de medida: : : : Se emplea para definir las unidades que posteriormente se 
+asociaran a las variables analógicas para poder medirlas. 
+- 
+Variables Ana
+Variables Ana
+Variables Ana
+Variables Analógicas
+lógicas
+lógicas
+lógicas: : : : Permite crear variables y asociarles una unidad de medida 
+creada previamente. 
+- 
+Útiles de puesto
+Útiles de puesto
+Útiles de puesto
+Útiles de puesto: : : : Se utiliza para definir las herramientas de las que puede estar 
+compuesto un determinado puesto, los tipos de herramientas, lo estados de cada 
+útil y una configuración para realizar revisiones de las herramientas de manera 
+periódica.

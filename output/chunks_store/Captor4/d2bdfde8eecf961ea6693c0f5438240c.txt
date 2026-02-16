@@ -1,0 +1,35 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 21
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d2bdfde8eecf961ea6693c0f5438240c
+
+---
+20 
+ 
+AÑADIR Y QUITAR GRUPOS DE OF/FASES (CON CABEZALES) 
+Esta funcionalidad nos permite la entrada y salida de grupos de OF/Fases en puestos con 
+cabezales. 
+ 
+ 
+Cuando el puesto tiene múltiples cabezales y se desea agregar un grupo de OF/Fases al 
+puesto el procedimiento sería el siguiente: 
+- 
+El usuario selecciona el puesto 
+- 
+El usuario selecciona el o los cabezales a los que quiere meter el Grupo de OF/Fase 
+- 
+El terminal muestra en el grid de Grupos de OF’s, los Grupos OF’s candidatas a 
+entrar en los cabezales seleccionados 
+- 
+El usuario elige un Grupo de OF 
+- 
+Al seleccionar un grupo se habilita el botón ‘Añadir a puesto’ y al pulsarlo se añade 
+el grupo al puesto. 
+ 
+El selector de cabezales contiene el listado de todos los cabezales del puesto (incluyendo 
+código, descripción del cabezal, y el número de OFs que están actualmente fabricándose 
+en dicho cabezal).

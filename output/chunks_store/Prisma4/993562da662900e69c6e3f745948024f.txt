@@ -1,0 +1,49 @@
+DOC_ID: 660e900baa4e976e6953
+REL_PATH: Prisma4/P4_CREACION TILES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_CREACION TILES.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 993562da662900e69c6e3f745948024f
+
+---
+11 
+ 
+- 
+Clave entidad principal: elemento de la entidad principal del inidcador que 
+queremos representar. Por ejemplo: si el indicador es de activos, en este campo 
+tenemos que seleccionar el activo sobre el que vamos representar los valores 
+del indicador. 
+- 
+Nombre de elemento: Texto que se indica junto con el número de registros 
+encontrados en la búsqueda. 
+- 
+Desde fecha: Fecha inicial del gráfico. Con sintaxis @Now. 
+- 
+Hasta fecha: Fecha final del gráfico. Con sintaxis @Now. 
+- 
+Tiempo Refresco (seg): Tiempo con el que se actualizarán lo datos que muestra 
+la Tile. 
+Ilustración 12: Personalización del Tile de Evolución de Indicador 
+5. COMPARACIÓN DE INDICADOR 
+Descripción:
+Descripción:
+Descripción:
+Descripción: Pareto de comparación de los valores de un indicador en un intervalo de 
+tiempo. En este caso, se representan los valores del indicador para todos los elementos 
+de la entidad principal de este. Por ejemplo: Si tenemos un indicador que cuenta las OTs 
+realizadas en cada uno de los activos por un periodo determinado, con este tile 
+obtendríamos un Pareto que muestra: eje x: activos, eje y: número de OTs. 
+Importante:
+Importante:
+Importante:
+Importante: no caer en la confusión de que este Tile te permite comparar más de un 
+indicador, solo permite hacer la comparación entre los distintos elementos de la 
+entidad principal de un solo indicador. 
+Campos:
+Campos:
+Campos:
+Campos: 
+- 
+Indicador: Selección del indicador que se mostrará en el tile.

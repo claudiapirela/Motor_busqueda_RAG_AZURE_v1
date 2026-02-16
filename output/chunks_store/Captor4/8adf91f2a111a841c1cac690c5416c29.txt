@@ -1,0 +1,47 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 31
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8adf91f2a111a841c1cac690c5416c29
+
+---
+30 
+ 
+MODOS ESPECIALES DE PRODUCCIÓN 
+Una vez modelizados los modos especiales, podrán empezar a utilizarse para 
+preparaciones o trabajos en prototipos (entre otros), de la siguiente manera: 
+- 
+Control de puesto 
+- 
+Modos especiales de producción (será necesario pulsar la flecha hacia la derecha 
+para ver esta opción). 
+- 
+Seleccionar el puesto con el que se quiere trabajar en modo especial. 
+- 
+De los intervalos de tiempo que se muestran, elegir en el que se quiera 
+iniciar/finalizar el modo especial. Si se selecciona la primera opción, “Desde ahora”, 
+para iniciar un modo especial, se tomará la fecha actual de la compañía como 
+fecha/hora de inicio del modo especial. 
+- 
+Seleccionar un modo especial. 
+- 
+A continuación, se ofrecen varias opciones: 
+ 
+ 
+- 
+Iniciar modo especial de producción
+Iniciar modo especial de producción
+Iniciar modo especial de producción
+Iniciar modo especial de producción: Inicia el modo especial, en el puesto e 
+intervalo seleccionado: 
+o Si en ese instante el puesto ya tenía iniciado un modo especial, se finaliza 
+dicho modo y se inicia uno nuevo (puede ser el mismo). 
+o Si la máquina está en un marcaje productivo al empezar el modo especial, el 
+estado de la máquina será el estado productivo por defecto del modo 
+especial. 
+o Si la máquina está en un marcaje no productivo al empezar el modo especial, 
+el estado de la máquina será el estado no productivo por defecto del modo 
+especial.

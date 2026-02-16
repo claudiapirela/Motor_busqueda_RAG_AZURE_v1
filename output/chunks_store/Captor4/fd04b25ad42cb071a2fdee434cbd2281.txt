@@ -1,0 +1,75 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 127
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: fd04b25ad42cb071a2fdee434cbd2281
+
+---
+126 
+ 
+Para la recreación de tareas los campos a rellenar son: 
+- 
+Desde fecha
+Desde fecha
+Desde fecha
+Desde fecha: : : : Fecha de inicio del intervalo en el que se recrearán las tareas de 
+calendario. 
+- 
+Hasta fecha
+Hasta fecha
+Hasta fecha
+Hasta fecha: : : : Fecha de fin del intervalo. Puede ser igual a la fecha de inicio. 
+- 
+Ejecución Primera Tarea
+Ejecución Primera Tarea
+Ejecución Primera Tarea
+Ejecución Primera Tarea: : : : Fecha/hora a la que se va a ejecutar la primera tarea 
+programada. 
+- 
+Tiempo Entre Tareas
+Tiempo Entre Tareas
+Tiempo Entre Tareas
+Tiempo Entre Tareas: : : : Sólo aplica si se define el parámetro “Ejecución Primera 
+Tarea”. Es el tiempo para dejar entre tareas (HH:MM), si se omite, las tareas 
+sucesivas se ejecutarán a la fecha/hora del cambio de turno. 
+ 
+Para la consulta de tareas, en la segunda pestaña: 
+ 
+ 
+- 
+Desde fecha
+Desde fecha
+Desde fecha
+Desde fecha: : : : Inicio del rango de fechas de ejecución que se quiere consultar. 
+- 
+Hasta fecha
+Hasta fecha
+Hasta fecha
+Hasta fecha: : : : Fin del rango de fechas de ejecución que se quiere consultar. 
+ 
+La consulta muestra la siguiente información: 
+- 
+Fecha de ejecución
+Fecha de ejecución
+Fecha de ejecución
+Fecha de ejecución. 
+- 
+Fecha de cambio de turno
+Fecha de cambio de turno
+Fecha de cambio de turno
+Fecha de cambio de turno. 
+- 
+Código devuelto
+Código devuelto
+Código devuelto
+Código devuelto: : : : 0 significa ejecutado correctamente, blanco que no se ha 
+ejecutado y n código de error numérico. 
+- 
+Ejecutor del programa
+Ejecutor del programa
+Ejecutor del programa
+Ejecutor del programa: : : : Nombre del PC en el que se encuentra el Scheduler que 
+ha ejecutado la tarea.

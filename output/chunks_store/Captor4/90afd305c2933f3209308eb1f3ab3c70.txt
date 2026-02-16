@@ -1,0 +1,19 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 91
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 90afd305c2933f3209308eb1f3ab3c70
+
+---
+ceptar de la nueva ventana que aparece, se cierra el 
+diálogo de reasignación y vuelve a la edición de históricos de órdenes. Se mantiene el 
+puesto y la fecha para poder cargar los marcajes y poder ver los resultados. 
+En caso de que algún reporte perdido no sea reasignado, se mostrará un aviso indicando 
+que no todos han sido reasignados junto con la opción de continuar. Si aceptamos y 
+continuamos, los que hayan sido reasignados se guardarán y el resto permanecerán 
+perdidos. Si cancelamos, volveremos al diálogo de reasignación. 
+Este maestro permite realizar modificaciones sobre todos los datos que aparecen en el 
+grid de resultados.

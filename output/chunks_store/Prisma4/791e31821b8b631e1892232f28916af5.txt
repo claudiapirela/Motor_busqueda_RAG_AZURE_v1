@@ -1,0 +1,74 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 26
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 791e31821b8b631e1892232f28916af5
+
+---
+25 
+ 
+relacionada de ambas tablas). Esto provocaría problemas si se quiere obtener un campo 
+de dicha tabla porque no hay manera de indicar de que tabla se toma. Solo se controla 
+en servidor. 
+ 
+Tercera
+Tercera
+Tercera
+Tercera pes
+pes
+pes
+pestaña
+taña
+taña
+taña: : : : datos necesari
+datos necesari
+datos necesari
+datos necesarios para la ejecución del evento
+os para la ejecución del evento
+os para la ejecución del evento
+os para la ejecución del evento. 
+Se definen los datos a registrar cada vez que se lanza el evento. Se graban en base de 
+datos (EventSaveData) y pueden ser usados como entrada de información para las 
+acciones asociadas al evento. 
+ 
+ 
+La clave del dato sirve para identificarlo en la definición de acciones. 
+Se permiten especificar campos de la tabla principal de la entidad, de la tabla de 
+verificación y de la tabla principal de las posibles entidades relacionadas indicadas en el 
+grid correspondiente. 
+Valor anterior. Indica si se va a grabar el valor que tenía el campo antes de la grabación 
+que lanza el evento o el valor posterior a la misma (Ej. si se lanza el evento al modificar 
+un campo para tener constancia de ambos valores). Hay que tener en cuenta que si el 
+campo pertenece a una tabla relacionada esta opción no se tiene en cuenta porque en 
+el evento solo intervienen los datos de la entidad principal. 
+ 
+Cu
+Cu
+Cu
+Cuar
+arar
+arta
+tata
+ta pestaña
+pestaña
+pestaña
+pestaña: : : : acciones a ge
+acciones a ge
+acciones a ge
+acciones a generar con el patrón de eventos
+nerar con el patrón de eventos
+nerar con el patrón de eventos
+nerar con el patrón de eventos. 
+Un patrón de eventos puede dar lugar a una o varias acciones. En el ejemplo se registra 
+una acción: 
+- 
+Clave
+Clave
+Clave
+Clave: Sirve para identificarla en la tabla en la que se registra el resultado de las 
+acciones en el lanzamiento de los eventos (EventAction). También se utiliza para 
+usar el resultado de una acción como parámetro de entrada de una acción 
+posterior.

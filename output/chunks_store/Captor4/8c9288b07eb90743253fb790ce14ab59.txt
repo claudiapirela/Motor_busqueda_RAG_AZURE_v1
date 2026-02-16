@@ -1,0 +1,42 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 72
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8c9288b07eb90743253fb790ce14ab59
+
+---
+08/10/2021 
+ 
+ 
+ 
+71 
+ 
+ 
+Semana actual, desde hace 7 días exactos: 
+- 
+From date: @Now-1w 
+- 
+To date: @Now 
+Semana anterior completa hasta el momento actual: 
+- 
+From date: @Now-1W 
+- 
+To date: @Now 
+Semana anterior completa: 
+- 
+From date: @Now-1W 
+- 
+To date: @Now-0W 
+Un mes atrás hasta el momento actual: 
+- 
+From date: @Now-1m 
+- 
+To date: @Now 
+Mes anterior completo: 
+- 
+From date: @Now-1M 
+- 
+To date: @Now-0M

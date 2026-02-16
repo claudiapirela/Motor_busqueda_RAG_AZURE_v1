@@ -1,0 +1,69 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 20
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: c5934e14b9529b99a85d6ec3be4b599d
+
+---
+19 
+ 
+En esta pantalla veremos el código (no modificable) y descripción de empresa. 
+- 
+Cultura:
+Cultura:
+Cultura:
+Cultura: Se configura la cultura que se quiere que tenga la empresa en cuestión, 
+el idioma en el que se mostrará la aplicación a todos los usuarios, por defecto. 
+- 
+Zona horaria:
+Zona horaria:
+Zona horaria:
+Zona horaria: Se configura la zona horaria en la que se encuentra la empresa. 
+- 
+Calendario:
+Calendario:
+Calendario:
+Calendario: Se configura el calendario de trabajo que por defecto tendrá toda la 
+empresa. 
+- 
+Of
+Of
+Of
+Offset horario:
+fset horario:
+fset horario:
+fset horario: este campo permite definir horarios sin tener que especificar las 
+24 horas del día. Veamos un ejemplo para aclarar esta opción: 
+ 
+A continuación, procedemos a definir un horario (suponiendo un Offset horario de +6 
+horas); veremos que el campo Día de imputación del maestro de horarios está 
+deshabilitado y no nos permite seleccionar ningún valor para dicho campo, por lo que 
+todas las franjas horarias del horario definido se guardarán con el valor Actual para dicho 
+campo. 
+ 
+ 
+A pesar de lo anterior, este valor se mostrará actualizado y corregido de acuerdo al Offset 
+definido previamente la próxima vez que se acceda a ese registro de horario: 
+ 
+ 
+- 
+Fórmula días activos para editores 
+Fórmula días activos para editores 
+Fórmula días activos para editores 
+Fórmula días activos para editores Of
+Of
+Of
+Offline: 
+fline: 
+fline: 
+fline: Permite definir una fórmula a través 
+de la cual se pueden limitar los días durante los cuales se permite la edición de 
+históricos. Ej. @Now-100D: se puede modificar hasta 100 días hacia atrás de la 
+fecha actual (al comienzo del día 100). 
+ 
+Nota: La sintaxis utilizada es la misma que la que se utiliza para definir los indicadores en 
+las láminas de monitorización, siendo estas: 
+-/+xh: x horas antes o después.

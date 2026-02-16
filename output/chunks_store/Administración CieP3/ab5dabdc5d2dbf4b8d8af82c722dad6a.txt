@@ -1,0 +1,24 @@
+DOC_ID: becaf7cca0357ae766e5
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Jefe Proyecto.pdf
+PAGE: 19
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: ab5dabdc5d2dbf4b8d8af82c722dad6a
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+19 
+ 
+ 
+2.5.1 Integración con Docuware 
+ 
+La herramienta almacenará la documentación en Docuware utilizando los siguientes 
+datos como entradas de índice: 
+ 
+ 
+ 
+En caso de que cambie alguno de estos datos (por ejemplo, al obtener un código de 
+SAP que estaba pendiente), el usuario deberá renombrar la carpeta correspondiente 
+también en Docuware, de tal forma que no se duplique la estructura de carpetas.

@@ -1,0 +1,74 @@
+DOC_ID: 394233b28b56dec4442e
+REL_PATH: Sap/Introduccion a Sap usuarios.pdf
+AREA: Sap
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Sap\Introduccion a Sap usuarios.pdf
+PAGE: 20
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 60be8c1007bd6097ecb16e61e66c7438
+
+---
+MANUAL DE USUARIO 
+Introducción a SAP 
+ 
+ 
+Prep. por:
+Accenture 
+Creado : 
+01/12/2003 
+Pag.: 
+ 
+Archivo:
+ 
+Actualiz.: 
+01/12/2003
+Status:
+ 
+ 
+ 
+ 
+ 
+Campo
+Descripción
+Dispositivo salida 
+Este campo contiene el nombre del dispositivo de salida. Este es, en 
+la mayoría de los casos, un nombre de impresora, pero también 
+puede ser el nombre de un dispositivo para telefax u otro. 
+ 
+Ctd. ejemplares 
+Introduzca aquí el número de ejemplares que se deben imprimir. 
+ 
+Nombre 
+Este campo contiene el nombre de la orden SPOOL (nombre de 
+lista). Puede estar discrecionalmente compuesto por letras, cifras, 
+caracteres especiales y espacios en blanco. El nombre estándar 
+que se propone para una orden spool consta de los 8 caracteres del 
+nombre de report, del carácter separador '_' y de los 3 primeros 
+caracteres del nombre del usuario. 
+ 
+Título 
+Este campo contiene el nombre del texto descriptivo para la orden 
+SPOOL. 
+ 
+Autorización 
+Este campo contiene la autorización para la orden SPOOL. Sólo los 
+usuarios que posean la autorización indicada pueden visualizar el 
+contenido de la orden spool. 
+ 
+Salida inmediata 
+ 
+Este campo determina si la orden spool (la lista) debe dirigirse al 
+dispositivo de salida inmediatamente después de la terminación. 
+ 
+Borrar tras salida 
+Este 
+campo 
+determina 
+si 
+la 
+orden 
+spool 
+debe 
+borrarse 
+inmediatamente después de cerrar la salida al dispositivo de salida, 
+o sólo tras el transcurso del tiempo de permanencia en SPOOL.

@@ -1,0 +1,43 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 31
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: eae4ecb5b801a5aa74711a4d152940ea
+
+---
+08/10/2021 
+ 
+ 
+ 
+30 
+ 
+Cuando todo esté correcto, pulsamos sobre el botón Ok y veremos el objeto incorporado 
+en la lámina. 
+Si pulsamos con el botón derecho sobre la zona del objeto, podremos acceder a modificar 
+tanto las propiedades del mismo como el grupo de puestos en cuestión, cosa que resulta 
+muy útil en caso de haber elegido un grupo de puestos no deseado. Para acceder a 
+cambiar el grupo de puestos asociado al objeto, hay que pulsar sobre la opción Configure 
+Captor shape…. 
+Siguiendo con el diseño, cada vez que insertemos alguno de los objetos Captor que deban 
+tener asociado un grupo de puestos dentro de este objeto, a excepción de otros objetos 
+WorkplaceArea/WorkplaceGroupArea, los objetos insertados tomarán el Grupo asociado 
+al objeto como referencia. Sin embargo, cuando arrastremos cualquier otro objeto a una 
+zona de la lámina aún no utilizada, deberemos indicar un grupo de puestos de los que 
+aparecen en el combo de selección. 
+Otra de las funcionalidades que incorpora este objeto es que, si en algún momento del 
+diseño se modifica el grupo de puestos asociado al mismo, todos los objetos situados 
+dentro del área del objeto WorkplaceGroupArea tomarán como Grupo de puestos de 
+referencia el nuevo asociado en este objeto. Esto nos permitirá ahorrar tiempo de diseño, 
+ya que sólo tendremos que configurar el área de un grupo de puestos con toda la 
+información que queramos visualizar y copiar posteriormente esa configuración tantas 
+veces como grupos queramos monitorizar, para cambiar finalmente el grupo asociado a 
+cada objeto WorkplaceGroupArea por los que se desee visualizar. 
+ 
+WORKPLACE GROUP LIST PROPERTY 
+Este objeto proporciona la posibilidad de visualizar información referente a órdenes de 
+trabajo, similar a WorkplaceListProperty, pero en esta ocasión agrupada a nivel de grupo 
+de puestos. 
+Al arrastrarlo a cualquier parte de la lámina, nos aparecerá la siguiente ventana:

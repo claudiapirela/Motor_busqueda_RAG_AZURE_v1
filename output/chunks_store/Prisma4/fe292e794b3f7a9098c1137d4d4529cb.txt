@@ -1,0 +1,33 @@
+DOC_ID: 7e182bc1cfe2541160db
+REL_PATH: Prisma4/P4_ACTIVOS LINEALES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ACTIVOS LINEALES.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: fe292e794b3f7a9098c1137d4d4529cb
+
+---
+3 
+ 
+ACTIVOS LINEALES 
+Este es un módulo nuevo de Prisma que permitirá gestionar otro tipo de activos, los 
+activos lineales. Un activo lineal es un activo que tiene una longitud determinada con un 
+inicio y un fin y diferentes sentidos asociados. A la hora de definir un hijo o una acción 
+sobre este activo hay que indicar esa información. Está preparado para gestionar 
+autopistas, vías férreas, cableado, etc. Al ser nuevo los campos relacionados estarán 
+ocultos/deshabilitados para usuarios que no tengan dicho modulo. 
+ 
+SENTIDOS 
+Definición de los sentidos que se van a definir para las clases de activos lineales 
+(izquierda, derecha, sentido único…) y que luego se especificarán en el preventivo, 
+solicitudes y OTs de activos lineales. 
+La instalación de Prisma viene con un sentido ya creado, el sentido único por defecto. 
+Este será el sentido que se utilizará por defecto en las clases de activos lineales que 
+tengan un solo sentido. Sólo podrá haber un sentido único. Al marcar un sentido como 
+el sentido único, se ‘desmarcará’ el anteriormente definido como tal. 
+ 
+ 
+CLASES DE ACTIVOS LINEALES 
+Definición de clase de activo lineal en el que se asociará una clase con su tipo de unidad 
+de medida y los sentidos asociados a éste.

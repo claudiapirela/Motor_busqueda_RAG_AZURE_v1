@@ -1,0 +1,25 @@
+DOC_ID: 9c4cf28154f99304519c
+REL_PATH: Captor4/C_SDK SDK Sisteplant development kit.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_SDK SDK Sisteplant development kit.pdf
+PAGE: 16
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: fbdb2567a64409f28b55959663791f9f
+
+---
+15 
+ 
+Barra de Campos y de contenidos: Aquí se detallan todos los campos que va a cargar el 
+informe, así como el contenido del informe agrupado por las distintas secciones del 
+informe. 
+ 
+ 
+ 
+Barra de Propiedades. Aquí veos las diferentes propiedades que podemos modificar de 
+un elemento del informe. Dependiendo del tipo de elemento que sea, éstas serán unas 
+u otras. 
+ 
+ 
+Por último, la barra general, donde aparte de dar formato a los diferentes campos y 
+demás podemos editar los parámetros de entrada y la lógica del informe

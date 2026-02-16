@@ -1,0 +1,57 @@
+DOC_ID: 2e45d744567ddb2d0969
+REL_PATH: Prisma4/P4_SCADA-PRISMET.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_SCADA-PRISMET.pdf
+PAGE: 6
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 53aa94be156c74a21040405ece436782
+
+---
+5 
+ 
+ 
+SCADA-PRISMA: SOLICITUDES DE OT 
+Para gestionar las denominaciones de solicitudes deberemos asignar ‘Defectos’ a una 
+Clase de Equipo de la que formarán parte los SCADAS (Activos de Prisma). 
+En caso de elegir la estructura de archivo xml los datos a pasar se describen a 
+continuación: 
+Para la tabla ‘WorkRequest’: 
+- 
+Nº de solicitud: Contador secuencial que comienza por 1. 
+- 
+Denominación solicitud: Aquí pasará la misma denominación que el defecto. 
+- 
+Tipo de Solicitud: Valor constante. Hay que definir un tipo de solicitud en Prisma 
+que se refiera al SCADA. Este podría ser por ejemplo SCADA. ‘Alarma del SCADA’. 
+Entonces se nos enviaría en este campo siempre el valor del código del tipo de 
+solicitud. 
+- 
+Activo  Código del activo en Prisma que se corresponde con el mismo código 
+en el SCADA desde el cual está ocurriendo la incidencia. 
+- 
+Fecha/Hora de Solicitud: Será la fecha hora del momento en el que se pasa la 
+información a Prisma, no la de creación de la alarma. El formato será dd-mmaaaa hh:mm. 
+- 
+Estados de solicitud: Previamente debe estar definido en el maestro de estados 
+de solicitud de Prisma. Además, tendrá que tener los siguientes check marcados 
+en Prisma: ‘Estado Inicial por defecto’, ‘Se puede generar OT’, ‘Modificar 
+Registros en este Estado’. Se pasará el código del estado, por defecto se podrá 
+enviar el estado ‘00’ - ‘Estado inicial por defecto’. 
+- 
+Solicitante: Si existe un operador que se ‘logea’ en el SCADA sabemos que 
+usuario es el que genera la aceptación de la integración, por lo tanto, deberá 
+estar dado de alta previamente en Prisma con el mismo código de solicitante 
+desde el SCADA que enviará el código del solicitante. Sin embargo, si no es caso, 
+crearemos un código de solicitante por SCADA dado de alta a su vez en Prisma. 
+- 
+Prioridad: Valor numérico constante. A definir para solicitudes desde SCADA. Se 
+podrá enviar siempre 0, como máxima prioridad, ya que es la prioridad del 
+activo la que se tiene en cuenta. 
+- 
+Defecto: Los defectos estarán previamente definidos en Prisma y su código y 
+denominación coincidirán con los del SCADA. Cuando se produzca una alarma se 
+enviará junto al código del activo (que hemos definido en un campo anterior) el 
+código del defecto que es verdaderamente la señal de alarma. 
+- 
+Clase de trabajo: Desde el SC

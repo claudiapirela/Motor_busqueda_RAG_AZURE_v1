@@ -1,0 +1,42 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 11
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f7d561b72ba0740e1dd899b282451379
+
+---
+10 
+ 
+BARRA SUPERIOR 
+En la parte superior derecha de la aplicación web, aparecen indicados tanto el usuario 
+registrado en el momento actual como la empresa a la que está conectado. La mano que 
+aparece a la derecha de ambos datos se utiliza para salir de la sesión actual y poder volver 
+a logarse con un usuario y sobre otra empresa. 
+ 
+ 
+Adicionalmente, en la parte inferior de la aplicación, aparece un combo con los posibles 
+estados de registro (No Operativo u Operativo). 
+ 
+TABLAS (GRID) 
+Un grid, es una representación en pantalla de una tabla de base de datos. 
+Es posible realizar las siguientes acciones sobre los Grid: 
+- 
+Insertar, mediante el botón correspondiente. 
+- 
+Borrar, seleccionando la fila correspondiente y pulsando después el botón de 
+suprimir. 
+- 
+Exportar a Excel (ver el manual Paso a Excel). 
+- 
+Doble Clic, cuyo funcionamiento es el que se ha comentado en el apartado de 
+Convención de colores. 
+- 
+En ocasiones, aparecerá un botón Más en la parte inferior de la pantalla que nos 
+dará la opción de obtener más registros. 
+ 
+FECHAS 
+Los valores de fechas son datos que se solicitan al usuario de manera frecuente en los 
+menús de Análisis a la hora de elegir un intervalo de fechas para obtener informes.

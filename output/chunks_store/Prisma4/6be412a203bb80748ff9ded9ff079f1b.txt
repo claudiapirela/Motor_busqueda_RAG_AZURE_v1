@@ -1,0 +1,21 @@
+DOC_ID: 4299c42233ce27a8bf2d
+REL_PATH: Prisma4/P4_CENTROS DE COSTE.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_CENTROS DE COSTE.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6be412a203bb80748ff9ded9ff079f1b
+
+---
+6 
+ 
+¿DÓNDE SE ASOCIA EL ACTIVO AL CENTRO DE COSTE? 
+Una vez creada la Agrupación y listado los valores, nos quedará asociar el Activo al valor 
+de la Agrupación ‘CCOSTE’. Para ello seleccionamos el ACTIVO del nivel de Empresa 
+definido con anterioridad (en nuestro ejemplo, el nivel 4), nos vamos a la segunda 
+pestaña ‘Datos del nivel de Activo’ y veremos que nos espera el ‘Nombre del dato’ 
+como “CENTROS DE COSTE”. 
+ 
+ 
+Una vez seleccionado el valor, guardamos y la asociación se habrá establecido.

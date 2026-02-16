@@ -1,0 +1,75 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 73
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ab51b6bbfa35e6bb3662ff3e1c79ba75
+
+---
+72 
+ 
+- 
+Es fase de caída
+Es fase de caída
+Es fase de caída
+Es fase de caída: Check que se emplea para tenerlo en cuenta en la explotación 
+de datos. 
+- 
+Ficticia
+Ficticia
+Ficticia
+Ficticia: : : : Check que permite indicar que la fase en curso es ficticia, es decir, es 
+introducida por defecto en puestos sin fase para que no existan tramos sin fase. 
+ 
+ 
+Opcionalmente, además de una descripción de la fase, podemos indicar la siguiente 
+información: 
+- 
+Operación
+Operación
+Operación
+Operación: : : : Se emplea para indicar el código de la operación. Este campo aplica 
+en algunos procesos de fabricación en los que, para hacer una operación 
+determinada, hacen falta varias fases. 
+- 
+Denominación operación
+Denominación operación
+Denominación operación
+Denominación operación: : : : Nombre de la operación indicada en el campo anterior. 
+- 
+Descripción operación
+Descripción operación
+Descripción operación
+Descripción operación: : : : Campo utilizada para introducir información detallada de 
+la operación indicada previamente. 
+- 
+Duración preparación (hh:mm)
+Duración preparación (hh:mm)
+Duración preparación (hh:mm)
+Duración preparación (hh:mm): : : : Permite indicar el tiempo que debería llevar la 
+preparación de la fase para empezar a trabajar con ella, es decir, el tiempo de 
+ajustes. 
+- 
+Fecha inicio real
+Fecha inicio real
+Fecha inicio real
+Fecha inicio real: : : : Este campo se rellena con la primera fecha en la que la fase es 
+registrada en un puesto. Este campo no es editable y será rellenado por el servidor 
+cuando se introduzca la fase en un puesto por primera vez. 
+- 
+Fecha fin real
+Fecha fin real
+Fecha fin real
+Fecha fin real: : : : Este campo se rellena con la fecha de cierre de la fase. Al igual que 
+el campo anterior, no es editable y será rellenado por el servidor cuando se 
+cambie el estado de la misma a uno cerrado. 
+- 
+Factor PLC
+Factor PLC
+Factor PLC
+Factor PLC: : : : Indica el multiplicador que será aplicado a las piezas al asignarle una 
+cantidad de golpes a la fase. Imaginemos que el PLC le manda a un puesto donde 
+está cargada la fase que se han producido 5 golpes. Si el factor PLC es 2, se 
+traducirá en un incremento de 10 piezas.

@@ -1,0 +1,56 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 104
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e8dc937a99c52ee4e8b3e7a4585f57a4
+
+---
+103 
+ 
+AUDITORIA DE EDICIÓN DE HISTORICOS 
+Este maestro permite auditar los cambios realizados a través de la edición de históricos. 
+Para acceder a él, ir a la siguiente ruta: 
+ 
+ 
+Para el lanzamiento de la auditoría, se piden los siguientes valores: 
+- 
+Desde fecha
+Desde fecha
+Desde fecha
+Desde fecha: Fecha inicio del rango de fechas de imputación a analizar. 
+- 
+Hasta fecha
+Hasta fecha
+Hasta fecha
+Hasta fecha: Fecha fin del rango de fechas de imputación a analizar. 
+- 
+Puestos
+Puestos
+Puestos
+Puestos: Listado de puestos a analizar (separados por “;”). 
+- 
+Turnos
+Turnos
+Turnos
+Turnos: Selección de turnos a filtrar. 
+- 
+Lanzar
+Lanzar
+Lanzar
+Lanzar: Botón de lanzamiento de la auditoría, una vez pulsado se validarán los 
+datos introducidos. 
+ 
+Dependiendo del valor del parámetro de configuración de ‘Auditoría de cambios Offline’ 
+(explicado en el apartado “Empresas”), al guardar los cambios realizados en el editor 
+tendremos las siguientes posibles interacciones: 
+Si la auditoría está desactivada se realizará la grabación directamente al pulsar el botón 
+guardar del editor. 
+Si la auditoría está activada pero no requiere motivo se realizará la grabación 
+directamente al pulsar el botón guardar del editor. 
+Si la auditoría está activada con motivo de cambios opcional al pulsar el botón guardar se 
+muestra un diálogo donde podremos o no indicar un motivo para los cambios realizados. 
+Al pulsar el botón aceptar continuara la grabación. Pulsando el botón cancelar la 
+grabación no se realizará.

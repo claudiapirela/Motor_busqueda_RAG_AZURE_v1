@@ -1,0 +1,37 @@
+DOC_ID: 782b470b513b2e5b2b9b
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v14.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v14.pdf
+PAGE: 7
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8fa96cfb5bbcf1dc8776458ed66a39b2
+
+---
+7 
+ 
+ 
+1.1 INTRODUCCIÓN (RECORDATORIO) 
+ 
+La navegación con Internet Explorer no es posible a partir de la reléase 12 de 
+Prisma 4. 
+Aparte de esta restricción, desde la versión 11 de Prisma 4 ciertas prestaciones pueden 
+ser diferenciadoras o limitantes en función del navegador soportado (Microsoft Edge y 
+Chrome). Estas diferencias o limitaciones se indicarán en lo sucesivo en los detalles de 
+cada novedad implementada. 
+Por otra parte, las necesidades de incrementar la seguridad y determinadas 
+funcionalidades han supuesto que se requiera de una instalación con SSL (https). Dicho 
+requerimiento se especificará igualmente en las novedades que lo requieran, como es el 
+acceso desde la web a una cámara, la descarga de apps, …etc. 
+2 SETUP 
+2.1 ELIMINACIÓN DEL PROVEEDOR ‘SQLNCLI’ 
+El proveedor “SQL Server Native Client”, también conocido como SQLNCLI, permanece 
+en desuso y Microsoft no recomienda su uso para nuevos desarrollos. En su lugar se 
+recomienda utilizar “Microsoft OLE DB Driver for SQL Server” (MSOLEDBSQL) que se 
+actualiza y mantiene. 
+Por ello, en el proceso de instalación o actualización de Prisma a la versión 14 ha 
+desaparecido el proveedor “SQLNCLI” y se recomienda el uso de “Microsoft OLE DB 
+Driver for SQL Server”. 
+Es importante destacar que el proveedor “Microsoft OLE DB Driver for SQL Server” debe 
+ser hasta la versión 18.6.4, ya que la versión posterior “MSOLEDBSQL19” implementa 
+cambios importantes, se considera un proveedor distinto y no está testeada.

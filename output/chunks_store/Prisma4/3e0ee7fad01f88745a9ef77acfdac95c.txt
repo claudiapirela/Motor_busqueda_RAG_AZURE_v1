@@ -1,0 +1,26 @@
+DOC_ID: 0d70bd306a05eafb13af
+REL_PATH: Prisma4/P4_MODELIZACION.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MODELIZACION.pdf
+PAGE: 31
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3e0ee7fad01f88745a9ef77acfdac95c
+
+---
+30 
+ 
+ESTADOS SOLICITUDES 
+Definición de cada uno de los estados por los que podrá pasar una solicitud de trabajo. 
+Se indicará, también, si las solicitudes en un estado dado serán modificables y si se 
+podrán convertir en OTs. 
+ 
+ 
+Desde la pestaña “Permisos por Rol”, se podrás asociar los estados de Solicitudes de 
+Trabajo a los roles de usuario. Permitirá una restricción de los posibles, siguientes, 
+estados de solicitud. 
+ 
+MOTIVOS DE RECHAZO SOLICITUDES 
+Para la gestión de los rechazos se incluirá el maestro de “Motivos de Rechazo de 
+Solicitudes” desde lo cual serán creados dichos motivos para seleccionar a la hora de 
+rechazar una solicitud.

@@ -1,0 +1,38 @@
+DOC_ID: cce830af3923b1d3c4ed
+REL_PATH: Captor4/C_VFR Monitorización y cuadros de indicadores.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_VFR Monitorización y cuadros de indicadores.pdf
+PAGE: 43
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 00ceaced0d6c7a4c7ba219e9a3b842e9
+
+---
+08/10/2021 
+ 
+ 
+ 
+42 
+ 
+ 
+EMBEDDED WORKPLACE PRODUCTION CHART 
+Este objeto permite la inserción de un gráfico de producción embebidos en la lámina. En 
+modo diseño solo se verá un dibujo genérico; los datos reales se pueden ver en modo 
+visualización. 
+Al arrastrar la figura a la lámina se mostrará el formulario de configuración, donde se 
+especificará el puesto, el rango de fechas, título del gráfico (opcionales) e intervalo de 
+refresco (el valor 0 para no refrescar). 
+ 
+ 
+ 
+Los parámetros que disponemos: 
+- 
+From date/To date: Permiten establecer un rango de fechas del que se mostrará 
+el ratio indicado en el campo Property (ver Anexo: Fechas). 
+ 
+El gráfico es interactivo, y se puede hacer zoom en un área o rango especifico, imprimir, 
+guardar el gráfico como imagen… 
+Se mostrará de color azul la cantidad buena real, de color amarillo la cantidad total real, 
+de color gris la cantidad teórica en tiempo productivo y de color rojo la cantidad teórica 
+en tiempo disponible. Si dos líneas coinciden, se puntean para poder apreciar los dos 
+colores.

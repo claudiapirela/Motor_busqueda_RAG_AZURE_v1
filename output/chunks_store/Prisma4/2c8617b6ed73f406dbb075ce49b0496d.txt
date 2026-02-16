@@ -1,0 +1,34 @@
+DOC_ID: 6f3522dc3414e490bb8c
+REL_PATH: Prisma4/AN - MANUAL DE USUARIO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\AN - MANUAL DE USUARIO.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2c8617b6ed73f406dbb075ce49b0496d
+
+---
+8 
+ 
+ORDEN DE TRABAJO 
+Este campo está diseñado para que el cliente y el departamento de CLM de Sisteplant puedan 
+interactuar mediante las ordenes de trabajo que se han generado en CLM Portal. El cliente podrá 
+informar de más datos y solicitar a su vez información adicional. El cliente podrá consultar en 
+todo momento el estado de sus OTs. Esta pantalla permite consultar cualquiera de las OTs de la 
+licencia simplemente insertando el número de la OT a consultar. 
+ 
+ 
+A través de la lupa podrán buscarse las OTs de manera más precisa aplicando cualquiera de las 
+búsquedas disponibles. 
+ 
+ 
+Cuando accedemos a la tabla de OTs visualizaremos las siguientes columnas: 
+ 
+ 
+En el campo conversación por OT
+conversación por OT
+conversación por OT
+conversación por OT podremos tener un chat con el técnico del equipo de CLM 
+encargado de la resolución de esta incidencia. En el campo de respuesta, podremos escribir un 
+comentario sobre el ticket, y en el campo de conversación, podremos ir viendo todo el historial 
+de respuestas.

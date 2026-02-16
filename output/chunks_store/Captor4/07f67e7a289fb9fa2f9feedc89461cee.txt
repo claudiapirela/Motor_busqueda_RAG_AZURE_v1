@@ -1,0 +1,45 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 59
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 07f67e7a289fb9fa2f9feedc89461cee
+
+---
+58 
+ 
+Distinguimos dos grids en esta pestaña, un grid superior que muestra todas las normas 
+asociadas al nivel de autocontrol seleccionado en la otra pestaña y un grid inferior con 
+los resultados de las muestras correspondientes a la norma seleccionada en el grid 
+superior. 
+Dentro del grid superior de resultados de normas podremos editar los valores para las 
+columnas “Nota” y “No Aplica”. En la primera de esas columnas indicaremos el valor de 
+la nota a nivel de resultado de norma. En la segunda podremos indicar si esa norma 
+aplicará en el reporte o no. Este celda será solo editable para normas cuyo valor para la 
+columna “Permite no aplicar” este activo. 
+En el grid inferior se mostrarán los resultados en el reporte para las muestras definidas 
+en la norma seleccionada junto con los valores que esas muestras de normas han tenido 
+en los reportes anteriores a la fecha de ejecución del reporte editado. El número máximo 
+de reportes anteriores que serán visualizados estará determinado en el valor de la 
+columna “Número de reportes anteriores a visualizar” para la norma seleccionada en el 
+grid superior. Los reportes anteriores vendrán identificados en el título por su fecha de 
+ejecución y estarán ordenados de izquierda a derecha del más reciente al más antiguo. 
+Dentro del grid inferior se podrá editar el valor de la muestra en las celdas de la columna 
+titulada Actual. Para normas de tipo atributo, el valor a indicar podrá ser vacío, correcto 
+o incorrecto cambiando el color de fondo a blanco, verde o rojo respectivamente. Para 
+normas de tipo medición se podrá indicar un número que deberá tener el número de 
+decimales especificado en la columna “Precisión” de la norma seleccionada en el grid 
+superior. En función de la comparativa del valor con las tolerancias de la norma variará el 
+color de fondo, siendo rojo para mediciones fuera de las tolerancias de cliente, naranja 
+para valores solo fuera de tolerancias internas y verde para mediciones correctas. 
+El valor de la nota a nivel de muestra se podrá editar dentro de la columna “Nota”. En el 
+caso de los reportes anteriores, se podrán identificar las notas a nivel de norma y a nivel 
+de muestra por un pequeño triángulo rojo situado en la esquina superior derecha de la 
+celda correspondiente. Pasando el ratón por encima de esa celda nos aparecerá un 
+tooltip con el contenido de la nota correspondiente. 
+ 
+ 
+En la parte inferior de la ventana de edición de reporte a la izquierda de los botones de 
+Aceptar y Cancelar cuando haya una norma seleccionada en

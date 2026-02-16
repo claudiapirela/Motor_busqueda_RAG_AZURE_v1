@@ -1,0 +1,97 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 32
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 297545b014374a28dec1fae443a297e8
+
+---
+31 
+ 
+data 
+referenciaVersion 
+casting 
+recordState 
+manufacturingState 
+endDate 
+startDate 
+Campo 
+Fecha 
+de 
+última 
+importación 
+Versión 
+Colada 
+Estado 
+de 
+registro 
+Estado 
+de 
+orden 
+Fecha fin 
+Fecha inicio 
+FieldName 
+ 
+String 
+String 
+String 
+String 
+DateTime 
+DateTime 
+TD 
+ 
+10 
+15 
+10 
+10 
+ 
+ 
+Length 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Precision 
+ 
+ 
+ 
+1 
+1 
+ 
+ 
+Required 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PK 
+ManufacturingOrder 
+ManufacturingOrder 
+ManufacturingOrder 
+ManufacturingOrder 
+ManufacturingOrder 
+ManufacturingOrder 
+ManufacturingOrder 
+Tabla destino 
+Semáforo Captor para conocer 
+lo que se debe importar 
+Puede venir vacío 
+Puede venir vacío 
+La importación lo crea con OP 
+por defecto 
+Por defecto, rellenar con el 
+estado lo que se ponga en el 
+config; si se baja el estado, ver 
+si lo rellena con lo que baja del 
+ERP. ¿Cuándo se actualiza? 
+Puede venir vacío 
+Puede venir vacío 
+Forma de carga

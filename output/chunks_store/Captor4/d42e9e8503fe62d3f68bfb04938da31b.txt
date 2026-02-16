@@ -1,0 +1,88 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 58
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: d42e9e8503fe62d3f68bfb04938da31b
+
+---
+57 
+ 
+5- Pestaña de Trazabilidad: Botón Crear lote (BatchCreationMonitor): Los campos 
+estándar a visualizar son: 
+ 
+ 
+ 
+CODIGO LOTE 
+FECHA IMPUTACION 
+NOMBRE REFERENCIA 
+FECHA MOVIMIENTO 
+TURNO 
+DESCRIPCION REFERENCIA 
+CANTIDAD 
+DESCRIPCION TURNO 
+CANTIDAD INICIAL 
+ALMACEN 
+LOTE 
+CANTIDAD ALMACENADA 
+UBICACIÓN 
+REFERENCIA 
+LOTE CREADO 
+MOVIMIENTO DE LA 
+REFERENCIA 
+CREACION DE LOTE 
+REFERENCIA ALMACENADA 
+COMPAÑÍA 
+PUESTO 
+DESCRIPCION DEL TURNO 
+ 
+ 
+6- Pestaña de Presencia: Botón Modificar operarios del puesto 
+(WorkplaceLoginEditionMonitor): Los campos estándar a visualizar son: 
+ 
+ 
+ 
+OPERACIÓN 
+TURNO OPERARIO 
+DESCRIPCION CATEGORIA 
+NOMBRE 
+DENOMINACION TURNO 
+TURNO 
+FECHA INICIO 
+DESCRIPCION TURNO 
+FECHA IMPUTACION OPERARIO 
+FECHA FIN 
+FECHA IMPUTACION 
+CATEGORIA 
+DENOMINACION CATEGORIA 
+ 
+ 
+ 
+7- Pestaña de Orden de fabricación: Botón Modificar OF/Fases de puesto 
+(WorkplaceManufacturingPhaseEditionMonitor): Campos estándar: 
+ 
+ 
+ 
+ORDEN 
+DESCRIPCION FASE 
+OPERACIÓN 
+FASE 
+ESTADO DE ORDEN 
+NOMBRE OPERACIÓN 
+FECHA INICIO 
+DENOMINACION DEL ESTADO 
+DESCRIPCION OPERACIÓN 
+FECHA FIN 
+NOMBRE FASE 
+FECHA INICIO REAL 
+DESCRIPCION ORDEN 
+NOMBRE 
+FECHA FIN REAL 
+CANTIDAD PLANIFICADA 
+CANTIDAD TOTAL 
+FASE DE CAIDA 
+REFERENCIA 
+FECHA REQUERIDA 
+VERSION

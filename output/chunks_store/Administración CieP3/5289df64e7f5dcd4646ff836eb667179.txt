@@ -1,0 +1,30 @@
+DOC_ID: 2b7b1814273b538288c9
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Usuario.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Usuario.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 5289df64e7f5dcd4646ff836eb667179
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+14 
+ 
+ 
+2.4 
+Mis Proyectos 
+ 
+Para poder acceder a la información de cada proyecto utilizaremos la funcionalidad 
+de Mis proyectos 
+ 
+ 
+ 
+El objetivo de esta pantalla es mostrar los proyectos a los que tiene acceso cada 
+usuario. Se muestra el nombre del proyecto, la fase en que se encuentra, el jefe de 
+proyecto, la planta, el cliente, la fecha fin y el número de actividades nuevas y de 
+actividades retrasadas o en peligro de retrasarse. 
+ 
+Al pinchar en un proyecto, se cargará el proyecto deseado en la herramienta, es 
+decir, se mostrará el título del proyecto en la cabecera, aparecerá el menú de 
+Proyecto y se accederá al menú de Información.

@@ -1,0 +1,27 @@
+DOC_ID: c56d63db2f7b4320447d
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v15.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v15.pdf
+PAGE: 22
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: bcb5e641970aa92ad4625aec641d5f6f
+
+---
+Boletín de nuevas funcionalidades de release 15 de Prisma 
+ 
+ 
+22 
+ 
+ 
+7.7 FEEDBACK DE OT PADRE/HIJAS 
+Se ha añadido una pestaña para poder reportar la mano de obra tanto propia como de 
+proveedor. El comportamiento será idéntico al de la OT Completa: 
+ 
+7.8 SOLICITUDES DE TRABAJO 
+Al crear una solicitud de trabajo, se visualiza una búsqueda de solicitudes similares 
+siempre y cuando el parámetro 136, existente en la pestaña de órdenes de trabajo, esté 
+activado. 
+7.9 GEORREFERENCIA DE OTS Y SOLICITUDES 
+Se ha añadido un botón en los maestros de OTs y solicitudes mediante el cual se muestra 
+una ventana modal para seleccionar la posición. Por defecto se hereda la posición del

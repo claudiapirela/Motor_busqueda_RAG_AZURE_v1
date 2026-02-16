@@ -1,0 +1,40 @@
+DOC_ID: 2b7b1814273b538288c9
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Usuario.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Usuario.pdf
+PAGE: 3
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: efa21ba80c9c434efbf2c5e08eb64940
+
+---
+Índice 
+Página 
+1. 
+INTRODUCCIÓN Y CONTEXTO ................................................... 4 
+2. 
+MANUAL DE USUARIO .............................................................. 5 
+2.1 
+Descripción básica de la interfaz ....................................... 5 
+2.1.1 Cabecera .............................................................. 5 
+2.1.2 Menú lateral ......................................................... 6 
+2.1.3 Contenido ............................................................. 6 
+2.2 
+Login ............................................................................. 7 
+2.3 
+Home / Mis Actividades .................................................... 8 
+2.3.1 Panel de ejecución de la actividad .......................... 10 
+2.4 
+Mis Proyectos ................................................................ 14 
+2.5 
+Información ................................................................... 15 
+2.6 
+Proyecto > Plan de proyecto ............................................ 17 
+2.7 
+Proyecto > Actividades ................................................... 18 
+2.8 
+Proyecto > Lecciones ...................................................... 19 
+2.9 
+Lecciones ...................................................................... 20 
+3. 
+ANEXOS ................................................................................ 21

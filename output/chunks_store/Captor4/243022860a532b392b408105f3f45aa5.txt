@@ -1,0 +1,59 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 33
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 243022860a532b392b408105f3f45aa5
+
+---
+32 
+ 
+ 
+A continuación, se explica la información relativa a los modos de trabajo que se debe y 
+se puede introducir en la primera pestaña de este maestro. Obligatoriamente, se debe 
+introducir la siguiente información: 
+- 
+Modo de trabajo
+Modo de trabajo
+Modo de trabajo
+Modo de trabajo: Código único que debe identificar al modo de trabajo. 
+- 
+Tiempo máx. mini parada (hh:mm):
+Tiempo máx. mini parada (hh:mm):
+Tiempo máx. mini parada (hh:mm):
+Tiempo máx. mini parada (hh:mm): Valor de tiempo que se les da a las miniparadas. Cualquier puesto automático que pare de forma desconocida y que dure 
+menos de este tiempo autojustificará la parada al estado definido en este 
+maestro. Esta funcionalidad únicamente es válida si el tiempo es superior al de 
+microparada, definido en el maestro de Puestos, ya que este último prevalece 
+sobre el de miniparada. 
+- 
+Estado productivo por defecto
+Estado productivo por defecto
+Estado productivo por defecto
+Estado productivo por defecto: Estado que se utiliza por defecto cuando la 
+máquina está produciendo. Estos son los estados utilizados en puestos manuales 
+cuando se arrancan y se paran desde el terminal. 
+- 
+Estado no productivo por defecto
+Estado no productivo por defecto
+Estado no productivo por defecto
+Estado no productivo por defecto: : : : Ídem al campo anterior pero cuando se 
+produce una parada. 
+- 
+Contar cantidades anteriores a reporte
+Contar cantidades anteriores a reporte
+Contar cantidades anteriores a reporte
+Contar cantidades anteriores a reporte: : : : Check que permite determinar si hay que 
+tener en cuenta o no las cantidades automáticas que lleguen después de un 
+reporte manual, pero con fecha anterior a éste. 
+- 
+Reporte incremental de cantidades
+Reporte incremental de cantidades
+Reporte incremental de cantidades
+Reporte incremental de cantidades: : : : Check que permite que, a la hora de reportar 
+cantidades en puestos manuales, se muestren las cantidades anteriormente 
+reportadas en la OF/Fase, de manera que no sea necesario sumar “de cabeza” el 
+nuevo reporte al anterior. Tan sólo habrá que añadir el nuevo reporte y se sumará 
+a las piezas anteriores.

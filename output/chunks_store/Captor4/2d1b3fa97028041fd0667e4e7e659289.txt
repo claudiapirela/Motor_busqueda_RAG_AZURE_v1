@@ -1,0 +1,44 @@
+DOC_ID: 765083da9bdf89c6a2f1
+REL_PATH: Captor4/C_QAS Calidad. Pautas de control.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_QAS Calidad. Pautas de control.pdf
+PAGE: 16
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2d1b3fa97028041fd0667e4e7e659289
+
+---
+15 
+ 
+NORMAS EN AUTOCONTROL 
+ 
+ 
+En esta pestaña asociaremos las normas que nosotros queramos introducir en el 
+autocontrol. Estas normas las habremos creado previamente en la sección “plantilla de 
+normas”. En esta ventana, tendremos la opción de recuperar una de las normas creadas 
+previamente en “plantilla de normas” y adaptar sus parámetros para este autocontrol. 
+ 
+ 
+- 
+Tipo de Norma
+Tipo de Norma
+Tipo de Norma
+Tipo de Norma: : : : Podremos indicar si necesitamos tomar unas mediciones o 
+simplemente “Atributo”. (Correcto/Incorrecto) 
+ 
+ 
+- 
+Tamaño Muestra
+Tamaño Muestra
+Tamaño Muestra
+Tamaño Muestra: : : : Número de veces que hay que tomar la muestra. 
+- 
+Número de reportes anteriores a 
+Número de reportes anteriores a 
+Número de reportes anteriores a 
+Número de reportes anteriores a visualizar
+visualizar
+visualizar
+visualizar: : : : Puede que nos interese ver que tal 
+han sido las mediciones de los anteriores reportes. Por lo que podremos indicar 
+cuantas mediciones anteriores queremos ver.

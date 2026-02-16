@@ -1,0 +1,68 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 46
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 04151efe5086c3d6d73764cdb890a341
+
+---
+45 
+ 
+- [FULFILLMENT]
+[FULFILLMENT]
+[FULFILLMENT]
+[FULFILLMENT]: Valor proveniente de dividir el valor del indicador entre el 
+objetivo (en porcentaje) 
+Sobre los valores [VALUE], [TARGET] y [FULFILLMENT] se aplica el formato basado en la 
+precisión indicada. 
+La etiqueta se define, por ejemplo: ‘El valor para [KEY] es [VALUE]”. [KEY] si se quiere 
+visualizar el código de la entidad indicado y [VALUE] para el valor del indicador. 
+ 
+ 
+Tercera Pestaña: Acci
+Tercera Pestaña: Acci
+Tercera Pestaña: Acci
+Tercera Pestaña: Acciones de Iconos de Láminas
+ones de Iconos de Láminas
+ones de Iconos de Láminas
+ones de Iconos de Láminas 
+Se definen las acciones a ejecutar al pinchar sobre el icono en el lanzamiento de las 
+láminas. Si solo se indica una se ejecutará directamente, si hay varias se seleccionan 
+entre las opciones de un menú contextual. Para simplificar la introducción de datos es 
+posible definir las acciones en una dialog box independiente, con los datos de una única 
+acción. Dicha dialog box se arranca directamente al insertar una nueva línea y también 
+es accesible mediante una columna botón. 
+- Acción so
+cción so
+cción so
+cción sobre el icono
+bre el icono
+bre el icono
+bre el icono: Especifica el tipo de acción a realizar. Según el tipo 
+especificado será obligatorio o no introducir más información. 
+- Denominación de la Acción
+Denominación de la Acción
+Denominación de la Acción
+Denominación de la Acción: Es el texto que aparece en el menú contextual. 
+ 
+La opción de “Consult
+Consult
+Consult
+Consultas del registro
+as del registro
+as del registro
+as del registro” arranca el maestro de la entidad en modo 
+consulta activando la solapa de consultas. 
+Lámina Hij
+Lámina Hij
+Lámina Hij
+Lámina Hija. Solo es editable si la acción sobre el icono es lanzar otra lámina, y en este 
+caso es un dato obligatorio. Si se indica la misma lamina se informa al usuario (no tiene 
+mucho sentido, pero se permite). 
+Proceso de Prisma y argumentos que se pasan solo son editable si la acción sobre el 
+icono es lanzar otro proceso de Prisma. En este caso el programa es un dato obligatorio, 
+los argumentos no. 
+Si se desea arrancar el proceso en modo consulta hay que añadir como argumento 
+“QueryMode=true”.

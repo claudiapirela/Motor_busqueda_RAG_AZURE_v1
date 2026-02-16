@@ -1,0 +1,32 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 19
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 6b983aff01ad7f180b01536b64ce97d9
+
+---
+18 
+ 
+IMPRESION DE ETIQUETAS DESDE ENTRADAS 
+Desde la pantalla de Entradas de Proveedor, se accederá a la pestaña de “Impresión de 
+Etiquetas”, para poder imprimir las etiquetas de los materiales 
+que se dan entrada en 
+un almacén al llegar desde el proveedor. 
+ 
+ 
+IMPRESION DE ETIQUETAS DESDE EL TERMINAL 
+Desde esta pantalla el operario podrá imprimir las etiquetas para los lotes de fabricación 
+generados en los puestos de trabajo de Captor. 
+ 
+ 
+- 
+Se selecciona el botón “Trazabilidad”. 
+- 
+Se clicka en el botón “Crear lotes”. 
+- 
+Se selecciona el lote que se quiere imprimir 
+- 
+Clickamos en Reimprimir etiqueta

@@ -1,0 +1,89 @@
+DOC_ID: d4227abe54f6d0d6a098
+REL_PATH: Prisma4/Boletín Nuevas Funcionalidades P4 v12.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\Boletín Nuevas Funcionalidades P4 v12.pdf
+PAGE: 21
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2f0a6770c3b841b22738277fecfc3de4
+
+---
+21 
+ 
+4.14 RESUMEN DE CAMBIOS DE CONFIGURACIÓN 
+1. Configuración Mobile: 
+1. Nuevos procesos: Mis OTs, Consulta de Actividad 
+2. Nuevas opciones en OT: mediciones y mano de obra prevista 
+ 
+2. Nuevos parámetros: 
+1. 606: reporte de medidor de activo o de compañía desde OT 
+2. 607: activación de registro de ubicaciones en intervenciones de 
+operarios 
+ 
+4.15 DISPONIBILIDAD DE FUNCIONALIDADES 
+Dado que las versiones publicadas en las tiendas de Google y Apple son compatibles con 
+todas las subversiones de Prisma 4, a continuación, se muestra la disponibilidad de dichas 
+mejoras en las versiones. 
+ 
+ 
+ 
+ 
+Id
+Versión Mobile
+Mejora
+Release 8.2.1
+Release 9
+Release 10
+Release 11
+Release 12
+Observaciones
+1
+7 Nueva pantalla de inicio
+2
+7 Reconocimiento NFC
+Requiere tecnología disponible en smartphone de reconocimiento NFC
+3
+7 Nuevo proceso: Mis Ots
+4
+7 Reporte de medidores asociados a la OT
+Supone activar un parámetro (606) en la web para alternar entre todos los medidores o los del activo
+5
+8 Multiples endpoint para trabajo sobre distintas instalaciones de Prisma
+6
+8 Virtual scroll (agilización cargas de Ordenes pendientes e históricas, y de solicitudes)
+7
+8 Georferencia de activos, órdenes y operaros
+8
+8 Rutas de trabajos (desde Mis Ots)
+Disponible si el dispositivo tiene instalado Google Maps
+9
+8 Búsqueda de activos optimizada
+10
+8 Rechazo justificado de Solicitudes
+Los valores a solicitar dependerán del parámetro 118
+11
+8 Edición de hora de edición de la OT
+12
+8 Edición de fecha asociada a salidas, cargos y materiales externos en la OT
+13
+8 Reporte transitorio de normas en la OT
+14
+8 Asociación de gama a la OT en proceso de creación de OT
+15
+8 Mensajes en reporte de normas (confirmación de validación y generación de OT)
+16
+8 Optimización búsqueda de artículos en salidas de una OT/Activo
+17
+8 Optimización búsqueda de artículos por almacén
+18
+8 Consulta de actividad de Operario y Taller
+19
+8 Transición Online - Offline
+20
+8 Tracking (ruta) de intervenciones
+Deshabilitación de grabación de ruta por parámetro 607
+21
+8 Mejora y resolución de conflictos en marcajes offline (Play&Stop)
+Supone tener Prismanet en la licencia
+22
+8 Renovación de iconos

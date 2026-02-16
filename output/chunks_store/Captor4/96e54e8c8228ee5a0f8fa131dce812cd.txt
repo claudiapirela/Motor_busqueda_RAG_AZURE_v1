@@ -1,0 +1,31 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 51
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 96e54e8c8228ee5a0f8fa131dce812cd
+
+---
+50 
+ 
+Se diferencian los gráficos disponibles dependiendo del tipo de norma: para las normas 
+de tipo atributo estará únicamente visible el gráfico %OK, mientras que para las normas 
+de tipo medición estarán visibles todos los gráficos. Se cambiará entre los distintos 
+gráficos mediante los botones superiores. Los botones “Imprimir”, “Cerrar” y el infopanel 
+serán comunes en ambos tipos de norma. 
+ 
+ 
+El infopanel de visualización de información muestra la información del autocontrol 
+seleccionado, el puesto, la norma y la referencia/fase (si es que está relacionado con una). 
+Muestra además los datos estadísticos totales de todo el universo muestral del gráfico. 
+Hay que reseñar que los límites mostrados en el infopanel (y los utilizados para el cálculo 
+de CP y CPK) son los mínimos y máximos del universo muestral, ya que puede ser 
+modificado entre versiones diferentes. Para los límites inferiores se toma el mínimo de 
+los límites inferiores y para los límites superiores se toma el máximo de los límites 
+superiores. 
+Los datos estadísticos en el caso de normas de tipo atributo se reducirán a sólo (número 
+de muestras, muestras buenas, muestras malas y porcentaje buenas). 
+Este infopanel, dependiendo del gráfico también mostrará la información relativa al 
+punto o barra seleccionado.

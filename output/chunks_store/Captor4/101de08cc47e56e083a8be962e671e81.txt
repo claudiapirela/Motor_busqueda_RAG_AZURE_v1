@@ -1,0 +1,40 @@
+DOC_ID: b21ea704d0d2b0b79b3a
+REL_PATH: Captor4/C_GDP Gestión de precedencias.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_GDP Gestión de precedencias.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 101de08cc47e56e083a8be962e671e81
+
+---
+4 
+ 
+o Fases que comparten parentesco: Cuando la regla definida por referencia 
+fase depende para su aplicación de cambios de estado en referencias 
+distintas a ella misma. Se aplicarán sólo a las OF/fases que pertenezcan a las 
+OFs que compartan Parentesco (explicado anteriormente en el maestro de 
+órdenes). 
+o Fases pertenecientes a una misma OF: Cuando una regla definida por 
+referencia/fase sólo depende de los cambios de estado de fases 
+pertenecientes a sí misma Sólo se aplicará para OF/Fases que pertenezcan 
+todas a la misma OF. 
+Al seleccionar este ámbito de aplicación la columna referencia del grid queda 
+deshabilitada y se carga con la referencia actual. 
+- 
+Condiciones
+Condiciones
+Condiciones
+Condiciones: Grid en el que definiremos las condiciones que se tiene que dar para 
+que se cumpla la regla de cambio de estado. Cada condición estará formada por: 
+o Referencia: Identificador de la Referencia. 
+o Fase: Identificador de la Fase. 
+o Estado de orden: Estado que debe tener la Referencia/Fase indicada en el 
+Grid para que se ejecute la regla. 
+ 
+REGLAS POR ORDEN/FASE 
+ 
+ 
+Se trata de poder definir reglas de cambio de estado para Referencias/Fase u OF/Fases. 
+Esas reglas, definirían a qué estado debe cambiar una fase, en función de los cambios de 
+estado que se produzcan en otras fases distintas o en sí misma.

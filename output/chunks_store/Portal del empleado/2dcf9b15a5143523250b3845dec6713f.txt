@@ -1,0 +1,19 @@
+DOC_ID: 6172fbec3d88797941b9
+REL_PATH: Portal del empleado/2024_07_11 Manual de Solicitud de Ausencias por Días_ver1.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_07_11 Manual de Solicitud de Ausencias por Días_ver1.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 2dcf9b15a5143523250b3845dec6713f
+
+---
+Ausencias por Días – Supervisor 
+ 
+El supervisor, si tiene ausencias por días pendientes de validar, las puede gestionar desde la 
+opción de Validar Acciones, seleccionando Ausencias por días 
+ 
+ 
+ 
+Pinchando en el botón 
+, puede ver el detalle

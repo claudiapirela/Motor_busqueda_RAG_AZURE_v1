@@ -1,0 +1,34 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 13
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e3103dc41317a23638c71fffe66606bc
+
+---
+12 
+ 
+GENERACIÓN AUTOMÁTICA DE LOTES AL LLEGAR A UNA CANTIDAD 
+Existe una funcionalidad que permite que se generen lotes de manera automática al 
+contar una determinada cantidad. De esta manera el operario no se ve obligado a 
+reportar la generación de un nuevo lote desde el terminal. 
+Para su modelización, se debe ajustar el modo de trabajo correspondiente: 
+Mediante un check se indica que el puesto que funcione en este modo va a implementar 
+la capacidad de generar lotes de manera automática. 
+Además de indicar en el modo de trabajo es necesario introducir en la referencia los 
+criterios por los cuáles se va a producir la generación lotes automática. 
+ 
+ 
+Es necesario activar la opción de generar lotes automáticamente. Se indica la cantidad 
+que provocará esta generación y a qué calidad se refiere dicha cantidad. Cuando se 
+alcance dicha cantidad para dicha calidad se generará automáticamente un lote. 
+Nota: La cantidad y calidad del lote generado puede ser diferente a la cantidad y calidad 
+que disparan la generación de lote. Esto es, se puede disponer de un contador que 
+únicamente se utilice para disparar la generación de lote automática, y este lote estar 
+compuesto de cantidades de otra calidad. 
+En el terminal, a medida que se generen cantidades de la calidad de disparo y llegue a la 
+cantidad deseada, se irán visualizando los lotes generados. Se podrán imprimir etiquetas 
+para dichos lotes, añadir datos, reportar defectivos… Una vez generado el lote se 
+reseteará la cantidad para tener en cuenta para la generación automática.

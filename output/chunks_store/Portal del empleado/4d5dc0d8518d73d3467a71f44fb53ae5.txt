@@ -1,0 +1,25 @@
+DOC_ID: f53364870b0e7fa3e1dd
+REL_PATH: Portal del empleado/2024_07_16 Manual Solicitudes de EPIs_ver2.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_07_16 Manual Solicitudes de EPIs_ver2.pdf
+PAGE: 5
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 4d5dc0d8518d73d3467a71f44fb53ae5
+
+---
+5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+En este momento, el supervisor puede entregar la EPI al trabajador y cerrar la solicitud 
+o puede enviársela a Carmen en caso de ser necesaria su participación. En caso de que el 
+empleado tenga abierta más de una solicitud, se mostrarían en el desplegable indicando el 
+estado de la petición.

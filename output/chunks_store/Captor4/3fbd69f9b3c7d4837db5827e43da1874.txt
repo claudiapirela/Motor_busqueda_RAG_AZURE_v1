@@ -1,0 +1,75 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 59
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3fbd69f9b3c7d4837db5827e43da1874
+
+---
+58 
+ 
+8- Pestaña de Orden de fabricación: Botón Modificar OF/Fases de puesto: Botón 
+Orden (ManufacturingOrderSearch): Los campos estándar a visualizar son: 
+ 
+ 
+ 
+ORDEN 
+FECHA INICIO 
+FECHA FIN 
+FECHA DE LANZAMIENTO 
+ 
+ 
+ 
+9- Pestaña de Orden de fabricación: Botón Modificar OF/Fases de puesto: Botón Fase 
+(ManufacturingPhaseSearch): Los campos estándar a visualizar son: 
+ 
+ 
+ 
+ORDEN 
+NOMBRE FASE 
+OPERACIÓN 
+FASE 
+DESCRIPCION FASE 
+NOMBRE OPERACION 
+DESCRIPCION OPERACIÓN 
+ 
+ 
+ 
+10- Pestaña de Trazabilidad: Botón Editar Consumos: Botón Nuevo Consumo: Botón 
+Buscar Coincidencias (ManufacturingReferenceConsumptionSearch): Los campos 
+estándar a visualizar son: 
+ 
+ 
+ 
+REFERENCIA 
+CODIGO LOTE 
+NOMBRE ALMACEN 
+NOMBRE REFERENCIA 
+ALMACEN 
+UBICACIÓN 
+CANTIDAD DISPONIBLE 
+ 
+ 
+ 
+11- Pestaña de Trazabilidad: Botón Iniciar consumo: Botón Búsqueda referencia 
+(ManufacturingReferenceSearch): Los campos estándar a visualizar son: 
+ 
+ 
+ 
+REFERENCIA 
+NOMBRE REFERENCIA 
+DESCRIPCION REFERENCIA 
+FAMILIA 
+NOMBRE FAMILIA 
+ 
+ 
+12- Pestaña de Trazabilidad: Botón Crear Lote: Botón Nuevo Lote: Botón Búsqueda 
+Almacén (StoreLocationSearch): Los campos estándar a visualizar son: 
+ 
+ 
+ 
+ALMACEN 
+NOMBRE ALMACEN 
+UBICACIÓN

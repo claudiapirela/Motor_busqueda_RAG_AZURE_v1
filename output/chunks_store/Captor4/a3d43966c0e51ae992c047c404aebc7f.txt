@@ -1,0 +1,28 @@
+DOC_ID: eebce8f96fd76b1a3c12
+REL_PATH: Captor4/C_WFE Work Flow editor.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_WFE Work Flow editor.pdf
+PAGE: 15
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: a3d43966c0e51ae992c047c404aebc7f
+
+---
+14 
+ 
+WHILEACTIVITY 
+ 
+ 
+Ejecuta la actividad que contiene en su interior mientras que la regla establecida en la 
+propiedad “Condition” se evalúe como verdadera. 
+ 
+TERMINATEACTIVITY 
+Termina la ejecución del workflow 
+ 
+FAULTHANDLERACTIVITY 
+Esta es una actividad especial, que sólo se puede utilizar desde el controlador de errores: 
+ 
+ 
+Se arrastran al punto donde poner “Coloque FaultHandlerActivity aquí”, y cada 
+FaultHandlerActivity representa a un tipo de error. El tipo de error que maneja cada 
+FaultHandlerActivity se indica en la propiedad “FaultType”

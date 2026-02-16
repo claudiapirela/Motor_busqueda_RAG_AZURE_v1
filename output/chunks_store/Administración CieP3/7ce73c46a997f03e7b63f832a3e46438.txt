@@ -1,0 +1,41 @@
+DOC_ID: 73483810f4b531d335f6
+REL_PATH: Administración CieP3/CIE P3 Manual de Usuario - Proceso Comercial.pdf
+AREA: Administración CieP3
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Administración CieP3\CIE P3 Manual de Usuario - Proceso Comercial.pdf
+PAGE: 18
+SECTION: 
+ALLOWED_GROUPS: G_SST;G_DIRECCION
+CHUNK_ID: 7ce73c46a997f03e7b63f832a3e46438
+
+---
+Solución singular para optimizar la gestión del P3 del Dpto. Técnico de la Div. Metal Europa 
+18 
+ 
+ 
+las internas (Plan detallado) y para que aparezcan todas, incluyendo las anuladas 
+(Plan completo). 
+ 
+2.8 
+Proyecto > Actividades 
+ 
+ 
+ 
+El objetivo de esta pantalla es mostrar un panel donde cada usuario visualice las 
+actividades del proyecto ya lanzadas junto con sus fechas de compromiso, además 
+de identificar las actividades retrasadas o que está a punto de cumplirse su fecha. 
+ 
+La funcionalidad es la misma ya descita en la pantalla de Mis actividades, solo que en 
+esta visualización únicamente aparecen las actividades del proyecto en el que nos 
+encontramos. 
+ 
+2.9 
+Proyecto > Lecciones 
+ 
+El objetivo de esta pantalla es que cualquier usuairo pueda documentar las lecciones 
+aprendidas en cualquier punto de la ejecución del proyecto. 
+ 
+ 
+ 
+Para documentar una lección, el usuario deberá seleccionar el tipo, teclear una 
+descripción, las causas, las consecuencias y las acciones a tomar, así como 
+seleccionar el rol destinatario y la fase en la que se aplica la lección.

@@ -1,0 +1,53 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 23
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ff72eaa178b68c04c5b7b189af625eea
+
+---
+22 
+ 
+- 
+Tiempo para expiración
+Tiempo para expiración
+Tiempo para expiración
+Tiempo para expiración: este campo permite establecer un tiempo fijo tras el que 
+el autocontrol será expirado automáticamente. Se debe tener en cuenta, que el 
+proceso de expiración es un proceso periódico que por norma general estará 
+configurado para comprobarlo una vez cada minuto, por lo que el tiempo hasta 
+ver el autocontrol expirado no será exacto. 
+Pestaña Permisos 
+ 
+ 
+Esta pestaña contendrá la configuración de qué operarios estarán autorizados a 
+completar el autocontrol. La pestaña está compuesta de dos checks y un grid: 
+- 
+Requiere presencia en puesto
+Requiere presencia en puesto
+Requiere presencia en puesto
+Requiere presencia en puesto: si se establece, requerirá que el operario que 
+rellene el autocontrol también esté presente en el puesto en el instante de 
+completado. 
+- 
+Requiere password
+Requiere password
+Requiere password
+Requiere password: si se establece, se requerirá la identificación con código de 
+operario y password; donde el password se corresponderá con el del usuario web 
+asociado al operario. Si no se establece sólo se requerirá informar de qué operario 
+se trata (sin password). 
+- 
+Grid de grupos de operario
+Grid de grupos de operario
+Grid de grupos de operario
+Grid de grupos de operario: este grid permite añadir los grupos de operario al que 
+deberán estar asociados los operarios para poder completar el autocontrol. Si no 
+se introduce ningún grupo de operarios, indicará que todos los operarios estarán 
+autorizados. 
+ 
+Pestaña Documentos 
+Esta pestaña se comporta igual que la pestaña Documentos dentro de la pestaña Normas 
+autocontrol.

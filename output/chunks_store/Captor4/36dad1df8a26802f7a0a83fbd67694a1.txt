@@ -1,0 +1,27 @@
+DOC_ID: afea38be0972cc9475a2
+REL_PATH: Captor4/C_TAT Gestión personal y accesos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TAT Gestión personal y accesos.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 36dad1df8a26802f7a0a83fbd67694a1
+
+---
+26/02/2019 
+ 
+ 
+ 
+11 
+ 
+ 
+ 
+Introducimos en AppUserRole el rol al que vincularemos a los usuarios.
+Introducimos en AppUserRole el rol al que vincularemos a los usuarios.
+Introducimos en AppUserRole el rol al que vincularemos a los usuarios.
+Introducimos en AppUserRole el rol al que vincularemos a los usuarios. 
+Call AddRoleToAppUser (UserCode, "Captor") 
+Después de configurar el script, tenemos que crear una tarea programada de Windows 
+para que ejecute este fichero con la periodicidad que nos interese. De esta manera se 
+actualizarán los usuarios de Captor con los nuevos usuarios que vayamos creando en el 
+directorio activo.

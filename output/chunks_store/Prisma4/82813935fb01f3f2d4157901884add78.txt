@@ -1,0 +1,39 @@
+DOC_ID: 8d7ba0537913c8f604c2
+REL_PATH: Prisma4/P4_GESTION DE COMPRAS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DE COMPRAS.pdf
+PAGE: 29
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 82813935fb01f3f2d4157901884add78
+
+---
+28 
+ 
+- 
+Activo: en este campo se carga el activo de la OT cargada previamente. Si se 
+opta por un destino que no es un almacén ni una OT se permite la imputación 
+directa sobre un activo. 
+- 
+Almacén: ubicación física de almacenamiento. Sólo aplicable para artículos 
+stockables. 
+- 
+Fecha prevista de entrega: Fecha de compromiso del proveedor para la entrega 
+de cada artículo. 
+- 
+Referencias (1 y 2): 
+- 
+Observaciones: Observaciones sobre los artículos. 
+- 
+Textos del Pedido: En este lugar se pueden hacer aclaraciones al respecto del 
+Pedido en su conjunto: lugar de entrega, condiciones especiales a la recepción, 
+documentación a entregar… 
+ 
+ 
+- 
+Posibilidad de modificar campos en líneas de pedidos ya grabadas: 
+ 
+Prisma permite modificar casi todos los datos tanto en solicitudes como en pedidos ya 
+guardados, desde cantidades hasta precio, descuento, tipo de IVA, cuenta contable, 
+número de OT, activo, almacén, fecha prevista de llegada y referencias. 
+Lo único que no va a permitirnos modificar va a ser el artículo de la línea.

@@ -1,0 +1,28 @@
+DOC_ID: d6de8915cc6e6a3f4d20
+REL_PATH: Captor4/C_ICP Integracion_C4 P4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_ICP Integracion_C4 P4.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 49de249245d6c2d16a2ed3051aeec933
+
+---
+13 
+ 
+Dichos grupos de OEE los utilizaremos para definir los indicadores de rendimiento donde 
+iremos calculando el valor de los KPI´s en función de las fórmulas registradas. 
+ 
+ 
+Una vez definidos los indicadores de rendimiento (KPI´s) ya tendremos en Captor, una 
+variable definida donde iremos recogiendo los tiempos de marcajes. 
+De este modo siguiendo la funcionalidad de Captor, seguimos registrando en los grupos 
+de OEE el valor de los tiempos registrados según los marcajes justificados desde el 
+terminal de Captor. 
+ 
+ 
+Desde la pantalla de puestos en Captor, en la pestaña de “Integración Mantenimiento”, 
+indicaremos el activo asociado al puesto en concreto que estemos modelizando, el 
+medidor de Prisma donde queremos registrar el valor del KPI seleccionado, así como el 
+número de días atrás que queremos enviar para evitar la posibilidad de corregir un 
+marcaje desde “Justificación de marcajes off-line” y pueda quedar registrado el cambio.

@@ -1,0 +1,34 @@
+DOC_ID: 15b479cdb1c3b830a5bb
+REL_PATH: Captor4/C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_HMI Terminal táctil de operario y C_SFC Control de producción.pdf
+PAGE: 39
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: f5aff1cffe8b6ce81ccd4649f2dc54eb
+
+---
+38 
+ 
+Las incidencias pueden pertenecer a un Grupo de OEE, y en el maestro de Grupos de OEE 
+se puede definir el color y la prioridad de cada grupo. 
+Esto se verá reflejado en los gráficos de incidencias de la siguiente manera: 
+ 
+ 
+Las incidencias que pertenezcan al mismo Grupo de OEE se verán agrupadas en una barra 
+con el mismo color. Cuando para un mismo puesto haya incidencias que pertenezcan a 
+diferentes grupos veremos barras apiladas con sus distintos colores: 
+El orden en el que se muestren las barras depende de la prioridad que tenga el Grupo de 
+OEE. Las barras se dibujan de abajo a arriba de mayor a menor prioridad. 
+ 
+ 
+Para diferenciar a que Grupo de OEE pertenece cada color se mostrará una leyenda que 
+nos permitirá identificarlos. Si existen incidencias sin Grupo de OEE su color por defecto 
+será el blanco y veremos en la leyenda un recuadro blanco sin identificador. 
+ 
+Al generar el informe de incidencias, cuando los puestos asociados al terminal se 
+encuentren en turnos de rangos horarios diferentes, en la parte izquierda del terminal 
+tendremos un selector de los diferentes rangos horarios detectados para todos esos 
+puestos. Inicialmente siempre aparecerá seleccionado el primero de ellos. En caso de que 
+todos los puestos compartan la misma combinación de rangos horarios, esta opción no 
+se mostrará.

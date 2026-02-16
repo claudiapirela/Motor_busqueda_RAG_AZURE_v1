@@ -1,0 +1,28 @@
+DOC_ID: 1b8b6b149819633aad8f
+REL_PATH: Prisma4/P4_ANALISIS DE RESULTADOS.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_ANALISIS DE RESULTADOS.pdf
+PAGE: 58
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 221c57641d81ad7b9fb318ad0a7c7761
+
+---
+57 
+ 
+líneas de pedido recepcionadas en albaranes diferentes se toma la fecha del último 
+albarán. 
+ 
+DATOS PARA VISUALIZAR POR LINEA 
+• Proveedor (código y denominación). 
+• Días medios de entrega en plazo. Sumatorio de N.º de días de entrega (fecha 
+prevista – fecha último albarán) entre el N.º pedidos en plazo. 
+• Días medios de retraso. Sumatorio de N.º de días de retraso (fecha último 
+albarán/fecha actual – fecha prevista de entrega) entre el N.º pedidos 
+retrasados. 
+• N.º pedidos en plazo. Número de líneas de pedido con fecha de último albarán 
+<= fecha prevista de entrega. 
+• N.º pedidos retrasados. Número de líneas de pedido con fecha de último albarán 
+> fecha prevista de entrega o líneas de pedido no recepcionadas cuya fecha 
+prevista de entrega es anterior a hoy. 
+• % Pedidos en plazo.

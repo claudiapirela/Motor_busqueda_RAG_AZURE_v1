@@ -1,0 +1,23 @@
+DOC_ID: c64caeba8c55df8db59f
+REL_PATH: Captor4/C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TRZ Trazabilidad y C_WMG Almacenes de planta.pdf
+PAGE: 9
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 66d543a6e1ed99d804f1d6000c8af131
+
+---
+transporte al iniciarse el 
+consumo de la referencia que están contenidas en dichos transportes. 
+- 
+Lote interno actual
+Lote interno actual
+Lote interno actual
+Lote interno actual: dato informativo. Es un lote que se genera en el momento de 
+ubicar las piezas fabricadas. 
+- 
+Vaciar transporte
+Vaciar transporte
+Vaciar transporte
+Vaciar transporte: opcional manual que permite al usuario vaciar un transporte.

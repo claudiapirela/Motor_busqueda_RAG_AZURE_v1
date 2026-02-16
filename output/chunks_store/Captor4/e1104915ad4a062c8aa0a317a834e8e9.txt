@@ -1,0 +1,22 @@
+DOC_ID: 765083da9bdf89c6a2f1
+REL_PATH: Captor4/C_QAS Calidad. Pautas de control.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_QAS Calidad. Pautas de control.pdf
+PAGE: 15
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: e1104915ad4a062c8aa0a317a834e8e9
+
+---
+normas incompletas: : : : Seleccionando esta opción, le damos al 
+operario la opción de poder cerrar un autocontrol con normas incompletas. Si no 
+seleccionamos esta opción, el operario no podrá cerrar el autocontrol con normas 
+incompletas. 
+- 
+Bloquea niveles superiores
+Bloquea niveles superiores
+Bloquea niveles superiores
+Bloquea niveles superiores: : : : Seleccionando esta opción, si tenemos varios niveles 
+dentro de una misma norma, no podremos acceder al nivel 2 si aún no hemos 
+finalizado el nivel 1. Si no seleccionamos esta opción, podremos acceder al nivel 
+superior sin necesidad de completar el anterior nivel.

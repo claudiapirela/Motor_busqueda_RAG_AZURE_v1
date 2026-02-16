@@ -1,0 +1,87 @@
+DOC_ID: 648e47883afd52b11154
+REL_PATH: Captor4/C_TKG Tracking de planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_TKG Tracking de planta.pdf
+PAGE: 30
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 55aef8c4b8dc8718b33158ad7d61cad5
+
+---
+29 
+ 
+- 
+Turno puesto
+Turno puesto
+Turno puesto
+Turno puesto: Código y denominación del turno en el que se ha dado el marcaje 
+del puesto asociado. 
+- 
+Desc. Turno
+Desc. Turno
+Desc. Turno
+Desc. Turno: Descripción del turno indicado en el campo anterior. 
+- 
+Inicio operario
+Inicio operario
+Inicio operario
+Inicio operario: Fecha y hora de comienzo de la presencia del operario en el 
+puesto asociado. 
+- 
+Fin operar
+Fin operar
+Fin operar
+Fin operarioioioio: Fecha y hora de finalización de la presencia del operario en el puesto 
+asociado. 
+- 
+Fecha imputación operario
+Fecha imputación operario
+Fecha imputación operario
+Fecha imputación operario: Fecha y hora a las que debe imputarse el turno 
+correspondiente a la presencia del operario en el puesto asociado. 
+- 
+Turno operario
+Turno operario
+Turno operario
+Turno operario: Código y denominación del turno en el que se ha comenzado la 
+presencia del operario en el puesto asociado. 
+- 
+Desc. Turno
+Desc. Turno
+Desc. Turno
+Desc. Turno: Descripción del turno indicado en el campo anterior. 
+En caso de no haber incidencia de operario, los campos Incidencia y Desc. Inc. no 
+mostrarán nada. En caso contrario, serán los campos Estado puesto y Desc. Est. los que 
+no muestren nada. 
+ 
+FASES 
+Al desplegar el nodo correspondiente a Fases, se mostrará una línea por cada OF con la 
+que haya estado trabajando el operario con el código de orden y la denominación de la 
+fase asociada; a su derecha, se visualizará una nueva línea con barras indicando los rangos 
+de tiempo en los que la OF asociada fue tratada, mostrando las presencias segmentadas 
+con los cambios de turno. 
+Si el puesto asociado tiene gestión individual de operarios, se mostrarán sólo las OFs con 
+las que el operario asociado ha estado trabajando; en caso contrario, se mostrarán las 
+OFs que haya gestionado el puesto asociado al operario en cuestión. 
+Al hacer clic sobre cualquier línea de rangos de tiempo, se mostrará otro “bocadillo” que 
+incluirá la siguiente información correspondiente a la OF asociada: 
+- 
+Puesto
+Puesto
+Puesto
+Puesto: Código y denominación del puesto asociado. 
+- 
+Orden
+Orden
+Orden
+Orden: Código de la orden de trabajo asociada al puesto. 
+- 
+Fase
+Fase
+Fase
+Fase: Código de la fase de la orden asociada al puesto. 
+- 
+Inicio
+Inicio
+Inicio
+Inicio: Fecha y hora

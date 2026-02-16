@@ -1,0 +1,39 @@
+DOC_ID: b16ec447302f53381b42
+REL_PATH: Prisma4/P4_MTTO PREVENTIVO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_MTTO PREVENTIVO.pdf
+PAGE: 18
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 3a182079f233b9165efc859de58481df
+
+---
+17 
+ 
+ 
+ 
+• Se calcula el intervalo de días determinando los días necesarios para alcanzar el 
+intervalo de medición en base al incremento diario estimado y teniendo en 
+cuenta que desde la última intervención del activo/gama se han podido reportar 
+mediciones. Ej. Supongamos un activo/gama con un intervalo de medidor de 
+300 y un incremento estimado de 20 por día. Se dan dos casos: 
+• El medidor no tiene mediciones posteriores a la última medición en intervención 
+del activo/gama. El intervalo de días será 300/20 = 15. 
+• El medidor se ha incrementado en 100 desde la última medición en 
+intervención. El intervalo de días será (300-100) /20 = 10. 
+ 
+Si el número de días calculado se salen del intervalo mínimo/máximo número de días se 
+ajusta al límite que corresponda. Además, se truncan los decimales, es decir un 
+intervalo de 10.9 se considerará 10 días (“que salte el preventivo lo antes posible”). 
+Se recalcula la fecha de próxima intervención sumando el intervalo calculado a la fecha 
+de la última intervención. 
+ 
+ORDENACION DE LA PLANIFICACIÓN 
+Prisma incluye la posibilidad de ordenar las tareas hijas de una planificación en función 
+de los criterios a elegir. Esto lo podemos hacer desde el preventivo “Ordenación de la 
+planificación”. 
+ 
+ 
+Después en la generación de las tareas se define la ordenación de esa planificación. Este 
+criterio de ordenación se aplica en la consulta de tareas y en el lanzamiento de la 
+planificación.

@@ -1,0 +1,15 @@
+DOC_ID: b0fa4e96925a98811976
+REL_PATH: Captor4/C_Instalación Pre-requisitos y Terminal CaptoR4.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Instalación Pre-requisitos y Terminal CaptoR4.pdf
+PAGE: 14
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 424d2778c4f58508f2e53a3e38f3a7db
+
+---
+13 
+ 
+ 
+CREAR “POOL CAPTOR” (ACONSEJABLE SÓLO EN EL CASO DE QUE 
+EL SERVIDOR WEB TENGA COMPARTIDAS OTRAS APLICACIONES)

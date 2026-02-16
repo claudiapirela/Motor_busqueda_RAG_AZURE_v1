@@ -1,0 +1,70 @@
+DOC_ID: c3462bba8e700b9da722
+REL_PATH: Prisma4/P4_GESTION DEL CONOCIMIENTO.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_GESTION DEL CONOCIMIENTO.pdf
+PAGE: 39
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 06a70cc401716f461bba15f12eb64435
+
+---
+38 
+ 
+ 
+ 
+La Tarea programada determina Cuándo va a llevarse a cabo la verificación de las 
+condiciones definidas. Antes de definir la tarea programada es necesaria la creación de 
+un archivo .bat
+.bat
+.bat
+.bat que nos relacione la Tarea Programada con el Evento Prisma. La 
+generación del archivo .bat
+.bat
+.bat
+.bat tiene una estructura predefinida en Prisma: 
+TASKLAUNCHER.EXE /TSK:<tipo tarea> [/CMP:<compañía>] [/USR:<usuario>] [Otros 
+parámetros] 
+- TAS
+TAS
+TAS
+TASKLAUNCHER.EXE
+KLAUNCHER.EXE
+KLAUNCHER.EXE
+KLAUNCHER.EXE: Lanzador Externo de Tareas 
+- TSK:
+TSK:
+TSK:
+TSK:<tipo tarea>: Indica el tipo de tarea a lanzar. Se permiten 2 tipos de Tareas: 
+PeriodEvent
+PeriodEvent
+PeriodEvent
+PeriodEvent: Evento Periódico 
+SumReport
+SumReport
+SumReport
+SumReport: Informe Resumen (Ver 6.4. Emisión periódica de Patrón de Informes por 
+tarea programada) 
+CMP:<compañía>
+MP:<compañía>
+MP:<compañía>
+MP:<compañía>: Compañía donde se va a ejecutar la tarea. Puede fijarse por fichero 
+de configuración 
+ USR:<usuario>
+USR:<usuario>
+USR:<usuario>
+USR:<usuario>: Usuario de la aplicación va a ejecutar la tarea. Puede fijarse por fichero 
+de configuración 
+Otros parámetros: Parámetros dependientes de la tarea a ejecutar: 
+PeriodEv
+PeriodEv
+PeriodEv
+PeriodEvent
+ent
+ent
+ent: COD:<código del evento>: Código del evento periódico a verificar. 
+SumReport
+SumReport
+SumReport
+SumReport: COD:<código del informe resumen>: Código del informe resumen a lanzar. 
+En el ejemplo propuesto para el cambio de Prioridad de la OT, definiríamos él .bat de la 
+siguiente forma:

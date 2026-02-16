@@ -1,0 +1,28 @@
+DOC_ID: c8f077e064a560b51bde
+REL_PATH: Captor4/C_EIS Sistema de información en planta.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIS Sistema de información en planta.pdf
+PAGE: 30
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 50d555b8cbcbffc303497323db853e03
+
+---
+29 
+ 
+ 
+INFORME DE GRUPOS DE MARCAJES DE PUESTOS 
+En esta pantalla introduciremos los parámetros de entrada para poder visualizar el 
+informe de grupo de marcajes por puesto. 
+ 
+ 
+Este informe mostrará para cada grupo de puestos los grupos de marcajes. 
+ 
+ 
+- 
+Datos que muestra el informe:
+Datos que muestra el informe:
+Datos que muestra el informe:
+Datos que muestra el informe: Grupo de estados, Denominación del estado, 
+Duración de estado, Numero de veces que se ha dado ese estado, Duración media 
+de grupo de estados, Duración del estado en % sobre la duración total.

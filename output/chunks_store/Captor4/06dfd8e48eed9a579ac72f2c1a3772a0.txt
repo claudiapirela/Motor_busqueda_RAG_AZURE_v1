@@ -1,0 +1,26 @@
+DOC_ID: b29988e08c3e5bb47a70
+REL_PATH: Captor4/C_Manual Webservices.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_Manual Webservices.pdf
+PAGE: 4
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 06dfd8e48eed9a579ac72f2c1a3772a0
+
+---
+3 
+ 
+PRIMEROS PASOS CON LA TABLA EXCEL 
+En lo que a la barra de herramientas se refiere tenemos 4 opciones: Connection, Process, 
+Add Sheet y Cancel. La opción Connection nos permite determinar a qué URL conectar 
+con que usuario y a que compañía, mientras que la opción Process sirve simplemente 
+para ejecutar y cargar datos: 
+ 
+ 
+Podemos conectar con la URL en la que se encuentre Captor instalado, como usuario 
+administrador y a la BDD que consideremos oportuna. El primer paso es Rellenar los 
+campos de conexión. Para ello pulsaremos el botón Connection. Los campos para rellenar 
+son: URL, User, Company. 
+El campo URL se rellena con la dirección que lanza nuestra aplicación. Normalmente 
+cuando lanzamos Captor nos queda una página en blanco. Esa es la URL que debemos 
+copiar y pegar en el campo URL.

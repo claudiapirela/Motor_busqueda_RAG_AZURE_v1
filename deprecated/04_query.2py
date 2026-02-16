@@ -1,0 +1,117 @@
+"""
+04_query.py
+
+Consulta Azure AI Search:
+- Texto (search)
+- Vector (vectorQueries) + filtro allowed_groups
+
+Requiere:
+- AZURE_SEARCH_ENDPOINT
+- AZURE_SEARCH_QUERY_KEY
+- AZURE_SEARCH_INDEX
+- AZURE_SEARCH_API_VERSION (opcional)
+
+Para vector search además requiere:
+- OPENAI_API_KEY
+- OPENAI_EMBED_MODEL   (ej: text-embedding-3-small)
+"""
+
+from __future__ import annotations
+
+import os
+import sys
+import json
+import requests
+
+try:
+    from openai import OpenAI
+except Exception:
+    OpenAI = None
+
+
+def embed_query_openai(text: str) -> list[float]:
+    """
+    Genera embedding del query usando OpenAI (no Azure OpenAI).
+    Debe coincidir con la dimensión indexada (1536 en tu índice). :contentReference[oaicite:3]{index=3}
+    """
+    api_key = os.getenv("OPENAI_API_KEY", "")
+    model = os.getenv("OPENAI_EMBED_MODEL", "text-embedding-3-small")
+
+    if not api_key:
+        raise RuntimeError("Falta OPENAI_API_KEY para generar embeddings del query.")
+    if OpenAI is None:
+        raise RuntimeError("No está instalado el paquete 'openai'. Ejecuta: pip install openai")
+
+    client = OpenAI(api_key=api_key)
+    resp = client.embeddings.create(model=model, input=[text])
+    return resp.data[0].embedding
+
+
+def main() -> None:
+    if len(sys.argv) < 3:
+        print('Uso: python 04_query.py "<query>" "<grupo>"')
+        sys.exit(1)
+
+    query_text = sys.argv[1]
+    user_group = sys.argv[2]  # ejemplo "G_GENERAL"
+
+    endpoint = os.getenv("AZURE_SEARCH_ENDPOINT", "").rstrip("/")
+    query_key = os.getenv("AZURE_SEARCH_QUERY_KEY", "")
+    index_name = os.getenv("AZURE_SEARCH_INDEX", "cie-manuales-v1")
+    api_version = os.getenv("AZURE_SEARCH_API_VERSION", "2023-11-01")
+
+    if not endpoint or not query_key:
+        raise RuntimeError("Faltan AZURE_SEARCH_ENDPOINT o AZURE_SEARCH_QUERY_KEY.")
+
+    url = f"{endpoint}/indexes/{index_name}/docs/search?api-version={api_version}"
+    headers = {"Content-Type": "application/json", "api-key": query_key}
+
+    # Filtro seguridad
+    security_filter = f"allowed_groups/any(g: g eq '{user_group}')"
+
+    # Toggle: por defecto vector search
+    use_vector = os.getenv("AZURE_SEARCH_USE_VECTOR", "1") == "1"
+
+    if use_vector:
+        # 1) embedding del query
+        query_vector = embed_query_openai(query_text)
+
+        # 2) vector search
+        payload = {
+            "vectorQueries": [
+                {
+                    "kind": "vector",
+                    "vector": query_vector,
+                    "fields": "contentVector",
+                    "k": 5
+                }
+            ],
+            "filter": security_filter,
+            "select": "id,doc_id,area,rel_path,page,section,allowed_groups,content",
+        }
+    else:
+        # búsqueda textual (fallback)
+        payload = {
+            "search": query_text,
+            "filter": security_filter,
+            "top": 5,
+            "select": "id,doc_id,area,rel_path,page,section,allowed_groups,content",
+        }
+
+    resp = requests.post(url, headers=headers, data=json.dumps(payload))
+    if resp.status_code != 200:
+        raise RuntimeError(f"Error query: {resp.status_code}\n{resp.text}")
+
+    data = resp.json()
+    results = data.get("value", [])
+    print(f"\n[OK] Resultados: {len(results)}\n")
+
+    for r in results:
+        print("----")
+        print(f"area={r.get('area')} | doc={r.get('rel_path')} | page={r.get('page')} | section={r.get('section')}")
+        snippet = (r.get("content") or "")[:300].replace("\n", " ")
+        print(f"snippet: {snippet}.")
+
+
+if __name__ == "__main__":
+    main()

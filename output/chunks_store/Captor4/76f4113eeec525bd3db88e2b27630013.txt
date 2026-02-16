@@ -1,0 +1,71 @@
+DOC_ID: 781f15657fcdc232e6b3
+REL_PATH: Captor4/C_EIN Kit integración ERP.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_EIN Kit integración ERP.pdf
+PAGE: 18
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 76f4113eeec525bd3db88e2b27630013
+
+---
+17 
+ 
+Es necesario que se genere desde el ERP el fichero de referencias en primer lugar y 
+posteriormente el de OFs y el de fases, ya que, si no existe la referencia, no se va a 
+importar el resto. De esta forma, se importará primero el fichero de referencias y luego 
+los de OFs y fases. 
+Es posible parametrizar el servicio de importación para que importe primero un fichero y 
+no comience con el siguiente hasta no finalizar el primero. 
+ 
+FORMATO DE LOS FICHEROS IMPORTADOS 
+Los ficheros que el servicio de importación obtendrá del ERP consisten en sendas tablas 
+compuestas por las siguientes columnas: 
+- 
+Campo
+Campo
+Campo
+Campo: nombre del campo en el modelo de datos 
+- 
+TD
+TD
+TD
+TD: tipo de dato en el modelo de datos. 
+- 
+Length
+Length
+Length
+Length: longitud máxima del campo. 
+- 
+Precision
+Precision
+Precision
+Precision: número de decimales que se mostrarán, en caso de que el campo 
+contenga un valor decimal. 
+- 
+Required
+Required
+Required
+Required: indica si el dato es obligatorio o no. 
+- 
+PK
+PK
+PK
+PK: indica si el campo es la clave de la tabla o no. 
+- 
+FK
+FK
+FK
+FK: indica si el campo es la clave en otra tabla o no. 
+- 
+Tabla destino
+Tabla destino
+Tabla destino
+Tabla destino: tabla de Captor en la que se incluirá el campo. 
+- 
+Forma de carga
+Forma de carga
+Forma de carga
+Forma de carga: detalles acerca del modo en que se actualizará el campo en la 
+tabla de Captor. 
+En las siguientes páginas, se muestra el formato de los ficheros de referencias, OFs y 
+OF/Fases, los cuales se obtendrán del ERP.

@@ -1,0 +1,55 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 105
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: ec6080280a12f0afc391f508b835952d
+
+---
+104 
+ 
+Si la auditoría de cambios está activada con motivo de cambios obligatorio al pulsar el 
+botón guardar se muestra un diálogo donde tendremos que indicar de manera obligatoria 
+un motivo sobre los cambios realizados. Hasta que no se indique un motivo el botón 
+aceptar no se activará y no podremos seguir con la grabación. El botón cancelar nos 
+permite salir del diálogo y volver al editor sin guardar los cambios realizados. 
+ 
+ 
+La gestión de auditoría funciona en las siguientes ediciones Offline: 
+- 
+Edición de histórico de presencias de fases de fabricación en puesto.
+Edición de histórico de presencias de fases de fabricación en puesto.
+Edición de histórico de presencias de fases de fabricación en puesto.
+Edición de histórico de presencias de fases de fabricación en puesto. 
+- 
+Edición de histórico de presencias 
+Edición de histórico de presencias 
+Edición de histórico de presencias 
+Edición de histórico de presencias de operario.
+de operario.
+de operario.
+de operario. 
+- 
+Edición de histórico de golpes en puesto.
+Edición de histórico de golpes en puesto.
+Edición de histórico de golpes en puesto.
+Edición de histórico de golpes en puesto. 
+- 
+Edición de histórico de estados de puesto.
+Edición de histórico de estados de puesto.
+Edición de histórico de estados de puesto.
+Edición de histórico de estados de puesto. 
+- 
+Edición de histórico de presencias de operario por puesto.
+Edición de histórico de presencias de operario por puesto.
+Edición de histórico de presencias de operario por puesto.
+Edición de histórico de presencias de operario por puesto. 
+- 
+Edición de histórico de cantidades en puesto.
+Edición de histórico de cantidades en puesto.
+Edición de histórico de cantidades en puesto.
+Edición de histórico de cantidades en puesto. 
+ 
+AUDITORIA

@@ -1,0 +1,105 @@
+DOC_ID: 567858988b2d3e7dae70
+REL_PATH: Prisma4/P4_UTILIDADES.pdf
+AREA: Prisma4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Prisma4\P4_UTILIDADES.pdf
+PAGE: 23
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 9b76e4b313809be00e392412cb71c97f
+
+---
+Es 
+Es 
+Es 
+Es posible hacer transferencias directas 
+posible hacer transferencias directas 
+posible hacer transferencias directas 
+posible hacer transferencias directas 
+de 
+artículos 
+entre 
+almacenes 
+de 
+artículos 
+entre 
+almacenes 
+de 
+artículos 
+entre 
+almacenes 
+de 
+artículos 
+entre 
+almacenes 
+correspondientes 
+a 
+diferentes 
+correspondientes 
+a 
+diferentes 
+correspondientes 
+a 
+diferentes 
+correspondientes 
+a 
+diferentes 
+compañías
+compañías
+compañías
+compañías: 
+En este caso se pueden hacer 
+transferencias entre almacenes de 
+distintas compañías. 
+ 
+No es
+No es
+No es
+No es posible hacer 
+posible hacer 
+posible hacer 
+posible hacer transferencias 
+transferencias 
+transferencias 
+transferencias 
+directas de artícul
+directas de artícul
+directas de artícul
+directas de artículos entre 
+os entre 
+os entre 
+os entre almacenes 
+almacenes 
+almacenes 
+almacenes 
+que están en diferentes unid
+que están en diferentes unid
+que están en diferentes unid
+que están en diferentes unidades de 
+ades de 
+ades de 
+ades de 
+negocio (si el usuario solo tiene acceso 
+negocio (si el usuario solo tiene acceso 
+negocio (si el usuario solo tiene acceso 
+negocio (si el usuario solo tiene acceso 
+a los almacenes de una
+a los almacenes de una
+a los almacenes de una
+a los almacenes de una unidad de 
+unidad de 
+unidad de 
+unidad de 
+negocio)
+negocio)
+negocio)
+negocio): 
+En este caso se pueden hacer 
+transferencias entre almacenes que 
+estén 
+en 
+distintas 
+unidades 
+de 
+negocio, siempre y cuando el usuario 
+que hace las transferencias tenga 
+permisos sobre las unidades de

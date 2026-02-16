@@ -1,0 +1,21 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 56
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 35ff69c9a696b11f78ad28851cca1cd6
+
+---
+55 
+ 
+Al acceder el editor se mostrará en la parte inferior de la pantalla y automáticamente 
+deshabilitará los botones de refresco y de configuración de nodos hasta que se cierre el 
+editor. 
+ 
+ 
+Una vez desplegado el editor, éste será independiente del Gantt. Es decir, el Gantt 
+permitirá la navegación y selección de otros elementos sin afectar al editor desplegado. 
+En caso de ejecutar otra acción que utilice el mismo área (como otro editor), se cerrará 
+el editor que estuviera abierto para poder abrir el nuevo.

@@ -1,0 +1,24 @@
+DOC_ID: e30a6902c010efcd4f16
+REL_PATH: Captor4/C_RDR Lector de dispositivos remotos.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_RDR Lector de dispositivos remotos.pdf
+PAGE: 12
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 8da83daabfcd892f3e07957ee0d09975
+
+---
+11 
+ 
+Como podemos ver aparece habilitado el botón “Leer desde dispositivo”, pues se ha 
+configurado el fichero UIConfiguration.custom.config. 
+A continuación se pulsa el botón. Si hemos cometido algún error en la configuración del 
+fichero UIConfiguration.custom.config (en el readerWorkingDirectory o en el 
+readerExecutable) nada más pulsar el botón nos saldrá un mensaje de error. Si en cambio 
+el error lo hemos cometido en la configuración de los ficheros propios de la aplicación de 
+lectura, nos saldrá un mensaje dándonos una orientación acerca del error cometido. 
+Si todo va bien se nos abrirá la siguiente ventana. 
+ 
+ 
+Mientras la aplicación de lectura de dispositivos esté activa el terminal de Captor estará 
+a la espera.

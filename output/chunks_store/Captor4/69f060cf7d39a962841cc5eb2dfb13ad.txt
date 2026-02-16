@@ -1,0 +1,33 @@
+DOC_ID: 5968d7dfba905215a34d
+REL_PATH: Captor4/C_AUT Autocontroles.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_AUT Autocontroles.pdf
+PAGE: 50
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 69f060cf7d39a962841cc5eb2dfb13ad
+
+---
+49 
+ 
+Debajo de la celda de identificación del usuario se mostrará la fecha de lanzamiento del 
+reporte. En caso de que se haya definido una nota a nivel de reporte de autocontrol se 
+mostrará como comentario en esta celda. 
+A continuación, se mostrarán los resultados correspondientes a las muestras de las 
+operaciones listadas a la izquierda. Las mediciones incorrectas o fuera de tolerancia de 
+cliente se mostrarán en rojo. Si la medición por valor solo está fuera de las tolerancias 
+internas, pero no de las de cliente, el valor se verá en color amarillo. En la última fila se 
+mostrará un resultado resumen de todo el reporte, si hay algún valor incorrecto o fuera 
+de tolerancia (tanto interna como de cliente), se mostrará el texto “Incorrecto” en color 
+rojo, de lo contrario se mostrará “Correcto” en color verde. 
+Esta estructura se repetirá por cada cabecera en la que se agrupen los reportes. 
+ 
+GRÁFICOS DE AUTOCONTROLES 
+Nuevos gráficos de autocontroles que se añaden al ya existente “Gráfico XR” para la 
+interpretación de datos desde el terminal y tracking. Los nuevos gráficos son: Gráfico XS, 
+Gráfico %OK y Gráfico Sigma. 
+ 
+ 
+En la pestaña Calidad el botón “Gráfico XR” se ha convertido en “Gráficos de 
+autocontroles”. Mediante ese botón se muestra el lanzador de gráficos como hasta 
+ahora, y pulsando el botón “Mostrar gráficos” se abre en un popup el visor de gráficos.

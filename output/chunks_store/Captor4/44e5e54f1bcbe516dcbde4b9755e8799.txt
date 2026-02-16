@@ -1,0 +1,99 @@
+DOC_ID: 02243c9f57c3c2b6fe4e
+REL_PATH: Captor4/C_MGR Manager.pdf
+AREA: Captor4
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Captor4\C_MGR Manager.pdf
+PAGE: 107
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 44e5e54f1bcbe516dcbde4b9755e8799
+
+---
+106 
+ 
+- 
+Área de detalle de modificaciones
+Área de detalle de modificaciones
+Área de detalle de modificaciones
+Área de detalle de modificaciones 
+ 
+ 
+Esta área se irá actualizando, dependiendo de la selección en el grid en árbol del “Área 
+resumen y navegación” con las modificaciones realizadas sobre los turnos englobados en 
+la selección del otro grid. Este grid contará con los siguientes campos: 
+- 
+Usuario
+Usuario
+Usuario
+Usuario: El usuario que realizó la modificación. 
+- 
+Fecha cambio
+Fecha cambio
+Fecha cambio
+Fecha cambio: La fecha de la edición Offline. 
+- 
+Tipo Cambio
+Tipo Cambio
+Tipo Cambio
+Tipo Cambio: Sobre qué historia se ha realizado el cambio. 
+- 
+Origen
+Origen
+Origen
+Origen: El PC desde el que se realizó la modificación. 
+- 
+Motivo
+Motivo
+Motivo
+Motivo: El motivo de cambio alegado en la modificación. 
+- 
+Puesto
+Puesto
+Puesto
+Puesto: El puesto del turno modificado. 
+- 
+Nombre Puesto
+Nombre Puesto
+Nombre Puesto
+Nombre Puesto: Su denominación. 
+- 
+Fecha de imputación
+Fecha de imputación
+Fecha de imputación
+Fecha de imputación: La fecha de imputación del turno modificado. 
+- 
+Turno
+Turno
+Turno
+Turno: El turno modificado. 
+- 
+Denom. Turno
+Denom. Turno
+Denom. Turno
+Denom. Turno: El nombre del turno. 
+ 
+Debajo del grid existen tres botones: 
+ 
+- 
+Detalle de turno
+Detalle de turno
+Detalle de turno
+Detalle de turno: Muestra el diálogo de detalle de modificaciones de un turno. 
+Sólo estará habilitado cuando la selección en el grid de navegación en árbol tenga 
+seleccionado un único turno. 
+- 
+Informe Resumen
+Informe Resumen
+Informe Resumen
+Informe Resumen: Muestra el diálogo de visualización de Informes con el Informe 
+Resumen para los cambios mostrados. Estará habilitado siempre. Este informe 
+mostrará por cada turno de puesto y por cada tipo de modificación que contenga 
+la comparación de los datos originales antes de ningún cambio con los datos 
+finales. 
+- 
+Informe Detalle
+Informe Detalle
+Informe Detalle
+Informe Detalle: Muestra el diálogo de visualización de Informes con el Informe 
+Detalle para los cambios mostrados. Estará habilitado siempre. Este informe 
+mostrará por cada turno de puesto y por cada modificación que contenga la 
+comparación de los datos antes del cambio y después del mismo.

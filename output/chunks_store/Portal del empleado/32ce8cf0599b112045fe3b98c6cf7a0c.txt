@@ -1,0 +1,23 @@
+DOC_ID: 2b83a552cb3380cb88cb
+REL_PATH: Portal del empleado/2024_03_18 Manual Riesgo Accidentes_ver1.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_03_18 Manual Riesgo Accidentes_ver1.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: 32ce8cf0599b112045fe3b98c6cf7a0c
+
+---
+2 
+ 
+ 
+ 
+Se muestra la pantalla desde la que se validan las distintas solicitudes hechas por sus 
+subordinados. 
+ 
+Desplegando el combo de selección y eligiendo “Riesgo Accidente” aparecerán las 
+solicitudes de sus subordinados. 
+ 
+ 
+ 
+Al pulsar en el botón de “información” se muestra la solicitud.

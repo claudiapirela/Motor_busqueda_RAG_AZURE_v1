@@ -1,0 +1,31 @@
+DOC_ID: f53364870b0e7fa3e1dd
+REL_PATH: Portal del empleado/2024_07_16 Manual Solicitudes de EPIs_ver2.pdf
+AREA: Portal del empleado
+SOURCE_PATH: C:\Users\CPIRELA\Documents\CLAUDIA\CIE - PROYECTO\Proyecto_FASE1\etl_graphrag_mvp\input_pdfs\Portal del empleado\2024_07_16 Manual Solicitudes de EPIs_ver2.pdf
+PAGE: 2
+SECTION: 
+ALLOWED_GROUPS: G_GENERAL
+CHUNK_ID: fe20ebe69ca67e95956e727b1eb6d527
+
+---
+2 
+ 
+ 
+ 
+El empleado puede ver el estado de la solicitud desde el cuadro de selección: 
+ 
+ 
+ 
+En este ejemplo, el empleado ha hecho una solicitud el día 5 de marzo de unos guantes 
+negros y está en estudio por parte del responsable. Desde este combo de selección se pueden 
+seguir las solicitudes en curso. Se pueden visualizar las EPIs ya entregadas desde el botón de 
+“histórico”. 
+ 
+ 
+ 
+ 
+Se muestra una tabla con todas las EPIs solicitadas y ya entregadas ordenadas por fecha 
+de entrega. Mediante el formulario de filtro podemos reducir el número de registros que se 
+muestran en la tabla ayudando a realizar búsquedas. Pulsando el botón 
+eliminamos el filtro 
+mostrando todos los registros.
